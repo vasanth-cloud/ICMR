@@ -1,0 +1,480 @@
+{
+ "page_id": "77a18e102eb23fd8",
+ "doc_title": "Urinary Tract Infection(UTI)",
+ "specialty": "Nephrology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807340_uti.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Urinary Tract Infection",
+   "icd10": "GC08",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "dysuria",
+    "frequency",
+    "urgency",
+    "suprapubic pain",
+    "fever",
+    "flank pain",
+    "chills",
+    "rigors",
+    "perineal pain"
+   ],
+   "clinical_signs": [
+    "costovertebral angle tenderness",
+    "hemodynamic instability",
+    "perineal tenderness"
+   ],
+   "risk_factors": [
+    "stones",
+    "urinary tract obstruction",
+    "congenital anomalies of urinary tract",
+    "immunosuppression/immunocompromised individual",
+    "pregnant individuals",
+    "chronic kidney disease",
+    "recent urological instrumentation/procedure"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Dipstick",
+     "purpose": "leukocyte esterase and nitrite"
+    },
+    {
+     "name": "Centrifuged urine sample",
+     "purpose": ">10 WBC /HPF"
+    },
+    {
+     "name": "Urine culture",
+     "purpose": "colony count in mid stream urine culture"
+    },
+    {
+     "name": "Blood culture",
+     "purpose": "for complicated UTI / pyelonephritis"
+    },
+    {
+     "name": "Cystoscopy",
+     "purpose": "for complicated recurrent UTI"
+    },
+    {
+     "name": "Urodynamics",
+     "purpose": "for complicated recurrent UTI"
+    },
+    {
+     "name": "DMSA",
+     "purpose": "further imaging if abnormal USG, recurrent UTI"
+    },
+    {
+     "name": "MCUG",
+     "purpose": "further imaging if abnormal USG, recurrent UTI"
+    },
+    {
+     "name": "USG",
+     "purpose": "ultrasonography imaging"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "nitrofurantoin",
+     "dose": "100 mg",
+     "route": "PO",
+     "frequency": "BD",
+     "duration": "5 - 7 days",
+     "line_of_therapy": "",
+     "indication": "treatment",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "trimethoprim sulfamethoxazole",
+     "dose": "DS",
+     "route": "PO",
+     "frequency": "BD",
+     "duration": "3 - 5 days",
+     "line_of_therapy": "",
+     "indication": "treatment",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "fosfomycin",
+     "dose": "3 gm",
+     "route": "oral",
+     "frequency": "single dose",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "treatment",
+     "patient_group": "",
+     "notes": "either empty stomach after dinner and passing urine"
+    },
+    {
+     "drug": "norfloxacin",
+     "dose": "400",
+     "route": "PO",
+     "frequency": "BD",
+     "duration": "5 days",
+     "line_of_therapy": "",
+     "indication": "treatment",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "levofloxacin",
+     "dose": "250",
+     "route": "PO",
+     "frequency": "BD",
+     "duration": "5 days",
+     "line_of_therapy": "",
+     "indication": "treatment",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "phenazopyridine",
+     "dose": "200mg",
+     "route": "oral",
+     "frequency": "tid",
+     "duration": "2 days",
+     "line_of_therapy": "",
+     "indication": "pain",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "paracetamol",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "for pain",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "gentamicin",
+     "dose": "5mg/kg",
+     "route": "IV/IM",
+     "frequency": "one dose",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "complicated UTI empiric therapy",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "amikacin",
+     "dose": "15 mg/kg",
+     "route": "IM/IV",
+     "frequency": "one dose",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "complicated UTI empiric therapy",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cefpodoxime",
+     "dose": "500",
+     "route": "PO",
+     "frequency": "every 12 hr",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "complicated UTI empiric therapy",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "trimethoprim sulfamethoxazole",
+     "dose": "800-160 mg",
+     "route": "",
+     "frequency": "every 12 hr",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "complicated UTI empiric therapy",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ciprofloxacin",
+     "dose": "500",
+     "route": "PO",
+     "frequency": "every 12 hr",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "complicated UTI empiric therapy",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "levofloxacin",
+     "dose": "750 mg",
+     "route": "PO",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "complicated UTI empiric therapy",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ceftriaxone",
+     "dose": "1-2 gm",
+     "route": "IV",
+     "frequency": "daily",
+     "duration": "7-14 days",
+     "line_of_therapy": "",
+     "indication": "complicated UTI empiric therapy option 2",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cefoperazone sulbactam",
+     "dose": "2-4 gm",
+     "route": "IV",
+     "frequency": "daily",
+     "duration": "7-14 days",
+     "line_of_therapy": "",
+     "indication": "complicated UTI empiric therapy option 2",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "piperacillin tazobactam",
+     "dose": "4.5 gm",
+     "route": "IV",
+     "frequency": "every 8 hr",
+     "duration": "7-14 days",
+     "line_of_therapy": "",
+     "indication": "complicated UTI empiric therapy option 2",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "amoxicillin/clavulanate",
+     "dose": "625",
+     "route": "PO",
+     "frequency": "TDS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "uncomplicated UTI / pregnancy UTI",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cephalexin",
+     "dose": "500 mg",
+     "route": "PO",
+     "frequency": "QID",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "uncomplicated UTI / pregnancy UTI",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "nitrofurantoin",
+     "dose": "50 mg",
+     "route": "oral",
+     "frequency": "bed time",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "recurrent UTI antibiotic prophylaxis till term",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cephalexin",
+     "dose": "250 mg",
+     "route": "oral",
+     "frequency": "bed time",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "recurrent UTI antibiotic prophylaxis till term",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cephalexin",
+     "dose": "250",
+     "route": "oral",
+     "frequency": "single dose",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "post coital antibiotic for uncomplicated RUTI",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "co-trimoxazole",
+     "dose": "400/80",
+     "route": "oral",
+     "frequency": "single dose",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "post coital antibiotic for uncomplicated RUTI",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "nitrofurantoin",
+     "dose": "100 mg",
+     "route": "oral",
+     "frequency": "single dose",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "post coital antibiotic for uncomplicated RUTI",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "nitrofurantoin",
+     "dose": "50 mg",
+     "route": "oral",
+     "frequency": "",
+     "duration": "6 months",
+     "line_of_therapy": "",
+     "indication": "long term prophylaxis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "co-trimoxazole",
+     "dose": "400/80",
+     "route": "oral",
+     "frequency": "",
+     "duration": "6 months",
+     "line_of_therapy": "",
+     "indication": "long term prophylaxis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cephalexin",
+     "dose": "250mg",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "long term prophylaxis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "estrogen",
+     "dose": "",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "vaginal cream in post menopausal",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "gentamicin",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "children",
+     "notes": "upper UTI in older children"
+    },
+    {
+     "drug": "amikacin",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "children",
+     "notes": "upper UTI in older children"
+    },
+    {
+     "drug": "ceftriaxone",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "children",
+     "notes": "upper UTI in older children"
+    },
+    {
+     "drug": "cefixime",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "children",
+     "notes": "lower UTI in older children"
+    },
+    {
+     "drug": "ofloxacin",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "children",
+     "notes": "lower UTI in older children"
+    },
+    {
+     "drug": "ciprofloxacin",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "children",
+     "notes": "lower UTI in older children"
+    }
+   ],
+   "non_drug_management": [
+    "Drink Plenty of water",
+    "Urine alkalizer recommended eg citrate based solutions",
+    "Post coital voiding",
+    "Remove urinary catheters as soon as possible",
+    "Replace latex coated every 3-4 weeks or Silicone catheter every 12 weeks",
+    "Change catheter for symptomatic CAUTI"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Fever > 100 F",
+    "Chill and rigors",
+    "Tachycardia",
+    "Tachypnea",
+    "Hypotension",
+    "Costovertebral tenderness",
+    "Obtundation",
+    "Recurrent UTI",
+    "UTI after recent instrumentation"
+   ],
+   "referral_criteria": [
+    "Upper UTI(PN), infants with UTI, recurrent UTI",
+    "Bowel bladder Dysfunction and known CAKUT OR VUR",
+    "Urology services if obstruction",
+    "Urology referral for complicated RUTI"
+   ],
+   "complications": [
+    "Sepsis",
+    "Pyelonephritis"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

@@ -1,0 +1,265 @@
+{
+ "page_id": "f388f1c0d02ba6b4",
+ "doc_title": "Sickle Cell Disease",
+ "specialty": "Haemolytic Anaemia",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568229_sickle_cell_disease.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Sickle Cell Disease",
+   "icd10": "D57",
+   "synonyms": [
+    "SCD"
+   ],
+   "patient_groups": [
+    "Newborn HbSS till 5 years of age",
+    "Antenatal Mothers or pre-pregnancy planning",
+    "Population screening/ patient of any age"
+   ],
+   "definition": "Hemolytic anemia, where RBCs sickle under hypoxia or stress, leading to vaso-occlusive crisis and organ damage.",
+   "symptoms": [
+    "Pain",
+    "Anemia",
+    "Icterus",
+    "Increased risk of infection",
+    "Fatigue",
+    "Shortness of breath",
+    "Chest pain",
+    "Abdominal pain",
+    "Significant vomiting and diarrhoea"
+   ],
+   "clinical_signs": [
+    "Splenic sequestration",
+    "Acute chest syndrome",
+    "Priapism",
+    "End organ damage",
+    "Hepatopathy",
+    "Chronic kidney disease",
+    "Hypersplenism",
+    "Avascular necrosis of femur",
+    "Osteomyelitis",
+    "Pulmonary hypertension",
+    "Cholelithiasis",
+    "Functional disability",
+    "Retinopathy",
+    "Foot ulcers"
+   ],
+   "risk_factors": [
+    "Autosomal recessive mutations in the beta-globin gene"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Solubility test/ POC tests for sickle cell",
+    "HPLC and electrophoresis"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "CBC",
+     "purpose": "Screening all women in first trimester and monitoring hydroxyurea"
+    },
+    {
+     "name": "Complete physical Examination",
+     "purpose": "Baseline investigation for hydroxyurea"
+    },
+    {
+     "name": "Liver function test",
+     "purpose": "Baseline investigation for hydroxyurea"
+    },
+    {
+     "name": "Renal function",
+     "purpose": "Baseline investigation for hydroxyurea"
+    },
+    {
+     "name": "Pregnancy test",
+     "purpose": "For relevant population before hydroxyurea"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "paracetamol",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Pain management",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "diclofenac",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Pain management",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "tramadol",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Pain management",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "penicillin",
+     "dose": "65 mg BD",
+     "route": "oral",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Penicillin prophylaxis for newborn less than 12 months",
+     "patient_group": "Newborn HbSS till 5 years of age",
+     "notes": ""
+    },
+    {
+     "drug": "penicillin",
+     "dose": "125 mg BD",
+     "route": "oral",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Penicillin prophylaxis till 2 years",
+     "patient_group": "Newborn HbSS till 5 years of age",
+     "notes": ""
+    },
+    {
+     "drug": "penicillin",
+     "dose": "250 mg BD",
+     "route": "oral",
+     "frequency": "BD",
+     "duration": "lifelong if post splenectomy",
+     "line_of_therapy": "",
+     "indication": "Penicillin prophylaxis till 5 years",
+     "patient_group": "Newborn HbSS till 5 years of age",
+     "notes": ""
+    },
+    {
+     "drug": "folic acid",
+     "dose": "2.5 mg daily",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "To prevent megaloblastic crises in infants less than 1 year of age",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "folic acid",
+     "dose": "5 mg daily",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "To prevent megaloblastic crises in children > 1 year of age",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "hydroxyurea",
+     "dose": "10-15 mg/kg/day",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "For infants and children above 2 years of age",
+     "patient_group": "Infants and Children",
+     "notes": ""
+    },
+    {
+     "drug": "hydroxyurea",
+     "dose": "15 mg/kg/day",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "For adolescents",
+     "patient_group": "Adolescents",
+     "notes": ""
+    },
+    {
+     "drug": "iron",
+     "dose": "low dose - not more than 3 months",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Iron supplements for anemia to be used cautiously",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Hematopoietic stem cell transplantation",
+    "Blood transfusions",
+    "Immunizations"
+   ],
+   "management_steps": [
+    "The goal of management is to improve quality of life and life expectancy of the affected individuals.",
+    "Episodes of fever have to be dealt with early and aggressively.",
+    "Early and aggressive management of pain should be advocated.",
+    "Evaluate for anaemia and nutritional or infectious causes.",
+    "Provide prophylaxis for infections, immunizations, and folic acid supplements."
+   ],
+   "red_flags": [
+    "Persistent Temperature >38 0C",
+    "Pain inadequately relieved by home measures",
+    "Significant respiratory symptoms (cough, shortness of breath, chest pain) or hypoxia",
+    "Abdominal pain, distention, acute enlargement of spleen",
+    "Any neurological signs or symptoms",
+    "Significant increase in pallor, fatigue, lethargy",
+    "Significant vomiting and diarrhoea"
+   ],
+   "referral_criteria": [
+    "Refer to a higher center for adequate management of long-term complications",
+    "For severe pain, refer to higher centre",
+    "Acute illness requiring immediate medical care, including emergencies"
+   ],
+   "complications": [
+    "Vaso-occlusive crisis",
+    "Splenic sequestration",
+    "Acute chest syndrome",
+    "Priapism",
+    "End organ damage",
+    "Hepatopathy",
+    "Chronic kidney disease",
+    "Hypersplenism",
+    "Avascular necrosis of femur",
+    "Osteomyelitis",
+    "Pulmonary hypertension",
+    "Cholelithiasis",
+    "Functional disability",
+    "Retinopathy",
+    "Foot ulcers"
+   ],
+   "follow_up": [
+    "Regular clinical follow up of patients",
+    "CBC monitoring 1-3 months when starting the medicine or if dose change for hydroxyurea"
+   ],
+   "prevention": [
+    "Pneumococcal vaccine",
+    "Meningococcal vaccine",
+    "H-influenza vaccine",
+    "Typhoid vaccine",
+    "Influenza vaccine",
+    "COVID 19 vaccine"
+   ],
+   "dos_and_donts": [
+    "Avoid infections",
+    "Be adequately hydrated",
+    "Maintain balanced nutrition",
+    "Avoid over exercise",
+    "Avoid extreme temperatures"
+   ]
+  }
+ ]
+}

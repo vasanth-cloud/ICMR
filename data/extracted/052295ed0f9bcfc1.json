@@ -1,0 +1,47 @@
+{
+ "page_id": "052295ed0f9bcfc1",
+ "doc_title": "2017-Candida Auris Advisory",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/candida_Auris.pdf",
+ "page_no": 5,
+ "conditions": [
+  {
+   "name": "Candida auris infection",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [
+    "ATC ICU patients"
+   ],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [
+    "Chlorhexidine 2% body wash protocol"
+   ],
+   "management_steps": [
+    "Bring the articles to bed side including gloves, gauze pieces, two towels, bowl to make CHG solution, bowl for fresh water, chlorhexidine 2%, and clean gown.",
+    "Maintain privacy.",
+    "Wet the areas with towel.",
+    "Apply CHG 2% with different gauze pieces to respective areas using the sequence: Neck to trunk (Front), Fingers to axilla (both arms), Toes to thigh, Neck to trunk (Back), Buttocks to groin.",
+    "Pay special attention to axilla and groin.",
+    "Make sure that all areas have minimum contact period of two minutes.",
+    "Start wiping the area with 2nd wet towel using the same sequence (I to V).",
+    "Put fresh gown to the patient.",
+    "Terminate the procedure."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

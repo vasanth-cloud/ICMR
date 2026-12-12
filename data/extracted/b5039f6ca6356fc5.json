@@ -1,0 +1,198 @@
+{
+ "page_id": "b5039f6ca6356fc5",
+ "doc_title": "Pediatric Cardiology (All)",
+ "specialty": "Pediatric Cardiology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651145_7_pediatric_cardiology_all.pdf",
+ "page_no": 5,
+ "conditions": [
+  {
+   "name": "Pediatric Heart Failure",
+   "icd10": "",
+   "synonyms": [
+    "Heart Failure in Children"
+   ],
+   "patient_groups": [
+    "Pediatric",
+    "Children",
+    "Infants"
+   ],
+   "definition": "Clinical syndrome characterized by inability of the heart to pump blood to meet the metabolic demands of the body.",
+   "symptoms": [
+    "Respiratory distress"
+   ],
+   "clinical_signs": [
+    "Hypotension",
+    "Tachycardia",
+    "Peripheral edema",
+    "Congestive hepatopathy"
+   ],
+   "risk_factors": [
+    "Congenital heart disease",
+    "Myocarditis"
+   ],
+   "differential_diagnoses": [
+    "Respiratory disease"
+   ],
+   "diagnostic_criteria": [
+    "Elevated Brain Natriuretic Peptide (BNP)",
+    "Elevated urea and creatinine",
+    "Elevated liver enzymes and bilirubin"
+   ],
+   "severity_classification": [
+    "Low Risk: No hypotension, tachycardia, or respiratory distress; normal or LV dysfunction",
+    "Intermediate-Risk: Symptoms somewhat present; admit in ward",
+    "High-Risk: Presence of hypotension, tachycardia, and respiratory distress; admit in ICU"
+   ],
+   "investigations": [
+    {
+     "name": "Complete blood count",
+     "purpose": "Identifying Sepsis, Anemia"
+    },
+    {
+     "name": "C-reactive protein",
+     "purpose": "Identifying Sepsis"
+    },
+    {
+     "name": "Electrolytes and urea, creatinine",
+     "purpose": "Elevated urea, creatinine may indicate decompensated HF or medication side effects; electrolyte imbalance is common with HF and diuretics"
+    },
+    {
+     "name": "Liver function test",
+     "purpose": "Elevated bilirubin, liver enzymes and prolonged prothrombin time point towards congestive hepatopathy; hypoalbuminemia points to chronic HF"
+    },
+    {
+     "name": "Arterial blood gas with lactate",
+     "purpose": "Lactic acidosis as a marker of tissue perfusion and to monitor response to treatment"
+    },
+    {
+     "name": "Thyroid function test",
+     "purpose": "Thyroid hormone imbalance could be a primary cause or lead to worsening of symptoms"
+    },
+    {
+     "name": "Brain Natriuretic Peptide",
+     "purpose": "Helps differentiate HF from respiratory disease and useful in monitoring response to therapy"
+    },
+    {
+     "name": "Cardiac enzymes (troponin I, T, CKMB) and Viral Panel",
+     "purpose": "In suspected cases of myocarditis"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Low risk with LV dysfunction",
+     "patient_group": "",
+     "notes": "ACE inhibitor, +/- Beta blockers"
+    },
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Intermediate-risk or high-risk heart failure",
+     "patient_group": "",
+     "notes": "Loop diuretic"
+    },
+    {
+     "drug": "",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "High-risk heart failure admitted in ICU",
+     "patient_group": "",
+     "notes": "Inotrope / Vasodilator"
+    },
+    {
+     "drug": "epinephrine",
+     "dose": "< 0.1",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "rescue",
+     "indication": "Ventilated high-risk patients with no improvement",
+     "patient_group": "",
+     "notes": "Avoid using very high doses for sustained periods"
+    },
+    {
+     "drug": "dopamine",
+     "dose": "< 15 mcg/kg/min",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Inotrope support",
+     "patient_group": "",
+     "notes": "Avoid using very high doses for sustained periods"
+    },
+    {
+     "drug": "dobutamine",
+     "dose": "< 15 mcg/kg/min",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Inotrope support",
+     "patient_group": "",
+     "notes": "Avoid using very high doses for sustained periods"
+    }
+   ],
+   "non_drug_management": [
+    "Fluid restriction in acute HF with lung congestion, peripheral edema despite diuretics, and in presence of hyponatremia",
+    "Rest and restriction of activity (activity as tolerated for older children with chronic compensated HF)",
+    "Correction of anaemia with hematinics and blood transfusion only for severe anemia (Hb < 7gm/dl)",
+    "NG feeds for infants in acute severe HF",
+    "Calorie intake of 120-150 kcal/kg/day with fluid intake of 100 ml/kg/day for infants (thickening of feeds or adding coconut oil/medium chain triglyceride)",
+    "Increase protein content of diet while optimizing fat and carbohydrate intake in older children",
+    "Supplement calcium and vitamin D3",
+    "Supplementary oxygen when there is respiratory distress, used with caution in L-R shunts and avoided in neonates with duct dependent lesions",
+    "Non invasive PPV",
+    "Ventilation",
+    "Advanced circulatory support"
+   ],
+   "management_steps": [
+    "Assess for hypotension, tachycardia, and respiratory distress to categorize risk into low, intermediate, or high.",
+    "Perform essential blood tests including complete blood count, CRP, electrolytes, urea, creatinine, and liver function tests for all patients.",
+    "Admit high-risk patients in ICU and initiate IV loop diuretics, inotropes, and vasodilators.",
+    "Admit intermediate-risk patients in the ward and initiate loop diuretics.",
+    "Evaluate symptoms and biomarkers after 2-3 days to adjust management."
+   ],
+   "red_flags": [
+    "Hypotension",
+    "Tachycardia",
+    "Respiratory distress",
+    "Lactic acidosis"
+   ],
+   "referral_criteria": [
+    "Pediatric heart failure is best managed in consultation with a pediatric cardiologist",
+    "Admit in ward for intermediate-risk",
+    "Admit in ICU for high-risk"
+   ],
+   "complications": [
+    "Decompensated heart failure",
+    "Congestive hepatopathy",
+    "Electrolyte imbalance",
+    "Hypocalcemia"
+   ],
+   "follow_up": [
+    "Monitor response to therapy using BNP, Na, urea, and creatinine",
+    "Wean off advanced support in 2-3 days if stable"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "Avoid vasodilators in presence of fixed outflow obstruction (AS)",
+    "Use vasodilators for regurgitant lesions, pump failure and large shunts",
+    "Avoid using very high doses of inotropes for sustained periods",
+    "Dietary restriction of sodium is generally not recommended in children unless there is severe edema unresponsive to diuretic therapy"
+   ]
+  }
+ ]
+}

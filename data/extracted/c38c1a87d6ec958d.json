@@ -1,0 +1,106 @@
+{
+ "page_id": "c38c1a87d6ec958d",
+ "doc_title": "Interventional Radiology (All)",
+ "specialty": "Interventional Radiology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726644010_8_interventional_radiology_all.pdf",
+ "page_no": 4,
+ "conditions": [
+  {
+   "name": "Primary liver tumor",
+   "icd10": "C22.8",
+   "synonyms": [
+    "Hepatocellular carcinoma",
+    "Intrahepatic cholangiocarcinoma",
+    "combined hepatocellular cholangiocarcinoma"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Hepatitis B",
+    "Alcoholic liver disease",
+    "Hepatitis C",
+    "NASH",
+    "Other causes of cirrhosis"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Liver function tests",
+     "purpose": "Essential lab investigation"
+    },
+    {
+     "name": "Kidney function tests",
+     "purpose": "Essential lab investigation"
+    },
+    {
+     "name": "CBC",
+     "purpose": "Essential lab investigation"
+    },
+    {
+     "name": "PT/INR",
+     "purpose": "Essential lab investigation"
+    },
+    {
+     "name": "Alpha feto-protein",
+     "purpose": "Essential lab investigation"
+    },
+    {
+     "name": "Recent contrast enhanced multiphasic CT/MRI",
+     "purpose": "Essential imaging"
+    },
+    {
+     "name": "PIVKA II",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "FDG PET CECT",
+     "purpose": "Optional investigation"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Paracetamol",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Post embolization syndrome pain",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Ethanol chemical ablation",
+    "Acetic acid chemical ablation",
+    "Radiofrequency Ablation",
+    "Microwave ablation",
+    "Cryoablation",
+    "Irreversible electroporation",
+    "Transarterial chemoembolization",
+    "Transarterial radioembolization"
+   ],
+   "management_steps": [
+    "Patients with pre-existing cirrhosis should be under surveillance for development of HCC.",
+    "Multiphasic contrast-enhanced CT/MRI or contrast enhanced ultrasound is needed for diagnosis.",
+    "Biopsy is needed if there are equivocal imaging findings or non-cirrhotic liver."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [
+    "Arterial injury/dissection",
+    "Tumor rupture",
+    "Post embolization syndrome",
+    "Post TACE Liver failure",
+    "Perihepatic hematoma/fluid/ascites"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

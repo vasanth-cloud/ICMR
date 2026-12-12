@@ -1,0 +1,129 @@
+{
+ "page_id": "d033e674fad79b38",
+ "doc_title": "Neonatal Sepsis",
+ "specialty": "Neonatology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568618_sepsis_neonates.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Neonatal Sepsis",
+   "icd10": "P36",
+   "synonyms": [],
+   "patient_groups": [
+    "Neonates"
+   ],
+   "definition": "Systemic infection in neonates characterized by non-specific clinical features.",
+   "symptoms": [
+    "Refusal to feed",
+    "Lethargy",
+    "New or increased apneic episodes",
+    "Seizures",
+    "Feed intolerance",
+    "Fever or hypothermia not due to environmental temperature",
+    "Diarrhea"
+   ],
+   "clinical_signs": [
+    "HR>160 persisting for one hour despite normal temperature",
+    "Respiratory distress",
+    "Floppiness",
+    "Shock",
+    "Hardening of skin so that it cannot be pinched off the underlying tissue or bone (look at cheeks and thighs)",
+    "Bleeding from multiple sites",
+    "Respiratory distress onset more than 6 hrs after birth",
+    "Respiratory distress needing intubation or Silverman’s score >6",
+    "Foul smelling discharge or chorioamnionitis in mother"
+   ],
+   "risk_factors": [
+    "Dai handling or unclean vaginal examination",
+    "Rupture of membranes >=18 hrs",
+    "pPROM",
+    "Urinary tract infection in mother",
+    "Fever in mother",
+    "Baby's gestation at birth is <= 32 weeks"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "High probability of sepsis: Any RED flag sign is present, or two YELLOW signs/maternal risk factors are present, or one YELLOW sign/maternal risk factor is present AND baby's gestation at birth is <= 32 weeks",
+    "At-risk/suspect sepsis: One YELLOW sign or maternal risk factor is present AND baby's gestation at birth is >32 weeks"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Blood culture and sensitivity",
+     "purpose": "Obtain sample to identify infection"
+    },
+    {
+     "name": "Chest X-ray",
+     "purpose": "Supportive care and indicated clinical evaluation"
+    },
+    {
+     "name": "Complete blood count (CBC)",
+     "purpose": "Supportive care and indicated clinical evaluation"
+    },
+    {
+     "name": "Platelet count",
+     "purpose": "Supportive care and indicated clinical evaluation"
+    },
+    {
+     "name": "Random blood sugar (RBS)",
+     "purpose": "Supportive care and indicated clinical evaluation"
+    },
+    {
+     "name": "Serum electrolytes",
+     "purpose": "Supportive care and indicated clinical evaluation"
+    },
+    {
+     "name": "Renal functions",
+     "purpose": "Supportive care and indicated clinical evaluation"
+    },
+    {
+     "name": "Lumbar puncture (LP) for CSF analysis",
+     "purpose": "Perform when baby is hemodynamically stable or if blood culture is positive"
+    },
+    {
+     "name": "C-reactive protein (CRP)",
+     "purpose": "Main utility is to rule-out sepsis"
+    },
+    {
+     "name": "Procalcitonin",
+     "purpose": "Main utility is to rule-out sepsis"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [
+    "Admit in the NICU/SNCU",
+    "Provide supportive care",
+    "Keep under observation till blood culture is reported as sterile after 48 hrs of incubation",
+    "Keep baby under close observation for 48-72 hrs"
+   ],
+   "management_steps": [
+    "Assess every neonate born in or brought to a health facility for presence of sepsis, at admission and during hospital stay, by looking for red and yellow flag signs and risk factors.",
+    "Admit high probability of sepsis cases in the NICU/SNCU, obtain blood sample for culture and sensitivity, start empirical antibiotics as per local/unit policy pending reports, provide supportive care, perform appropriate laboratory investigations, and perform lumbar puncture when hemodynamically stable.",
+    "Observe at-risk/suspect sepsis cases by keeping baby under close observation for 48-72 hrs, starting antibiotics if another yellow/red sign appears, obtaining sample for blood culture and sensitivity before starting antibiotics, and performing LP if starting antibiotics or if blood culture is positive.",
+    "Review at 48 hrs: if signs of sepsis disappeared and CRP <12 mg/L, stop antibiotics and keep under observation till blood culture is reported sterile; if signs improving but still present, continue antibiotics; if signs worsened or a red sign appeared, upgrade antibiotics as per local/unit policy.",
+    "If antibiotics are continued, review again at 5 days: if baby is now well from last 48 hrs, blood culture is sterile and CSF is normal, stop antibiotics."
+   ],
+   "red_flags": [
+    "Shock",
+    "Bleeding from multiple sites",
+    "Hardening of skin so that it cannot be pinched off the underlying tissue or bone (look at cheeks and thighs)",
+    "Respiratory distress onset more than 6 hrs after birth",
+    "Respiratory distress needing intubation or Silverman’s score >6",
+    "Age of baby is less than 7 days and mother has foul smelling discharge or chorioamnionitis"
+   ],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [
+    "Review at 48 hrs",
+    "Review again at 5 days if antibiotics are continued"
+   ],
+   "prevention": [
+    "Prevent sepsis by ensuring hand hygiene, asepsis during procedures and diligent housekeeping"
+   ],
+   "dos_and_donts": [
+    "Do not start antibiotics without indication",
+    "Believe a negative blood culture report and stop antibiotics if baby has recovered"
+   ]
+  }
+ ]
+}

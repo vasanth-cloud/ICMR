@@ -1,0 +1,244 @@
+{
+ "page_id": "551277d7a228f3c8",
+ "doc_title": "1793170680_1725444938_stw_manual_v1_stw_i",
+ "specialty": "STWs Volume I",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1793170680_1725444938_stw_manual_v1_stw_i.pdf",
+ "page_no": 10,
+ "conditions": [
+  {
+   "name": "Atrial Fibrillation",
+   "icd10": "BC81.31",
+   "synonyms": [
+    "AF"
+   ],
+   "patient_groups": [],
+   "definition": "Atrial Fibrillation standard treatment workflow.",
+   "symptoms": [
+    "Rapid rate palpitations with or without general fatigue or weakness or exhaustion",
+    "Dizziness, near syncope or syncope",
+    "Shortness of breath",
+    "Chest pain"
+   ],
+   "clinical_signs": [
+    "Irregularly irregular pulse",
+    "Variable heart sound"
+   ],
+   "risk_factors": [
+    "Prior valvular heart disease or CHF or MI",
+    "Prior TIA or stroke or embolic episode",
+    "Hypertension, DM, COPD, CKD, Obesity"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Confirm by 12 channel rhythm strip"
+   ],
+   "severity_classification": [
+    "Paroxysmal AF: Episodes of AF for less than 7 days",
+    "Persistent AF: AF lasing from 7 days to 1 year",
+    "Long standing persistent AF: AF lasting for > 1 year",
+    "Permanent AF: AF with heart rate control as only option"
+   ],
+   "investigations": [
+    {
+     "name": "Hemograms",
+     "purpose": "Basic investigations"
+    },
+    {
+     "name": "Blood sugar, Creatinine",
+     "purpose": "Basic investigations"
+    },
+    {
+     "name": "Electrolytes",
+     "purpose": "Basic investigations"
+    },
+    {
+     "name": "12 lead ECG",
+     "purpose": "Basic investigations"
+    },
+    {
+     "name": "Plain X-ray chest",
+     "purpose": "Desirable investigations"
+    },
+    {
+     "name": "Thyroid evaluation",
+     "purpose": "Desirable investigations"
+    },
+    {
+     "name": "Liver function test",
+     "purpose": "Desirable investigations"
+    },
+    {
+     "name": "Troponins",
+     "purpose": "Desirable investigations"
+    },
+    {
+     "name": "Prothrombin time, INR (Coagulation profile)",
+     "purpose": "Desirable investigations"
+    },
+    {
+     "name": "Echocardiography",
+     "purpose": "Desirable investigations"
+    },
+    {
+     "name": "Prolonged ECG monitoring",
+     "purpose": "Optional investigations"
+    },
+    {
+     "name": "Trans-esophagial echocardiography",
+     "purpose": "Optional investigations"
+    },
+    {
+     "name": "Exercise Stress Test",
+     "purpose": "Optional investigations"
+    },
+    {
+     "name": "CT scan",
+     "purpose": "Optional investigations"
+    },
+    {
+     "name": "MRI",
+     "purpose": "Optional investigations"
+    },
+    {
+     "name": "EP study",
+     "purpose": "Optional investigations"
+    },
+    {
+     "name": "Coronary angiography",
+     "purpose": "Optional investigations"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Metoprolol",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "HR >110/min & no evidence of CHF",
+     "patient_group": "",
+     "notes": "Start at PHC/CHC"
+    },
+    {
+     "drug": "Diltiazem",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "HR >110/min & no evidence of CHF",
+     "patient_group": "",
+     "notes": "Start at PHC/CHC"
+    },
+    {
+     "drug": "Verapamil",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "HR >110/min & no evidence of CHF",
+     "patient_group": "",
+     "notes": "Start at PHC/CHC"
+    },
+    {
+     "drug": "Amiodarone",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Rhythm control for CHF, CAD, Abnormal LVH",
+     "patient_group": "",
+     "notes": "Pharmacological Cardioversion / Long Term Rhythm Control"
+    },
+    {
+     "drug": "Flecainide",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Rhythm control for Normal Heart",
+     "patient_group": "",
+     "notes": "Pharmacological Cardioversion / Long Term Rhythm Control"
+    },
+    {
+     "drug": "Ibutilide",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Rhythm control",
+     "patient_group": "",
+     "notes": "Pharmacological Cardioversion"
+    },
+    {
+     "drug": "Propafenone",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Rhythm control",
+     "patient_group": "",
+     "notes": "Pharmacological Cardioversion / Long Term Rhythm Control"
+    },
+    {
+     "drug": "Sotalol",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Rhythm control",
+     "patient_group": "",
+     "notes": "Long Term Rhythm Control"
+    }
+   ],
+   "non_drug_management": [
+    "Direct oral anticoagulants (DOAC)",
+    "Control SBP to less than 140 mmHg",
+    "Avoid dietary indiscretions",
+    "Avoid concomitant aspirin, anti platelets, NSAIDs",
+    "Avoid alcohol",
+    "Correct anemia",
+    "Immediate cardioversion after heparinization, if hemodynamic instability",
+    "Consider RFA in select patient"
+   ],
+   "management_steps": [
+    "Categorize AF.",
+    "Look for immediate intervention indicators.",
+    "Assess stroke risk & need for anti-coagulation.",
+    "Assess bleeding risk.",
+    "Need for rate control.",
+    "Consideration for rhythm control."
+   ],
+   "red_flags": [
+    "Systolic BP 90 mmHg, HR > 150 or <50/min",
+    "Ongoing Angina",
+    "CHF or TIA or stroke",
+    "Major bleed on Oral Anti-coagulants"
+   ],
+   "referral_criteria": [
+    "Refer if indicators for early intervention",
+    "Refer HR uncontrolled or CHF or angina at PHC/CHC"
+   ],
+   "complications": [],
+   "follow_up": [
+    "Clinical Follow-up"
+   ],
+   "prevention": [
+    "Stress life style and AF risk factor modification"
+   ],
+   "dos_and_donts": [
+    "Control SBP to less than 140 mmHg",
+    "Avoid dietary indiscretions",
+    "Avoid concomitant aspirin, anti platelets, NSAIDs",
+    "Avoid alcohol"
+   ]
+  }
+ ]
+}

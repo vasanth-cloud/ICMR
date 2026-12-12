@@ -1,0 +1,108 @@
+{
+ "page_id": "cc6f27c817d5dadf",
+ "doc_title": "Common Bile Duct Stone",
+ "specialty": "General Surgery",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567743_common_bile_duct_stone.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Common bile duct stone",
+   "icd10": "K 80.5",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Abdominal pain",
+    "Pain typically radiating to back",
+    "Fever with chills",
+    "Shock"
+   ],
+   "clinical_signs": [
+    "Deranged LFT",
+    "Dilated CBD on USG",
+    "Raised TLC",
+    "Features of acute cholangitis",
+    "Increased amylase"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Haemogram (TLC)",
+     "purpose": "Biochemical investigations"
+    },
+    {
+     "name": "Blood urea",
+     "purpose": "Biochemical investigations"
+    },
+    {
+     "name": "Serum creatinine",
+     "purpose": "Biochemical investigations"
+    },
+    {
+     "name": "Amylase/ lipase",
+     "purpose": "Biochemical investigations"
+    },
+    {
+     "name": "Serum bilirubin",
+     "purpose": "LFT"
+    },
+    {
+     "name": "AST/ALT",
+     "purpose": "LFT"
+    },
+    {
+     "name": "ALP",
+     "purpose": "LFT"
+    },
+    {
+     "name": "PT/ INR",
+     "purpose": "LFT"
+    },
+    {
+     "name": "USG Abdomen",
+     "purpose": "Gall bladder stones, IHBRD, cholangitic abscess"
+    },
+    {
+     "name": "MRCP / endoscopic USG",
+     "purpose": "Investigation of choice to assess anatomy of biliary tree, IHBRD, stone size, location and CBD diameter"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [
+    "ERCP",
+    "Lap/ open cholecystectomy + CBD exploration",
+    "Endoscopic stenting followed by ERCP & cholecystectomy",
+    "Primary closure",
+    "Primary closure with endobiliary stent",
+    "T tube placement",
+    "Choledochoduodenostomy",
+    "Hepaticojejunostomy",
+    "Transduodenal sphincterotomy/ sphincteroplasty"
+   ],
+   "management_steps": [
+    "Perform biochemical investigations including haemogram, blood urea, serum creatinine, amylase/lipase, and LFT.",
+    "Perform USG abdomen for gall bladder stones, IHBRD, and cholangitic abscess.",
+    "Perform MRCP or endoscopic USG if CBD stones are not seen on USG.",
+    "Proceed with ERCP or surgical options based on gall bladder and post-cholecystectomy status."
+   ],
+   "red_flags": [
+    "Shock"
+   ],
+   "referral_criteria": [
+    "Palpable Gall bladder with jaundice may be due to malignancy and grossly dilated CBD may be due to choledochal cyst- should be referred to higher centers"
+   ],
+   "complications": [],
+   "follow_up": [
+    "Needs endoscopy for stent removal within 6 weeks",
+    "Removal after T-tube cholangiogram to confirm pathway"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "Keep a high threshold for invasive procedures"
+   ]
+  }
+ ]
+}

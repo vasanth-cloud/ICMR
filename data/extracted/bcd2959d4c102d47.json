@@ -1,0 +1,126 @@
+{
+ "page_id": "bcd2959d4c102d47",
+ "doc_title": "Acute Limb Ischemia",
+ "specialty": "Cardiothoracic and Vascular Surgery(CTVS)",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726643577_2_acute_limb_ischemia.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Acute limb ischemia",
+   "icd10": "M62.262",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "A sudden decrease in limb perfusion that threatens limb viability and requires urgent evaluation and management",
+   "symptoms": [
+    "Pain at rest",
+    "Paresthesia",
+    "Muscle weakness",
+    "Paralysis of the affected limb"
+   ],
+   "clinical_signs": [
+    "Absence of pulses distal to the occlusion",
+    "Cool and pale or mottled skin",
+    "Reduced sensation",
+    "Decreased strength",
+    "Pain",
+    "Pallor",
+    "Pulselessness",
+    "Paresthesia",
+    "Paralysis",
+    "Frank gangrene"
+   ],
+   "risk_factors": [
+    "Atrial fibrillation",
+    "Acute myocardial infarction",
+    "Mitral stenosis",
+    "Left ventricular dysfunction",
+    "Left atrial myxoma",
+    "Prosthetic heart valves",
+    "Endocarditis",
+    "Atherosclerotic plaque",
+    "Diabetes",
+    "Hypertension",
+    "Smoking",
+    "Drugs (OCPs, HRT)"
+   ],
+   "differential_diagnoses": [
+    "Embolism",
+    "Thrombosis"
+   ],
+   "diagnostic_criteria": [],
+   "severity_classification": [
+    "Stage I: Limb viable, not immediately threatened",
+    "Stage IIa: Limb marginally threatened, salvageable if promptly treated",
+    "Stage IIb: Limb immediately threatened, salvageable with immediate revascularization",
+    "Stage III: Limb irreversibly damaged, major tissue loss or permanent nerve damage inevitable"
+   ],
+   "investigations": [
+    {
+     "name": "Arterial Doppler",
+     "purpose": "Evaluation of flow in the arteries and condition of arterial wall"
+    },
+    {
+     "name": "Venous Doppler",
+     "purpose": "Evaluation of flow in veins"
+    },
+    {
+     "name": "CT angiography",
+     "purpose": "Radiological imaging for thrombosis"
+    },
+    {
+     "name": "MR angiography",
+     "purpose": "Radiological imaging for thrombosis"
+    },
+    {
+     "name": "Catheter angiography",
+     "purpose": "Radiological imaging for thrombosis"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "heparin",
+     "dose": "100 units/Kg",
+     "route": "Intravenous",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Management of non-traumatic acute limb ischemia",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Control bleeding by applying pressure bandage over the wound in sharp/penetrating injury",
+    "Resuscitation",
+    "Vascular repair for Stage I, IIa, IIb ischemia",
+    "Amputation for Stage III ischemia",
+    "Manage concomitant bone/nerve injury simultaneously",
+    "Supportive treatment, pain relief, antibiotic prophylaxis, and tetanus prophylaxis for traumatic injury",
+    "Supportive treatment, pain relief, and antibiotic prophylaxis for blunt injury",
+    "Surgical Embolectomy",
+    "Catheter directed Thrombolysis",
+    "Send retrieved thrombus for microscopic/microbiological/histopathological examination",
+    "Investigate the cause of embolism (cardiac/aortic) and manage accordingly",
+    "Thrombolysis/Heparinization",
+    "Surgical/Endovascular Revascularization",
+    "Four-compartment fasciotomy for compartment syndrome",
+    "Proper hydration for reperfusion injury"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [
+    "Compartment syndrome",
+    "Hyperkalemia",
+    "Acidosis",
+    "Myoglobinuria",
+    "Cardiopulmonary depression"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Keep a high threshold for invasive procedures"
+   ]
+  }
+ ]
+}

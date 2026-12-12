@@ -1,0 +1,215 @@
+{
+ "page_id": "f1f04f301adca05c",
+ "doc_title": "Neonatal Seizures",
+ "specialty": "Neonatology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568620_neonatal_seizures.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Neonatal Seizures",
+   "icd10": "P90",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Sudden alteration in motor, behavior or autonomic activity, with or without alteration of consciousness",
+   "symptoms": [
+    "Rhythmic jerks of limb(s) or facial part(s)",
+    "Tonic contraction of limb(s)",
+    "Pedalling, rowing, swimming, cycling, stepping movements",
+    "Pouting of lips, mouthing, repeated sucking",
+    "Vacant stare, transient eye deviation, nystagmoid movements, repeated blinking",
+    "Sudden change in consciousness or cry characteristic",
+    "Fluctuations in heart rate, sudden change in BP, sudden appearance of unexplained apneic episodes"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Birth asphyxia",
+    "Sepsis",
+    "Meningitis",
+    "Preterm",
+    "Small for gestational age",
+    "Metabolic or electrolyte abnormalities",
+    "Major bleeding"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Blood glucose",
+     "purpose": "Check blood glucose by Glucometer in all neonates"
+    },
+    {
+     "name": "Serum electrolytes",
+     "purpose": "Ordered in all neonates"
+    },
+    {
+     "name": "Hemogram",
+     "purpose": "Ordered in all neonates"
+    },
+    {
+     "name": "Ionized calcium",
+     "purpose": "Ordered in all neonates"
+    },
+    {
+     "name": "Blood urea/creatinine",
+     "purpose": "Ordered in all neonates"
+    },
+    {
+     "name": "Liver function tests",
+     "purpose": "Ordered in all neonates"
+    },
+    {
+     "name": "Blood gas analysis",
+     "purpose": "Ordered in all neonates"
+    },
+    {
+     "name": "Cranial ultrasound",
+     "purpose": "Ordered in all neonates"
+    },
+    {
+     "name": "Cerebrospinal fluid examination",
+     "purpose": "Suspected sepsis"
+    },
+    {
+     "name": "Paired mother and baby serology",
+     "purpose": "Suspected TORCH infections for toxoplasma, CMV, rubella"
+    },
+    {
+     "name": "Body fluids for PCR",
+     "purpose": "Urine for CMV in suspected TORCH infections"
+    },
+    {
+     "name": "CSF for toxoplasma, CMV, herpes",
+     "purpose": "Suspected TORCH infections"
+    },
+    {
+     "name": "Ultrasound or CT or MRI head",
+     "purpose": "Suspected intracranial bleed"
+    },
+    {
+     "name": "Platelet count and coagulogram",
+     "purpose": "Suspected intracranial bleed"
+    },
+    {
+     "name": "Electroencephalography",
+     "purpose": "Diagnostic evaluation"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "dextrose",
+     "dose": "2 mL/kg",
+     "route": "IV",
+     "frequency": "bolus, followed by infusion @ 6 mg/kg/min",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "BG < 45 mg/dL",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "calcium gluconate",
+     "dose": "2 mL/kg of 10%",
+     "route": "IV",
+     "frequency": "diluted 1:1 with D5, D10 or DW over 10 min",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "If iCa <1.0 mmol/L or low calcium and seizures persist",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "phenobarbitone",
+     "dose": "20 mg/kg",
+     "route": "IV",
+     "frequency": "over 15 mins. If seizures persist after 15 min. consider another bolus of 10 mg/kg over 10 min",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Acute seizure management",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "phenytoin",
+     "dose": "20 mg/kg PE",
+     "route": "IV",
+     "frequency": "infuse over 20 min under cardiac monitoring",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "If seizures persist after phenobarbitone",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "fosphenytoin",
+     "dose": "20 mg/kg PE",
+     "route": "IV",
+     "frequency": "infuse over 20 min under cardiac monitoring",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "If seizures persist after phenobarbitone",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "lorazepam",
+     "dose": "0.05 mg/kg",
+     "route": "IV",
+     "frequency": "over 2-5 mins. Can repeat dose once if seizures persist",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "If seizures persist after phenytoin/fosphenytoin",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "midazolam",
+     "dose": "0.1 mg/kg",
+     "route": "IV",
+     "frequency": "bolus, followed by continuous infusion (1 µg/kg/min) increasing by 0.5 to 1 µg/kg/min every 2 min until a favorable response or max. 18 µg/kg/min",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "If seizures persist",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "levetiracetam",
+     "dose": "40 mg/kg",
+     "route": "IV",
+     "frequency": "bolus followed by 40-60 mg/kg/day IV or oral in 2-3 divided doses",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "If seizures persist",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Ensure TABC (Temperature, airway, breathing, circulation) and IV access",
+    "Intensive respiratory and cardiac monitoring with higher doses and addition of more anti-epileptic drugs",
+    "Monitor isolated twitches if recurrent seizures"
+   ],
+   "management_steps": [
+    "Ensure TABC, IV access and check blood glucose by Glucometer.",
+    "If BG < 45 mg/dL, give 10% dextrose 2 mL/kg bolus, followed by infusion @ 6 mg/kg/min.",
+    "Give 2 mL/kg 10% calcium gluconate IV if indicated and repeat if ionized Calcium < 1.0 mmol/L and seizures persist.",
+    "Administer Inj. Phenobarbitone 20 mg/kg IV over 15 mins; consider 10 mg/kg more if seizures persist after 15 min.",
+    "If seizures persist, give Phenytoin or Fosphenytoin 20 mg/kg PE over 20 min under cardiac monitoring.",
+    "If seizures persist, give Lorazepam 0.05 mg/kg IV over 2-5 mins; can repeat once if needed.",
+    "If seizures persist, administer Midazolam or Levetiracetam."
+   ],
+   "red_flags": [],
+   "referral_criteria": [
+    "Consider referral and follow STW on Neonatal Transport if needed"
+   ],
+   "complications": [],
+   "follow_up": [
+    "Neonates with seizures require long term neurodevelopmental follow-up and hearing assessment",
+    "Review at monthly intervals and taper anticonvulsants if neurological examination and EEG become normal"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

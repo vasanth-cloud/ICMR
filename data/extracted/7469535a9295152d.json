@@ -1,0 +1,73 @@
+{
+ "page_id": "7469535a9295152d",
+ "doc_title": "Feeds and Fluids",
+ "specialty": "Neonatology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568622_feeds_fluids_in_neonates.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Neonatal Feeding and Fluids",
+   "icd10": "R63.3",
+   "synonyms": [],
+   "patient_groups": [
+    "Neonates",
+    "Preterm neonates",
+    "Term neonates"
+   ],
+   "definition": "Standard treatment workflow for nutritional plan and fluid management in neonates.",
+   "symptoms": [
+    "Feed intolerance",
+    "Abdominal distension",
+    "Vomiting",
+    "Bilious gastric aspirates",
+    "Bloody gastric aspirates"
+   ],
+   "clinical_signs": [
+    "Significant respiratory distress",
+    "Ongoing hypoxia",
+    "Moderate to severe apneas",
+    "Ongoing seizures",
+    "Severe hypothermia",
+    "Shock needing inotropes"
+   ],
+   "risk_factors": [
+    "Gestation <35 weeks with REDF in antenatal USG",
+    "Gestation <35 weeks and birth weight <3rd centile",
+    "AEDF in antenatal USG",
+    "Need for extensive resuscitation",
+    "HIE",
+    "5 minute Apgar <7",
+    "Suspected GI malformation",
+    "Suspected NEC"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [
+    "Significant respiratory distress (Silverman/Downe score >6)",
+    "Ongoing hypoxia or moderate to severe apneas",
+    "Ongoing seizures",
+    "Severe hypothermia",
+    "Shock needing inotropes",
+    "Feed intolerance (abdominal distension with vomiting, bilious or bloody gastric aspirates)"
+   ],
+   "referral_criteria": [],
+   "complications": [
+    "NEC",
+    "PDA",
+    "Sepsis",
+    "HIE"
+   ],
+   "follow_up": [
+    "Monitor growth by regular measurement of weight and head circumference",
+    "Plot growth parameters on intergrowth 21st postnatal charts for preterm neonates"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

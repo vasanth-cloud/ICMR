@@ -1,0 +1,172 @@
+{
+ "page_id": "ca923dbaf1ed61ae",
+ "doc_title": "Orthopaedics (All)",
+ "specialty": "Orthopaedics",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645313_12_orthopaedics_all.pdf",
+ "page_no": 9,
+ "conditions": [
+  {
+   "name": "Open fractures",
+   "icd10": "S82.891B",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "A fracture is considered open when there is communication between the fracture and/or the fracture hematoma and the external environment.",
+   "symptoms": [
+    "Pain on passive stretching"
+   ],
+   "clinical_signs": [
+    "Pallor",
+    "Paraesthesia",
+    "Paralysis",
+    "Pulselessness"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [
+    "Gustilo-Anderson Classification Type I: Energy of mechanism low, wound size <1 cm, soft tissue injury low, contamination no, fracture pattern/comminution simple/no, soft tissue coverage yes, vascular injury no",
+    "Gustilo-Anderson Classification Type II: Energy of mechanism moderate, wound size 1 to 10 cm, soft tissue injury moderate, contamination low, fracture pattern/comminution simple/some, soft tissue coverage yes, vascular injury no",
+    "Gustilo-Anderson Classification Type III-A: Energy of mechanism high, wound size >10 cm, soft tissue injury extensive, contamination severe, fracture pattern/comminution complex/severe, soft tissue coverage yes, vascular injury no",
+    "Gustilo-Anderson Classification Type III-B: Energy of mechanism high, wound size >10 cm, soft tissue injury extensive, contamination variable, fracture pattern/comminution complex/severe, soft tissue coverage no, vascular injury no",
+    "Gustilo-Anderson Classification Type III-C: Energy of mechanism high, wound size >10 cm, soft tissue injury extensive, contamination variable, fracture pattern/comminution complex/severe, soft tissue coverage variable, vascular injury yes"
+   ],
+   "investigations": [
+    {
+     "name": "CT angiogram/doppler study",
+     "purpose": "May be required for III C injuries"
+    },
+    {
+     "name": "X-ray",
+     "purpose": "Assess underlying fracture"
+    },
+    {
+     "name": "Cultures",
+     "purpose": "Send cultures during surgical wound decontamination"
+    },
+    {
+     "name": "Clinical photography of wound",
+     "purpose": "Must be done during clinical examination"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "cefuroxime",
+     "dose": "1.5 gm",
+     "route": "",
+     "frequency": "3 doses 8 hours apart",
+     "duration": "3 days after wound closure",
+     "line_of_therapy": "",
+     "indication": "Single most important factor in reducing infection rate - early administration in open fractures",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "gentamycin",
+     "dose": "5 mg/kg",
+     "route": "",
+     "frequency": "every 24 hours",
+     "duration": "3 days after wound closure",
+     "line_of_therapy": "",
+     "indication": "Type III open fractures",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "metronidazole",
+     "dose": "500 mg",
+     "route": "IV",
+     "frequency": "every 8 hours",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Potential soil contamination",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "diclofenac",
+     "dose": "",
+     "route": "IV/IM",
+     "frequency": "single dose",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Analgesic at primary centre after initial management",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "aspirin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Consider in case of prolonged immobilisation",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Apply local pressure for obvious bleed",
+    "Pack the wound if bleeding does not stop",
+    "Remove gross contamination with gentle saline wash",
+    "Cover with saline gauze",
+    "Assess neurovascular status",
+    "Reduction, realignment, splintage",
+    "Reassess neurovascular status",
+    "Management of patient as per ATLS protocols",
+    "Expose the entire extremity for systematic inspection",
+    "Debride all devitalized structures - skin, muscle, bones",
+    "Irrigation with normal saline at low to medium pressure",
+    "Rule of 3 for irrigation volume (Type 1 - 3L; Type 2 - 6L; Type 3 - 9L)",
+    "Fracture stabilization with fresh instruments once debridement is complete",
+    "Early internal fixation with definitive skin cover for Grade I to IIIA",
+    "Provisional stabilization of fracture with wound management when definitive skin cover is not possible for Grade IIIA and IIIB",
+    "Primary closure of Type I, Type II and a few selected Type IIIA fracture avoiding tension at closure site",
+    "Coverage of III A and III B after proper debridement and cleaning",
+    "Definitive soft tissue closure or coverage aimed within 72 hours of injury",
+    "Ensure splintage is done",
+    "Patient kept NPO and IV fluid (RL) started",
+    "Multidisciplinary approach - Orthoplastic for Type III C injuries",
+    "Minimally invasive stabilization or external fixation based on fracture pattern"
+   ],
+   "management_steps": [
+    "Perform initial emergency treatment and manage obvious bleed.",
+    "Administer antibiotics and tetanus prophylaxis early.",
+    "Remove gross contamination with gentle saline wash and cover with saline gauze.",
+    "Assess neurovascular status, perform reduction, realignment, and splintage, then reassess neurovascular status.",
+    "Perform surgical wound decontamination including debridement and saline irrigation.",
+    "Provide appropriate wound closure or soft tissue coverage.",
+    "Refer patient to secondary or tertiary centre based on Gustilo-Anderson classification and resource setting."
+   ],
+   "red_flags": [
+    "Pain on passive stretching",
+    "Pallor",
+    "Paraesthesia",
+    "Paralysis",
+    "Pulselessness"
+   ],
+   "referral_criteria": [
+    "GA Type I to III A: Refer to secondary centre",
+    "GA Type III B and III C: Refer to tertiary centre",
+    "Compartment syndrome suspected: Urgent referral to higher centre for immediate fasciotomy"
+   ],
+   "complications": [
+    "Deep vein thrombosis (DVT)",
+    "Embolism",
+    "Compartment syndrome",
+    "Infection"
+   ],
+   "follow_up": [
+    "Look for signs of DVT and embolism",
+    "Look for Compartment syndrome"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "Do not debride/suture in ED",
+    "Do not perform mini-washouts outside the operating theatre environment",
+    "Avoid tension at closure site during wound closure",
+    "Clinical photography of wound is a must"
+   ]
+  }
+ ]
+}

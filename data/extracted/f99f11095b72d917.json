@@ -1,0 +1,282 @@
+{
+ "page_id": "f99f11095b72d917",
+ "doc_title": "Breast Cancer",
+ "specialty": "Oncology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568905_breast_cancer.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Breast cancer",
+   "icd10": "C 50",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Asymmetry of breast or nipple areola or axilla",
+    "Breast lump, bulge, blood vessels prominent",
+    "Colour change of skin or nipple areola",
+    "Deformed breast / nipple areola (nipple retraction), dimpling of skin",
+    "Discharge from nipple",
+    "Direct spread-skin (satellite nodule, ulcer, skin oedema), chest wall",
+    "Distant spread - headache, jaundice, dyspnoea, bone pains, ascites"
+   ],
+   "clinical_signs": [
+    "Asymmetry in shape/size of breast or nipple areola complex",
+    "Breast lump",
+    "Nipple retraction/ulcer",
+    "Change in skin - puckering, dimpling, thickening, ulcer, redness, edema & satellite nodules",
+    "Fixity to underlying muscles or chest wall",
+    "Lymph node(s) in axilla or supra-clavicular fossa",
+    "Enlarged liver, ascites, bony tenderness, dyspnoea, pleural effusion"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Bilateral mammogram",
+     "purpose": "for women >30 years"
+    },
+    {
+     "name": "Ultrasound",
+     "purpose": "breast and axilla"
+    },
+    {
+     "name": "MRI breast",
+     "purpose": "in selected cases"
+    },
+    {
+     "name": "Chest radiograph",
+     "purpose": "staging Stage 2B upwards"
+    },
+    {
+     "name": "Ultrasound whole abdomen",
+     "purpose": "staging Stage 2B upwards"
+    },
+    {
+     "name": "Bone scan",
+     "purpose": "staging Stage 2B upwards"
+    },
+    {
+     "name": "CECT chest and abdomen",
+     "purpose": "staging Stage 2B upwards"
+    },
+    {
+     "name": "PET-CT",
+     "purpose": "optional staging"
+    },
+    {
+     "name": "Core needle biopsy",
+     "purpose": "preferred for type, grade, ER, PR, HER2/neu, Ki-67"
+    },
+    {
+     "name": "FISH test",
+     "purpose": "if HER-2/neu on IHC-2+/ equivocal"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "trastuzumab",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "12 months",
+     "line_of_therapy": "",
+     "indication": "All HER-2/neu positive (3+) or FISH HER-2 amplified patients",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "tamoxifen",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "Minimum for 5 years, if high risk of recurrence like node positive, consider for up to 10 years",
+     "line_of_therapy": "",
+     "indication": "For premenopausal women",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "tamoxifen",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "Minimum for 5 years, if high risk of recurrence like node positive, consider for up to 10 years",
+     "line_of_therapy": "",
+     "indication": "For post menopausal women",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "aromatase inhibitors",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "Minimum for 5 years, if high risk of recurrence like node positive, consider for up to 10 years",
+     "line_of_therapy": "",
+     "indication": "For post menopausal women",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "zoledronic acid",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "If adjuvant therapy is used or for patients with bone metastases",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "anthracyclines",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Treatment of metastatic breast cancer",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "taxanes",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Treatment of metastatic breast cancer",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "platinum",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Treatment of metastatic breast cancer",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "capecitabine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Treatment of metastatic breast cancer",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cyclophosphamide",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Treatment of metastatic breast cancer",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "methotrexate",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Treatment of metastatic breast cancer",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "fulvestrant",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Hormonal therapy for metastatic breast cancer",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "megesterol acetate",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Hormonal therapy for metastatic breast cancer",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "lapatinib",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "HER2 targeted therapy",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "pertuzumab",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "HER2 targeted therapy",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "bleomycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Chemical pleurodesis for malignant pleural effusion",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Evaluation and management by multidisciplinary team (MDT) of oncology experts",
+    "Surgery followed by adjuvant therapy for early breast cancer",
+    "SLNB/axillary sampling",
+    "ALND",
+    "Neoadjuvant systemic therapy",
+    "MRM or Breast conservation surgery",
+    "Radiotherapy after breast conservation surgery or after mastectomy with node-positive disease or pathological T3/T4",
+    "Ovarian suppression in premenopausal MBC patients (surgical, radiotherapeutic, or medical with GnRH analogues)",
+    "Insert intercostal drainage tube for malignant pleural effusion and chemical pleurodesis with talcum powder or bleomycin",
+    "Radiotherapy for pain relief in bone metastasis, brain metastasis, and bleeding ulcer"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Do keep a high threshold for invasive procedures",
+    "Do not ignore any lump or changes in breast & nipple areola complex",
+    "Do not perform excision biopsy for diagnosis",
+    "Do not perform FNAC or core needle biopsy before imaging"
+   ]
+  }
+ ]
+}

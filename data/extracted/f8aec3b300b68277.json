@@ -1,0 +1,99 @@
+{
+ "page_id": "f8aec3b300b68277",
+ "doc_title": "1793170680_1725444938_stw_manual_v1_stw_i",
+ "specialty": "STWs Volume I",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1793170680_1725444938_stw_manual_v1_stw_i.pdf",
+ "page_no": 59,
+ "conditions": [
+  {
+   "name": "Children with developmental problems",
+   "icd10": "F70-89",
+   "synonyms": [],
+   "patient_groups": [
+    "children"
+   ],
+   "definition": "",
+   "symptoms": [
+    "Slow in development / delayed milestones of development",
+    "Poor speech, self-care, learning and memory",
+    "Less intelligent compared to other children",
+    "Hyperactive",
+    "Impulsive behaviors",
+    "Sleeping and feeding problems",
+    "Aggression",
+    "Excessive crying",
+    "Irritability",
+    "Shyness and fears"
+   ],
+   "clinical_signs": [
+    "Height and weight",
+    "Head circumference",
+    "Vision and hearing",
+    "Any noticeable physical anomalies (club-foot) or unusual facial appearance",
+    "Motor abnormalities (stiffness / spasticity or weakness of limbs, unsteady gait)",
+    "Any other problems (heart murmurs, organomegaly)"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Intellectual disability (mental retardation) - global developmental delay + impairment compared to peers in intellectual functioning and adaptive skills",
+    "Specific speech delay - Only lagging in speech with normal intelligence, hearing and non-verbal communication",
+    "Autism Spectrum Disorder (ASD) marked impairment in verbal and non-verbal social interactions (being solitary or in his own world, poor response to name call and poor eye-to-eye contact) and stereotyped behaviors",
+    "Specific Learning Disorder (SLD)- Average intelligence with poor academic skills (reading, writing, spelling and maths inspite of adequate schooling)"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "IQ testing and certification",
+     "purpose": "For social welfare benefits and diagnosis of ID"
+    },
+    {
+     "name": "Psychological testing",
+     "purpose": "For ID, SLD and diagnosis of ASD"
+    },
+    {
+     "name": "Imaging, genetic tests, metabolic tests",
+     "purpose": "Investigate for the cause"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [
+    "Psycho-education of parents",
+    "Early intervention / sensory-motor stimulation for young children - under 3 years",
+    "Home-based parent mediated skills training",
+    "Education and training",
+    "Social welfare / liaison measures",
+    "Basic management of ASD - home-based parent-mediated training in social, communicative, and self-help skills",
+    "Management of behavior problems with psychosocial or behavioral intervention",
+    "Manage treatable disorders (like hypothyroidism and inherited metabolic disorders)",
+    "Manage comorbid physical health problems (like epilepsy, visual /hearing impairment, locomotor/ orthopaedic problems)",
+    "Assessment and management for SLD - psychoeducation of the child and parents, liaison with school, teaching basic remediation techniques to parents, helping parents access relevant organizations, issue of exemption certificates, and decisions about further schooling such as open schooling"
+   ],
+   "management_steps": [
+    "Assess if child is lagging behind in developmental attainments compared to same-age children.",
+    "Ask mother to estimate the mental age of child.",
+    "Ascertain if delay is global (all milestones) or restricted to one area (motor or speech).",
+    "Perform physical examination including height, weight, head circumference, vision, hearing, physical anomalies, motor abnormalities, and other problems.",
+    "Evaluate family situation, parents' awareness of the child's problems, quality of attention and care, past consultations, and educational history."
+   ],
+   "red_flags": [],
+   "referral_criteria": [
+    "Severe or multiple developmental problems",
+    "History of regression ( loss of acquired skills)",
+    "Definite family history of developmental problems (h/o similar problem in the sibling)",
+    "Co-occuring severe behavioral or emotional problems",
+    "Suspected case of ASD",
+    "Suspected SLD",
+    "Need for genetic counselling",
+    "Need for speech therapy or physiotherapy"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Avoid overprotection, overindulgence and understimulation",
+    "Keep a high threshold for invasive procedures"
+   ]
+  }
+ ]
+}

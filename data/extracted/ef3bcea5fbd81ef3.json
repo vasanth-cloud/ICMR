@@ -1,0 +1,178 @@
+{
+ "page_id": "ef3bcea5fbd81ef3",
+ "doc_title": "Head Injury",
+ "specialty": "Neurosurgery",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645069_2_head_injury.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Head Injury",
+   "icd10": "S09.90XA",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Confusion/amnesia/inability to remember events related to trauma",
+    "Seizures",
+    "Brief or persistent loss of consciousness",
+    "Headache/vomiting",
+    "Persistent headache, vomiting, or restlessness"
+   ],
+   "clinical_signs": [
+    "Local signs of scalp hematoma/laceration",
+    "Blood/blood stained/clear watery fluid leak from nose/ear",
+    "Irregular respiration",
+    "Labored breathing",
+    "Accessory muscles of respiration active",
+    "Bradycardia",
+    "Hypertension"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [
+    "Mild = GCS 13-15",
+    "Moderate = GCS 9-12",
+    "Severe = GCS 3-8"
+   ],
+   "investigations": [
+    {
+     "name": "Chest X ray",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Ultrasound abdomen and chest",
+     "purpose": "To rule out abdominal free fluid/hemothorax"
+    },
+    {
+     "name": "NCCT Head with Cervical Spine",
+     "purpose": "As soon as possible in all head injury patients"
+    },
+    {
+     "name": "CT Head",
+     "purpose": "Ideally in all except completely asymptomatic patients"
+    },
+    {
+     "name": "X rays long bone and pelvis",
+     "purpose": "Desirable if indicated"
+    },
+    {
+     "name": "Blood alcohol levels",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "Plain MRI brain",
+     "purpose": "For prognostication (not in acute cases)"
+    },
+    {
+     "name": "Biomarkers like serum S100b",
+     "purpose": "Optional investigation"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "mannitol",
+     "dose": "0.25 - 1.00 g/kg",
+     "route": "IV",
+     "frequency": "bolus",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Treatment of high intracranial pressure",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "sodium chloride",
+     "dose": "3ml/kg of 3% solution",
+     "route": "IV",
+     "frequency": "8 hourly",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Osmotic therapy for high intracranial pressure",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "phenytoin",
+     "dose": "20mg/kg over 30 min, followed by 5mg/kg in 2-3 divided doses",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Antiepileptic",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "levetiracetam",
+     "dose": "500 mg",
+     "route": "oral",
+     "frequency": "BD",
+     "duration": "1-3 months",
+     "line_of_therapy": "",
+     "indication": "Antiepileptic",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "mannitol",
+     "dose": "200ml (to adult patients or as per weight to children) of 20% solution",
+     "route": "IV",
+     "frequency": "over 30 minutes",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "If red flag signs present and systolic BP > 90 mmHg",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "ABC as in trauma guidelines",
+    "External bleeding controlled with local pressure",
+    "Sedation, analgesia and mild to moderate hyperventilation (PaCO2 30-35 mmHg)",
+    "Elevate Head end",
+    "Maintain PaO2 100 mmHg",
+    "Maintain PaCO2 30-32 mmHg",
+    "Intubate, Sedate, Resuscitate",
+    "Decompressive craniectomy with hematoma evacuation and/or removal of large bone flap (15x12cm)"
+   ],
+   "management_steps": [
+    "Perform initial assessment including history, general examination, neurological examination, skull X-Ray, cervical spine X-Ray, and blood alcohol levels.",
+    "Perform NCCT Head with Cervical Spine as soon as possible in all head injury patients.",
+    "Admit patients who meet admission criteria such as amnesia, h/o LOC, deteriorating consciousness, moderate-severe headache, alcohol/drug intoxication, skull fracture, associated injury, or abnormal CT scan.",
+    "Discharge mild head injury patients who do not meet admission criteria and discuss need to return if problem persists.",
+    "Perform CT scan in moderate and severe head injury cases and admit for frequent neurological examinations.",
+    "Manage severe head injury with intubation, sedation, resuscitation, and monitoring of intracranial pressure."
+   ],
+   "red_flags": [
+    "Unconscious",
+    "Irregular respiration",
+    "Pupil size asymmetric",
+    "Deterioration of GCS score",
+    "New onset or worsening focal neurological deficit",
+    "Bradycardia, hypertension"
+   ],
+   "referral_criteria": [
+    "All suspected head injury cases: shift to higher centre (where CT SCAN and neurosurgeon are available) only when ABC are stable",
+    "Refer to higher centre if < 2 hrs",
+    "Refer to higher centre immediately after stabilisation of ABC if red flag signs present"
+   ],
+   "complications": [
+    "Extradural hematoma > 30cc in volume",
+    "Subdural hematoma > 10mm thick with midline shift > 5 mm"
+   ],
+   "follow_up": [
+    "Frequent neurological examinations",
+    "Follow up CT scan if deteriorates/before discharge",
+    "Repeat CT scan if patient deteriorates"
+   ],
+   "prevention": [
+    "Prophylactic antiepileptic if seizure free for 6 months"
+   ],
+   "dos_and_donts": [
+    "Steroids NOT useful in Head Injury",
+    "Keep a high threshold for invasive procedures"
+   ]
+  }
+ ]
+}

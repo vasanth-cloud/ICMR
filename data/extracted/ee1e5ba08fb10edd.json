@@ -1,0 +1,254 @@
+{
+ "page_id": "ee1e5ba08fb10edd",
+ "doc_title": "Psoriasis",
+ "specialty": "Dermatology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967366_psoriasis.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Psoriasis",
+   "icd10": "L40",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "A chronic inflammatory skin condition characterized by variable clinical presentations including plaques, pustules, and erythroderma.",
+   "symptoms": [],
+   "clinical_signs": [
+    "Auspitz sign",
+    "Grattage test",
+    "Erythematous well defined plaques symmetrically on palms and soles",
+    "Nail involvement"
+   ],
+   "risk_factors": [
+    "Obesity",
+    "Dyslipidemia",
+    "Diabetes",
+    "Hypertension"
+   ],
+   "differential_diagnoses": [
+    "Palmoplantar eczema",
+    "Dermatitis",
+    "Drug reactions",
+    "Pityriasis rubra pilaris",
+    "Idiopathic erythroderma"
+   ],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Skin biopsy",
+     "purpose": "To establish diagnosis if in doubt"
+    },
+    {
+     "name": "Tuberculosis screening",
+     "purpose": "Rule out infection before systemic immunosuppressive treatment"
+    },
+    {
+     "name": "HIV screening",
+     "purpose": "Rule out infection before systemic immunosuppressive treatment"
+    },
+    {
+     "name": "Hepatitis B and C screening",
+     "purpose": "Rule out infection before systemic immunosuppressive treatment"
+    },
+    {
+     "name": "Pregnancy test",
+     "purpose": "Prior to systemic therapy"
+    },
+    {
+     "name": "Complete Hemogram",
+     "purpose": "Lab investigations for generalized conditions"
+    },
+    {
+     "name": "Liver & Kidney Function test",
+     "purpose": "Lab investigations for generalized conditions"
+    },
+    {
+     "name": "Serum calcium",
+     "purpose": "Estimate to check for hypocalcemia in pustular psoriasis"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Hydrocortisone",
+     "dose": "1%",
+     "route": "topical",
+     "frequency": "OD",
+     "duration": "2 weeks",
+     "line_of_therapy": "",
+     "indication": "Face and flexures for limited plaque psoriasis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Betamethasone",
+     "dose": "",
+     "route": "topical",
+     "frequency": "OD",
+     "duration": "2-4 weeks",
+     "line_of_therapy": "",
+     "indication": "Trunk and extremities for limited plaque psoriasis",
+     "patient_group": "",
+     "notes": "Preferably with Salicylic acid 3-6%"
+    },
+    {
+     "drug": "Tacrolimus",
+     "dose": "",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Topical therapy for <5% body surface area",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Tazarotene",
+     "dose": "",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Topical therapy for <5% body surface area",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Calcipotriol",
+     "dose": "",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Topical therapy for <5% body surface area",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Coal tar",
+     "dose": "",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Topical therapy for <5% body surface area",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Dithranol",
+     "dose": "",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Topical therapy for <5% body surface area",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Salicylic acid",
+     "dose": "",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Topical therapy combinations for <5% body surface area",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Methotrexate",
+     "dose": "",
+     "route": "systemic",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Systemic therapy for severe disease, palmoplantar psoriasis, or arthritis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Cyclosporine",
+     "dose": "",
+     "route": "systemic",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Systemic therapy for severe disease, palmoplantar psoriasis, or arthritis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Isotretinoin",
+     "dose": "",
+     "route": "systemic",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Systemic therapy, may be preferred in adolescent girls",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Acitretin",
+     "dose": "",
+     "route": "systemic",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Systemic therapy and maintenance",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "petrolatum",
+     "dose": "",
+     "route": "topical",
+     "frequency": "at least twice daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Primary care for palmoplantar psoriasis",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Regular use of emollients and moisturizers",
+    "Narrow band UVB phototherapy",
+    "Targeted phototherapy",
+    "Topical or systemic PUVA",
+    "Psoralens with sunlight (PUVAsol)",
+    "Weight reduction",
+    "Avoidance of smoking and alcohol",
+    "High protein diet"
+   ],
+   "management_steps": [
+    "Establish the diagnosis using clinical features and bedside tests.",
+    "Assess for psoriatic arthritis and metabolic syndrome.",
+    "Counsel patient about disease course, expected outcomes, and lifestyle modifications.",
+    "Assess for requirement of systemic treatment in addition to topical treatment.",
+    "Rule out tuberculosis, HIV, Hepatitis B, and Hepatitis C infections before systemic immunosuppressive treatment."
+   ],
+   "red_flags": [
+    "Febrile and unstable vitals",
+    "Generalized erythema and scaling involving >90% of BSA"
+   ],
+   "referral_criteria": [
+    "If diagnosis is in doubt, refer to higher centre for evaluation and skin biopsy.",
+    "If first-line treatment options fail or are contraindicated, refer to tertiary care center.",
+    "Refer generalized pustular psoriasis and erythrodermic psoriasis to higher center."
+   ],
+   "complications": [
+    "Intrauterine growth retardation or still birth in pregnancy associated impetigo herpetiformis",
+    "Hypocalcemia"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Avoid Methotrexate and Cyclosporine A in children scheduled for live vaccines.",
+    "Acitretin should be avoided in child bearing age group.",
+    "Systemic steroids should not be given for the treatment of psoriasis, except for generalized pustular psoriasis of pregnancy."
+   ]
+  }
+ ]
+}

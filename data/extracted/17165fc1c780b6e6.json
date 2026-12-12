@@ -1,0 +1,161 @@
+{
+ "page_id": "17165fc1c780b6e6",
+ "doc_title": "Empyema",
+ "specialty": "Paediatric Surgery",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569368_empyema_thoracis.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Empyema thoracis",
+   "icd10": "J86",
+   "synonyms": [],
+   "patient_groups": [
+    "Children"
+   ],
+   "definition": "Presence of pus or microorganism in the pleural fluid, observed on smear examination or on culture.",
+   "symptoms": [
+    "Fever",
+    "Chest pain",
+    "Cough",
+    "Respiratory distress",
+    "Abdominal pain and vomiting"
+   ],
+   "clinical_signs": [
+    "Auscultation - decreased breath sounds & crackles",
+    "Dullness to percussion"
+   ],
+   "risk_factors": [
+    "Bacterial pneumonia",
+    "Tubercular empyema",
+    "Chest wall trauma",
+    "Lung Abscess / Aspiration"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Pleural fluid pH< 7.0",
+    "Lactic dehydrogenase (LDH) > 1000 IU/L",
+    "Glucose <40 mg/dL",
+    "Lactate > 5 mol/L or 45 mg/dL"
+   ],
+   "severity_classification": [
+    "Exudative phase (1-3days)",
+    "Fibrino-purulent phase (4-14days)",
+    "Organising phase (>14days)"
+   ],
+   "investigations": [
+    {
+     "name": "Blood counts",
+     "purpose": "Blood"
+    },
+    {
+     "name": "Blood Culture",
+     "purpose": "Blood"
+    },
+    {
+     "name": "ASO Titre",
+     "purpose": "Blood"
+    },
+    {
+     "name": "CRP",
+     "purpose": "Blood"
+    },
+    {
+     "name": "Sputum AFB",
+     "purpose": "Sputum"
+    },
+    {
+     "name": "Gram Staining and Culture",
+     "purpose": "Sputum"
+    },
+    {
+     "name": "Chest X-ray",
+     "purpose": "Radiological evaluation for pleural effusion"
+    },
+    {
+     "name": "USG Chest",
+     "purpose": "Amount of fluid & echogenicity of fluid, loculation and pleural thickening"
+    },
+    {
+     "name": "CT Chest",
+     "purpose": "Role only in complicated cases and to detect underlying lung problems"
+    },
+    {
+     "name": "Pleural fluid Gram stain and Culture",
+     "purpose": "Microbiology"
+    },
+    {
+     "name": "Pleural fluid Cytology",
+     "purpose": "See for type of cells"
+    },
+    {
+     "name": "Pleural fluid Biochemistry",
+     "purpose": "LDH, PH, Glucose"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Co-Amoxiclav",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "1-4 weeks",
+     "line_of_therapy": "first-line",
+     "indication": "Empyema in children",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Urokinase",
+     "dose": "10000 IU diluted in 10 mL NS",
+     "route": "intrapleural",
+     "frequency": "Twice daily for a maximum of three days",
+     "duration": "max 3 days",
+     "line_of_therapy": "",
+     "indication": "Stage II empyema in age <1 year",
+     "patient_group": "Age <1 year",
+     "notes": ""
+    },
+    {
+     "drug": "Urokinase",
+     "dose": "40000IU diluted in 40 mL NS",
+     "route": "intrapleural",
+     "frequency": "Twice daily for a maximum of three days",
+     "duration": "max 3 days",
+     "line_of_therapy": "",
+     "indication": "Stage II empyema in age >1 year",
+     "patient_group": "Age >1 year",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "IV fluids",
+    "Oxygen",
+    "Analgesics",
+    "Intercostal Chest tube Drainage",
+    "Thoracoscopy",
+    "Thoracotomy and Decortication"
+   ],
+   "management_steps": [
+    "Child not sick with small effusion receives IV fluids, Oxygen, IV Antibiotics, and Analgesics.",
+    "Child looking sick with larger effusions and respiratory compromise receives IV Antibiotics and Intercostal Chest tube Drainage.",
+    "Urokinase is instilled through the ICD and kept blocked for 30 minutes for stage II empyema."
+   ],
+   "red_flags": [
+    "Spiking fever after 48 hours of antibiotic treatment in diagnosed pneumonia",
+    "Persisting sepsis beyond 7 days of antibiotics"
+   ],
+   "referral_criteria": [
+    "Failure of ICD, Antibiotics",
+    "Persisting sepsis beyond 7 days of antibiotics, pleural collection despite chest tube drainage or complex or delayed empyema"
+   ],
+   "complications": [
+    "Complex or delayed empyema with loculation"
+   ],
+   "follow_up": [
+    "Discharged with standard antibiotic cover of 1-2 weeks"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

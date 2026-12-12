@@ -1,0 +1,255 @@
+{
+ "page_id": "a53ef5acfc3c115c",
+ "doc_title": "2022- Guidance on Diagnosis & Management of Carbapenem Resistant Gram-negative Infections",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Diagnosis_and_management_of_CROs.pdf",
+ "page_no": 18,
+ "conditions": [
+  {
+   "name": "Carbapenem Resistant Acinetobacter baumannii infection",
+   "icd10": "",
+   "synonyms": [
+    "CRAB infection",
+    "Respiratory CRAB"
+   ],
+   "patient_groups": [],
+   "definition": "Mild CRAB infections may include urinary tract infection or skin and soft tissue infections without hemodynamic instability.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [
+    "Mild CRAB infections: may include urinary tract infection or skin and soft tissue infections without hemodynamic instability",
+    "Moderate to severe CRAB infections"
+   ],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "sulbactam",
+     "dose": "high dose",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Moderate to severe CRAB infections (as part of combination therapy with at least two active agents)",
+     "patient_group": "",
+     "notes": "Include high dose sulbactam even if non-susceptible; combination therapy with at least two active agents is suggested whenever possible"
+    },
+    {
+     "drug": "sulbactam",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Mild CRAB infections (monotherapy)",
+     "patient_group": "",
+     "notes": "Agent of choice due to activity against CRAB demonstrated in-vitro; high dose sulbactam may still be effective even if non-susceptibility is demonstrated"
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [
+    "For moderate to severe CRAB infections, initiate combination therapy with at least two active agents, including high dose sulbactam even if non-susceptible, whenever possible.",
+    "For mild CRAB infections (such as urinary tract infection or skin and soft tissue infections without hemodynamic instability), consider a single active agent, with sulbactam as the agent of choice."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [
+    "Bronchoconstriction (risk from nebulised antibiotics)"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Do not use nebulised antibiotics for the treatment of respiratory CRAB due to unequal drug distribution in infected lung and risk of bronchoconstriction.",
+    "Do include high dose sulbactam in combination therapy for moderate to severe CRAB infections, even if non-susceptible."
+   ]
+  },
+  {
+   "name": "Carbapenem Resistant Pseudomonas aeruginosa infection",
+   "icd10": "",
+   "synonyms": [
+    "CRPA infection"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [
+    "Non-severe infections or low risk CRPA infections",
+    "Severe infections caused by CRPA"
+   ],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "ceftazidime",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "When in-vitro susceptibility is demonstrated",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cefepime",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "When in-vitro susceptibility is demonstrated",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "piperacillin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Used in combination with tazobactam if in-vitro susceptibility is demonstrated",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "tazobactam",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Used in combination with piperacillin if in-vitro susceptibility is demonstrated",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cefoperazone",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Used in combination with sulbactam if in-vitro susceptibility is demonstrated",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "sulbactam",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Used in combination with cefoperazone if in-vitro susceptibility is demonstrated",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "aminoglycosides",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "When in-vitro susceptibility is demonstrated",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "polymyxins",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "For infections in which no other treatment option is available, or as combination therapy in severe infections",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "trimethoprim",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Uncomplicated cystitis (in combination with sulfamethoxazole)",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "sulfamethoxazole",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Uncomplicated cystitis (in combination with trimethoprim)",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "nitrofurantoin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Uncomplicated cystitis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "fosfomycin",
+     "dose": "single dose",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Uncomplicated cystitis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "aminoglycoside",
+     "dose": "single-dose",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Uncomplicated cystitis",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [
+    "Test for in-vitro susceptibility to determine choice of beta-lactam, beta-lactam-beta-lactamase inhibitor combination, or aminoglycosides.",
+    "Reserve polymyxins for infections where no other treatment option is available.",
+    "In patients with severe CRPA infections susceptible in vitro only to polymyxins, aminoglycosides, or fosfomycin, initiate combination therapy using polymyxins plus another agent with demonstrated susceptible MIC, intermediate range, or susceptible dose dependent (SDD).",
+    "In patients with non-severe or low-risk CRPA infections, consider monotherapy on an individual basis according to the source of infection.",
+    "For uncomplicated cystitis, treat with trimethoprim-sulfamethoxazole, nitrofurantoin, single-dose oral fosfomycin, or a single-dose aminoglycoside.",
+    "For pyelonephritis and complicated urinary tract infections, choose therapy as per guidance and avoid tigecycline or polymyxin B."
+   ],
+   "red_flags": [],
+   "referral_criteria": [
+    "Consultation with an Infectious Disease Physician or an experienced physician is advised for patients with severe CRPA infections susceptible in vitro only to polymyxins, aminoglycosides, or fosfomycin."
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Do not use Tigecycline or Polymyxin B for pyelonephritis and complicated Urinary Tract Infections.",
+    "Do consider monotherapy on an individual basis according to infection source in non-severe or low-risk CRPA infections.",
+    "Do use combination therapy for severe CRPA infections susceptible in vitro only to polymyxins, aminoglycosides, or fosfomycin."
+   ]
+  }
+ ],
+ "model": "gemini-3.8-flash"
+}

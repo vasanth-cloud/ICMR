@@ -1,0 +1,188 @@
+{
+ "page_id": "e8c0ad59fdcea88e",
+ "doc_title": "1793170680_1725444938_stw_manual_v1_stw_i",
+ "specialty": "STWs Volume I",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1793170680_1725444938_stw_manual_v1_stw_i.pdf",
+ "page_no": 56,
+ "conditions": [
+  {
+   "name": "Anxiety Disorders",
+   "icd10": "F40-F42",
+   "synonyms": [
+    "Generalized Anxiety Disorder",
+    "Panic Disorder",
+    "Social Phobia",
+    "Obsessive-compulsive disorder",
+    "Agoraphobia"
+   ],
+   "patient_groups": [],
+   "definition": "A group of conditions characterized by excessive fear, anxiety, tension, and repetitive thoughts or behaviors.",
+   "symptoms": [
+    "Tension, anxiety, apprehension, fear, worrying",
+    "Episodes of palpitations, difficulty in breathing, feelings of choking, light headededness, dizziness, fainting, trembling",
+    "Sadness, lack of interest, uncontrolled negative thoughts",
+    "Unexplained physical symptoms like chest pain, abdominal pain, muscular tension, headache, nausea",
+    "Attacks of fear, losing control or going crazy, fear of dying",
+    "Repetitive unwanted thoughts and behaviours"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "ECG",
+     "purpose": "May be necessary in some patients to rule out physical illnesses"
+    },
+    {
+     "name": "ECHO",
+     "purpose": "May be necessary in some patients to rule out physical illnesses"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "escitalopram",
+     "dose": "5 mg / day",
+     "route": "oral",
+     "frequency": "at night",
+     "duration": "1-2 years after remission",
+     "line_of_therapy": "first-line",
+     "indication": "No improvement in few weeks",
+     "patient_group": "",
+     "notes": "Increase to 10 mg/d in a week. No satisfactory improvement in 4-6 weeks, may increase to 20 mg/day."
+    },
+    {
+     "drug": "diazepam",
+     "dose": "5 -10 mg",
+     "route": "oral",
+     "frequency": "at night",
+     "duration": "Do not continue for > 1 month",
+     "line_of_therapy": "",
+     "indication": "Severe and unbearable anxiety",
+     "patient_group": "",
+     "notes": "Taper and stop over 2 weeks. Long-term treatment with benzodiazepines to be avoided."
+    },
+    {
+     "drug": "sertraline",
+     "dose": "upto 200 mg/day",
+     "route": "oral",
+     "frequency": "",
+     "duration": "about 2-3 months",
+     "line_of_therapy": "second-line",
+     "indication": "Second SSRI trial for secondary care level",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "fluoxetine",
+     "dose": "upto 60 mg/day",
+     "route": "oral",
+     "frequency": "",
+     "duration": "about 2-3 months",
+     "line_of_therapy": "second-line",
+     "indication": "Second SSRI trial for secondary care level",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "paroxetine",
+     "dose": "upto 50 mg/day",
+     "route": "oral",
+     "frequency": "",
+     "duration": "about 2-3 months",
+     "line_of_therapy": "second-line",
+     "indication": "Second SSRI trial for secondary care level",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "fluvoxamine",
+     "dose": "upto 300 mg/day",
+     "route": "oral",
+     "frequency": "",
+     "duration": "about 2-3 months",
+     "line_of_therapy": "second-line",
+     "indication": "Second SSRI trial for secondary care level",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "clomipramine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Trial for OCD at tertiary center",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "venlafaxine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Trial of non-SSRIs for other anxiety disorders",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "duloxetine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Trial of non-SSRIs for other anxiety disorders",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "pregabalin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Trial of non-SSRIs for other anxiety disorders",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Psychoeducation",
+    "Reassurance",
+    "Cognitive behaviour therapy (CBT)"
+   ],
+   "management_steps": [
+    "Provide psychoeducation and reassurance at the primary care level.",
+    "Assess duration of anxiety, degree of distress, symptoms of depression, substance misuse, and physical disorders.",
+    "Initiate pharmacological treatment with escitalopram for mild to moderate cases if needed.",
+    "Review diagnosis and treatment history at the secondary care level if there is no improvement.",
+    "Trial a second SSRI for about 2-3 months if initial treatment fails.",
+    "Refer to a tertiary center or implement CBT for unsatisfactory responses."
+   ],
+   "red_flags": [
+    "Severe and unbearable anxiety",
+    "Unexplained physical symptoms like chest pain"
+   ],
+   "referral_criteria": [
+    "No significant improvement in 4-6 weeks after dose increase to refer to a specialist",
+    "Unsatisfactory response after second SSRI and/or addition of CBT to refer to tertiary centre"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Do not investigate excessively",
+    "Discourage doctor shopping",
+    "Do not avoid triggers of panic attacks and fear",
+    "Do not continue benzodiazepines for > 1 month",
+    "Keep a high threshold for invasive procedures"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "page_id": "7e516a89536ed3a0",
+ "doc_title": "1793170680_1725444938_stw_manual_v1_stw_i",
+ "specialty": "STWs Volume I",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1793170680_1725444938_stw_manual_v1_stw_i.pdf",
+ "page_no": 55,
+ "conditions": [
+  {
+   "name": "Alcohol use disorders",
+   "icd10": "F10",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Insomnia",
+    "Restlessness",
+    "Anxiety",
+    "Tremors",
+    "Craving",
+    "Difficulty in controlling duration of drinking or amount of use",
+    "Preoccupation with alcohol use",
+    "Continued use despite harmful consequences"
+   ],
+   "clinical_signs": [
+    "Cerebellar signs",
+    "Peripheral neuropathy",
+    "Confusion",
+    "Tremor",
+    "Sweating",
+    "Tachycardia",
+    "Enlarged liver",
+    "Icterus",
+    "Abdominal swelling"
+   ],
+   "risk_factors": [
+    "Binge drinking",
+    "Daily alcohol consumption",
+    "Poly-substance use"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Alcohol dependence requires three of the following six criteria to be present for at least one month: strong desire or sense of compulsion to take alcohol, difficulty in controlling alcohol use, withdrawal state or use of alcohol or benzodiazepines to relieve withdrawal, evidence of tolerance, preoccupation with alcohol use, alcohol use persisting despite clear evidence of harmful consequences"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "CBC",
+     "purpose": "Assessment"
+    },
+    {
+     "name": "Liver function test",
+     "purpose": "Assessment"
+    },
+    {
+     "name": "Blood sugar",
+     "purpose": "Assessment"
+    },
+    {
+     "name": "Electrolytes",
+     "purpose": "Assessment"
+    },
+    {
+     "name": "CT head",
+     "purpose": "In case of seizure or delirium tremens"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "diazepam",
+     "dose": "20-40 mg/day in divided doses",
+     "route": "oral",
+     "frequency": "divided doses",
+     "duration": "taper within 7 to 10 days",
+     "line_of_therapy": "",
+     "indication": "Withdrawal management based on severity",
+     "patient_group": "",
+     "notes": "Monitor and titrate dose; if patient comfortable, reduce dose by 10% to 20% per day"
+    },
+    {
+     "drug": "thiamine",
+     "dose": "100 mg",
+     "route": "oral",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Withdrawal management",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "lorazepam",
+     "dose": "2 mg",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Significant liver dysfunction",
+     "patient_group": "",
+     "notes": "2 mg lorazepam equal to 5 mg diazepam"
+    },
+    {
+     "drug": "disulfiram",
+     "dose": "250 mg",
+     "route": "oral",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Relapse prevention",
+     "patient_group": "",
+     "notes": "Pre-requisites: motivated patient, patient's written consent, under supervision of family members"
+    }
+   ],
+   "non_drug_management": [
+    "Brief intervention using FRAMES approach",
+    "Relapse prevention counselling"
+   ],
+   "management_steps": [
+    "Perform universal screening for every patient attending any healthcare facility.",
+    "Conduct detailed history and physical examination including vitals and signs of withdrawal, hepatic dysfunction, and neurological signs.",
+    "Provide brief intervention for hazardous or harmful users to reduce or stop consumption.",
+    "Manage withdrawal symptoms using benzodiazepines and thiamine.",
+    "Provide long-term relapse prevention through abstinence, socio-occupational integration, and disulfiram if indicated."
+   ],
+   "red_flags": [
+    "Withdrawal seizures",
+    "Delirium tremens",
+    "Suicidality or violence when emergent threat"
+   ],
+   "referral_criteria": [
+    "Refer to secondary care for failure of outpatient treatment, history of withdrawal seizures/hallucinations, additional psychiatric disorder, recurrent failed attempts at treatment, history of delirium tremens, major medical problems, or additional substance use.",
+    "Refer to tertiary care for treatment of delirium tremens, major medical problems, or additional substance use."
+   ],
+   "complications": [
+    "Gastritis",
+    "Peripheral neuropathy",
+    "Hepatic dysfunction",
+    "Accidents/injuries",
+    "Loss of work",
+    "Fights at home",
+    "Financial problems",
+    "Legal problems"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Keep a high threshold for invasive procedures."
+   ]
+  }
+ ]
+}

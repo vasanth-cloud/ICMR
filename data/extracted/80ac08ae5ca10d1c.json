@@ -1,0 +1,154 @@
+{
+ "page_id": "80ac08ae5ca10d1c",
+ "doc_title": "Neck Space Infection",
+ "specialty": "ENT",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952350_ent_neck_space_infection.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Neck space infection",
+   "icd10": "J36, J39.0, K 12.2, J39.1",
+   "synonyms": [
+    "Ludwig's angina",
+    "Peritonsillar abscess",
+    "Parapharyngeal abscess",
+    "Retropharyngeal abscess"
+   ],
+   "patient_groups": [],
+   "definition": "Rapidly progressive bacterial infections which spread along facial planes and spaces of head and neck region.",
+   "symptoms": [
+    "Acute onset of pain and swelling in the neck",
+    "Fever",
+    "Malaise",
+    "Trismus",
+    "Dysphagia"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Dental infection",
+    "Diabetes mellitus",
+    "HIV infection",
+    "Agranulocytosis",
+    "Immunosuppressive therapy or chemotherapy"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Lateral x-ray neck: Prevertebral soft tissue thickening >7 mm at the level of C2 or > 2/3rd of the width of the vertebral body at C6 is highly suggestive of retropharyngeal abscess"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Contrast enhanced CT scan of head and neck",
+     "purpose": "Standard in evaluation of neck space infections"
+    },
+    {
+     "name": "Lateral x-ray neck",
+     "purpose": "Evaluation if CT Scan facility is not available"
+    },
+    {
+     "name": "Ultrasound neck",
+     "purpose": "Can suggest abscess and guide aspiration attempts"
+    },
+    {
+     "name": "Total and differential leukocyte count",
+     "purpose": "Blood evaluation"
+    },
+    {
+     "name": "Blood sugar",
+     "purpose": "Blood evaluation"
+    },
+    {
+     "name": "Urea",
+     "purpose": "Blood evaluation"
+    },
+    {
+     "name": "Abscess Cultures with Gram stain",
+     "purpose": "To direct antimicrobial therapy"
+    },
+    {
+     "name": "Anaerobic culture",
+     "purpose": "To direct antimicrobial therapy when available"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Crystalline Penicillin",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Early and aggressive antibiotic therapy",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Aminoglycoside",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Early and aggressive antibiotic therapy",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Metronidazole",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Early and aggressive antibiotic therapy",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Clindamycin",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Early and aggressive antibiotic therapy",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Hospitalization as an emergency for close watch and intensive management",
+    "Airway management including endotracheal intubation or tracheostomy",
+    "Correction of fluid and electrolyte imbalance",
+    "Incision and drainage: Peritonsillar abscess is drained intraorally, all other abscesses are drained via an external approach",
+    "Cold tonsillectomy for patients with history of multiple episodes of tonsillar abscess"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Breathing difficulty",
+    "Trismus",
+    "Torticollis/ neck stiffness",
+    "Subcutaneous crepitus and skin discolouration or blisters suggest necrotizing fibrofascitis",
+    "Toxaemia",
+    "Lower cranial nerve palsy",
+    "Facial puffiness suggestive of venous thrombosis",
+    "Mediastinal extension"
+   ],
+   "referral_criteria": [
+    "Transfer the patient to hospital with facility for surgical drainage"
+   ],
+   "complications": [
+    "Necrotizing fibrofascitis",
+    "Abscess formation",
+    "Mediastinal spread",
+    "Vascular complication like venous thrombosis"
+   ],
+   "follow_up": [
+    "Complete resolution of infection and follow up to ensure no recurrence",
+    "Treatment of initial cause of infection in tooth or tonsil"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

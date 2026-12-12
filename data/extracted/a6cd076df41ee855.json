@@ -1,0 +1,202 @@
+{
+ "page_id": "a6cd076df41ee855",
+ "doc_title": "Adult Abdominal Tuberculosis",
+ "specialty": "Adult Extrapulmonary Tuberculosis",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964690_1_adult_abdominal_tb_18032022.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Adult Abdominal Tuberculosis",
+   "icd10": "A18.3",
+   "synonyms": [],
+   "patient_groups": [
+    "adults",
+    "children"
+   ],
+   "definition": "",
+   "symptoms": [
+    "Abdominal distension",
+    "Pain abdomen",
+    "Fever",
+    "Recurrent intestinal colic",
+    "Chronic diarrhoea",
+    "Weight loss",
+    "Lower gastrointestinal bleeding",
+    "Dysphagia",
+    "Odynophagia",
+    "Hematemesis",
+    "Constitutional symptoms",
+    "Gastric outlet obstruction",
+    "Gastrointestinal bleed",
+    "Persistent discharge",
+    "Fistulae which recur after multiple surgeries",
+    "Abdominal pain",
+    "Obstructive jaundice",
+    "FUO"
+   ],
+   "clinical_signs": [
+    "Partial/ incomplete intestinal obstruction",
+    "Palpable mass abdomen",
+    "Simple/ Complex peri-anal fistula",
+    "Dilated pancreatic or bile duct with (peri)-pancreatic mass or cyst",
+    "Hepatomegaly",
+    "Jaundice",
+    "Elevated ALP",
+    "SOL",
+    "Hepatic abscess"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Ascitic tap",
+     "purpose": "Cytology, SAAG, Culture, NAAT, Ascitic ADA"
+    },
+    {
+     "name": "Ultrasound",
+     "purpose": "Ascites, lymph nodes, bowel thickening, for tissue acquisition for cytology & microbiology"
+    },
+    {
+     "name": "CT or MR enterography",
+     "purpose": "Bowel thickening, strictures, necrotic LN"
+    },
+    {
+     "name": "CT chest",
+     "purpose": "Staging/evaluation"
+    },
+    {
+     "name": "Endoscopic biopsies",
+     "purpose": "UGIE for esophageal/gastroduodenal/ileo-colonoscopy for intestinal TB to acquire tissue"
+    },
+    {
+     "name": "Barium studies",
+     "purpose": "If endoscopy/CT unavailable"
+    },
+    {
+     "name": "MRI pelvis / Endoanal ultrasound / EUS",
+     "purpose": "For perianal TB evaluation"
+    },
+    {
+     "name": "HIV test",
+     "purpose": "Done in all suspected patients as per NTEP guidelines"
+    },
+    {
+     "name": "Blood sugar test",
+     "purpose": "Done in all suspected patients as per NTEP guidelines"
+    },
+    {
+     "name": "Serial LFTs",
+     "purpose": "Assess ATT induced hepatotoxicity"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "isoniazid",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Adult abdominal TB first-line treatment intensive phase",
+     "patient_group": "adults and children",
+     "notes": ""
+    },
+    {
+     "drug": "rifampicin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Adult abdominal TB first-line treatment intensive phase",
+     "patient_group": "adults and children",
+     "notes": ""
+    },
+    {
+     "drug": "pyrazinamide",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Adult abdominal TB first-line treatment intensive phase",
+     "patient_group": "adults and children",
+     "notes": ""
+    },
+    {
+     "drug": "ethambutol",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Adult abdominal TB first-line treatment intensive phase",
+     "patient_group": "adults and children",
+     "notes": ""
+    },
+    {
+     "drug": "isoniazid",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Adult abdominal TB first-line treatment continuation phase",
+     "patient_group": "adults and children",
+     "notes": ""
+    },
+    {
+     "drug": "rifampicin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Adult abdominal TB first-line treatment continuation phase",
+     "patient_group": "adults and children",
+     "notes": ""
+    },
+    {
+     "drug": "ethambutol",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Adult abdominal TB first-line treatment continuation phase",
+     "patient_group": "adults and children",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Extend duration of treatment in cases of inadequate response",
+    "Refer for surgical management for complications [intestinal obstruction (due to strictures), perforation]",
+    "Consider endoscopic dilatation for treatment for accessible strictures",
+    "Refer for biliary drainage in case of Jaundice due to biliary obstruction (hepatobiliary obstruction/pancreatic TB)",
+    "Refer to higher centre if malignancy is suspected or diagnosis is unclear"
+   ],
+   "management_steps": [
+    "Start treatment & follow-up as per NTEP guidelines.",
+    "Administer 1st line treatment for adults & children with abdominal TB: 2HRZE/4HRE.",
+    "Perform clinical assessment at 4 & 8 weeks checking for no fever/pain, disappearance of abdominal distension, weight gain.",
+    "Assess ATT induced hepatotoxicity with serial LFTs.",
+    "Complete ATT if there is improvement at 8 weeks.",
+    "Refer to exclude MDR or alternative diagnoses if no improvement at 8 weeks."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [
+    "Clinical Assessment at 4 & 8 weeks",
+    "Peritoneal TB: Ultrasound for ascites (4-8 weeks)",
+    "Intestinal TB: Ileo-colonoscopy (8-12 weeks)",
+    "End of therapy: Document mucosal healing in colonic & upper GI TB",
+    "Imaging in small bowel disease to document healing"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

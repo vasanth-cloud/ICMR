@@ -1,0 +1,131 @@
+{
+ "page_id": "06ffa505efb56c6c",
+ "doc_title": "Interventional Radiology (All)",
+ "specialty": "Interventional Radiology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726644010_8_interventional_radiology_all.pdf",
+ "page_no": 9,
+ "conditions": [
+  {
+   "name": "Varicose veins",
+   "icd10": "I83.89",
+   "synonyms": [
+    "Chronic venous insufficiency"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Heaviness/tiredness/aching of the legs",
+    "Itching in legs",
+    "Nocturnal cramps in calf",
+    "Swelling around ankle",
+    "Symptoms worsened after prolonged standing",
+    "Skin discoloration near the ankles",
+    "Abnormal dilated veins in leg",
+    "Bleeding from varicosities in leg",
+    "Non healing leg ulcer"
+   ],
+   "clinical_signs": [
+    "C1: Telangiectasias or reticular veins",
+    "C2: Varicose veins",
+    "C3: Edema",
+    "C4a: Pigmentation or eczema",
+    "C4b: Lipodermatosclerosis or atrophie blanche",
+    "C5: Healed venous ulcer",
+    "C6: Active venous ulcer"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Incompetent SFJ - retrograde reflux venous flow lasting more than 0.5 sec",
+    "Abnormal GSV - >= 4 mm on standing",
+    "Incompetent perforator - >= 3.5 mm/ reflux on release of distal compression"
+   ],
+   "severity_classification": [
+    "C1: Intradermal spider veins (web-like), <1mm",
+    "C2: Subdermal reticular veins, <3mm"
+   ],
+   "investigations": [
+    {
+     "name": "USG color doppler",
+     "purpose": "Rule out DVT/Deep vein reflux, Doppler evaluation in standing, define and grade reflux at SFJ/SPJ, identify segmental intrinsic reflux in GSV/SSV, locate incompetent/pathological perforators, diameter of GSV, evaluate truncal and superficial vein varicosities and dilated tributaries"
+    },
+    {
+     "name": "CBC",
+     "purpose": "Hematological useful for prior to ablation"
+    },
+    {
+     "name": "PT/INR",
+     "purpose": "Hematological useful for prior to ablation"
+    },
+    {
+     "name": "APTT",
+     "purpose": "Hematological useful for prior to ablation"
+    },
+    {
+     "name": "HBs Ag",
+     "purpose": "Hematological useful for prior to ablation"
+    },
+    {
+     "name": "HIV",
+     "purpose": "Hematological useful for prior to ablation"
+    },
+    {
+     "name": "KFT",
+     "purpose": "Hematological useful for prior to ablation"
+    },
+    {
+     "name": "HCV",
+     "purpose": "Hematological useful for prior to ablation"
+    },
+    {
+     "name": "CTV or MRV",
+     "purpose": "If there is proximal obstruction in common iliac vein"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Micronized purified flavonoid fraction",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "adjuvant",
+     "indication": "Mostly adjuvant to endovenous thermal ablation",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Life style modification",
+    "Graded compression stockings",
+    "Limb elevation",
+    "Limb massage",
+    "Calf pumping exercise",
+    "Wound care - Unna boots, hydrocolloid dressing, silver coated dressing",
+    "Endovenous thermal ablation technique",
+    "Endovenous non-thermal ablation technique",
+    "Subfascial Endoscopic Perforator Surgery",
+    "Phlebectomy",
+    "Sclerotherapy"
+   ],
+   "management_steps": [
+    "Perform clinical examination and USG Color Doppler to exclude DVT/Deep vein reflux.",
+    "Perform percutaneous endovenous thermal ablation (laser/RFA) as primary modality of treating varicose veins.",
+    "Perform percutaneous endovenous non-thermal ablation therapy (MOCA/Glue/catheter guided sclerotherapy) when appropriate.",
+    "Perform percutaneous ablation of perforators - Laser/RFA or percutaneous guided sclerotherapy."
+   ],
+   "red_flags": [
+    "Bleeding from superficial veins",
+    "Venous ulcer",
+    "Recurrent history of superficial vein thrombophlebitis /Cellulitis"
+   ],
+   "referral_criteria": [
+    "Refer symptomatic patient with red flag sign (Bleeding, Venous ulcer) to tertiary centre for endovenous ablation treatment"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

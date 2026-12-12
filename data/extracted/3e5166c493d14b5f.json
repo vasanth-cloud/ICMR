@@ -1,0 +1,91 @@
+{
+ "page_id": "3e5166c493d14b5f",
+ "doc_title": "1733131852_stw_vol_4_2024",
+ "specialty": "STWs Volume IV",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1733131852_stw_vol_4_2024.pdf",
+ "page_no": 30,
+ "conditions": [
+  {
+   "name": "Distal femur fractures",
+   "icd10": "S72.402A",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "A break in the metaphyseal-diaphyseal junction of the femur and/or involving articular surface of the knee",
+   "symptoms": [
+    "Pain, swelling, deformity above the knee joint"
+   ],
+   "clinical_signs": [
+    "Tenderness at the distal thigh",
+    "Pain on passive stretching of toes (compartment syndrome)",
+    "Differences in pulse between extremities (vascular injury)"
+   ],
+   "risk_factors": [
+    "High-energy trauma in young patients (RTA)",
+    "Low-energy fragility fracture in elderly"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "AP View Radiograph",
+     "purpose": "Initial evaluation"
+    },
+    {
+     "name": "Lateral View Radiograph",
+     "purpose": "Look for coronal plane fractures (Hoffa's fracture)"
+    },
+    {
+     "name": "CT Scan",
+     "purpose": "Detailed assessment of fracture pathoanatomy - intra-articular and Hoffa component especially"
+    },
+    {
+     "name": "3D Reconstruction CT",
+     "purpose": "Preoperative planning for operative approaches and fixation techniques"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [
+    "Limb splintage",
+    "Ice packs",
+    "Elevation",
+    "ATLS protocols management",
+    "Fasciotomy",
+    "External fixator application",
+    "Active bleed - sterile dressing and compression bandage",
+    "Open fracture - sterile dressing",
+    "Debride for open fracture",
+    "Open Reduction and Internal Fixation (ORIF)",
+    "HDU/ICU management for multi-system injury",
+    "Vascular repair",
+    "Placement of void filler / bone graft substitute"
+   ],
+   "management_steps": [
+    "Manage patient as per ATLS protocols including airway, breathing, circulation, disability, and exposure.",
+    "Perform physical examination looking for open fractures, tenderness, compartment syndrome, and vascular injury.",
+    "At primary centre, provide limb splintage, ice packs, elevation, and X-ray if possible, then refer to secondary or tertiary centre.",
+    "At secondary centre, stop the bleed, debride for open fracture, apply fasciotomy if warranted, apply external fixator, or perform open reduction internal fixation for simple fractures.",
+    "At tertiary centre, manage HDU/ICU for multi-system injury, perform fasciotomy if required, and execute vascular repair.",
+    "Proceed with final fixation once swelling subsides, blisters resolve, and patient is physiologically fit.",
+    "Assess AO/OTA classification into Type A, Type B, or Type C and select appropriate fixation approach."
+   ],
+   "red_flags": [
+    "Compartment syndrome",
+    "Vascular injury",
+    "Active bleed",
+    "Open fracture"
+   ],
+   "referral_criteria": [
+    "Refer from primary centre to secondary or tertiary centre",
+    "Refer from secondary centre to tertiary centre for vascular injury, geriatric/osteoporotic patient, periprosthetic fracture, or multi-system injury"
+   ],
+   "complications": [
+    "Vascular injury",
+    "Compartment syndrome"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

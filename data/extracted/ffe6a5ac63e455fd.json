@@ -1,0 +1,85 @@
+{
+ "page_id": "ffe6a5ac63e455fd",
+ "doc_title": "Tibial Plateau Fractures",
+ "specialty": "Orthopaedics",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1742815718_tibialplateaufractures.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Tibial Plateau Fractures",
+   "icd10": "S82.109A",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "A fracture involving the proximal end of the tibia which may or may not extend to the articular surface and/or diaphyseal region",
+   "symptoms": [
+    "Pain, swelling, deformity at or below the knee",
+    "Pain out of proportion"
+   ],
+   "clinical_signs": [
+    "Tenderness below the knee",
+    "Blisters",
+    "Ecchymosis",
+    "Swelling",
+    "Distal neurovascular deficit",
+    "Open injury"
+   ],
+   "risk_factors": [
+    "High-energy trauma in young patients (RTA)",
+    "Low-energy falls in elderly"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "X-Ray",
+     "purpose": "AP View - Schatzker classification and Lateral View - Posterior fracture component"
+    },
+    {
+     "name": "CT scan",
+     "purpose": "Detailed assessment of fracture pathoanatomy, preoperative planning, and column classification"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [
+    "Limb elevation",
+    "Ice packs",
+    "Splintage",
+    "ATLS Management",
+    "Fasciotomy",
+    "External fixator application",
+    "Hybrid External fixator/ Ilizarov",
+    "Open reduction internal fixation",
+    "Bone graft substitutes"
+   ],
+   "management_steps": [
+    "Manage patient as per ATLS protocols including airway, breathing, circulation, disability, and exposure.",
+    "Perform initial X-ray if possible and apply limb elevation, ice packs, splintage, and analgesics.",
+    "Assess skin condition, swelling, blisters, and compartment syndrome.",
+    "Perform open reduction internal fixation only after appearance of wrinkle sign once swelling subsides and blisters resolve.",
+    "Approach each column individually based on the column concept."
+   ],
+   "red_flags": [
+    "Active bleed",
+    "Suspected compartment syndrome",
+    "Open fracture",
+    "Vascular injury",
+    "Complex fracture dislocation",
+    "Multi-system injury"
+   ],
+   "referral_criteria": [
+    "Urgent referral to higher centre for consideration for fasciotomy and external fixator application in open fractures",
+    "Refer to tertiary centre for complex fracture dislocation, vascular repair, or multi-system injury"
+   ],
+   "complications": [
+    "Compartment syndrome",
+    "Vascular injury"
+   ],
+   "follow_up": [
+    "Final fixation once swelling subsides, blisters resolve, and patient is physiologically fit"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

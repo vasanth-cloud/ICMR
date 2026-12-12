@@ -1,0 +1,54 @@
+{
+ "page_id": "bd90fa0e0958a8ea",
+ "doc_title": "ICMR Guideline on Diagnosis and Management of Celiac Disease",
+ "specialty": "Celiac Disease",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR - Diagnosis and Managmemnt.pdf",
+ "page_no": 16,
+ "conditions": [
+  {
+   "name": "Celiac Disease",
+   "icd10": "",
+   "synonyms": [
+    "CeD"
+   ],
+   "patient_groups": [
+    "infants after weaning",
+    "children",
+    "adults (18 to 65 years of age)",
+    "elderly"
+   ],
+   "definition": "",
+   "symptoms": [
+    "diarrhea",
+    "malabsorption"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Dietary consumption of wheat (major cereal grain in northern India including Punjab, Haryana, Uttar Pradesh, Rajasthan, Bihar, and Uttarakhand)",
+    "Familial predisposition / being a first-degree relative of a patient with celiac disease",
+    "Being a sibling of an index patient (highest risk among first-degree relatives, with 15.6% prevalence in Indian families; OR 2.5)",
+    "Carrying HLA-DQ2 (OR 16.1; 95% CI 2.1-123)"
+   ],
+   "differential_diagnoses": [
+    "Other causes of infantile diarrhea and malabsorption that start prior to weaning"
+   ],
+   "diagnostic_criteria": [
+    "Onset occurs after weaning (can be used to clinically distinguish CeD from causes of infantile diarrhea and malabsorption starting prior to weaning)"
+   ],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [
+    "Follow up first-degree related children for sufficiently long periods of time as some develop celiac disease over time"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.8-flash"
+}

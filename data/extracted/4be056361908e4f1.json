@@ -1,0 +1,696 @@
+{
+ "page_id": "4be056361908e4f1",
+ "doc_title": "Alopecia",
+ "specialty": "Dermatology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967368_alopecia.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Alopecia",
+   "icd10": "L63.9",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Excessive hair shedding and/ or sparsening leading to visible scalp that may be either patchy or diffuse",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Androgenetic alopecia: males",
+   "icd10": "L63.9",
+   "synonyms": [],
+   "patient_groups": [
+    "Adult males"
+   ],
+   "definition": "",
+   "symptoms": [
+    "Fronto-temporal hairline thinning or recession, it may progressively involve vertex & parietal areas with usual sparing of occipital area"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "Minoxidil",
+     "dose": "1mL",
+     "route": "topical",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Fronto-temporal hairline thinning or recession",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Finasteride",
+     "dose": "1 mg/day",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Addition to minoxidil treatment",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Can be referred to trained specialist for hair transplant, if required"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Female pattern hair loss",
+   "icd10": "L63.9",
+   "synonyms": [],
+   "patient_groups": [
+    "Women",
+    "Postmenopausal women",
+    "Premenopausal women"
+   ],
+   "definition": "",
+   "symptoms": [
+    "Hair thinning with widening of partition usually in postmenopausal women"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "Minoxidil",
+     "dose": "1 ml",
+     "route": "topical",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Local application for female pattern hair loss",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Finasteride",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Oral anti-androgens for severe non-responsive cases",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Spironolactone",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Oral anti-androgens for severe non-responsive cases",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cyproterone acetate",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Oral anti-androgens combined with oral contraceptives for severe non-responsive cases",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [
+    "In premenopausal, look for signs of hyperandrogenism.",
+    "If present, hormonal workup to rule out PCOS or virilising tumors of ovary/ adrenal glands",
+    "Treatment of underlying condition",
+    "Severe non-responsive: refer to tertiary care"
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Alopecia due to inherited/congenital disorders",
+   "icd10": "L63.9",
+   "synonyms": [
+    "Congenital hypotrichosis",
+    "Monilethrix",
+    "Trichorrhexis nodosa",
+    "Loose anagen hair syndrome",
+    "Woolly hair syndrome"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Alopecia due to inherited/ congenital disorders with or without easy hair breakage"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "Refer to tertiary centre for further evaluation"
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Alopecia areata",
+   "icd10": "L63.9",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Asymptomatic, single/ multiple smooth bald patches; can progress to involve whole scalp (alopecia totalis) or all body hairs (alopecia universalis)",
+    "H/o atopy, examine for nail pitting"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "Betamethasone",
+     "dose": "0.05%",
+     "route": "topical",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "<50% of scalp involvement",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Triamcinolone",
+     "dose": "5 mg/ml for scalp and 2.5 mg/ml for beard or eyebrows",
+     "route": "intralesional",
+     "frequency": "once in 2-4 weeks",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "<50% of scalp involvement only for limited involvement",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Minoxidil",
+     "dose": "5%",
+     "route": "topical",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "<50% of scalp involvement",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [
+    ">50% of scalp or involvement of facial and body hairs or margin of occipital area: refer to tertiary centre to be worked up for immunosuppressants such as oral steroids mini pulse, Methotrexate or Cyclosporine"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Tinea capitis",
+   "icd10": "L63.9",
+   "synonyms": [],
+   "patient_groups": [
+    "Children"
+   ],
+   "definition": "",
+   "symptoms": [
+    "Children with patches of hair loss with scaling and/ or signs of inflammation (erythema, pustulation, boggy swelling)",
+    "Easy pluckability of hair within the patch"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "KOH mount",
+     "purpose": "for confirmation, if available"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Griseofulvin",
+     "dose": "10-20 mg/kg",
+     "route": "oral",
+     "frequency": "",
+     "duration": "6-8 weeks",
+     "line_of_therapy": "",
+     "indication": "Oral antifungals",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Terbinafine",
+     "dose": "5 mg/kg",
+     "route": "oral",
+     "frequency": "",
+     "duration": "6-8 weeks",
+     "line_of_therapy": "",
+     "indication": "Oral antifungals",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "antifungal",
+     "dose": "",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Topical antifungal shampoos",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Avoid comb sharing"
+   ]
+  },
+  {
+   "name": "Trichotillomania",
+   "icd10": "L63.9",
+   "synonyms": [],
+   "patient_groups": [
+    "Children",
+    "Young adults"
+   ],
+   "definition": "",
+   "symptoms": [
+    "Bizzare shaped bald patches with broken hair of different length and focal scalp hemorrhages",
+    "Look for other signs of impulsive behaviour"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [
+    "Counselling and referral to psychiatrist if needed"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Telogen effluvium",
+   "icd10": "L63.9",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "History to rule out underlying medical illness, drug intake, menstrual irregularities, hypo/ hyperthyroidism, anemia, physical/ mental stress",
+    "Labs- Hemogram, and if indicated serum ferritin, TSH",
+    "Reassurance and treatment of underlying disorder. If persistent, consider 1 ml of 5% topical Minoxidil once a day"
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Folliculitis decalvans",
+   "icd10": "L63.9",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Trichoscopy",
+     "purpose": ""
+    },
+    {
+     "name": "scalp biopsy for histopathology",
+     "purpose": ""
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Doxycycline",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "10-12 weeks",
+     "line_of_therapy": "Long term",
+     "indication": "Long term oral antibiotics",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Clindamycin",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "10-12 weeks",
+     "line_of_therapy": "Long term",
+     "indication": "Long term oral antibiotics",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "steroids",
+     "dose": "low dose",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Consider low dose oral steroids",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Isotretinoin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Treatment for folliculitis decalvans",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [
+    "All cases of scarring alopecia must be referred to a dermatologist for histological confirmation & further management"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Dissecting cellulitis of scalp",
+   "icd10": "L63.9",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Trichoscopy",
+     "purpose": ""
+    },
+    {
+     "name": "scalp biopsy for histopathology",
+     "purpose": ""
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Doxycycline",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "10-12 weeks",
+     "line_of_therapy": "Long term",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Clindamycin",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "10-12 weeks",
+     "line_of_therapy": "Long term",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "steroids",
+     "dose": "low dose",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Isotretinoin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [
+    "All cases of scarring alopecia must be referred to a dermatologist for histological confirmation & further management"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Lichen planopilaris",
+   "icd10": "L63.9",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Violaceous plaques and follicular plugs. Examine for lichen planus of other sites"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Trichoscopy",
+     "purpose": ""
+    },
+    {
+     "name": "scalp biopsy for histopathology",
+     "purpose": ""
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "steroids",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Oral steroid mini pulse for halting active progression",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Methotrexate",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Adjunct for halting active progression",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Azathioprine",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Adjunct for halting active progression",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Cyclosporine",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Adjunct for halting active progression",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Strict laboratory monitoring for any adverse drug events",
+    "For burnt out disease- wigs and camouflage"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [
+    "All cases of scarring alopecia must be referred to a dermatologist for histological confirmation & further management"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Discoid lupus erythematosus",
+   "icd10": "L63.9",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Erythematous to depigmented plaques with atrophy, scaling and follicular plugs"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Trichoscopy",
+     "purpose": ""
+    },
+    {
+     "name": "scalp biopsy for histopathology",
+     "purpose": ""
+    },
+    {
+     "name": "direct immunofluorescence",
+     "purpose": ""
+    },
+    {
+     "name": "workup to rule out SLE",
+     "purpose": ""
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "steroids",
+     "dose": "",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Topical steroids",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Hydroxychloroquine",
+     "dose": "5mg/kg/day",
+     "route": "oral",
+     "frequency": "",
+     "duration": "usually required for 6-12 months",
+     "line_of_therapy": "",
+     "indication": "After baseline ocular examination",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Photoprotection"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [
+    "All cases of scarring alopecia must be referred to a dermatologist for histological confirmation & further management"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

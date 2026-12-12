@@ -1,0 +1,298 @@
+{
+ "page_id": "aaf911c4a623c6f2",
+ "doc_title": "Dermatophytosis",
+ "specialty": "Dermatology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967367_dermatophytoses.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Dermatophytosis",
+   "icd10": "B35.9",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Superficial fungal infection caused by dermatophytes affecting keratin bearing structures i.e the skin, nails and hair",
+   "symptoms": [
+    "Itchy scaly lesion on the skin"
+   ],
+   "clinical_signs": [
+    "Typically annular (ring like) lesions with variable scaling (flaking) and erythema (redness)",
+    "Discoloration of nail with build up of keratinous debris under the nail plate",
+    "Dermatophytic infection of palms (Tinea manuum) and soles (Tinea pedis)"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "For doubtful cases: KOH microscopy of scales shows the typical septate hyphae"
+   ],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "clotrimazole",
+     "dose": "1%/2%",
+     "route": "",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "For limited involvement in cases of Tinea corporis and cruris",
+     "patient_group": "",
+     "notes": "Maximum safety data for use in pregnancy"
+    },
+    {
+     "drug": "miconazole",
+     "dose": "2%",
+     "route": "",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "For limited involvement in cases of Tinea corporis and cruris",
+     "patient_group": "",
+     "notes": "Maximum safety data for use in pregnancy"
+    },
+    {
+     "drug": "terbinafine",
+     "dose": "1%",
+     "route": "",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "For limited involvement in cases of Tinea corporis and cruris",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ketoconazole",
+     "dose": "2%",
+     "route": "",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "For limited involvement in cases of Tinea corporis and cruris",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "terbinafine",
+     "dose": "250mg",
+     "route": "",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Oral antifungals for adults",
+     "patient_group": "adults",
+     "notes": ""
+    },
+    {
+     "drug": "griseofulvin",
+     "dose": "500mg",
+     "route": "",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Oral antifungals for adults",
+     "patient_group": "adults",
+     "notes": ""
+    },
+    {
+     "drug": "fluconazole",
+     "dose": "50-150 mg",
+     "route": "",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Oral antifungals for adults",
+     "patient_group": "adults",
+     "notes": "If required, may be preferred in pregnancy"
+    },
+    {
+     "drug": "cetirizine",
+     "dose": "10mg",
+     "route": "",
+     "frequency": "HS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "For relief of pruritus",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "chlorpheniramine",
+     "dose": "4mg",
+     "route": "",
+     "frequency": "TDS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "For relief of pruritus",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "luliconazole",
+     "dose": "",
+     "route": "",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Topical treatment over limited areas only",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "sertaconazole",
+     "dose": "",
+     "route": "",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Topical treatment over limited areas only",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "terbinafine",
+     "dose": "250mg",
+     "route": "",
+     "frequency": "BD",
+     "duration": "6 weeks for fingernails and 12 weeks for toenails",
+     "line_of_therapy": "",
+     "indication": "Onychomycosis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "itraconazole",
+     "dose": "100 mg",
+     "route": "",
+     "frequency": "BD",
+     "duration": "12 weeks",
+     "line_of_therapy": "",
+     "indication": "Onychomycosis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "itraconazole",
+     "dose": "200mg",
+     "route": "",
+     "frequency": "BD/day for seven days a month",
+     "duration": "2 such pulses for fingernails and 3 for toe nails",
+     "line_of_therapy": "",
+     "indication": "Onychomycosis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "amorolfine",
+     "dose": "5%",
+     "route": "",
+     "frequency": "once a week",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Limited disease with less than 50% nail surface involvement or contraindication for oral antifungals",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ciclopirox",
+     "dose": "8%",
+     "route": "",
+     "frequency": "thrice a week",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Limited disease with less than 50% nail surface involvement or contraindication for oral antifungals",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "terbinafine",
+     "dose": "3-6mg/kg/day",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Treatment in children (weight based dosing)",
+     "patient_group": "children",
+     "notes": ""
+    },
+    {
+     "drug": "fluconazole",
+     "dose": "6mg/kg/day",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Treatment in children (weight based dosing)",
+     "patient_group": "children",
+     "notes": ""
+    },
+    {
+     "drug": "griseofulvin",
+     "dose": "10-20mg/kg/day",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Treatment in children (weight based dosing)",
+     "patient_group": "children",
+     "notes": ""
+    },
+    {
+     "drug": "itraconazole",
+     "dose": "100-200 mg/day",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Systemic treatment",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "terbinafine",
+     "dose": "250mg",
+     "route": "",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Systemic treatment",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Take daily bath with regular bathing soap and normal temperature tap water",
+    "Dry skin well after bath",
+    "Wash clothes separately in hot water and dry inside out in the sun"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Very extensive disease",
+    "No/ minimal improvement with regular treatment after 4 weeks",
+    "Cure not achieved despite prolonged treatment and good compliance",
+    "Recurrent infection"
+   ],
+   "referral_criteria": [
+    "Refer to a specialist/ tertiary centre if very extensive disease",
+    "Refer if no/ minimal improvement with regular treatment after 4 weeks",
+    "Refer if cure not achieved despite prolonged treatment and good compliance",
+    "Refer if recurrent infection",
+    "Refer if co-morbid conditions present: Pregnancy/lactation/hepatic disease/renal disease or cardiac disease",
+    "Refer if history of prolonged topical/ oral/parenteral/ steroid use"
+   ],
+   "complications": [],
+   "follow_up": [
+    "Follow up regularly every 2 weekly"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "Take treatment regularly as advised and never stop without consultation after obtaining some relief to prevent relapse",
+    "Do not self medicate",
+    "Do not ever use any steroid containing OTC creams from chemists/ on own",
+    "Do not share towels and clothes",
+    "Do not re-wear clothes before washing",
+    "Avoid walking barefoot in public places esp swimming pools/ community bathing areas",
+    "Wear cotton socks"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,261 @@
+{
+ "page_id": "eeb0946bd083ac8e",
+ "doc_title": "Cutaneous adverse drug reactions Part B",
+ "specialty": "Dermatology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967367_cutaneous_part_b.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Stevens Johnson syndrome and Toxic epidermal necrolysis",
+   "icd10": "L27.0",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Acute, severe mucocutaneous reactions associated with epidermal detachment and/or tenderness, and widespread erythematous lesions with central dusky erythema or vesiculation often associated with high grade fever.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [
+    "aromatic anticonvulsants",
+    "allopurinol",
+    "nevirapine",
+    "abacavir",
+    "NSAIDs",
+    "co-trimoxazole"
+   ],
+   "differential_diagnoses": [
+    "Staphylococcal scalded skin syndrome",
+    "pemphigus"
+   ],
+   "diagnostic_criteria": [
+    "SJS: <10% detachment",
+    "SJS-TEN: 10-30% detachment",
+    "TEN: >=30% detachment",
+    "TEN without SPOTS: >=10% detachment with absent widespread atypical targets"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Chest X- ray",
+     "purpose": "Assessment"
+    },
+    {
+     "name": "ECG",
+     "purpose": "Assessment"
+    },
+    {
+     "name": "Laboratory tests- CBC, LFT, KFT, electrolytes, magnesium, phosphate, lactate",
+     "purpose": "Assessment"
+    },
+    {
+     "name": "Blood gas analysis",
+     "purpose": "Assessment"
+    },
+    {
+     "name": "Pus culture from infected areas and blood culture",
+     "purpose": "Microbiology assessment in case of infection"
+    },
+    {
+     "name": "Skin biopsy",
+     "purpose": "Not usually required unless diagnosis is in doubt"
+    },
+    {
+     "name": "Direct immunofluorescence",
+     "purpose": "Optional in TEN, useful to rule out SLE and pemphigus"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Prednisolone",
+     "dose": "1-2 mg/kg",
+     "route": "oral",
+     "frequency": "",
+     "duration": "3-7 days",
+     "line_of_therapy": "",
+     "indication": "Adjuvant systemic therapy in early phase of SJS/TEN",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Dexamethasone",
+     "dose": "equivalent dose",
+     "route": "IV",
+     "frequency": "",
+     "duration": "3-7 days",
+     "line_of_therapy": "",
+     "indication": "Adjuvant systemic therapy in early phase of SJS/TEN",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Cyclosporine",
+     "dose": "3-5 mg/kg",
+     "route": "oral",
+     "frequency": "",
+     "duration": "10-14 days",
+     "line_of_therapy": "",
+     "indication": "Adjuvant systemic therapy with monitoring",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Mupirocin",
+     "dose": "",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Topical antibiotics on sloughed off areas",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Fucidin",
+     "dose": "",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Topical antibiotics on sloughed off areas",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Assess vitals, stabilise the patient, nutrition and fluid replacement as appropriate",
+    "Skin care- dilute potassium permanganate baths/ saline compresses/ Chlorhexidine baths",
+    "Detached epidermis can be left in situ and covered with non-adherent dressing (sterile vaseline gauze)",
+    "Oral care- Rinse mouth with Chlorhexidine 2-3 times, soft paraffin on lips as needed, steroid mouth washes",
+    "Eye care- refer to ophthalmologist",
+    "Barrier nursing"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [
+    "If skin detachment >10% refer to a center with an ICU familiar with management of skin failure",
+    "If patient has SIRS/sepsis or in shock, admit to ICU"
+   ],
+   "complications": [
+    "Sepsis",
+    "Secondary infection"
+   ],
+   "follow_up": [
+    "Long term follow up will be required to address complications: ophthalmic, skin and respiratory tract involvement"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Drug induced hypersensitivity syndrome / DRESS",
+   "icd10": "L27.0",
+   "synonyms": [
+    "DRESS syndrome"
+   ],
+   "patient_groups": [],
+   "definition": "Potentially life threatening systemic adverse reaction with onset 2-6 weeks after start of drug intake.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [
+    "anticonvulsants",
+    "dapsone",
+    "allopurinol",
+    "abacavir",
+    "leflunomide",
+    "minocycline"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Exposure to a high risk drug",
+    "Fever (>38C-40C)",
+    "Rash",
+    "Leukocytosis with eosinophilia",
+    "Lymphadenopathy",
+    "Hepato-renal dysfunction"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "CBC",
+     "purpose": "Monitored at least weekly"
+    },
+    {
+     "name": "Absolute eosinophil count",
+     "purpose": "Optional, monitored at least weekly"
+    },
+    {
+     "name": "LFT",
+     "purpose": "Monitored at least weekly"
+    },
+    {
+     "name": "Renal function tests",
+     "purpose": "Monitored at least weekly"
+    },
+    {
+     "name": "CXR",
+     "purpose": "Rule out myocarditis"
+    },
+    {
+     "name": "ECG",
+     "purpose": "Rule out myocarditis"
+    },
+    {
+     "name": "ECHO",
+     "purpose": "Rule out myocarditis"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Prednisolone",
+     "dose": "0.5-2 mg/kg",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "If no evidence of major organ involvement, slow taper after symptoms and signs resolve",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Pheniramine",
+     "dose": "25 mg",
+     "route": "oral",
+     "frequency": "TID",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Antihistamines for symptomatic relief",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Cyclosporine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "second-line",
+     "indication": "If the renal function is normal",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Withdraw drugs",
+    "Assess vitals, stabilise the patient",
+    "Symptomatic relief with bland emollients like liquid paraffin",
+    "Do not add any unnecessary new medications"
+   ],
+   "management_steps": [
+    "Withdraw drugs.",
+    "Assess vitals, stabilise the patient and refer to higher center.",
+    "Provide symptomatic relief with antihistamines and emollients."
+   ],
+   "red_flags": [],
+   "referral_criteria": [
+    "If there is severe organ involvement- liver, renal or cardiac refer to tertiary center for multidisciplinary intensive care",
+    "In the presence of severe liver failure, hemophagocytic syndrome, gastrointestinal bleeding, multiorgan failure, the patient may require intensive care treatment"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

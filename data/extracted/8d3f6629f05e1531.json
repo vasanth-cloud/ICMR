@@ -1,0 +1,335 @@
+{
+ "page_id": "8d3f6629f05e1531",
+ "doc_title": "Acute respiratory infections(ARI)",
+ "specialty": "Pulmonology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725963734_pulmonology_acute_respiratory_infections.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Acute respiratory infections",
+   "icd10": "J09-J18; J00-06; J40",
+   "synonyms": [],
+   "patient_groups": [
+    "Adults"
+   ],
+   "definition": "Standard Treatment Workflow for Management of Acute Respiratory Infection in Adults",
+   "symptoms": [
+    "Cough with yellow/rusty sputum",
+    "Breathlessness",
+    "Pleuritic chest pain",
+    "Malaise, myalgia, arthralgia",
+    "Extra pulmonary symptoms"
+   ],
+   "clinical_signs": [
+    "Fever",
+    "Tachycardia",
+    "Tachypnea",
+    "Pharyngitis",
+    "Suffusion of eyes",
+    "Rhinitis",
+    "Hoarse voice"
+   ],
+   "risk_factors": [
+    "TB",
+    "Pneumonia",
+    "Airway disease",
+    "Bronchiectasis",
+    "Diabetes",
+    "Chronic steroid use"
+   ],
+   "differential_diagnoses": [
+    "Pulmonary TB",
+    "Malignancy",
+    "Asthma",
+    "COPD"
+   ],
+   "diagnostic_criteria": [
+    "CRB-65 score for mortality risk assessment"
+   ],
+   "severity_classification": [
+    "Low Risk: CRB-65 score 0, Site of care OP",
+    "Intermediate Risk: CRB-65 score 1-2, Site of care IP",
+    "High Risk: CRB-65 score 3-4, Site of care ICU"
+   ],
+   "investigations": [
+    {
+     "name": "Total and differential count",
+     "purpose": "In suspected flu or if sputum is purulent"
+    },
+    {
+     "name": "X-ray chest PA view",
+     "purpose": "Chest radiogram preliminary assessment"
+    },
+    {
+     "name": "Pulse oximetry",
+     "purpose": "Desirable in outpatients"
+    },
+    {
+     "name": "Sputum microbiology",
+     "purpose": "In suspected PTB and non-response after 48 hours of antibiotics"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Paracetamol",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Symptomatic treatment for fever, myalgia",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Chlorpheniramine",
+     "dose": "4 mg",
+     "route": "oral",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Severe runny nose or sneezing",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Amoxicillin",
+     "dose": "500 mg",
+     "route": "oral",
+     "frequency": "tid",
+     "duration": "5 days",
+     "line_of_therapy": "",
+     "indication": "Acute follicular tonsillitis or purulent sputum with polymorphonuclear leukocytosis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Ampicillin",
+     "dose": "500 mg",
+     "route": "oral",
+     "frequency": "tid",
+     "duration": "5 days",
+     "line_of_therapy": "",
+     "indication": "Acute follicular tonsillitis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Erythromycin estolate",
+     "dose": "250 mg",
+     "route": "oral",
+     "frequency": "q 6 hrly",
+     "duration": "5 days",
+     "line_of_therapy": "",
+     "indication": "In penicillin sensitive individuals with acute follicular tonsillitis or purulent sputum",
+     "patient_group": "",
+     "notes": "Taken with food"
+    },
+    {
+     "drug": "Salbutamol",
+     "dose": "5mg/2.5ml",
+     "route": "inhaled",
+     "frequency": "6-8 hourly",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Inhaled nebulization",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Cefotaxime",
+     "dose": "2 grams",
+     "route": "IV",
+     "frequency": "TID",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Hospitalized non-ICU setting with atypical pathogens, comorbidities, or severe CAP",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Ceftriaxone",
+     "dose": "1 gram",
+     "route": "IV",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Hospitalized non-ICU setting with atypical pathogens, comorbidities, or severe CAP",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Amoxicillin-Clavulanic acid",
+     "dose": "1.2 grams",
+     "route": "IV",
+     "frequency": "TID",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Hospitalized non-ICU setting with atypical pathogens, comorbidities, or severe CAP",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Azithromycin",
+     "dose": "500 mg",
+     "route": "oral",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Combination therapy in hospitalized non-ICU/ICU setting",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Clarithromycin",
+     "dose": "500 mg",
+     "route": "oral",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Combination therapy in hospitalized non-ICU setting",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Cefepime",
+     "dose": "1G",
+     "route": "IV",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Hospitalized ICU setting with suspected Pseudomonas aeruginosa",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Ceftazidime",
+     "dose": "2G",
+     "route": "IV",
+     "frequency": "TID",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Hospitalized ICU setting with suspected Pseudomonas aeruginosa",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Piperacillin-tazobactam",
+     "dose": "4.5 G",
+     "route": "IV",
+     "frequency": "QID",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Hospitalized ICU setting with suspected Pseudomonas aeruginosa",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Cefoperazone-sulbactam",
+     "dose": "1.5G",
+     "route": "IV",
+     "frequency": "TID",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Hospitalized ICU setting with suspected Pseudomonas aeruginosa",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Meropenem",
+     "dose": "1 g",
+     "route": "IV",
+     "frequency": "TID",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Hospitalized ICU setting with suspected Pseudomonas aeruginosa",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Amikacin",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Combination therapy for suspected Pseudomonas aeruginosa",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Levofloxacin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Antipseudomonal fluoroquinolones combination therapy",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Moxifloxacin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Antipseudomonal fluoroquinolones combination therapy",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Doxycycline",
+     "dose": "100 mg",
+     "route": "oral",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Outpatient CAP without comorbidities",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Rest",
+    "Oral fluids (plenty)",
+    "0.9% Normal saline during shift",
+    "Oxygen supplementation through face mask at 4-6 litres per minute",
+    "Non-invasive ventilation in patients with CAP and acute respiratory failure"
+   ],
+   "management_steps": [
+    "Proceed for further assessment based on initial assessment findings.",
+    "Assess severity using CRB-65 score for mortality risk in primary care.",
+    "Target treatment towards Streptococcus pneumoniae.",
+    "Check for comorbidities before prescribing oral antibiotics."
+   ],
+   "red_flags": [
+    "Frank hemoptysis",
+    "Signs of respiratory failure",
+    "Confusion/disorientation",
+    "Hypothermia (core temperature < 36 C)"
+   ],
+   "referral_criteria": [
+    "Frank hemoptysis and/or signs of respiratory failure",
+    "CRB-65 score > 1",
+    "Oxygen saturation by pulse oximetry <= 92% (patients <= 50 yrs) or < 90% (patients > 50 yrs)",
+    "Multi-lobar consolidation on chest X-ray",
+    "Confusion/disorientation",
+    "Hypothermia (core temperature < 36 C)"
+   ],
+   "complications": [
+    "Acute respiratory failure"
+   ],
+   "follow_up": [
+    "Discharge criteria: Accepting orally, afebrile, and hemodynamically stable for at least 48 h"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "Do not give corticosteroids unless other medical indications present",
+    "Do not give fluoroquinolones as they have anti-tubercular activity",
+    "Keep a high threshold for invasive procedures"
+   ]
+  }
+ ]
+}

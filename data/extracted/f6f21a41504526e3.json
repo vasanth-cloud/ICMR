@@ -1,0 +1,218 @@
+{
+ "page_id": "f6f21a41504526e3",
+ "doc_title": "Chronic Rhinosinusitis",
+ "specialty": "ENT",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952351_ent_chronic_rhinosinusitis.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Chronic Rhinosinusitis",
+   "icd10": "J32.9",
+   "synonyms": [
+    "CRS",
+    "Chronic sinusitis with nasal polypi",
+    "CRSwNP",
+    "Chronic sinusitis without nasal polypi",
+    "CRSsNP"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "nasal obstruction",
+    "nasal discharge",
+    "facial pain",
+    "reduced sense of smell"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Occupational exposure to irritants",
+    "pollutants",
+    "Allergic rhinitis",
+    "aspirin sensitivity",
+    "asthma",
+    "laryngopharyngeal reflux",
+    "smoking",
+    "Adenoid hypertrophy",
+    "bottle feeding",
+    "passive smoking in children",
+    "NSAIDS",
+    "antihypertensive",
+    "psychotropic drugs",
+    "prolonged use of topical nasal decongestants"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "nasal endoscopy",
+     "purpose": "If no symptomatic relief to above treatment"
+    },
+    {
+     "name": "NCCT of paranasal sinuses",
+     "purpose": "If no symptomatic relief to above treatment"
+    },
+    {
+     "name": "Skin prick test",
+     "purpose": "Rule out allergy/allergic rhinitis"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "antihistamines",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "allergic rhinitis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "oxymetazoline",
+     "dose": "",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "associated with cardiovascular risks and rebound phenomenon; careful patient selection and short course treatment to be followed"
+    },
+    {
+     "drug": "xylometazoline",
+     "dose": "",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "associated with cardiovascular risks and rebound phenomenon; careful patient selection and short course treatment to be followed"
+    },
+    {
+     "drug": "fluticasone propionate",
+     "dose": "",
+     "route": "nasal",
+     "frequency": "",
+     "duration": "6-8 weeks",
+     "line_of_therapy": "",
+     "indication": "Mild/ moderate symptoms",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "fluticasone furoate",
+     "dose": "",
+     "route": "nasal",
+     "frequency": "",
+     "duration": "6-8 weeks",
+     "line_of_therapy": "",
+     "indication": "Mild/ moderate symptoms",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "mometasone",
+     "dose": "",
+     "route": "nasal",
+     "frequency": "",
+     "duration": "6-8 weeks",
+     "line_of_therapy": "",
+     "indication": "Mild/ moderate symptoms",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "amoxicillin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "at least 2 weeks",
+     "line_of_therapy": "",
+     "indication": "In presence of nasal purulent discharge if culture is negative",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "co-amoxiclav",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "at least 2 weeks",
+     "line_of_therapy": "",
+     "indication": "In presence of nasal purulent discharge if culture is negative",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "fluoroquinolone",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "at least 2 weeks",
+     "line_of_therapy": "",
+     "indication": "In presence of nasal purulent discharge if culture is negative",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "roxithromycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "at least 2 weeks",
+     "line_of_therapy": "",
+     "indication": "In presence of nasal purulent discharge if culture is negative",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "metronidazole",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Upper dental (particularly 1st molar) infection causing maxillary sinusitis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "prednisolone",
+     "dose": "0.5 mg/kg",
+     "route": "",
+     "frequency": "",
+     "duration": "5 - 10 days",
+     "line_of_therapy": "",
+     "indication": "In the presence of nasal polypi, for temporary relief in nasal obstruction in extensive polypi",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Saline nasal wash",
+    "Steam inhalation",
+    "Stretching exercises and yoga",
+    "Allergen avoidance",
+    "Consider AIT if indicated",
+    "Endoscopic surgery"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Orbital symptoms including periorbital edema/ erythema, displaced globe, double or reduced vision, ophthalmoplegia",
+    "Signs of meningitis/ intracranial complications including fever with headache, neck stiffness, photophobia, altered sensorium, vomiting",
+    "Frontal swelling",
+    "Known diabetic/ AIDS/ immunosuppressive medications suspecting invasive fungal sinusitis"
+   ],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Prolonged use of topical nasal decongestant beyond 5-7 days may cause rebound congestion and rhinitis medicamentosa and to be strongly discouraged."
+   ]
+  }
+ ]
+}

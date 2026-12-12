@@ -1,0 +1,214 @@
+{
+ "page_id": "fffaa18f5525622c",
+ "doc_title": "1733131854_icmr_stw_ptb_eptb",
+ "specialty": "STWs Volume II",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1733131854_icmr_stw_ptb_eptb.pdf",
+ "page_no": 8,
+ "conditions": [
+  {
+   "name": "Paediatric abdominal tuberculosis",
+   "icd10": "A18.31",
+   "synonyms": [
+    "Abdominal TB"
+   ],
+   "patient_groups": [
+    "Paediatric"
+   ],
+   "definition": "Standard Treatment Workflow for the Management of Paediatric Abdominal Tuberculosis.",
+   "symptoms": [
+    "Pain abdomen",
+    "Fever",
+    "Weight loss",
+    "Abdominal pain, distension",
+    "Anorexia",
+    "Unexplained weight loss or no weight gain in last 3 months",
+    "History of contact with TB patient",
+    "Recurrent/chronic abdominal pain in presence of red flag signs",
+    "Abdominal distension/mass",
+    "Altered bowel habits",
+    "Recurrent intestinal colic",
+    "Chronic diarrhoea",
+    "Partial/complete intestinal obstruction",
+    "Lower gastrointestinal bleeding",
+    "Jaundice"
+   ],
+   "clinical_signs": [
+    "Palpable abdominal lump",
+    "Peripheral LAP",
+    "Ascites",
+    "Hepatosplenomegaly",
+    "Doughy feel of abdomen",
+    "Visible peristalsis",
+    "Hepatomegaly",
+    "Splenomegaly",
+    "Hepatic abscess",
+    "Abnormal LFTs"
+   ],
+   "risk_factors": [
+    "History of contact with TB patient"
+   ],
+   "differential_diagnoses": [
+    "Inflammatory Bowel disease",
+    "Crohn's disease"
+   ],
+   "diagnostic_criteria": [
+    "Abdominal LN: measuring >15 mm in short axis, conglomerate and/or central necrosis",
+    "Omental/mesenteric thickening >15 mm with increased echogenicity",
+    "Ileocaecal wall thickening",
+    "Intraabdominal fluid (free or loculated) or Inter-loop ascites",
+    "Ascitic fluid with multiple septations",
+    "Abdominal LAP with SAD <15 mm in absence of red flag signs"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Ultrasound abdomen",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Chest X Ray",
+     "purpose": "Diagnostic evaluation"
+    },
+    {
+     "name": "sputum/GA/IS",
+     "purpose": "For NAAT, TB culture if CXR abnormal"
+    },
+    {
+     "name": "Ascitic fluid",
+     "purpose": "For cytology, protein & albumin if present"
+    },
+    {
+     "name": "Peripheral LN-FNA",
+     "purpose": "For cytology, NAAT, TB culture if size >2 cm"
+    },
+    {
+     "name": "Ascitic fluid for NAAT, TB culture",
+     "purpose": "If exudative ascites"
+    },
+    {
+     "name": "USG guided Abdominal LN-FNA",
+     "purpose": "For cytology, NAAT, TB culture"
+    },
+    {
+     "name": "USG/CT guided core biopsy of LN",
+     "purpose": "For histology, NAAT, TB culture"
+    },
+    {
+     "name": "CECT Abdomen/CT enterography",
+     "purpose": "For isolated ileocaecal thickening/LN sampling not feasible"
+    },
+    {
+     "name": "Ileocolonoscopy, tissue biopsy",
+     "purpose": "HPE, NAAT"
+    },
+    {
+     "name": "Laparoscopy, tissue biopsy",
+     "purpose": "HPE, NAAT"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "isoniazid",
+     "dose": "2HRZE + 4HRE regimen component",
+     "route": "oral",
+     "frequency": "",
+     "duration": "6 months",
+     "line_of_therapy": "first-line",
+     "indication": "ATT for 6 months",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "rifampicin",
+     "dose": "2HRZE + 4HRE regimen component",
+     "route": "oral",
+     "frequency": "",
+     "duration": "6 months",
+     "line_of_therapy": "first-line",
+     "indication": "ATT for 6 months",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "pyrazinamide",
+     "dose": "2HRZE + 4HRE regimen component",
+     "route": "oral",
+     "frequency": "",
+     "duration": "2 months",
+     "line_of_therapy": "first-line",
+     "indication": "ATT initial phase",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ethambutol",
+     "dose": "2HRZE + 4HRE regimen component",
+     "route": "oral",
+     "frequency": "",
+     "duration": "6 months",
+     "line_of_therapy": "first-line",
+     "indication": "ATT for 6 months",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "pyridoxine",
+     "dose": "10 mg/day",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Supplementation",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Start treatment & follow-up as per NTEP",
+    "Supportive treatment- Management of SAM/Malnutrition as per national guidelines",
+    "Surgical treatment for acute intestinal obstruction, Bowel perforation",
+    "Surgical treatment for persistence of obstructive symptoms despite conservative management & ATT"
+   ],
+   "management_steps": [
+    "Start treatment & follow-up as per NTEP.",
+    "Provide pyridoxine supplementation at 10 mg/day.",
+    "Manage Severe Acute Malnutrition as per national guidelines.",
+    "Perform surgical treatment for acute intestinal obstruction, bowel perforation, or persistence of obstructive symptoms despite conservative management & ATT."
+   ],
+   "red_flags": [
+    "Pain abdomen waking child from sleep",
+    "Chronic, severe, or nocturnal diarrhea",
+    "Gastrointestinal blood loss",
+    "Localized distension or mass"
+   ],
+   "referral_criteria": [
+    "Diagnosis is uncertain & additional investigations are required",
+    "Acute intestinal obstruction or bowel perforation",
+    "DR TB",
+    "No response to appropriate treatment",
+    "Oral drug (ATT) intolerance/cannot be given"
+   ],
+   "complications": [
+    "Acute intestinal obstruction",
+    "Bowel perforation",
+    "Obstructive symptoms may persist or worsen despite treatment with ATT"
+   ],
+   "follow_up": [
+    "Clinical follow up - every month during treatment & after that every 3 months",
+    "Radiologically by USG - At the end of treatment or if worsening or non response to treatment",
+    "Microbiological - If worsening or non response to treatment",
+    "Monitor for adherence to treatment (ATT)",
+    "Monitor for adverse drug reactions- ATT induced",
+    "Anthropometry",
+    "General physical & systemic examination"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "DO NOT start Empirical ATT with isolated: Recurrent/Chronic abdominal pain without red flag signs",
+    "DO NOT start Empirical ATT with isolated: Chronic diarrhoea without proper evaluation",
+    "DO NOT start Empirical ATT with isolated: Failure to gain weight",
+    "Steroids- not useful & not recommended"
+   ]
+  }
+ ]
+}

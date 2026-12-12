@@ -1,0 +1,75 @@
+{
+ "page_id": "596ca843b806beb9",
+ "doc_title": "Tachyarrhythmias",
+ "specialty": "Pediatric Cardiology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651144_6_tachyarrhythmia.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Tachyarrhythmias",
+   "icd10": "P29.11",
+   "synonyms": [],
+   "patient_groups": [
+    "children"
+   ],
+   "definition": "Standard treatment workflow for pediatric tachyarrhythmias.",
+   "symptoms": [
+    "Palpitations/chest discomfort",
+    "Parents may report increased precordial activity or observe neck pulsations",
+    "Unexplained lethargy",
+    "Syncope/presyncope"
+   ],
+   "clinical_signs": [
+    "Tachycardia out of proportion to clinical condition",
+    "Irregular heart rate",
+    "Unexplained heart failure",
+    "Fixed rates often >220 -age",
+    "Tachycardia not explained by clinical condition",
+    "Abnormal ECG (p waves not clearly seen or different from sinus rhythm or dissociated)"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "12 lead ECG",
+     "purpose": "Precise diagnosis and treatment, obtain during arrhythmia"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "adenosine",
+     "dose": "100-200 mcg/kg",
+     "route": "IV",
+     "frequency": "fast push",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Regular tachycardia",
+     "patient_group": "",
+     "notes": "Max 0.3mg/kg; followed immediately by 5-10 ml saline bolus; proximal access preferred"
+    }
+   ],
+   "non_drug_management": [
+    "Synchronized cardioversion 1 J/Kg for stable/unstable narrow QRS or regular wide QRS tachycardia",
+    "Defibrillation 2 J/Kg for unstable irregular wide QRS tachycardia or VF",
+    "Synchronized cardioversion 0.5-2 J/Kg for suspected SVT/VT",
+    "Defibrillation 2-4 J/Kg for VF (should not be synchronized)",
+    "Reliable IV access, proximal sites preferred",
+    "Connect three-way to I/V port"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Hemodynamic instability",
+    "Distressed",
+    "In shock",
+    "Poor perfusion; pulse not felt"
+   ],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

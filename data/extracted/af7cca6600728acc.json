@@ -1,0 +1,164 @@
+{
+ "page_id": "af7cca6600728acc",
+ "doc_title": "ATT Hepatitis",
+ "specialty": "Investigations Treatment",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964686_3_antitubercular_therapy_hepatitis_18032022.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Antitubercular therapy related hepatitis",
+   "icd10": "",
+   "synonyms": [
+    "ATT Hepatitis"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [
+    "History of underlying liver disease (jaundice, ascites, GI bleeding)",
+    "Physical findings suggestive of liver disease (Splenomegaly, ascites, icterus, edema)",
+    "Alcoholism",
+    "Hypoalbuminemia and Malnutrition",
+    "Elevated aminotransferases at baseline",
+    "HIV",
+    "IV drug abuse",
+    "Elderly age"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [
+    "Grade 0: normal consciousness, personality & neurological examination",
+    "Grade 1: restless, disturbances in sleep, irritability or agitated, tremors, handwriting affected",
+    "Grade 2: lethargy, disorientation to time, asterixis, ataxia",
+    "Grade 3: somnolent & stuporous, disoriented to place, hyperactive reflexes, rigidity",
+    "Grade 4: unrousable coma, decerebrate"
+   ],
+   "investigations": [
+    {
+     "name": "HBsAg",
+     "purpose": "Evaluate for underlying liver disease"
+    },
+    {
+     "name": "Anti-HCV",
+     "purpose": "Evaluate for underlying liver disease"
+    },
+    {
+     "name": "Ultrasound",
+     "purpose": "Evaluate for underlying liver disease"
+    },
+    {
+     "name": "IgM- antiHAV",
+     "purpose": "Exclude viral hepatitis"
+    },
+    {
+     "name": "IgM-AntiHEV",
+     "purpose": "Exclude viral hepatitis"
+    },
+    {
+     "name": "PT/INR",
+     "purpose": "Exclude viral hepatitis"
+    },
+    {
+     "name": "Ultrasound liver",
+     "purpose": "Exclude viral hepatitis"
+    },
+    {
+     "name": "Liver function tests",
+     "purpose": "Monitoring LFT abnormalities"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "rifampicin",
+     "dose": "10 mg/kg",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Reintroduction of ATT hepatoxic drugs",
+     "patient_group": "",
+     "notes": "May be introduced at 10 mg/kg dose"
+    },
+    {
+     "drug": "isoniazid",
+     "dose": "5 mg/kg",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Reintroduction of ATT hepatoxic drugs",
+     "patient_group": "",
+     "notes": "After one week add if LFT normal"
+    },
+    {
+     "drug": "pyrazinamide",
+     "dose": "25 mg/kg",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Reintroduction of ATT hepatoxic drugs",
+     "patient_group": "",
+     "notes": "After one week add if LFT is normal"
+    },
+    {
+     "drug": "rifampicin",
+     "dose": "150 mg/day",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Incremental reintroduction",
+     "patient_group": "",
+     "notes": "Gradually increase dose by day 4"
+    },
+    {
+     "drug": "isoniazid",
+     "dose": "100 mg/day",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Incremental reintroduction",
+     "patient_group": "",
+     "notes": "Initiate at day 8, gradually increase dose by day 11"
+    },
+    {
+     "drug": "pyrazinamide",
+     "dose": "500 mg/day",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Incremental reintroduction",
+     "patient_group": "",
+     "notes": "Initiate on day 15, gradually increase dose by day 18"
+    }
+   ],
+   "non_drug_management": [
+    "Stop all hepatotoxic drugs",
+    "Intensive education & counselling",
+    "Modified ATT may be needed based on Child Pugh Status"
+   ],
+   "management_steps": [
+    "Evaluate for underlying liver disease using HBsAg, Anti-HCV, and Ultrasound.",
+    "Stop all hepatotoxic drugs if diagnosis of ATT hepatitis is confirmed.",
+    "Change to non-hepatotoxic drugs (Fluoroquinolones, ethambutol & aminoglycosides) if urgent ATT is needed.",
+    "Reintroduce ATT only if ALT and AST < 2 ULN and normal bilirubin.",
+    "Start one drug at a time during reintroduction to help identify the culprit."
+   ],
+   "red_flags": [
+    "Abdominal pain, vomiting, unexplained fatigue, yellowing of sclera, altered sensorium",
+    "Jaundice and coagulopathy/encephalopathy"
+   ],
+   "referral_criteria": [
+    "Refer to higher center immediately if jaundice and coagulopathy/encephalopathy are present"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

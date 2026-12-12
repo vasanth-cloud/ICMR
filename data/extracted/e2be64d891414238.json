@@ -1,0 +1,131 @@
+{
+ "page_id": "e2be64d891414238",
+ "doc_title": "1733131852_stw_vol_4_2024",
+ "specialty": "STWs Volume IV",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1733131852_stw_vol_4_2024.pdf",
+ "page_no": 10,
+ "conditions": [
+  {
+   "name": "Acute limb ischemia",
+   "icd10": "M62.262",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "A sudden decrease in limb perfusion that threatens limb viability and requires urgent evaluation and management.",
+   "symptoms": [
+    "Pain at rest",
+    "Paresthesia",
+    "Muscle weakness/paralysis of the affected limb",
+    "Pain",
+    "Pallor",
+    "Pulselessness",
+    "Frank gangrene in advanced cases"
+   ],
+   "clinical_signs": [
+    "Absence of pulses distal to the occlusion",
+    "Cool and pale or mottled skin",
+    "Reduced sensation",
+    "Decreased strength"
+   ],
+   "risk_factors": [
+    "Atrial fibrillation",
+    "Acute myocardial infarction",
+    "Mitral stenosis",
+    "Left ventricular dysfunction",
+    "Left atrial myxoma",
+    "Prosthetic heart valves",
+    "Endocarditis",
+    "Pre-existing atherosclerotic plaque",
+    "Diabetes",
+    "Hypertension",
+    "Smoking",
+    "Oral contraceptive pills",
+    "Hormone replacement therapy"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [
+    "Stage I: Limb viable, not immediately threatened",
+    "Stage IIa: Limb marginally threatened, salvageable if promptly treated",
+    "Stage IIb: Limb immediately threatened, salvageable with immediate revascularization",
+    "Stage III: Limb irreversibly damaged, major tissue loss or permanent nerve damage inevitable"
+   ],
+   "investigations": [
+    {
+     "name": "Arterial Doppler",
+     "purpose": "Evaluation of flow in arteries"
+    },
+    {
+     "name": "Venous Doppler",
+     "purpose": "Evaluation of flow in veins and condition of arterial wall"
+    },
+    {
+     "name": "CT angiography",
+     "purpose": "Radiological imaging for non-traumatic thrombosis"
+    },
+    {
+     "name": "MR angiography",
+     "purpose": "Radiological imaging for non-traumatic thrombosis"
+    },
+    {
+     "name": "Catheter angiography",
+     "purpose": "Radiological imaging for non-traumatic thrombosis"
+    },
+    {
+     "name": "Microscopic/microbiological/histopathological examination",
+     "purpose": "Examine retrieved thrombus"
+    },
+    {
+     "name": "Creatine kinase level",
+     "purpose": "Lab test for compartment syndrome"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "heparin",
+     "dose": "100 units/Kg",
+     "route": "Intravenous",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Stage I, IIa, IIb acute limb ischemia",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Control bleeding by applying pressure bandage over the wound in sharp/penetrating injury",
+    "Resuscitation",
+    "Vascular repair for Stage I, IIa, IIb ischemia",
+    "Amputation for Stage III ischemia",
+    "Manage concomitant bone/nerve injury simultaneously",
+    "Supportive treatment, pain relief, antibiotic prophylaxis, tetanus prophylaxis",
+    "Surgical embolectomy",
+    "Catheter directed thrombolysis",
+    "Surgical/Endovascular Revascularization",
+    "Four-compartment fasciotomy for compartment syndrome",
+    "Proper hydration"
+   ],
+   "management_steps": [
+    "Evaluate history, physical examination, and duplex ultrasound/Doppler for arteries and veins.",
+    "Administer injection heparin 100 units/Kg intravenous for Stage I, IIa, IIb.",
+    "For sharp/penetrating traumatic injury, control bleeding, resuscitate, perform vascular repair for Stage I-IIb or amputation for Stage III, manage concomitant injuries, and provide supportive care.",
+    "For blunt traumatic injury, perform vascular repair for Stage I-IIb or amputation for Stage III, manage concomitant injuries, and provide supportive care.",
+    "For non-traumatic embolism, perform surgical embolectomy or catheter directed thrombolysis for Stage I-IIb or amputation for Stage III, and investigate/manage the cardiac/aortic cause.",
+    "For non-traumatic thrombosis, perform thrombolysis/heparinization and radiological imaging followed by surgical/endovascular revascularization for Stage I-IIb, or amputation for Stage III."
+   ],
+   "red_flags": [
+    "Severe pain, hypoesthesia and weakness of the affected limb in compartment syndrome",
+    "Myoglobinuria and elevation of creatine kinase",
+    "Hyperkalemia, acidosis, myoglobinuria and cardiopulmonary depression from reperfusion injury"
+   ],
+   "referral_criteria": [],
+   "complications": [
+    "Compartment syndrome",
+    "Reperfusion injury"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

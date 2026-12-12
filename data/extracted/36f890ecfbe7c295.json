@@ -1,0 +1,126 @@
+{
+ "page_id": "36f890ecfbe7c295",
+ "doc_title": "Female Genital Tuberculosis",
+ "specialty": "Adult Extrapulmonary Tuberculosis",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964688_8_fgtm_15032022.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Female Genital Tuberculosis",
+   "icd10": "A18.17",
+   "synonyms": [
+    "FGTB"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "H/O infertility (primary or secondary)",
+    "Chronic lower abdominal or pelvic pain",
+    "Amenorrhoea or other menstrual disturbances",
+    "Abnormal vaginal discharge",
+    "Constitutional symptoms of TB (low grade fever, weight loss etc.)",
+    "Other symptoms related to extra-genital TB (abdominal, CNS, bone and lymph nodes etc.)"
+   ],
+   "clinical_signs": [
+    "Cervical growth",
+    "Uterine size and mobility abnormalities",
+    "Adnexal tenderness and mass"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Definite FGTB needing ATT if any of the following tests are positive: AFB microscopy positive, AFB culture positive, Gene Xpert or other NAAT +ve, Histopathological demonstration of epithelioid granuloma",
+    "Probable FGTB needing ATT if any of following positive: Clinical findings/suspicion of TB with tubo-ovarian masses on imaging studies, Clinical findings/suspicion of TB with laparoscopic findings of beaded tubes, caseous nodules, tubercles, adhesions, hydrosalpinx & pyosalpinx etc., Clinical findings/suspicion of TB with hysteroscopic findings of tubercles, caseous nodules, pale endometrium, intrauterine adhesions etc.",
+    "Negative FGTB: No microbiological, histological, radiological, laparoscopic & hysteroscopic evidence of FGTB"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "General Physical Examination",
+     "purpose": "Clinical examination"
+    },
+    {
+     "name": "Pelvic Examination",
+     "purpose": "To evaluate cervical growth, uterine size and mobility, adnexal tenderness & mass"
+    },
+    {
+     "name": "Abdominal and Pelvic USG (TVS)",
+     "purpose": "To evaluate uterus, adnexa & pelvis preferably by transvaginal scan and look carefully at endometrial cavity & vascularity with colour Doppler"
+    },
+    {
+     "name": "Endometrial sampling or biopsy",
+     "purpose": "With Pipelle device or Karman cannula (4 mm) for microbiological & histopathological examination"
+    },
+    {
+     "name": "Hysteroscopy & laparoscopy",
+     "purpose": "To evaluate uterus, adnexa & other pelvic organs along with lower abdomen"
+    },
+    {
+     "name": "Laparoscopic biopsy",
+     "purpose": "From peritoneum or abdominal/pelvic lesions"
+    },
+    {
+     "name": "Smear microscopy (AFB smear) & culture",
+     "purpose": "MTB diagnosis from biopsy specimen"
+    },
+    {
+     "name": "Gene Xpert or other NAAT",
+     "purpose": "MTB diagnosis from biopsy specimen"
+    },
+    {
+     "name": "HPE of biopsy specimen",
+     "purpose": "MTB diagnosis from biopsy specimen"
+    },
+    {
+     "name": "Hysterosalpingography (HSG)",
+     "purpose": "To look for blocked fallopian tubes, tobacco pouch appearance, beaded tubes, and filling defect"
+    },
+    {
+     "name": "CT/MRI",
+     "purpose": "Can be used for tubo-ovarian mass"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Treatment of FGTB should be as per NTEP",
+     "patient_group": "",
+     "notes": "Patients requiring specific treatment such as infertility, Asherman syndrome & tubo-ovarian mass etc. should be referred to higher centres"
+    }
+   ],
+   "non_drug_management": [
+    "Referral to higher centres for specific treatment such as infertility, Asherman syndrome & tubo-ovarian mass"
+   ],
+   "management_steps": [
+    "Consider symptoms in history including infertility, chronic pelvic pain, menstrual disturbances, and constitutional symptoms.",
+    "Perform clinical examinations including general physical and pelvic examination.",
+    "Perform abdominal and pelvic ultrasound, preferably transvaginal scan.",
+    "Perform specific investigations such as endometrial biopsy and endoscopy.",
+    "Evaluate tests to classify as definite FGTB, probable FGTB, or negative FGTB.",
+    "Initiate Anti-Tuberculosis Therapy as per NTEP if diagnosed with definite or probable FGTB.",
+    "Refer patients requiring specific treatment for infertility, Asherman syndrome, or tubo-ovarian mass to higher centres."
+   ],
+   "red_flags": [],
+   "referral_criteria": [
+    "Patients requiring specific treatment such as infertility, Asherman syndrome & tubo-ovarian mass etc. should be referred to higher centres"
+   ],
+   "complications": [],
+   "follow_up": [
+    "Follow-up of the patient should be flexible depending on the clinical presentation and response to ATT",
+    "1 month: Clinical Evaluation (General & Gynaecological)",
+    "3 months: Clinical Evaluation (General & Gynaecological)",
+    "6 months: Clinical Evaluation & Investigations (endometrial biopsy, hystero-laparoscopy & USG as needed)"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "HSG to be avoided in acute phase",
+    "Menstrual blood should not be used for NAAT"
+   ]
+  }
+ ]
+}

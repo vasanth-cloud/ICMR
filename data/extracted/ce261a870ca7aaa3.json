@@ -1,0 +1,369 @@
+{
+ "page_id": "ce261a870ca7aaa3",
+ "doc_title": "1793170680_1725444938_stw_manual_v1_stw_i",
+ "specialty": "STWs Volume I",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1793170680_1725444938_stw_manual_v1_stw_i.pdf",
+ "page_no": 35,
+ "conditions": [
+  {
+   "name": "Epilepsy",
+   "icd10": "G40",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Episodic, few secs-mins",
+    "Abnormal jerky movements",
+    "Loss of consciousness/awareness",
+    "Blank staring",
+    "Sudden drops/falls, brief jerks",
+    "With or without urine/stool incontinence, tongue bite, drooling",
+    "Bizarre activity out of context",
+    "Any other episode lasting for few mins (usually<5 mins)"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "CBC",
+     "purpose": "Primary health centre and district hospital investigation"
+    },
+    {
+     "name": "Liver function tests",
+     "purpose": "Primary health centre and district hospital investigation"
+    },
+    {
+     "name": "Routine biochemistry",
+     "purpose": "Primary health centre and district hospital investigation"
+    },
+    {
+     "name": "Hemogram",
+     "purpose": "Primary health centre and district hospital investigation"
+    },
+    {
+     "name": "Lipid profile",
+     "purpose": "Primary health centre and district hospital investigation"
+    },
+    {
+     "name": "Vit D levels",
+     "purpose": "Primary health centre and district hospital investigation"
+    },
+    {
+     "name": "TFT",
+     "purpose": "Primary health centre and district hospital investigation"
+    },
+    {
+     "name": "CT brain",
+     "purpose": "District hospital investigation when necessary"
+    },
+    {
+     "name": "Antiepileptic drug levels",
+     "purpose": "District hospital investigation"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Sodium Valproate",
+     "dose": "Starting dose: 200mg TDS, Maintenance Dose: 600-2400 mg/d",
+     "route": "oral",
+     "frequency": "TDS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Generalized seizures",
+     "patient_group": "",
+     "notes": "Avoid in women of child bearing age unless non responsive to other drugs. Adverse effects: Anorexia, wt gain, nausea, vomiting, tremors, hair loss, PCOS, thrombocytopenia"
+    },
+    {
+     "drug": "Lamotrigine",
+     "dose": "Starting dose: 25mg HS (Lower dose with VPA), Maintenance Dose: 100-300 mg/d",
+     "route": "oral",
+     "frequency": "HS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Generalized seizures",
+     "patient_group": "",
+     "notes": "Adverse effects: Sedation, ataxia, dizziness, skin rash, SJS (lower risk with slow titration)"
+    },
+    {
+     "drug": "Levetiracetam",
+     "dose": "Starting dose: 250mg BD, Maintenance Dose: 1000-3000 mg/d",
+     "route": "oral",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Generalized seizures",
+     "patient_group": "",
+     "notes": "Adverse effects: Somnolence, dizziness, cognitive slowing, psychosis"
+    },
+    {
+     "drug": "Topiramate",
+     "dose": "Starting dose: 25mg OD, Maintenance Dose: 100-400 mg/d",
+     "route": "oral",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Generalized seizures",
+     "patient_group": "",
+     "notes": "Adverse effects: Sedation, somnolence, cognitive problems, weight loss, word finding difficulty, renal stones, seizure worsening"
+    },
+    {
+     "drug": "Carbamazepine",
+     "dose": "Starting dose: 100mg BD, Maintenance dose: 400-1200 mg/d",
+     "route": "oral",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Focal seizures",
+     "patient_group": "",
+     "notes": "Adverse effects: Sedation, dizziness, ataxia, skin rash, SJS, hyponatremia, seizure worsening in some situations"
+    },
+    {
+     "drug": "Oxcarbazepine",
+     "dose": "Starting dose: 150mg BD, Maintenance dose: 600 to 1800 mg/d",
+     "route": "oral",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Focal seizures",
+     "patient_group": "",
+     "notes": "Adverse effects: Sedation, dizziness, ataxia, headache, hyponateremia, skin rash"
+    },
+    {
+     "drug": "Phenobarbitone",
+     "dose": "Starting dose: 30mg HS, Maintenance dose: 60-180 mg/d",
+     "route": "oral",
+     "frequency": "HS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Focal or generalized seizures",
+     "patient_group": "",
+     "notes": "Adverse effects: Sedation, ataxia, depression, memory problems, hyperactivity in children, skin rash"
+    },
+    {
+     "drug": "Phenytoin",
+     "dose": "Starting dose: 200mg HS, Maintenance dose: 200-400 mg/d",
+     "route": "oral",
+     "frequency": "HS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Focal seizures",
+     "patient_group": "",
+     "notes": "Adverse effects: Ataxia, sedation, gum hyperplasia, coarsening of facial features, hirsutism, memory problems, osteomalacia & bone loss, skin rash"
+    },
+    {
+     "drug": "Folic Acid",
+     "dose": "5 mg/day",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "To be added along with AEDs in all women of child bearing age",
+     "patient_group": "women of child bearing age",
+     "notes": ""
+    },
+    {
+     "drug": "Midazolam",
+     "dose": "0.3-0.5 mg/kg",
+     "route": "buccal/intranasal",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Out of Hospital/home with acute repetitive seizures/status",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Lorazepam",
+     "dose": "up to 0.1 mg/kg @ 2mg/min",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Emergency room for Status Epilepticus",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Midazolam",
+     "dose": "0.1-0.2 mg/kg bolus or 0.05-0.5 mg/kg/hr in CIV",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Emergency room for Status Epilepticus",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Diazepam",
+     "dose": "upto 0.25-0.4 mg/kg over 2-3 min",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Emergency room for Status Epilepticus",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Phenytoin",
+     "dose": "@50 mg/min 20 mg/kg repeat plus 10 mg/kg if seizures do not stop in 15-20 min",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Status epilepticus management",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Sodium Valproate",
+     "dose": "25-40 mg/kg @3-6 mg/kg/min",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "If seizures not controlled or contra indication to PHT",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Phenobarbitone",
+     "dose": "20 mg/kg @ less than 5-60 mg/min",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "If contraindication to above two; be prepared to Intubate and ventilate",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Levetiracetam",
+     "dose": "20-30 mg/kg at 5 mg/kg/min (max 3g) or 1500-3000 mg via NGT",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Refractory Status Epilepticus",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Lacosamide",
+     "dose": "200-400 mg at 40-80 mg/min",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Refractory Status Epilepticus",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Topiramate",
+     "dose": "150-800 mg bid via NGT",
+     "route": "oral",
+     "frequency": "bid",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Refractory Status Epilepticus",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Midazolam",
+     "dose": "loading 0.2 mg/kg OR CIV 0.05-0.5 mg/kg/hr (can go up to 2 mg/kg/hr)",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "ICU management of refractory status epilepticus",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Thiopental",
+     "dose": "5-7 mg/kg IV bolus further 50 mg until seizures controlled, 3-5 mg/kg/hr for only 48 hours",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "ICU management of refractory status epilepticus",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Propofol",
+     "dose": "loading 2-5 mg/kg, CIV 1-15 MG/KG/HR",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "ICU management of refractory status epilepticus",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Pentobarbital",
+     "dose": "upto 10 mg/kg @ <0.2-0.4 mg/kg/min CIV 0.5-2 mg/kg/h",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "ICU management of refractory status epilepticus",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Ketamine",
+     "dose": "bolus 1.5 mg/kg, CIV 0.01-0.05 mg/kg/h max 10mg/kg/hr",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "ICU management of refractory status epilepticus",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "First ABCs to be done from when you see patient simultaneously with medication",
+    "Airway, blood pressure, temperature, intravenous access, electrocardiography, CBC, glucose, electrolytes, AED levels, ABG, oximetry, tox screen, central line",
+    "If alcoholic- thiamine & glucose, if diabetic GLUCOTEST/blood sugar & glucose IV"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Fever",
+    "Headache",
+    "Vomiting",
+    "Altered Sensorium",
+    "Severe Giddiness",
+    "Loss of function of body",
+    "Progressive problems, rapid appearance of new symptoms",
+    "Recent injury",
+    "Symptoms appearing after alcohol binge",
+    "Status epilepticus after stabilization",
+    "Non response to adequate dose and duration of medication",
+    "Serious side effects"
+   ],
+   "referral_criteria": [
+    "Redflag Signs",
+    "Progressive problems, rapid appearance of new symptoms",
+    "Recent injury",
+    "Symptoms appearing after alcohol binge",
+    "Status epilepticus after stabilization",
+    "Non response to adequate dose and duration of medication",
+    "Serious side effects",
+    "Neuroimaging"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

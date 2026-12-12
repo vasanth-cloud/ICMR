@@ -1,0 +1,191 @@
+{
+ "page_id": "ed0df3985a70e10c",
+ "doc_title": "Cataract",
+ "specialty": "Ophthalmology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569103_cataract.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Cataract",
+   "icd10": "H25.9",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Decrease in vision",
+    "progressive change in power of glasses",
+    "glare",
+    "uniocular polyopia",
+    "white pupillary reflex"
+   ],
+   "clinical_signs": [
+    "VA less than or equal to 6/9",
+    "not improving with pinhole or glasses",
+    "lens opacity"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Vision and refraction",
+     "purpose": "Essential ophthalmic examination"
+    },
+    {
+     "name": "Intraocular pressure (IOP)",
+     "purpose": "Essential ophthalmic examination"
+    },
+    {
+     "name": "Slit lamp examination",
+     "purpose": "Essential ophthalmic examination"
+    },
+    {
+     "name": "Pupillary reflexes",
+     "purpose": "Essential ophthalmic examination"
+    },
+    {
+     "name": "Pressure over lacrimal sac area",
+     "purpose": "Essential ophthalmic examination"
+    },
+    {
+     "name": "Fundus examination",
+     "purpose": "Essential ophthalmic examination"
+    },
+    {
+     "name": "Ultrasound B-scan",
+     "purpose": "Advisable if fundus examination is not possible due to dense cataract"
+    },
+    {
+     "name": "Slit lamp-specular reflection",
+     "purpose": "Desirable ophthalmic examination"
+    },
+    {
+     "name": "Ultrasound-B scan",
+     "purpose": "Desirable if there is any clinical indication such as suspected associated vitreous haemorrhage or retinal detachment"
+    },
+    {
+     "name": "Blood pressure",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Blood sugar (FBS, PPBS/RBS)",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Ophthalmic biometry",
+     "purpose": "Axial length and keratometry for IOL power calculation"
+    },
+    {
+     "name": "Lacrimal sac syringing",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "ECG",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "Xylocaine sensitivity test dose",
+     "purpose": "Optional investigation if h/o allergy"
+    },
+    {
+     "name": "Specular microscopy",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "Serology testing",
+     "purpose": "Optional investigation based on risk assessment"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "broad spectrum antibiotics",
+     "dose": "Topical",
+     "route": "topical",
+     "frequency": "QID",
+     "duration": "1-3 days advisable",
+     "line_of_therapy": "",
+     "indication": "Pre-operative preparation",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "broad spectrum antibiotics",
+     "dose": "Topical",
+     "route": "topical",
+     "frequency": "QID",
+     "duration": "1-2 weeks or longer if required",
+     "line_of_therapy": "",
+     "indication": "Post op care",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "steroids",
+     "dose": "Topical",
+     "route": "topical",
+     "frequency": "4-6 times per day",
+     "duration": "2 weeks then taper over 2-4 weeks",
+     "line_of_therapy": "",
+     "indication": "Post op care",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Small Incision Cataract Surgery (SICS) with PMMA IOL",
+    "Phacoemulsification (Phaco) with Indian foldable IOL",
+    "Phaco with imported or premium foldable IOL",
+    "ECCE (large incision) with PMMA IOL",
+    "Surgery to be performed in sterile OT following strict aseptic procedures and universal precautions",
+    "Periocular cleaning with 10% povidone iodine followed by instillation of 5% povidone iodine in conjunctival sac, rinse after 3 minutes",
+    "Sterile surgical eye drape to be used",
+    "Prescription of glasses at 2-4 weeks after cataract surgery"
+   ],
+   "management_steps": [
+    "Conduct detailed medical history and preliminary and essential ophthalmic examinations.",
+    "Perform essential and desirable investigations including blood pressure, blood sugar, and biometry.",
+    "Assess fitness for surgery ensuring general health is stable, BP <= 150/90 mm Hg, and blood sugar levels are within limits.",
+    "Perform pre-operative preparation with topical broad spectrum antibiotics.",
+    "Perform cataract surgery using selected surgical options in a sterile OT.",
+    "Provide post-operative care including topical broad spectrum antibiotics and steroids.",
+    "Follow up at 1 day, 1-2 weeks, and 2-4 weeks after cataract surgery."
+   ],
+   "red_flags": [
+    "White cataract",
+    "Shallow AC",
+    "Sluggish pupil",
+    "Sudden vision loss with cataract",
+    "Bilateral advanced cataract"
+   ],
+   "referral_criteria": [
+    "Referral to Ophthalmologist if BCVA, vision with pinhole <= 6/12",
+    "Timely referral in case of drop in vision or development of fresh symptoms for post-operative complications",
+    "Medicine specialist referral essential for Ischaemic heart disease and systemic malignancy",
+    "Medicine specialist referral desirable for Hypertension, Diabetes mellitus, Chronic renal disease, Collagen vascular diseases, and Thyroid disease"
+   ],
+   "complications": [
+    "PCO(VAO)",
+    "CME",
+    "Corneal decompensation",
+    "Raised intraocular pressure",
+    "Uveitis",
+    "Displaced IOL",
+    "Delayed endophthalmitis",
+    "Scleritis",
+    "Wound dehiscence",
+    "Endophthalmitis",
+    "Irreversible corneal decompensation",
+    "Dropped nucleus",
+    "IOL dislocation",
+    "Resurgery"
+   ],
+   "follow_up": [
+    "Follow up: 1 day, 1-2 weeks (optional) & 2-4 weeks after cataract surgery",
+    "Prescription of glasses at 2-4 weeks after cataract surgery"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

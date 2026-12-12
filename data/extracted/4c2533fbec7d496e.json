@@ -1,0 +1,135 @@
+{
+ "page_id": "4c2533fbec7d496e",
+ "doc_title": "Diabetic Foot",
+ "specialty": "General Surgery",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567742_diabetic_foot.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Diabetic foot",
+   "icd10": "Z86.31",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Older age",
+    "Uncontrolled hyperglycemia",
+    "Duration of diabetes mellitus",
+    "Peripheral artery disease",
+    "Visual impairment",
+    "Chronic kidney disease",
+    "Loss of peripheral sensations",
+    "Structural foot deformity",
+    "Limited joint mobility",
+    "Improperly fitting footwear",
+    "Callus",
+    "History of ulcer/ amputation"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [
+    "Low risk: Callus alone, No LOPS, No PAD",
+    "Medium risk: Deformity with LOPS or PAD",
+    "High risk: Previous amputation or ulceration & any two of - Deformity/ LOPS/ PAD",
+    "Non infected wound",
+    "Mild infection: At least two of Swelling/ induration, Pain/ tenderness, Warmth, redness (0.5-2cm), Purulent discharge",
+    "Moderate infection: Redness, Deep tissues affected (abscess, osteomyelitis, fasciitis, septic arthritis), No systemic signs",
+    "Severe infection: Local findings + systemic findings of SIRS (at least two of Temperature >38ºC or <36ºC, Heart rate > 90/min, Respiratory rate > 20/min or PaCO2 <32 mm Hg, WBC >12000 or < 4000 or immature bands >10%)"
+   ],
+   "investigations": [
+    {
+     "name": "FBS/ PPBS",
+     "purpose": "Glycaemic control evaluation regularly"
+    },
+    {
+     "name": "HbA1c",
+     "purpose": "Glycaemic control evaluation once in 6 months"
+    },
+    {
+     "name": "Bedside probe-to-bone test or X-ray",
+     "purpose": "Check for osteomyelitis"
+    },
+    {
+     "name": "Ankle branchial index",
+     "purpose": "Evaluate peripheral artery disease if < 0.9"
+    },
+    {
+     "name": "10gm monofilament",
+     "purpose": "Check for foot sensation"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Mild infection",
+     "patient_group": "",
+     "notes": "Give oral antibiotics for 1-2 weeks targeting only aerobic gram-positive cocci"
+    }
+   ],
+   "non_drug_management": [
+    "Moist dressings",
+    "Change dressings daily for dirty wounds and on alternate days for clean wounds",
+    "Achieve good glycaemic control",
+    "Off-load the foot",
+    "Surgical debridement of wounds with necrotic tissue",
+    "Cellulitis needing fasciotomy",
+    "Wet gangrene needing amputation",
+    "Negative pressure wound therapy",
+    "Footwear modification",
+    "Regular nail trimming",
+    "Scaling in OPD"
+   ],
+   "management_steps": [
+    "Check both feet for general and local conditions including ulcer, peripheral artery disease, neuropathy, and structural foot deformity.",
+    "Check for osteomyelitis with bedside probe-to-bone test or an X-ray in patients with ulcers.",
+    "If osteomyelitis is not suspected, do moist dressings, achieve good glycaemic control, and off-load the foot.",
+    "Assess peripheral artery disease using history, pulsations, and ankle branchial index.",
+    "Check foot sensation using 10gm monofilament for neuropathy or loss of protective sensations."
+   ],
+   "red_flags": [
+    "SYSTEMIC: Sick look, drowsy, abnormal breathing, abnormal pulse, fever",
+    "LOCAL: Claudication/ rest pain, gangrene, osteomyelitis, acute charcot's foot"
+   ],
+   "referral_criteria": [
+    "Refer to higher centre for systemic or local red flag signs",
+    "Refer to higher centre if osteomyelitis is suspected",
+    "Refer to higher centre with facilities for surgical debridement of wounds with necrotic tissue, cellulitis needing fasciotomy, wet gangrene needing amputation, and cases needing negative pressure wound therapy",
+    "Refer to higher centre for further evaluation and consideration for revascularisation in peripheral artery disease",
+    "Refer to higher centre for structural foot deformity and Charcot's foot",
+    "Refer to higher centre for moderate and severe infections"
+   ],
+   "complications": [],
+   "follow_up": [
+    "Follow up once a year for low risk category",
+    "Follow up once in 6 months for medium risk category",
+    "Follow up once in 3 months for high risk category"
+   ],
+   "prevention": [
+    "Daily self inspection of foot",
+    "Wear comfortable proper fitting footwear",
+    "Cut toe nails straight",
+    "Keep blood sugars controlled",
+    "Regular foot check up with your doctor"
+   ],
+   "dos_and_donts": [
+    "DO: Daily self inspection of foot",
+    "DO: Wear comfortable proper fitting footwear",
+    "DO: Cut toe nails straight",
+    "DO: Keep blood sugars controlled",
+    "DO: Regular foot check up with your doctor",
+    "DON'T: Walk barefoot, even at home",
+    "DON'T: Remove calluses/ corns at home",
+    "DON'T: Smoke as it delays healing",
+    "DON'T USE: Hydrogen peroxide, EUSOL, povidone iodine, chlorhexidine etc",
+    "DON'T USE: Hyperbaric oxygen, antimicrobial dressings and stem cell therapy"
+   ]
+  }
+ ]
+}

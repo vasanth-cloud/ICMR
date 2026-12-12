@@ -1,0 +1,163 @@
+{
+ "page_id": "637b66967c999432",
+ "doc_title": "2022- Guidance on Diagnosis & Management of Carbapenem Resistant Gram-negative Infections",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Diagnosis_and_management_of_CROs.pdf",
+ "page_no": 16,
+ "conditions": [
+  {
+   "name": "Carbapenem Resistant Enterobacterales Infection",
+   "icd10": "",
+   "synonyms": [
+    "CRE infection"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Infections caused by Enterobacterales producing carbapenemases such as Metallo-β-lactamase (e.g. NDM), Metallo-β-lactamase + OXA-48, or OXA-48 like enzymes"
+   ],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "ceftazidime-avibactam",
+     "dose": "Prolonged infusion (over 3 hours)",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Metallo-β-lactamase (e.g. NDM) producing Enterobacterales infection (in combination with aztreonam)",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "aztreonam",
+     "dose": "Prolonged infusion (over 3 hours)",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Metallo-β-lactamase (e.g. NDM) producing Enterobacterales infection (in combination with ceftazidime-avibactam)",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ceftazidime-avibactam",
+     "dose": "Prolonged infusion (over 3 hours)",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Metallo-β-lactamase (e.g. NDM) + OXA-48 producing Enterobacterales infection (in combination with aztreonam)",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "aztreonam",
+     "dose": "Prolonged infusion (over 3 hours)",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Metallo-β-lactamase (e.g. NDM) + OXA-48 producing Enterobacterales infection (in combination with ceftazidime-avibactam)",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ceftazidime-avibactam",
+     "dose": "Prolonged infusion",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "OXA-48 like producing Enterobacterales infection",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "colistin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Uncomplicated UTI, or any other infection for which source reduction has been done and patient is hemodynamically stable",
+     "patient_group": "",
+     "notes": "Colistin is preferred over polymyxin B for UTI as a single agent."
+    },
+    {
+     "drug": "polymyxins",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Metallo-β-lactamase (e.g. NDM), Metallo-β-lactamase + OXA-48, or OXA-48 like producing Enterobacterales",
+     "patient_group": "",
+     "notes": "Used in combination with another agent demonstrating susceptible MIC (such as tigecycline, aminoglycosides, IV fosfomycin) or high dose carbapenems if MIC < 16. Do not use polymyxin B for UTI."
+    },
+    {
+     "drug": "tigecycline",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Intra-abdominal infection and skin-soft tissue infection; or combined with polymyxins if susceptible MIC",
+     "patient_group": "",
+     "notes": "DO NOT use for blood stream infection or pneumonia as a standalone agent."
+    },
+    {
+     "drug": "aminoglycosides",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Uncomplicated infections like UTI, or any other infection for which source reduction has been done; or combined with polymyxins if susceptible MIC",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "fosfomycin",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "adjunct",
+     "indication": "In combination with polymyxins when organism demonstrates susceptible MIC",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "carbapenems",
+     "dose": "high dose",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "adjunct",
+     "indication": "In combination with polymyxins if MIC < 16",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "DO NOT use tigecycline for blood stream infection or pneumonia as a standalone agent.",
+    "Do NOT use polymyxin B for urinary tract infections (UTI); colistin is preferred over polymyxin B for UTI.",
+    "Do consider polymyxins or aminoglycosides as single agents for uncomplicated infections like UTI or where source reduction has been done and patient is hemodynamically stable."
+   ]
+  }
+ ],
+ "model": "gemini-3.8-flash"
+}

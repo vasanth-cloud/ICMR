@@ -1,0 +1,77 @@
+{
+ "page_id": "145aced24a85d1a4",
+ "doc_title": "Orthopaedics (All)",
+ "specialty": "Orthopaedics",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645313_12_orthopaedics_all.pdf",
+ "page_no": 3,
+ "conditions": [
+  {
+   "name": "Fracture distal end radius",
+   "icd10": "S62",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Old age",
+    "Osteoporosis",
+    "Female",
+    "Post menopause"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Radiographs of wrist AP, lateral and oblique views",
+     "purpose": "Essential"
+    },
+    {
+     "name": "Serum calcium, Serum phosphorous, Serum alkaline phosphates",
+     "purpose": "Desirable (In patients with trivial trauma)"
+    },
+    {
+     "name": "Serum vitamin D levels, Serum Parathyroid Hormone (PTH)",
+     "purpose": "Desirable (In patients with trivial trauma)"
+    },
+    {
+     "name": "BMD all three sites",
+     "purpose": "Desirable (In patients with trivial trauma)"
+    },
+    {
+     "name": "CT scan",
+     "purpose": "Optional for comminuted fractures and for planning surgery"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [
+    "Adequate analgesia",
+    "Immobilisation of the limb",
+    "Immobilise in POP cast",
+    "Try closed reduction and Plaster of Paris (POP)",
+    "ORIF with plating",
+    "External fixator (ligamentotaxis)",
+    "Closed Reduction and Casting/Splinting with or without medical management of osteoporosis"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Open fractures",
+    "Neurovascular Deficit",
+    "Concomitant trauma requiring immediate admission"
+   ],
+   "referral_criteria": [
+    "Refer to higher centre after adequate analgesia and immobilisation of the limb for simple fracture in primary care",
+    "Refer to open fracture STW"
+   ],
+   "complications": [],
+   "follow_up": [
+    "Conservatively treated fractures are managed for 4-6 weeks in cast",
+    "Serial images are necessary at 1 week and 2 weeks follow up to check for fracture displacement, angulation subsidence and fracture healing",
+    "Exercises should be initiated early (Shoulder, elbow and finger ROM during cast application and wrist ROM after removal of plaster)"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

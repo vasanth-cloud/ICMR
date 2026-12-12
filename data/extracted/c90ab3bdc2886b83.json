@@ -1,0 +1,106 @@
+{
+ "page_id": "c90ab3bdc2886b83",
+ "doc_title": "Child and Adolescent Developmental Disorders",
+ "specialty": "Psychiatry",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952333_psychiatry_developmental_problems.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Child and Adolescent Developmental Disorders",
+   "icd10": "F70-89",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Slow in development / delayed milestones of development",
+    "Less intelligent compared to other children",
+    "Poor speech, self-care, learning and memory",
+    "Hyperactive",
+    "Impulsive behaviors",
+    "Sleeping and feeding problems",
+    "Aggression",
+    "Excessive crying",
+    "Irritability",
+    "Shyness and fears"
+   ],
+   "clinical_signs": [
+    "Height and weight anomalies",
+    "Head circumference anomalies",
+    "Vision and hearing issues",
+    "Noticeable physical anomalies (club-foot) or unusual facial appearance",
+    "Motor abnormalities (stiffness / spasticity or weakness of limbs, unsteady gait)",
+    "Heart murmurs, organomegaly"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "IQ testing",
+     "purpose": "Certification for social welfare benefits, diagnosis of ID"
+    },
+    {
+     "name": "Psychological testing",
+     "purpose": "Diagnosis of ID, SLD and ASD"
+    },
+    {
+     "name": "Imaging",
+     "purpose": "Investigate for the cause of developmental problems"
+    },
+    {
+     "name": "Genetic tests",
+     "purpose": "Investigate for the cause of developmental problems"
+    },
+    {
+     "name": "Metabolic tests",
+     "purpose": "Investigate for the cause of developmental problems"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [
+    "Psycho-education of parents",
+    "Early intervention / sensory-motor stimulation for young children under 3 years",
+    "Home-based parent mediated skills training",
+    "Education and training including liaison with schools and special school enrolment",
+    "Vocational skills training for older adolescents",
+    "Social welfare / liaison measures including CBR programs or parent associations",
+    "Basic management of ASD through home-based parent-mediated training",
+    "Psychosocial or behavioral intervention"
+   ],
+   "management_steps": [
+    "Assess if child is lagging behind in developmental attainments compared to same-age children.",
+    "Ask mother to estimate the mental age of child.",
+    "Ascertain if delay is global or restricted to one area.",
+    "Perform physical examination including height, weight, head circumference, vision, hearing, and physical anomalies.",
+    "Provide psycho-education to parents regarding normal findings, mild delay, or causation.",
+    "Initiate early intervention and sensory-motor stimulation for young children under 3 years.",
+    "Conduct home-based parent mediated skills training.",
+    "Investigate for the cause and manage treatable disorders like hypothyroidism and inherited metabolic disorders.",
+    "Manage comorbid physical health problems like epilepsy, visual or hearing impairment, and orthopedic problems."
+   ],
+   "red_flags": [
+    "Severe or multiple developmental problems",
+    "History of regression (loss of acquired skills)",
+    "Definite family history of developmental problems (similar problem in the sibling)"
+   ],
+   "referral_criteria": [
+    "Severe or multiple developmental problems",
+    "History of regression",
+    "Definite family history of developmental problems",
+    "Co-occuring severe behavioral or emotional problems",
+    "Suspected case of ASD",
+    "Suspected SLD",
+    "Need for genetic counselling",
+    "Need for speech therapy or physiotherapy"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Avoid overprotection, overindulgence and understimulation",
+    "Keep a high threshold for invasive procedures"
+   ]
+  }
+ ]
+}

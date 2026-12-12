@@ -1,0 +1,152 @@
+{
+ "page_id": "b41b36b9c86f5aaa",
+ "doc_title": "Intraocular Tuberculosis",
+ "specialty": "Adult Extrapulmonary Tuberculosis",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964687_10_intraocular_tuberculosis_15032022.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Intraocular Tuberculosis",
+   "icd10": "A18.3",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Blurred vision",
+    "Redness",
+    "Photophobia",
+    "Pain in the eye",
+    "Floaters",
+    "Flashes of lights"
+   ],
+   "clinical_signs": [
+    "Assess visual acuity",
+    "Anterior chamber cells",
+    "Keratic precipitates",
+    "Synechiae",
+    "Irregular pupil",
+    "RAPD",
+    "Complicated cataract",
+    "high or very low intraocular pressure",
+    "Vitritis",
+    "Pars plana exudates",
+    "Retinal vasculitis",
+    "Retinitis",
+    "Choroiditis",
+    "Optic nerve head swelling",
+    "Granulomatous anterior uveitis",
+    "Intermeditate uveitis",
+    "Panuveitis/Posterior uveitis"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Mantoux Test (standardised tuberculin units): 10 mm induration considered positive"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "CXR",
+     "purpose": "Essential: for healed/ active pulmonary TB"
+    },
+    {
+     "name": "CT Chest",
+     "purpose": "Optional: (if available) for healed/active pulmonary TB"
+    },
+    {
+     "name": "Mantoux Test",
+     "purpose": "Desirable: standardised tuberculin units"
+    },
+    {
+     "name": "Retinal photographs using fundus camera",
+     "purpose": "Imaging of eye: Ascertaining diagnosis, extent of disease & follow up, teleconsultation"
+    },
+    {
+     "name": "Optical coherence tomography scans",
+     "purpose": "Imaging of eye: Ascertaining diagnosis, extent of disease & follow up, teleconsultation"
+    },
+    {
+     "name": "Fluorescein angiograms",
+     "purpose": "Imaging of eye: Ascertaining diagnosis, extent of disease & follow up, teleconsultation"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Rifampicin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "2 months of RHEZ + 7 months of RH",
+     "line_of_therapy": "",
+     "indication": "Depending on clinical response & side effects to treatment",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Isoniazid",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "2 months of RHEZ + 7 months of RH",
+     "line_of_therapy": "",
+     "indication": "Depending on clinical response & side effects to treatment",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Pyrazinamide",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "2 months of RHEZ",
+     "line_of_therapy": "",
+     "indication": "Depending on clinical response & side effects to treatment",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Ethambutol",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "2 months of RHEZ",
+     "line_of_therapy": "",
+     "indication": "Depending on clinical response & side effects to treatment",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "pyridoxine",
+     "dose": "10 mg/day",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [
+    "Not confident to treat",
+    "Vision threatening",
+    "Non-response to treatment",
+    "Side effects due to treatment",
+    "Atypical reaction",
+    "For treatment in children refer to paediatrician"
+   ],
+   "complications": [],
+   "follow_up": [
+    "Frequency of follow up: 1-2 weeks in 1st month followed by monthly for 3 months & then 3 monthly",
+    "Eye: Clinical grading of inflammation using fundus photographs & OCT scans (if available)",
+    "Steroids - Topical: Monitor IOP, cataract and any signs of bacterial/ fungal infection",
+    "Steroids - Systemic steroids: Monitor body weight, blood sugar & blood pressure"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "page_id": "a65f81dfe2d3789e",
+ "doc_title": "Respiratory Distress in Neonates",
+ "specialty": "Neonatology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568619_respiratory_distress.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Respiratory Distress in Neonates",
+   "icd10": "P22.0",
+   "synonyms": [],
+   "patient_groups": [
+    "Neonates"
+   ],
+   "definition": "Clinical condition characterized by signs of respiratory difficulty in newborns such as tachypnea, lower chest retractions, nasal flaring, grunting, or cyanosis.",
+   "symptoms": [
+    "Tachypnea (RR >60 bpm)",
+    "Cyanosis"
+   ],
+   "clinical_signs": [
+    "Lower chest retractions",
+    "Nasal flaring",
+    "Grunting"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Chest X-ray",
+     "purpose": "Perform if RD is persisting beyond 6 hours of age, there is worsening or a diagnostic dilemma"
+    },
+    {
+     "name": "Continuous pulse oximetry",
+     "purpose": "Monitor SpO2"
+    },
+    {
+     "name": "Silverman Anderson Score (SAS)",
+     "purpose": "Quantify the severity of RD"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "surfactant",
+     "dose": "",
+     "route": "not specified",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Respiratory Distress Syndrome (RDS) as per indication",
+     "patient_group": "",
+     "notes": "Consider surfactant replacement therapy as per indication"
+    }
+   ],
+   "non_drug_management": [
+    "Start oxygen by nasal cannula @ 0.5-1 LPM (max. 2 Lpm)",
+    "Continuous positive airway pressure (CPAP)",
+    "Mechanical ventilation for severe RD unresponsive to CPAP, shock, or repeated apnea",
+    "Admit the baby in SNCU/NICU",
+    "Nurse in a radiant warmer/incubator",
+    "Enteral feeding by breastfeeding (if RR<70 bpm and not on respiratory support) or orogastric tube",
+    "IV fluids for those with severe distress or contraindication to enteral feeding"
+   ],
+   "management_steps": [
+    "Rapid assessment of TABC (temperature, airway, breathing, circulation) and stabilize the baby",
+    "Admit the baby in SNCU/NICU",
+    "Quantify the severity of RD using Silverman Anderson Score",
+    "Start oxygen by nasal cannula at 0.5-1 LPM if SpO2 <91%",
+    "Monitor clinically and check SpO2 regularly",
+    "Assess and treat the underlying cause such as respiratory distress syndrome or pneumonia-sepsis"
+   ],
+   "red_flags": [
+    "SpO2 <91%",
+    "Severe RD with SAS of 5 or greater",
+    "FiO2 of more than 60-70%",
+    "Clinical deterioration",
+    "Shock",
+    "Repeated episodes of apnea"
+   ],
+   "referral_criteria": [
+    "Severe RD (SAS of 5 >, FiO2 of more than 60-70%), unresponsive to CPAP, having shock or repeated episodes of apnea may require mechanical ventilation and referral"
+   ],
+   "complications": [],
+   "follow_up": [
+    "Closely monitor RR, SAS, SpO2, and CFT",
+    "Monitor clinically and SpO2"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "DO NOT let SpO2 exceed 95% while supplementing oxygen",
+    "DO NOT give unnecessary IV fluids, antibiotics, blood products or drugs",
+    "DO NOT perform unnecessary investigations (CBC, CRP, routine ABG)",
+    "DO NOT do routine chest X-ray in all neonates with RD"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "page_id": "aee00aca9584ed2f",
+ "doc_title": "Orthopaedics (All)",
+ "specialty": "Orthopaedics",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645313_12_orthopaedics_all.pdf",
+ "page_no": 8,
+ "conditions": [
+  {
+   "name": "Neck pain",
+   "icd10": "M54.2",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Severity of pain",
+    "Site and onset of pain",
+    "Radiation of pain",
+    "Associated features such as fever, trauma, weight lifting, associated tingling or numbness"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Anticonvulsants and steroids intake",
+    "Psychosocial risk factors"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Hemogram with ESR and CRP",
+     "purpose": "Lab test based on provisional diagnosis"
+    },
+    {
+     "name": "X rays Cervical Spine- AP and lateral",
+     "purpose": "Imaging based on provisional diagnosis"
+    },
+    {
+     "name": "MRI Cervical spine",
+     "purpose": "Imaging based on provisional diagnosis"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "acetaminophen",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Analgesics for short duration in acute and sub acute neck pain",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ibuprofen",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Analgesics for short duration (listed as NSAIDs)",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "opioids",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "If not responding to above analgesics for short duration",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "acetaminophen",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Analgesic options for chronic neck pain",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ibuprofen",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "NSAIDs analgesic options for chronic neck pain",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Immobilize neck in acute stage",
+    "Neck strengthening exercises and/or physical activity",
+    "Avoid lifting heavy weights",
+    "Alternating cold and heat therapy",
+    "Continuation of Activities of Daily Living as tolerated",
+    "Encourage early return to work",
+    "Educate patient that neck pain usually resolves with time",
+    "Physiotherapy",
+    "TENS as adjunct to active therapy etc",
+    "Multidisciplinary chronic pain program/clinic",
+    "Surgery in carefully selected patients after expert opinion and based on indications"
+   ],
+   "management_steps": [
+    "Conduct a full assessment including history taking, physical and neurological examination, evaluation of red flags, and psychosocial risk factors.",
+    "Check for red flag signs and refer to higher center for evaluation if present.",
+    "For acute and sub acute neck pain (duration less than 12 weeks), consider short duration analgesics, immobilize neck in acute stage, and prescribe self-care strategies.",
+    "Re-assess at 2-6 weeks if patient is not returning to normal function or symptoms are worsening.",
+    "For chronic neck pain (duration greater than 12 weeks), consider lab tests and imaging, prescribe neck strengthening exercises, and consider analgesic options or physiotherapy."
+   ],
+   "red_flags": [
+    "Features of neurological deficit including sudden onset of loss of bladder/ bowel control, numbness/paresthesias/weakness of upper limbs or lower limbs",
+    "Severe worsening pain, especially at night or when moving the neck",
+    "Significant history of trauma",
+    "Weight loss, fever, history of cancer",
+    "Use of prolonged steroids or intravenous drugs",
+    "First episode of severe pain in patient over 50 years of age"
+   ],
+   "referral_criteria": [
+    "Presence of red flag signs for evaluation at higher center",
+    "Pain still does not subside in chronic neck pain",
+    "Physical therapist referral",
+    "Orthopaedic surgeon referral for unresolving radicular symptoms",
+    "Multidisciplinary pain program if not returning to work"
+   ],
+   "complications": [],
+   "follow_up": [
+    "Re-assess at 2-6 weeks including Red Flags if patient is not returning to normal function or symptoms are worsening"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "Keep a high threshold for invasive procedures",
+    "Avoid lifting heavy weights"
+   ]
+  }
+ ]
+}

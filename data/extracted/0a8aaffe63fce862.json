@@ -1,0 +1,195 @@
+{
+ "page_id": "0a8aaffe63fce862",
+ "doc_title": "1733131852_stw_vol_4_2024",
+ "specialty": "STWs Volume IV",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1733131852_stw_vol_4_2024.pdf",
+ "page_no": 12,
+ "conditions": [
+  {
+   "name": "Chronic Lower Limb Ischemia",
+   "icd10": "M62.262",
+   "synonyms": [
+    "CLLI",
+    "Critical Limb Ischemia",
+    "Chronic severe limb ischemia"
+   ],
+   "patient_groups": [
+    "Adults",
+    "Elderly"
+   ],
+   "definition": "CLLI is a manifestation of objectively proven Peripheral Arterial Disease (PAD) defined by ankle brachial index of <0.90, due to chronic (> 2 week) inadequate tissue perfusion.",
+   "symptoms": [
+    "Claudication or pain at rest",
+    "Paresthesia",
+    "Pain/cramp in calf/foot/thigh/buttock with walking that is relieved with rest",
+    "Rest pain"
+   ],
+   "clinical_signs": [
+    "Absent/weak pulse depending on level of occlusion",
+    "Tissue loss, impaired healing or infection (ulcer or gangrene)"
+   ],
+   "risk_factors": [
+    "Diabetes",
+    "Hypertension",
+    "Smoking",
+    "Ischemic heart disease",
+    "Family history",
+    "Dyslipidaemia",
+    "Elderly",
+    "Chronic renal insufficiency"
+   ],
+   "differential_diagnoses": [
+    "Spinal stenosis, root compression",
+    "Arthritis",
+    "Venous Claudication",
+    "Compartment Syndrome"
+   ],
+   "diagnostic_criteria": [
+    "Ankle brachial index (ABI) <0.90 indicates presence of PAD",
+    "ABI 0.90 to 1.40 is normal",
+    "ABI 0.41 to 0.90 indicates mild to moderate PAD",
+    "ABI <0.40 indicates severe PAD",
+    "ABI >1.40 indicates abnormal (calcified arteries)"
+   ],
+   "severity_classification": [
+    "Asymptomatic",
+    "Mild claudication (No life-style limitation)",
+    "Moderate or severe claudication (Life style limiting)",
+    "Chronic severe (or critical) limb ischemia: Compromised blood flow, causing limb pain at rest +/- ulcers or gangrene"
+   ],
+   "investigations": [
+    {
+     "name": "Ankle Brachial Index",
+     "purpose": "Initial diagnostic test to determine ratio of Blood Pressure in ankle and in arm"
+    },
+    {
+     "name": "Duplex Ultrasound/Doppler",
+     "purpose": "To confirm obstruction and localization"
+    },
+    {
+     "name": "CT Angiography / MRA / DSA",
+     "purpose": "For morphological delineation of obstruction or anatomical details of aorta and lower limb arterial supply when conservative treatment fails and intervention is planned"
+    },
+    {
+     "name": "Co-morbid evaluation",
+     "purpose": "Cardiac, renal and endocrine work up"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Aspirin",
+     "dose": "75-100mg",
+     "route": "oral",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Antiplatelet therapy for claudication and CLLI",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Clopidogrel",
+     "dose": "75mg",
+     "route": "oral",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Antiplatelet therapy for claudication and CLLI",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Paracetamol",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Analgesic combined with Opioid",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Cilostazol",
+     "dose": "100mg",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Circulatory modulator for moderate/severe claudication or critical limb ischemia",
+     "patient_group": "",
+     "notes": "Contraindicated in CHF, unstable Angina, Recent M.I., Tachyarrythmias"
+    },
+    {
+     "drug": "Naftidrofuryl",
+     "dose": "200mg",
+     "route": "oral",
+     "frequency": "TDS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Circulatory modulator for moderate/severe claudication or critical limb ischemia",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Pentoxifylline",
+     "dose": "400mg",
+     "route": "oral",
+     "frequency": "TDS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Circulatory modulator for moderate/severe claudication or critical limb ischemia",
+     "patient_group": "",
+     "notes": "Contraindicated in recent cerebral/retinal haemorrhage, intolerance of methyl xanthines"
+    }
+   ],
+   "non_drug_management": [
+    "Lifestyle modification (graded exercise)",
+    "Graded and supervised walking three times a week, beginning with 30mins and increasing to 1 hour per session",
+    "Control of HTN (BP< 140/90)",
+    "Control of Diabetes Mellitus (HbA1c< 7.0)",
+    "Low fat diet",
+    "Start statins",
+    "Prevention and treatment of infection",
+    "Leg dependency, off-loading, non-adherent dressing, abscess drainage, debridement, digital amputation",
+    "Revascularization (Endovascular/Surgery)",
+    "Amputation for non-salvageable limbs, fixed contractures, severe infected/necrosis, failed revascularisation with persistent tissue loss",
+    "Prosthesis and rehabilitation"
+   ],
+   "management_steps": [
+    "Perform history, physical examination, and assess ankle brachial index.",
+    "If ABI <0.90, perform Duplex Ultrasound/Doppler to confirm obstruction and localization along with risk factor assessment.",
+    "For mild claudication, provide antiplatelet therapy, exercise training, risk factor modification, and annual follow-up.",
+    "For moderate/severe claudication, provide antiplatelet therapy, exercise training, circulatory modulators, risk factor modification, and follow-up at 1, 3, 6 months and annually.",
+    "If conservative treatment fails or intervention is planned, perform CTA, MRA, or DSA for morphological delineation.",
+    "For critical lower limb ischemia, evaluate general condition, comorbidities, limb condition, provide pain relief and antibiotics, circulatory modulators, risk factor management, and consider revascularization if candidate."
+   ],
+   "red_flags": [
+    "Pain at rest",
+    "Tissue loss, ulcer, or gangrene",
+    "Not-tolerable pain, spreading infection"
+   ],
+   "referral_criteria": [
+    "Moderate/Severe Claudication requiring CTA/MRA/DSA and revascularization evaluation",
+    "Critical Limb Ischemia candidates for revascularization or amputation"
+   ],
+   "complications": [
+    "Tissue loss",
+    "Gangrene"
+   ],
+   "follow_up": [
+    "Annual follow-up for mild claudication and asymptomatic cases",
+    "Follow-up at 1, 3, 6 months and annually for moderate/severe claudication and revascularization cases"
+   ],
+   "prevention": [
+    "Control of HTN",
+    "Control of Diabetes Mellitus",
+    "Lifestyle modification and graded exercise",
+    "Low fat diet"
+   ],
+   "dos_and_donts": [
+    "Keep a high threshold for invasive procedures"
+   ]
+  }
+ ]
+}

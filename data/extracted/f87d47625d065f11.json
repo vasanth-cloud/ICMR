@@ -1,0 +1,189 @@
+{
+ "page_id": "f87d47625d065f11",
+ "doc_title": "Image Guided Drainage of Intra Abdominal Abscess",
+ "specialty": "Interventional Radiology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726644030_1_image_guided_drainage_of_intra_abdominal_abscess.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Intra abdominal abscess",
+   "icd10": "K65.1, K75.0",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Unexplained fever especially with chills and rigors",
+    "Local pain: Right hypochondrium, left hypochondrium, pelvis",
+    "Weight loss",
+    "Anorexia"
+   ],
+   "clinical_signs": [
+    "Organomegaly",
+    "Local tenderness",
+    "Increased leucocyte count"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "CBC",
+     "purpose": "Essential hematological investigation"
+    },
+    {
+     "name": "CRP",
+     "purpose": "Essential hematological investigation"
+    },
+    {
+     "name": "ESR",
+     "purpose": "Essential hematological investigation"
+    },
+    {
+     "name": "USG Abdomen",
+     "purpose": "Essential imaging investigation"
+    },
+    {
+     "name": "LFTs",
+     "purpose": "Desirable hematological investigation"
+    },
+    {
+     "name": "HIV serology",
+     "purpose": "Desirable hematological investigation"
+    },
+    {
+     "name": "HBs Ag",
+     "purpose": "Desirable hematological investigation"
+    },
+    {
+     "name": "Contrast enhanced CT study of the abdomen",
+     "purpose": "Desirable imaging investigation"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Metronidazole",
+     "dose": "500 mg",
+     "route": "IV",
+     "frequency": "6-8 hourly",
+     "duration": "10-14 days",
+     "line_of_therapy": "",
+     "indication": "Liver and splenic abscess",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Ceftriaxone",
+     "dose": "2 gm",
+     "route": "IV",
+     "frequency": "OD",
+     "duration": "10-14 days",
+     "line_of_therapy": "",
+     "indication": "Liver and splenic abscess",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Meropenem",
+     "dose": "1-2 gm",
+     "route": "IV",
+     "frequency": "8 hourly",
+     "duration": "5-7 days",
+     "line_of_therapy": "",
+     "indication": "Pancreatic and pelvic/lower abdominal abscesses",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Levofloxacin",
+     "dose": "500-750 mg",
+     "route": "IV",
+     "frequency": "daily",
+     "duration": "5-7 days",
+     "line_of_therapy": "",
+     "indication": "Pancreatic and pelvic/lower abdominal abscesses",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Ofloxacin",
+     "dose": "200 mg",
+     "route": "oral",
+     "frequency": "",
+     "duration": "5-7 days",
+     "line_of_therapy": "",
+     "indication": "Pancreatic and pelvic/lower abdominal abscesses",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Cefoperazone",
+     "dose": "1000-2000 mg",
+     "route": "IV",
+     "frequency": "BD",
+     "duration": "5-7 days",
+     "line_of_therapy": "",
+     "indication": "Pancreatic and pelvic/lower abdominal abscesses",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Sulbactam",
+     "dose": "500-1000 mg",
+     "route": "IV",
+     "frequency": "BD",
+     "duration": "5-7 days",
+     "line_of_therapy": "",
+     "indication": "Pancreatic and pelvic/lower abdominal abscesses",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Atropine",
+     "dose": "0.6 mg",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Treat vasovagal syncope if heart rate is < 60/min",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Send the aspirate for microbiological analysis",
+    "Laparotomy",
+    "Chest tube placement/Video-assisted thoracoscopic surgery (VATS)",
+    "Percutaneous image guided drainage of abscess",
+    "Place a large bore (18G/20G) IV cannula in the arm before the procedure",
+    "Keep normal saline infusion bag ready",
+    "Raise the legs of the patient to prevent peripheral venous pooling"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Left lobe abscess",
+    "Segment VIII abscess: can rupture into pleura",
+    "Superficially located abscess",
+    "Abscess volume > 100 ml",
+    "Frank blood in the drainage tube (haemorrhage)",
+    "Drop in BP with tachycardia (haemorrhage)",
+    "Patient developing breathlessness/desaturation (pneumothorax)"
+   ],
+   "referral_criteria": [
+    "Ruptured/impending rupture into the pericardium, peritoneal cavity and pleural cavity"
+   ],
+   "complications": [
+    "Vasovagal syncope",
+    "Injury to vessels in vicinity of the abscess",
+    "Injury to the pleura in case of liver and splenic abscesses"
+   ],
+   "follow_up": [
+    "Follow up imaging ultrasound at 1 month",
+    "Ultrasound on day 1 and day 3 post drainage",
+    "Repeat ultrasound at 1 month to look for residual abscess"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

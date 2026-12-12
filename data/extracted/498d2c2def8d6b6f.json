@@ -1,0 +1,118 @@
+{
+ "page_id": "498d2c2def8d6b6f",
+ "doc_title": "1733131852_stw_vol_4_2024",
+ "specialty": "STWs Volume IV",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1733131852_stw_vol_4_2024.pdf",
+ "page_no": 47,
+ "conditions": [
+  {
+   "name": "Left to right shunt lesions",
+   "icd10": "Q21.8",
+   "synonyms": [
+    "Congenital heart defects"
+   ],
+   "patient_groups": [],
+   "definition": "Left to right shunt lesions lead to passage of oxygenated blood from left side of heart to right side and into the lungs.",
+   "symptoms": [
+    "Failure to thrive (weight less than 3rd centile for age, drop in weight by more than 2 major centile lines)",
+    "Feeding difficulty (suck-rest-suck cycle) with forehead sweating (cold sweats)",
+    "Repeated chest infections/one life threatening infection"
+   ],
+   "clinical_signs": [
+    "Baseline tachypnea with subcostal and intercostal retractions",
+    "Tachycardia",
+    "Bounding (high volume) pulse (in PDA and APW)",
+    "Precordial bulge with active precordium",
+    "Loud second heart sound, gallop rhythm, ejection systolic murmur, mid-diastolic murmur (Large shunts may not have loud murmurs)",
+    "Hepatomegaly",
+    "Dysmorphic features: Down syndrome are known to be associated with Atrioventricular septal defect (AVSD)",
+    "Abnormal peripheral pulses especially feeble lower limb pulses",
+    "Cardiomegaly & increased vascular markings",
+    "Harrison sulcus"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "X-ray Chest",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Echo",
+     "purpose": "Essential investigation to confirm shunt lesions"
+    },
+    {
+     "name": "ECG",
+     "purpose": "To watch for unexpected abnormal axis, rate, rhythm and QRS complex"
+    },
+    {
+     "name": "CBC",
+     "purpose": "Depending on clinical conditions and specific clinical circumstances"
+    },
+    {
+     "name": "Electrolytes",
+     "purpose": "Depending on clinical conditions and specific clinical circumstances"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Furosemide",
+     "dose": "1-2 mg/kg/dose twice or thrice daily (or 0.1 ml/kg/dose twice or thrice daily using oral suspension containing 10 mg/ml)",
+     "route": "oral",
+     "frequency": "twice or thrice daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Management of heart failure symptoms",
+     "patient_group": "",
+     "notes": "Reduce or temporarily stop during diarrhea or vomiting"
+    },
+    {
+     "drug": "Spironolactone",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Add if Furosemide is administered more frequently than once daily",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Digoxin",
+     "dose": "5 microgram/kg/dose twice daily (or 0.1 ml/kg/dose twice daily using oral preparation containing 50 microgram/ml)",
+     "route": "oral",
+     "frequency": "twice daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Management of heart failure symptoms",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Educating parents about importance of maintaining hygiene to prevent infections",
+    "Promoting breastfeeding if tolerated",
+    "Teaching gavage/spoon feeding, preferably with expressed breast milk if breastfeeding is difficult",
+    "Use top milk in case of reduced breastmilk output with average volume intake approximately 120 mL/kg/day",
+    "Include energy dense weaning foods in those beyond 6 months of age",
+    "Continue vaccination as per Indian Academy of Pediatrics (IAP) schedule",
+    "Vitamin D3, calcium and iron supplementation to be continued as per IAP recommendations and clinical requirement"
+   ],
+   "management_steps": [
+    "Timely referral to higher centre with pediatric cardiac facility",
+    "Large post tricuspid shunts require early referral"
+   ],
+   "red_flags": [],
+   "referral_criteria": [
+    "Timely referral to higher centre with pediatric cardiac facility",
+    "Large post tricuspid shunts require early referral"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "page_id": "95a65b6364959c92",
+ "doc_title": "Genitourinary Tuberculosis",
+ "specialty": "Adult Extrapulmonary Tuberculosis",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964688_9_genitourinary_tuberculosis_16032022.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Genitourinary Tuberculosis",
+   "icd10": "A18.10",
+   "synonyms": [
+    "GUTB"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "LUTS (frequency, urgency and nocturia) with dysuria and/or haematuria for at least 2 weeks",
+    "Scrotal pain or swelling for 2 weeks or more",
+    "Discharging sinuses in the scrotum",
+    "Rarely infertility",
+    "Fever",
+    "Weight loss",
+    "Night sweats"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Not responding to a 3-7 day course of antibiotics",
+    "Not responding to a 7-14 day course of antibiotics"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "CBC",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "KFT",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "LFT",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "ESR",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Chest X ray",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Urine R/M and Culture",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Urine for AFB x 3-5 days (early morning, first void)",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Urine Culture for MTB x 3-5 days (early morning, first void)",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "NAAT assay (GeneXpert MTB/RIF)",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "USG KUB",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "USG Scrotum",
+     "purpose": "For MGTB only"
+    },
+    {
+     "name": "IVP/CT urography",
+     "purpose": "Specific investigations if normal renal function"
+    },
+    {
+     "name": "MR Urogram",
+     "purpose": "Specific investigations if deranged renal function"
+    },
+    {
+     "name": "Retrograde Pyelography",
+     "purpose": "Specific investigations if deranged renal function"
+    },
+    {
+     "name": "Nephrostogram",
+     "purpose": "Specific investigations if deranged renal function"
+    },
+    {
+     "name": "FNAC/ Biopsy",
+     "purpose": "Optional if other tests are inconclusive with high suspicion of GUTB, from accessible mass lesions or fluid collections"
+    },
+    {
+     "name": "Cystoscopic biopsy",
+     "purpose": "Optional if other tests are inconclusive with high suspicion of GUTB"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "isoniazid",
+     "dose": "H",
+     "route": "",
+     "frequency": "",
+     "duration": "2 months",
+     "line_of_therapy": "first-line",
+     "indication": "Drug susceptible TB intensive phase",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "rifampicin",
+     "dose": "R",
+     "route": "",
+     "frequency": "",
+     "duration": "2 months",
+     "line_of_therapy": "first-line",
+     "indication": "Drug susceptible TB intensive phase",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ethambutol",
+     "dose": "E",
+     "route": "",
+     "frequency": "",
+     "duration": "2 months",
+     "line_of_therapy": "first-line",
+     "indication": "Drug susceptible TB intensive phase",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "pyrazinamide",
+     "dose": "Z",
+     "route": "",
+     "frequency": "",
+     "duration": "2 months",
+     "line_of_therapy": "first-line",
+     "indication": "Drug susceptible TB intensive phase",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "isoniazid",
+     "dose": "H",
+     "route": "",
+     "frequency": "",
+     "duration": "4 months",
+     "line_of_therapy": "first-line",
+     "indication": "Drug susceptible TB continuation phase",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "rifampicin",
+     "dose": "R",
+     "route": "",
+     "frequency": "",
+     "duration": "4 months",
+     "line_of_therapy": "first-line",
+     "indication": "Drug susceptible TB continuation phase",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ethambutol",
+     "dose": "E",
+     "route": "",
+     "frequency": "",
+     "duration": "4 months",
+     "line_of_therapy": "first-line",
+     "indication": "Drug susceptible TB continuation phase",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [
+    "Deranged renal function",
+    "HDN/HDUN (Hydronephrosis/Hydroureteronephrosis)",
+    "Refer to higher centre/Urologist"
+   ],
+   "complications": [
+    "Severe LUTS suggestive of small capacity bladder",
+    "Deteriorating renal function"
+   ],
+   "follow_up": [
+    "At 8 weeks: Resolution of systemic symptoms, improved urinary symptoms, repeat culture if baseline culture positive",
+    "After completion of ATT: Repeat culture if baseline culture positive",
+    "Repeat imaging: If partial or impending ureteric stricture",
+    "Watch for complications at each follow-up visit"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

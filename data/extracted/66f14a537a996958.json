@@ -1,0 +1,162 @@
+{
+ "page_id": "66f14a537a996958",
+ "doc_title": "1793170680_1725444938_stw_manual_v1_stw_i",
+ "specialty": "STWs Volume I",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1793170680_1725444938_stw_manual_v1_stw_i.pdf",
+ "page_no": 22,
+ "conditions": [
+  {
+   "name": "Neck space infection",
+   "icd10": "J36, J39.0, K 12.2, J39.1",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Rapidly progressive bacterial infections which spread along facial planes and spaces of head and neck region.",
+   "symptoms": [
+    "Pain and swelling in the neck",
+    "Fever",
+    "Malaise",
+    "Trismus",
+    "Dysphagia"
+   ],
+   "clinical_signs": [
+    "Stridor or respiratory compromise",
+    "Dehydration",
+    "Signs of sepsis or septic shock",
+    "Inflamed medially displaced tonsil and uvula",
+    "Bulge in lateral pharyngeal wall",
+    "Lymphadenopathy",
+    "Cellulitis",
+    "Abscess",
+    "Subcutaneous crepitus",
+    "Lower cranial nerve palsies"
+   ],
+   "risk_factors": [
+    "Dental infection",
+    "Diabetes mellitus",
+    "HIV infection",
+    "Agranulocytosis",
+    "Immunosuppressive therapy",
+    "Chemotherapy"
+   ],
+   "differential_diagnoses": [
+    "Tubercular cold abscess"
+   ],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Contrast enhanced CT scan of head and neck",
+     "purpose": "Standard in evaluation of neck space infections"
+    },
+    {
+     "name": "Lateral x-ray neck",
+     "purpose": "Prevertebral soft tissue thickening assessment, demonstration of foreign bodies, subcutaneous air, air fluid levels, and erosion of vertebrae when CT is unavailable"
+    },
+    {
+     "name": "Ultrasound neck",
+     "purpose": "Suggest abscess and guide aspiration attempts when CT is unavailable"
+    },
+    {
+     "name": "Total and differential leukocyte count",
+     "purpose": "Blood evaluation"
+    },
+    {
+     "name": "Blood sugar",
+     "purpose": "Blood evaluation"
+    },
+    {
+     "name": "Blood urea",
+     "purpose": "Blood evaluation"
+    },
+    {
+     "name": "Abscess cultures with Gram stain",
+     "purpose": "Direct antimicrobial therapy"
+    },
+    {
+     "name": "Anaerobic culture",
+     "purpose": "Direct antimicrobial therapy when available"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "benzylpenicillin",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Neck space infection",
+     "patient_group": "",
+     "notes": "Used in combination with an aminoglycoside and metronidazole or clindamycin"
+    },
+    {
+     "drug": "metronidazole",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Neck space infection",
+     "patient_group": "",
+     "notes": "Used in combination with crystalline penicillin and an aminoglycoside"
+    },
+    {
+     "drug": "clindamycin",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Neck space infection",
+     "patient_group": "",
+     "notes": "Used as an alternative in combination therapy"
+    }
+   ],
+   "non_drug_management": [
+    "Hospitalization as an emergency for close watch and intensive management",
+    "Airway management including endotracheal intubation or tracheostomy",
+    "Correction of fluid and electrolyte imbalance",
+    "Incision and drainage (intraoral for peritonsillar abscess, external approach for all other abscesses)"
+   ],
+   "management_steps": [
+    "Cautiously assess the airway and secure if compromised using endotracheal intubation or tracheostomy.",
+    "Immediately gain intravenous access for hydration, broad spectrum antibiotics, and pain killers.",
+    "Transfer the patient to a hospital with a facility for surgical drainage."
+   ],
+   "red_flags": [
+    "Breathing difficulty",
+    "Trismus",
+    "Torticollis/ neck stiffness",
+    "Subcutaneous crepitus and skin discolouration or blisters suggest necrotizing fibrofascitis",
+    "Toxaemia",
+    "Lower cranial nerve palsy",
+    "Facial puffiness suggestive of venous thrombosis",
+    "Mediastinal extension"
+   ],
+   "referral_criteria": [
+    "Breathing difficulty",
+    "Trismus",
+    "Torticollis/ neck stiffness",
+    "Subcutaneous crepitus and skin discolouration or blisters",
+    "Toxaemia",
+    "Lower cranial nerve palsy",
+    "Facial puffiness suggestive of venous thrombosis",
+    "Mediastinal extension"
+   ],
+   "complications": [
+    "Necrotizing fibrofascitis",
+    "Abscess formation",
+    "Airway compromise",
+    "Mediastinal spread",
+    "Venous thrombosis"
+   ],
+   "follow_up": [
+    "Complete resolution of infection and follow up to ensure no recurrence",
+    "Treatment of initial cause of infection in tooth or tonsil",
+    "Consider cold tonsillectomy for patients with history of multiple episodes of tonsillar abscess"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "page_id": "45b2eb2f0c4b6099",
+ "doc_title": "Adult Pleural Tuberculosis",
+ "specialty": "Adult Extrapulmonary Tuberculosis",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964689_5_plural_tb_18032022.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Adult Pleural Tuberculosis",
+   "icd10": "A15.6",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Fever",
+    "Pleuritic chest pain",
+    "Cough",
+    "Breathlessness",
+    "Anorexia",
+    "Weight loss"
+   ],
+   "clinical_signs": [
+    "Dullness to percussion",
+    "Decreased/absent breath sound"
+   ],
+   "risk_factors": [
+    "History of TB contact"
+   ],
+   "differential_diagnoses": [
+    "Transudative effusion",
+    "Exudative effusion (bacterial, malignancy)"
+   ],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "CXR",
+     "purpose": "To confirm pleural effusion"
+    },
+    {
+     "name": "Sputum for AFB/NAAT",
+     "purpose": "Essential diagnostic evaluation"
+    },
+    {
+     "name": "Thoracentesis (ultrasound-assisted)",
+     "purpose": "Essential diagnostic evaluation"
+    },
+    {
+     "name": "Pleural fluid analysis",
+     "purpose": "Cell count (total and differential), Protein, Glucose, Gram stain, Bacterial cultures, Stain for acid-fast bacilli, Adenosine deaminase (ADA), NAAT, Cytology evaluation"
+    },
+    {
+     "name": "CT chest",
+     "purpose": "Before pleural biopsy"
+    },
+    {
+     "name": "Pleural biopsy (image-guided/thoracoscopic)",
+     "purpose": "If diagnosis is uncertain"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "anti-TB treatment",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Sputum or pleural fluid positive for AFB or NAAT, or pleural fluid ADA >=70 U/L, or empiric therapy based on criteria",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Therapeutic pleural tap can be done under ultrasound assistance if the effusion is large, and the patient is breathless"
+   ],
+   "management_steps": [
+    "Perform sputum examination and thoracentesis for pleural effusion.",
+    "Initiate anti-TB treatment if sputum or pleural fluid is positive for AFB or NAAT.",
+    "Measure pleural fluid ADA to guide further management.",
+    "If pleural fluid ADA is < 40 U/L, perform pleural biopsy and treat based on results.",
+    "If pleural fluid ADA is 40-69 U/L and patient is age <40 years, has fever, is a non-smoker, and alternate etiology is unlikely, initiate empiric anti-TB therapy.",
+    "If pleural fluid ADA is >=70 U/L, initiate empiric anti-TB therapy."
+   ],
+   "red_flags": [],
+   "referral_criteria": [
+    "Facility for ultrasound assistance is not available",
+    "Diagnosis is not established after thoracentesis and facilities for pleural biopsy is not available",
+    "Drug-resistant TB is detected: according to NTEP",
+    "Worsening pleural effusion on follow up"
+   ],
+   "complications": [
+    "Paradoxical reaction",
+    "Drug-resistant TB",
+    "Alternative etiology"
+   ],
+   "follow_up": [
+    "Most patients who respond to treatment will have improvement in their general condition by 2 weeks, and significant improvement in pleural effusion by 4-8 weeks",
+    "A follow up CXR at 4-8 weeks after starting ATT is useful to assess progress"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

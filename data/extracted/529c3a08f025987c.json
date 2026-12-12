@@ -1,0 +1,477 @@
+{
+ "page_id": "529c3a08f025987c",
+ "doc_title": "1793170680_1725444938_stw_manual_v1_stw_i",
+ "specialty": "STWs Volume I",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1793170680_1725444938_stw_manual_v1_stw_i.pdf",
+ "page_no": 64,
+ "conditions": [
+  {
+   "name": "Acute Upper Respiratory Infection",
+   "icd10": "J00-06",
+   "synonyms": [
+    "Acute URI",
+    "Respiratory catarrh"
+   ],
+   "patient_groups": [
+    "adults"
+   ],
+   "definition": "",
+   "symptoms": [
+    "Fever",
+    "tachycardia",
+    "pharyngitis",
+    "suffusion of eyes",
+    "rhinitis",
+    "hoarse voice"
+   ],
+   "clinical_signs": [
+    "Normal respiratory system examination"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Total and differential count",
+     "purpose": "In suspected flu"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Paracetamol",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Symptomatic treatment for fever, myalgia",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "chlorphenamine",
+     "dose": "4 mg",
+     "route": "oral",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Severe runny nose or sneezing",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "amoxicillin",
+     "dose": "500 mg",
+     "route": "oral",
+     "frequency": "tid",
+     "duration": "5 days",
+     "line_of_therapy": "",
+     "indication": "Acute follicular tonsillitis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ampicillin",
+     "dose": "500 mg",
+     "route": "oral",
+     "frequency": "tid",
+     "duration": "5 days",
+     "line_of_therapy": "",
+     "indication": "Acute follicular tonsillitis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "erythromycin estolate",
+     "dose": "250 mg",
+     "route": "oral",
+     "frequency": "q 6 hrly",
+     "duration": "5 days",
+     "line_of_therapy": "",
+     "indication": "Acute follicular tonsillitis in penicillin sensitive individuals",
+     "patient_group": "",
+     "notes": "with food"
+    }
+   ],
+   "non_drug_management": [
+    "Rest",
+    "Oral fluids (plenty)"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [
+    "Suspected epidemic flu with history of recent travel, symptoms of upper respiratory infection, diarrhoea, myalgia, breathlessness"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Acute Bronchitis",
+   "icd10": "J40",
+   "synonyms": [],
+   "patient_groups": [
+    "adults"
+   ],
+   "definition": "",
+   "symptoms": [
+    "Fever",
+    "tachycardia"
+   ],
+   "clinical_signs": [
+    "Wheeze on respiratory system exam"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [
+    "Acute exacerbation of asthma",
+    "Acute exacerbation of COPD"
+   ],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Total and differential count",
+     "purpose": "If sputum is purulent"
+    },
+    {
+     "name": "X-ray chest PA view",
+     "purpose": ""
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Paracetamol",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Symptomatic treatment for fever",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "salbutamol",
+     "dose": "5mg/ 2.5ml",
+     "route": "inhaled",
+     "frequency": "6-8 hourly",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Inhaled bronchodilators",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "amoxicillin",
+     "dose": "500 mg",
+     "route": "oral",
+     "frequency": "tid",
+     "duration": "5 days",
+     "line_of_therapy": "",
+     "indication": "If there is purulent sputum and polymorphonuclear leukocytosis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "erythromycin estolate",
+     "dose": "250 mg",
+     "route": "oral",
+     "frequency": "q 6 hrly",
+     "duration": "5 days",
+     "line_of_therapy": "",
+     "indication": "If there is purulent sputum and polymorphonuclear leukocytosis in penicillin sensitive individuals",
+     "patient_group": "",
+     "notes": "with food"
+    }
+   ],
+   "non_drug_management": [
+    "Oral fluids (plenty)"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Community-Acquired Pneumonia",
+   "icd10": "J09-J18",
+   "synonyms": [
+    "CAP"
+   ],
+   "patient_groups": [
+    "adults"
+   ],
+   "definition": "",
+   "symptoms": [
+    "Cough with yellow/rusty sputum",
+    "Breathlessness",
+    "Pleuritic chest pain",
+    "Malaise, myalgia, arthralgia",
+    "Extra pulmonary symptoms"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [
+    "TB",
+    "Pneumonia",
+    "Airway disease",
+    "Diabetes",
+    "Chronic steroid use"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "CRB-65 score for mortality risk assessment"
+   ],
+   "severity_classification": [
+    "Low Risk: CRB-65 score 0",
+    "Intermediate Risk: CRB-65 score 1-2",
+    "High Risk: CRB-65 score 3-4"
+   ],
+   "investigations": [
+    {
+     "name": "Chest radiogram",
+     "purpose": "Preliminary"
+    },
+    {
+     "name": "Pulse oximetry",
+     "purpose": "Desirable in outpatients"
+    },
+    {
+     "name": "Sputum microbiology",
+     "purpose": "In suspected PTB and non-response after 48 hours of antibiotics"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "amoxicillin",
+     "dose": "500 mg",
+     "route": "oral",
+     "frequency": "TDS",
+     "duration": "5 days",
+     "line_of_therapy": "",
+     "indication": "Without comorbidities",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "erythromycin",
+     "dose": "250 mg",
+     "route": "oral",
+     "frequency": "QID",
+     "duration": "5 days",
+     "line_of_therapy": "",
+     "indication": "Without comorbidities",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "doxycycline",
+     "dose": "100 mg",
+     "route": "oral",
+     "frequency": "BD",
+     "duration": "5 days",
+     "line_of_therapy": "",
+     "indication": "Without comorbidities",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "amoxicillin",
+     "dose": "500 mg",
+     "route": "oral",
+     "frequency": "TDS",
+     "duration": "7-10 days",
+     "line_of_therapy": "",
+     "indication": "With comorbidities",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "azithromycin",
+     "dose": "500 mg",
+     "route": "oral",
+     "frequency": "OD",
+     "duration": "7-10 days",
+     "line_of_therapy": "",
+     "indication": "With comorbidities",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cefotaxime",
+     "dose": "2 grams",
+     "route": "IV",
+     "frequency": "TID",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Hospitalized non-ICU setting with suspected atypical pathogens, other end organ disease, diabetes, malignancy, severe CAP, use of antibiotics in past 3 months",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ceftriaxone",
+     "dose": "1 gram",
+     "route": "IV",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Hospitalized non-ICU setting with risk factors",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "amoxicillin-clavulanic acid",
+     "dose": "1.2 grams",
+     "route": "IV",
+     "frequency": "TID",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Hospitalized non-ICU setting with risk factors",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "azithromycin",
+     "dose": "500 mg",
+     "route": "oral",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Combination therapy in hospitalized non-ICU setting with risk factors",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "clarithromycin",
+     "dose": "500 mg",
+     "route": "oral",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Combination therapy in hospitalized non-ICU setting with risk factors",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cefepime",
+     "dose": "1 G",
+     "route": "IV",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Hospitalized ICU setting with suspected P. aeruginosa",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ceftazidime",
+     "dose": "2 G",
+     "route": "IV",
+     "frequency": "TID",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Hospitalized ICU setting with suspected P. aeruginosa",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "piperacillin-tazobactam",
+     "dose": "4.5 G",
+     "route": "IV",
+     "frequency": "QID",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Hospitalized ICU setting with suspected P. aeruginosa",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cefoperazone-sulbactam",
+     "dose": "1.5 G",
+     "route": "IV",
+     "frequency": "TID",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Hospitalized ICU setting with suspected P. aeruginosa",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "meropenem",
+     "dose": "1 g",
+     "route": "IV",
+     "frequency": "TID",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Hospitalized ICU setting with suspected P. aeruginosa",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "amikacin",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Combination therapy for suspected P. aeruginosa",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "levofloxacin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Combination therapy for suspected P. aeruginosa",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "moxifloxacin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Combination therapy for suspected P. aeruginosa",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Non-invasive ventilation may be used in patients with CAP and acute respiratory failure"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Frank hemoptysis",
+    "Signs of respiratory failure",
+    "Confusion/disorientation",
+    "Hypothermia (core temperature < 36 C)"
+   ],
+   "referral_criteria": [
+    "Frank hemoptysis and /or Signs of respiratory failure",
+    "CRB-65 score > 1",
+    "Oxygen saturation by pulse oximetry <= 92% (patients <= 50 yrs) OR < 90% (patients > 50 yrs)",
+    "Multi-lobar consolidation on chest X-ray",
+    "Confusion/disorientation",
+    "Hypothermia (core temperature < 36 C)"
+   ],
+   "complications": [],
+   "follow_up": [
+    "Accepting orally, afebrile and hemodynamically stable for a period of at least 48 h for discharge"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "Do not give corticosteroids unless other medical indications present",
+    "Do not give fluoroquinolones as they have anti-tubercular activity"
+   ]
+  }
+ ]
+}

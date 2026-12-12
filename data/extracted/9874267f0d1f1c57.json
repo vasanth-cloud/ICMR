@@ -1,0 +1,111 @@
+{
+ "page_id": "9874267f0d1f1c57",
+ "doc_title": "Neonatal Jaundice",
+ "specialty": "Neonatology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568620_neonatal_jaundice.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Neonatal jaundice",
+   "icd10": "P59.9",
+   "synonyms": [],
+   "patient_groups": [
+    "Infants >= 35 weeks"
+   ],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Gestation < 38 weeks",
+    "Previous sibling requiring treatment for jaundice",
+    "Blood group incompatibility (ABO/Rh)",
+    "High prevalence of G6PD deficiency",
+    "Exclusively breast fed baby with weight loss >3% per day; or >10% cumulative",
+    "Total serum bilirubin (TSB) / Transcutaneous bilirubin (TcB) value in the high/ high-intermediate risk zone"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [
+    "Kramer Zone 1: Face and neck, Approx serum bilirubin 4 to 6 mg/dL",
+    "Kramer Zone 2: Chest and upper abdomen, Approx serum bilirubin 8 to 10 mg/dL",
+    "Kramer Zone 3: Lower abdomen and thighs, Approx serum bilirubin 12 to 14 mg/dL",
+    "Kramer Zone 4: Legs and arms/ forearms, Approx serum bilirubin 15 to 18 mg/dL",
+    "Kramer Zone 5: Palms and soles, Approx serum bilirubin >15 to 20 mg/dL"
+   ],
+   "investigations": [
+    {
+     "name": "Blood type and DCT",
+     "purpose": "if mother is 'O' or Rh -ve"
+    },
+    {
+     "name": "G6PD status",
+     "purpose": ""
+    },
+    {
+     "name": "Peripheral smear and reticulocyte count",
+     "purpose": ""
+    },
+    {
+     "name": "Total serum bilirubin (TSB)",
+     "purpose": "Determine if baby requires phototherapy/EBT"
+    },
+    {
+     "name": "Transcutaneous bilirubin (TcB)",
+     "purpose": "Assess bilirubin level if available"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [
+    "Start Intensive Phototherapy",
+    "Keep the baby naked (only small nappy to cover the genitalia and eye covers)",
+    "Place the baby close to the lights",
+    "Phototherapy can be interrupted for feeding and clinical procedures",
+    "Encourage frequent breastfeeding",
+    "Monitor temperature regularly",
+    "Maintain equipment as per manufacturer's instructions",
+    "Exchange blood transfusion (EBT)"
+   ],
+   "management_steps": [
+    "Examine the baby in bright natural/white fluorescent light making sure the baby is naked and no yellow/off white background.",
+    "Assess if the baby has serious jaundice.",
+    "Start intensive phototherapy if the infant has serious jaundice, document serum bilirubin simultaneously, and prepare for exchange blood transfusion if signs of acute bilirubin encephalopathy are present.",
+    "Determine if baby requires phototherapy or exchange blood transfusion based on TSB cut-offs.",
+    "Continue visual assessment or TcB every 12 to 24 hrs till discharge if no serious jaundice and TSB measurement is not required.",
+    "Stop phototherapy when TSB falls below 13-14 mg/dL or 2 mg/dL below cut-off."
+   ],
+   "red_flags": [
+    "Visible jaundice in first 24 hrs",
+    "Yellow palms and soles anytime",
+    "Signs of acute bilirubin encephalopathy (ABE) like poor suck/feeding, lethargy, hypotonia",
+    "Abnormal posturing such as arching, retrocollis, opisthotonus, convulsion, fever, high pitched cry"
+   ],
+   "referral_criteria": [],
+   "complications": [
+    "Acute bilirubin encephalopathy",
+    "Brain damage"
+   ],
+   "follow_up": [
+    "Clinical examination every 12 hrs during the initial 3 to 5 days of life",
+    "Continue visual assessment/TcB every 12 to 24 hrs till discharge",
+    "Frequency of repeat TSB measurement depends on cause, severity, age and gestation",
+    "Hemolytic jaundice repeat TSB: 6 to 8 hourly during initial 24 to 48 hrs",
+    "Non-hemolytic jaundice repeat TSB: 12-24 hourly",
+    "If discharged before 72 hrs, follow up at 48 to 72 hrs after discharge"
+   ],
+   "prevention": [
+    "Reinforce breastfeeding at discharge",
+    "Do pre-discharge risk assessment"
+   ],
+   "dos_and_donts": [
+    "Encourage frequent breastfeeding",
+    "Avoid exposure to naphthalene balls",
+    "Complete evaluation of newborn is important to evaluate for risk factors and underlying causes",
+    "Do pre-discharge risk assessment",
+    "Sunlight should not be used for treatment of hyperbilirubinemia",
+    "Do not rely on visual assessment/ TcB while the baby is under phototherapy",
+    "Do not give phenobarbitone for treatment of hyperbilirubinemia",
+    "Do not stop breastfeeding"
+   ]
+  }
+ ]
+}

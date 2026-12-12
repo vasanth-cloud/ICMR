@@ -1,0 +1,105 @@
+{
+ "page_id": "4a8ddd885fe437da",
+ "doc_title": "1733131850_stw_vol_3_20222",
+ "specialty": "STWs Volume III",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1733131850_stw_vol_3_20222.pdf",
+ "page_no": 44,
+ "conditions": [
+  {
+   "name": "Female infertility",
+   "icd10": "N97",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Infertility is a disease of the male or female reproductive system defined by the failure to achieve a pregnancy after 12 months or more of regular unprotected sexual intercourse in women < 35 years of age or within 6 months in women > 35 years of age",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Women > 35 years",
+    "Women > 40 years",
+    "Oligomenorrhea or amenorrhea",
+    "Known or suspected uterine, tubal, or peritoneal disease",
+    "History of tubal/ovarian surgery",
+    "History of chemotherapy/radiotherapy",
+    "Any female with endometriosis",
+    "Known or suspected male infertility"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Baseline ultrasound (Transvaginal ultrasound)",
+     "purpose": "To assess uterus, adnexa, ovary, and pouch of Douglas"
+    },
+    {
+     "name": "Hysterosalpingography (HSG)",
+     "purpose": "Test for tubal patency"
+    },
+    {
+     "name": "Endometrial aspiration for AFB/PCR",
+     "purpose": "To rule out tuberculosis"
+    },
+    {
+     "name": "Serum AMH",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "Viral markers: HIV, HBsAg, HCV",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "VDRL",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "Rubella IgM/IgG",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "Day 2/3 FSH, LH",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "Serum TSH, Prolactin",
+     "purpose": "Optional investigation"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [
+    "Hysteroscopic management like Polypectomy, Septum resection, Adhesiolysis",
+    "Laparoscopic/open surgery like Myomectomy if distorting the cavity, Adeno-myomectomy",
+    "Salpingectomy/Clipping",
+    "Laparoscopy with chromo-pertubation",
+    "Intrauterine insemination (IUI)",
+    "In vitro fertilization (IVF)",
+    "Intracytoplasmic sperm injection (ICSI)"
+   ],
+   "management_steps": [
+    "Perform history taking, physical examination, and essential investigations including baseline transvaginal ultrasound and test for tubal patency.",
+    "Evaluate based on specific factors of infertility: tubal status, ovulatory status, and uterine factor.",
+    "For tubal factor with bilateral tubes blocked, perform confirmatory laparoscopy with chromo-pertubation and proceed to IVF/ICSI if tubes remain blocked.",
+    "For patent tubes, perform ovulation stimulation plus or minus IUI for 3 to 6 cycles; if failed, proceed to IVF/ICSI.",
+    "For hydrosalpinx present, perform prior counselling, consent, discussion regarding future fertility treatment plan and cost, followed by salpingectomy/clipping.",
+    "For ovulatory status with normo-gonadotropic normogonadism, perform ovulation induction plus or minus IUI for 3 to 6 cycles, and if failed proceed to IVF/ICSI.",
+    "For hypogonadotropic hypogonadism, use gonadotropins with or without IUI/IVF.",
+    "For hypergonadotropic hypogonadism or poor ovarian reserve, use IVF/ICSI individualized with either self or donor oocyte.",
+    "For uterine factor cavity pathology, perform hysteroscopic management like polypectomy, septum resection, or adhesiolysis.",
+    "For uterine factor myometrium pathology, perform laparoscopic or open surgery such as myomectomy or adeno-myomectomy if required.",
+    "If surgical correction failed for uterine factor, perform IVF followed by surrogacy."
+   ],
+   "red_flags": [
+    "Oligomenorrhea or amenorrhea",
+    "History of chemotherapy/radiotherapy",
+    "Known or suspected uterine, tubal, or peritoneal disease"
+   ],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [
+    "Always keep in mind age of the female as it is the most important prognostic factor",
+    "Prior counselling, consent, discussion regarding future fertility treatment plan and cost is required"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

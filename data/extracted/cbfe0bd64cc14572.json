@@ -1,0 +1,100 @@
+{
+ "page_id": "cbfe0bd64cc14572",
+ "doc_title": "Hernia in children/ Congenital Hernia",
+ "specialty": "Paediatric Surgery",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569368_congenital_inguinal_hernias.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Congenital inguinal hernia",
+   "icd10": "K46",
+   "synonyms": [],
+   "patient_groups": [
+    "children",
+    "new-borns",
+    "preterm new-borns"
+   ],
+   "definition": "Condition wherein the processus vaginalis fails to obliterate after descent of the respective testis resulting in protrusion of bowel, omentum or other intra-abdominal contents into the inguinal canal or beyond.",
+   "symptoms": [
+    "Swelling located in groin, labia, scrotum or inguino-scrotal, intermittent, reducible or irreducible, more prominent upon straining or crying",
+    "Abdominal distention, obstipation or vomiting (bilious or non-bilious) when the hernia is obstructed or incarcerated",
+    "Constitutional symptoms when the hernia is incarcerated, and the bowel perforated"
+   ],
+   "clinical_signs": [
+    "Swelling: Inguinal or inguinoscrotal (inguinolabial), reducible (with or without gurgling sound) or irreducible, cough impulse",
+    "Silk glove sign: Palpable silky thickening of cord"
+   ],
+   "risk_factors": [
+    "Contralateral inguinal hernia: Upto 20% of patients may have synchronous contralateral inguinal hernia",
+    "Aggravating factors: In males with bilateral inguinal hernia (especially if associated with umbilical hernia), lower urinary tract outflow obstruction must be ruled out; connective tissue disorders, etc"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Hemogram",
+     "purpose": "Essential pre-anaesthesia assessment"
+    },
+    {
+     "name": "Serum electrolytes",
+     "purpose": "Essential pre-anaesthesia assessment"
+    },
+    {
+     "name": "Ultrasonography",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "Karyotype",
+     "purpose": "Desirable in all female inguinal hernias to rule out complete androgen insensitivity syndrome"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Uncomplicated inguinal hernia",
+     "patient_group": "",
+     "notes": "Inguinal herniotomy or laparoscopic repair under general anaesthesia"
+    }
+   ],
+   "non_drug_management": [
+    "Inguinal herniotomy or laparoscopic repair under general anaesthesia",
+    "Simple reduction or laparoscopic reduction for irreducible hernias",
+    "Bowel repair/ resection-anastomosis for vascular compromise of bowel",
+    "In female hernia, the sac should be opened and inspected for presence of fallopian tube which must be preserved",
+    "Insert NG in children with complicated hernia with peritonitis and initiate reduction"
+   ],
+   "management_steps": [
+    "The primary/ community/ district health centre should make the diagnosis, explain the danger signs to the parents and refer the patient to a higher centre with defined infrastructure.",
+    "For uncomplicated cases, perform lap repair of hernia along with herniotomy or herniotomy by inguinal approach.",
+    "For irreducible hernia with no signs of peritonitis, attempt reduction with sedation.",
+    "If reduction is successful, perform herniotomy after 24-48 hours.",
+    "If reduction is not successful, perform urgent surgery.",
+    "For irreducible hernia with features of peritonitis, stabilize followed by urgent surgery."
+   ],
+   "red_flags": [
+    "Irreducibility of swelling in isolation or associated with irritable, inconsolable child",
+    "Distention of abdomen and obstipation",
+    "Bilious vomiting",
+    "Unilateral, swollen and erythematous labia: may suggest torsion of ovary",
+    "Peritonitis"
+   ],
+   "referral_criteria": [
+    "The primary/ community/ district health centre should refer the patient to a higher centre with defined infrastructure after making the diagnosis and explaining danger signs.",
+    "Children with complicated hernia with peritonitis must be referred to a higher facility immediately after inserting NG and initiating reduction."
+   ],
+   "complications": [],
+   "follow_up": [
+    "The first follow-up after discharge should be with the operating surgeon.",
+    "Subsequent follow-up may be with the primary health centre close to the residence of the patient subject to approval by the operative surgeon."
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

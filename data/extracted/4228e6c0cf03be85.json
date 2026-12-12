@@ -1,0 +1,79 @@
+{
+ "page_id": "4228e6c0cf03be85",
+ "doc_title": "Cutaneous Tuberculosis",
+ "specialty": "Adult Extrapulmonary Tuberculosis",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964688_7_skin_tuberculosis_18032022.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Cutaneous Tuberculosis",
+   "icd10": "A18.4",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Tuberculosis affecting the skin and subcutaneous tissues.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Extracutaneous involvement",
+    "Lymph node & lungs involvement",
+    "Other organ systems involvement (bones, GIT & CNS)"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Histopathology",
+     "purpose": "Granulomas with epithelioid histiocytes & Langerhans - type giant cells"
+    },
+    {
+     "name": "FNAC",
+     "purpose": "If indicated / from the indurated part of lesion"
+    },
+    {
+     "name": "IGRA/PCR",
+     "purpose": "Not recommended for diagnosis"
+    },
+    {
+     "name": "Chest X-ray",
+     "purpose": "Essential screening for systemic involvement"
+    },
+    {
+     "name": "Culture",
+     "purpose": "From biopsy sample (Not swab)"
+    },
+    {
+     "name": "Mantoux Test",
+     "purpose": "Used in diagnostic algorithm when histology is equivocal and culture is negative"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [
+    "Similar to Pulmonary TB as per NTEP",
+    "DR-TB to be kept in mind",
+    "No role of steroids, oral or topical, in management of CT"
+   ],
+   "management_steps": [
+    "Suspected TB case based on presence of clinical signs",
+    "Perform skin biopsy for histopathology plus culture plus CXR",
+    "Refer to dermatologist with expertise in cutaneous TB",
+    "If histology is diagnostic and/or culture positive, treat for cutaneous TB",
+    "If histology is equivocal and culture negative, perform Mantoux Test",
+    "If Mantoux is positive, treat for cutaneous TB",
+    "If histology negative and culture negative, do not treat"
+   ],
+   "red_flags": [],
+   "referral_criteria": [
+    "Refer to dermatologist with expertise in cutaneous TB",
+    "If no response after 8 weeks, consider alternate diagnosis/DR-TB and refer to higher centre"
+   ],
+   "complications": [],
+   "follow_up": [
+    "1st follow-up after 4-6 weeks; majority improves",
+    "If no response after 8 weeks, evaluate for alternate diagnosis/DR-TB"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

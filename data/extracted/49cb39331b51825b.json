@@ -1,0 +1,165 @@
+{
+ "page_id": "49cb39331b51825b",
+ "doc_title": "Gall Stone Disease",
+ "specialty": "General Surgery",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567742_gall_stone_disease.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Gall stone disease",
+   "icd10": "K80.20",
+   "synonyms": [
+    "GSD"
+   ],
+   "patient_groups": [],
+   "definition": "Presentation of a patient with gall stone disease categorized into asymptomatic, symptomatic, and complicated forms.",
+   "symptoms": [
+    "Pain",
+    "Biliary colic- slowly progressive, constant pain in right upper quadrant or mid - epigastrium, crescendo-decrescendo pattern",
+    "Acute cholecystitis - prolonged pain more than biliary colic, (> 24 hrs) associated with fever",
+    "Nausea or vomiting",
+    "Dyspepsia",
+    "Flatulence",
+    "Food intolerance",
+    "Jaundice - GB stone impacted at the neck or hartmann’s pouch that compresses CBD",
+    "Acute cholangitis - pain, fever, jaundice"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Suspected malignancy",
+    "GB polyp > 1cm",
+    "Porcelain GB",
+    "Chronic hemolytic anemia",
+    "Transplant patient especially (cardiac transplant)",
+    "Calculi > 3cm",
+    "Multiple small stones",
+    "Paediatric gall stones",
+    "Calculi > 2 cm",
+    "Calculi < 3mm, patent cystic duct",
+    "Diabetes mellitus",
+    "Non functioning GB"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "USG abdomen",
+     "purpose": "Investigation of choice (sensitivity-95%) to look for status of gall bladder and characteristic distal acoustic shadow, status of liver/ CBD/ Intra hepatic biliary radicle dilatation (IHBRD), and other intra abdominal pathology like renal stones, ovarian pathology etc"
+    },
+    {
+     "name": "LFT",
+     "purpose": "Serum bilirubin, SGOT/PT, Alkaline Phosphatase"
+    },
+    {
+     "name": "Amylase, lipase",
+     "purpose": "Assess for pancreatitis"
+    },
+    {
+     "name": "Haemogram, RFT, electrolytes, CXR, RBS, ECG",
+     "purpose": "To distinguish from cardiac pain"
+    },
+    {
+     "name": "MRCP",
+     "purpose": "Indications- jaundice, high ALP, dilated CBD (on USG), suspected CBD stones or mirizzi’s syndrome"
+    },
+    {
+     "name": "DM evaluation",
+     "purpose": "fasting & post prandial blood sugar, HbA1c, sugar charting"
+    },
+    {
+     "name": "Cardiac evaluation",
+     "purpose": "ECHO and other as required"
+    },
+    {
+     "name": "COPD patient evaluation",
+     "purpose": "PFT"
+    },
+    {
+     "name": "Coagulation profile",
+     "purpose": "PT/ INR"
+    },
+    {
+     "name": "Thyroid function test",
+     "purpose": "Evaluation of comorbidities"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "cefotaxime",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Acute cholecystitis conservative management at PHC or district hospital level as part of 3rd generation cephalosporin",
+     "patient_group": "",
+     "notes": "Listed as 3rd generation cephalosporin"
+    },
+    {
+     "drug": "metronidazole",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Acute cholecystitis conservative management at PHC or district hospital level",
+     "patient_group": "",
+     "notes": "Listed as metrogyl"
+    },
+    {
+     "drug": "gentamicin",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Acute cholecystitis conservative management at PHC or district hospital level as part of aminoglycosides",
+     "patient_group": "",
+     "notes": "Listed as aminoglycosides"
+    }
+   ],
+   "non_drug_management": [
+    "Initial resuscitation",
+    "Analgesics",
+    "Bowel rest",
+    "IV hydration",
+    "Surgical consultation",
+    "Early LC - within 24-72 hours (if expertise available) OR Delayed LC - after 6 weeks by experienced lap surgeon",
+    "Cholecystostomy followed by laparoscopic cholecystectomy by experienced laparoscopic surgeon after 6 weeks",
+    "Emergency lap/ open cholecystectomy",
+    "Conservative management"
+   ],
+   "management_steps": [
+    "Convert early in case of doubt in lap cholecystectomy.",
+    "Refer patient early in case of any doubt in post op.",
+    "Manage complicated cases in a tertiary centre after initial resuscitation if possible."
+   ],
+   "red_flags": [
+    "Patient not looking well, non ambulatory, not tolerating orally",
+    "Pain out of proportion / not explained / not responding to analgesics",
+    "Tachycardia, Fall in BP",
+    "Abdominal distention, bile/ blood in drain"
+   ],
+   "referral_criteria": [
+    "Refer patient from PHC to higher centre after initial resuscitation and starting IV antibiotics and analgesics",
+    "Refer to CBD stones STW for concomitant GSD and CBD stones"
+   ],
+   "complications": [
+    "Acute cholecystitis",
+    "Empyema",
+    "Mucocoele",
+    "Acalculous cholecystitis",
+    "Gangrene/ perforation",
+    "Biliary obstruction",
+    "Acute pancreatitis"
+   ],
+   "follow_up": [
+    "Suture removal after 1 week, HPE report",
+    "Continue antibiotics - if mucocele, empyema, diabetic"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

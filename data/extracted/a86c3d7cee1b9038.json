@@ -1,0 +1,84 @@
+{
+ "page_id": "a86c3d7cee1b9038",
+ "doc_title": "Pediatric Cardiology (All)",
+ "specialty": "Pediatric Cardiology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651145_7_pediatric_cardiology_all.pdf",
+ "page_no": 4,
+ "conditions": [
+  {
+   "name": "Pediatric heart failure",
+   "icd10": "I50.9",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Clinical and pathophysiological syndrome that results from inability of the heart to function adequately to meet the metabolic demands of the body",
+   "symptoms": [
+    "Neonate: Lethargy",
+    "Neonate: Fast breathing",
+    "Neonate: Poor suck",
+    "Neonate: Reduced urine output",
+    "Neonate: Cold extremities",
+    "Infant: Rapid and labored breathing",
+    "Infant: Excessive sweating",
+    "Infant: Feeding difficulties (suck-rest-suck cycles)",
+    "Infant: Poor growth",
+    "Infant: Frequent chest infections",
+    "Older children: Breathlessness",
+    "Older children: Effort intolerance",
+    "Older children: Growth retardation",
+    "Older children: Puffiness of face, extremities",
+    "Older children: Abdominal distension"
+   ],
+   "clinical_signs": [
+    "Tachypnea and labored respiratory efforts with intercostal and subcostal recession (RR>60/min in less than 1 year old and >50/min in 1-2 year old)",
+    "Tachycardia (HR>160/min in less than 1 year old, >140/min between 1-2 year old)",
+    "Hepatomegaly",
+    "Auscultation-Crackles at lung bases (limited sensitivity and specificity)",
+    "S3 gallop, murmurs",
+    "Raised JVP (not useful in infants)",
+    "Peripheral edema"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [
+    "Sepsis",
+    "Respiratory distress syndrome",
+    "Inborn errors of metabolism",
+    "Bronchiolitis (infants)"
+   ],
+   "diagnostic_criteria": [],
+   "severity_classification": [
+    "Class I: No symptoms/limitations",
+    "Class II: Mild tachypnea/sweating during feeds in infants/ dyspnoea on exertion in older children but no growth failure",
+    "Class III: Significant tachypnea or sweating during feeds/marked dyspnoea on exertion/prolonged feeding time with growth failure",
+    "Class IV: Symptoms (tachypnoea, retractions, grunting and sweating) even at rest with growth failure"
+   ],
+   "investigations": [
+    {
+     "name": "Chest x-ray",
+     "purpose": "Information on cardiac silhouette, pulmonary vasculature, pulmonary artery dilatation and associated skeletal abnormalities"
+    },
+    {
+     "name": "ECG",
+     "purpose": "Diagnosis of treatable causes of heart failure such as persistent tachyarrhythmia, ALCAPA and, hypocalcemia. Other specific causes such as Pompe's disease, specific forms of cardiac muscle involvement in muscular dystrophy have ECG manifestations"
+    },
+    {
+     "name": "Echocardiogram",
+     "purpose": "Critically important to accurate diagnosis and tailoring response to therapy"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [
+    "Reduced peripheral perfusion",
+    "Reduced urine output",
+    "Elevated lactate levels",
+    "Altered sensorium"
+   ],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

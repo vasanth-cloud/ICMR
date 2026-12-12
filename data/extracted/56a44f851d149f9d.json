@@ -1,0 +1,125 @@
+{
+ "page_id": "56a44f851d149f9d",
+ "doc_title": "Heavy menstrual bleeding",
+ "specialty": "Obstetrics & Gynecology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382529_updatedheavymenstrualbleeding.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Heavy menstrual bleeding",
+   "icd10": "GA20",
+   "synonyms": [
+    "HMB"
+   ],
+   "patient_groups": [
+    "Adolescents",
+    "Women of Reproductive Age",
+    "Post Menopausal"
+   ],
+   "definition": "Heavy menstrual bleeding is excessive menstrual blood loss which interferes with a woman's physical, emotional, social and material quality of life.",
+   "symptoms": [
+    "Heavy menstrual bleeding"
+   ],
+   "clinical_signs": [
+    "Pallor",
+    "Mass abdomen"
+   ],
+   "risk_factors": [
+    "Low parity",
+    "Obesity",
+    "PCOD",
+    "Diabetes"
+   ],
+   "differential_diagnoses": [
+    "Thyroid disorders",
+    "Jaundice",
+    "Bleeding disorders",
+    "Fibroids",
+    "Polyps",
+    "Adenomyosis"
+   ],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Hemoglobin",
+     "purpose": "Assess for anemia and severity"
+    },
+    {
+     "name": "CBC with peripheral smear",
+     "purpose": "Evaluate blood cell counts and morphology"
+    },
+    {
+     "name": "BT / CT",
+     "purpose": "Bleeding time and clotting time assessment"
+    },
+    {
+     "name": "USG of Abdomen & Pelvis",
+     "purpose": "Identify structural abnormalities"
+    },
+    {
+     "name": "Thyroid function test",
+     "purpose": "Rule out thyroid disorders"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Tranexamic acid",
+     "dose": "1g stat slowly followed by oral Tranexamic acid 0.5-1g",
+     "route": "IV / oral",
+     "frequency": "6-8 hourly",
+     "duration": "5 days",
+     "line_of_therapy": "",
+     "indication": "Treatment for acute bleeding episode",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Norethisterone",
+     "dose": "max daily dose 40 mg",
+     "route": "oral",
+     "frequency": "daily in divided doses",
+     "duration": "4-6 cycles",
+     "line_of_therapy": "",
+     "indication": "Hormone therapy",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Medroxyprogesterone acetate",
+     "dose": "max daily dose 40 mg",
+     "route": "oral",
+     "frequency": "daily in divided doses",
+     "duration": "4-6 cycles",
+     "line_of_therapy": "",
+     "indication": "Hormone therapy",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Reassurance",
+    "Hematinics",
+    "Blood transfusion if Hb <7g/dL or acute ongoing blood loss",
+    "Hysterectomy",
+    "Endometrial sampling - D&C / Hysteroscopic guided",
+    "Ablative techniques"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Hb <7g/dL",
+    "Acute ongoing blood loss"
+   ],
+   "referral_criteria": [
+    "If Hb <7g/dL or acute ongoing blood loss refer to higher centre",
+    "If no relief refer to higher centre"
+   ],
+   "complications": [],
+   "follow_up": [
+    "Hormonal therapy to continue for 6 months"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

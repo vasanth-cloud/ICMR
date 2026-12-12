@@ -1,0 +1,176 @@
+{
+ "page_id": "ff174bd291791218",
+ "doc_title": "CTVS (All)",
+ "specialty": "Cardiothoracic and Vascular Surgery(CTVS)",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726643576_6_ctvs_all.pdf",
+ "page_no": 2,
+ "conditions": [
+  {
+   "name": "Acute Aortic Syndrome",
+   "icd10": "",
+   "synonyms": [
+    "Aortic Dissection",
+    "Acute Aortic Dissection"
+   ],
+   "patient_groups": [],
+   "definition": "Acute aortic syndrome encompasses acute aortic conditions including aortic dissection, intramural hematoma, and penetrating aortic ulcer requiring urgent medical and/or surgical management.",
+   "symptoms": [
+    "Unremitting pain"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Chest X-ray",
+     "purpose": "Any evidence of leak: widened mediastinum, pleural collection"
+    },
+    {
+     "name": "CT angiography",
+     "purpose": "Confirmation of diagnosis of dissection, Anatomical extent of dissection, Localization of entry and re-entry tears, Aortic rupture, State of arch vessels, coronary arteries, visceral arteries, renal arteries, and ilio-femoral arteries, State of lungs and kidneys"
+    },
+    {
+     "name": "Transthoracic Echocardiography",
+     "purpose": "Evaluation of aortic valve, Pericardial effusion, Evidence of tamponade, Myocardial function, Mitral and Tricuspid valve function"
+    },
+    {
+     "name": "ECG",
+     "purpose": "Evidence of myocardial ischemia"
+    },
+    {
+     "name": "Vascular Ultrasound",
+     "purpose": "State of axillary, carotid and femoral arteries"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "morphine",
+     "dose": "2-10 mg",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Pain Relief",
+     "patient_group": "",
+     "notes": "Initial medical therapy for acute dissection pain control"
+    },
+    {
+     "drug": "fentanyl",
+     "dose": "10- 50mcg",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Pain Relief",
+     "patient_group": "",
+     "notes": "Initial medical therapy for acute dissection pain control"
+    },
+    {
+     "drug": "labetalol",
+     "dose": "Loading: 20 mg IV in 2 minutes Maintenance: 1-2 mg/minute",
+     "route": "IV",
+     "frequency": "continuous maintenance",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Control of BP and Heart Rate",
+     "patient_group": "",
+     "notes": "Hypersensitivity, Severe asthma, Heart block, Uncompensated heart failure, Severe chronic obstructive pulmonary disease, Severe Aortic Regurgitation (avoid extreme bradycardia)"
+    },
+    {
+     "drug": "esmolol",
+     "dose": "Loading: 250-500 ug/kg in one minute Maintenance: 50-100 ug/kg/min (maximum upto 300 ug/kg/min)",
+     "route": "IV",
+     "frequency": "continuous maintenance",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Control of BP and Heart Rate",
+     "patient_group": "",
+     "notes": "Hypersensitivity, Severe asthma, Heart block, Uncompensated heart failure, Severe chronic obstructive pulmonary disease, Severe Aortic Regurgitation (avoid extreme bradycardia)"
+    },
+    {
+     "drug": "metoprolol",
+     "dose": "Loading dose: 5mg IV over 2min, up to 3 doses; Maintenance dose: 3-5 mg every hour",
+     "route": "IV",
+     "frequency": "every 3 hour",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Control of BP and Heart Rate",
+     "patient_group": "",
+     "notes": "Hypersensitivity, Severe asthma, Heart block, Uncompensated heart failure, Severe chronic obstructive pulmonary disease, Severe Aortic Regurgitation (avoid extreme bradycardia)"
+    },
+    {
+     "drug": "diltiazem",
+     "dose": "Loading dose: 0.25 mg/kg over 2 to 5 min, Maintenance dose: 5mg/h IV infusion",
+     "route": "IV",
+     "frequency": "hourly infusion",
+     "duration": "",
+     "line_of_therapy": "second-line",
+     "indication": "Both Systolic BP and Heart Rate are high in addition to beta blocker",
+     "patient_group": "",
+     "notes": "Hypersensitivity, Atrioventricular block, Sick sinus syndrome, Ventricular dysfunction, Pulmonary congestion"
+    },
+    {
+     "drug": "nicardipine",
+     "dose": "2.5-15 mg/hour IV infusion",
+     "route": "IV",
+     "frequency": "hourly infusion",
+     "duration": "",
+     "line_of_therapy": "second-line",
+     "indication": "Both Systolic BP and Heart Rate are high in addition to beta blocker",
+     "patient_group": "",
+     "notes": "Pulmonary congestion"
+    },
+    {
+     "drug": "nitroprusside",
+     "dose": "0.3-0.5 ug/kg/min (Maximum upto 10 ug/kg/min)",
+     "route": "IV",
+     "frequency": "continuous infusion",
+     "duration": "",
+     "line_of_therapy": "second-line",
+     "indication": "Heart Rate controlled and Systolic BP high in addition to beta blocker",
+     "patient_group": "",
+     "notes": "Hypersensitivity"
+    }
+   ],
+   "non_drug_management": [
+    "Surgery is life-saving procedure in case of acute Type A dissection",
+    "Thoracic Endo-vascular Aortic Repair (TEVAR)",
+    "Optimal medical therapy"
+   ],
+   "management_steps": [
+    "Initial management of dissection is directed at pain control and limiting the propagation of dissection by reducing the aortic wall stress.",
+    "Initial medical treatment with beta blockers controls heart rate and blood pressure.",
+    "Start with Beta blocker and pain relief with IV Morphine or Fentanyl.",
+    "If both systolic BP and heart rate are high, add calcium channel blocker.",
+    "If heart rate is controlled but systolic BP is high, add vasodilator (Nitroprusside)."
+   ],
+   "red_flags": [
+    "Unremitting pain",
+    "Persistent, un-controlled hypertension",
+    "Hemodynamic instability",
+    "Rupture/Impending rupture/Leak",
+    "Rapid Aortic Expansion",
+    "Malperfusion",
+    "Retrograde Ascending aortic dissection",
+    "Aneurysmal dilatation (>5.5 cm)"
+   ],
+   "referral_criteria": [
+    "Dissection patients need management at specialized centers. Hence, after initiation of medical therapy, patient should be referred to specialized centre as soon as possible."
+   ],
+   "complications": [
+    "Aortic rupture",
+    "Pericardial effusion",
+    "Tamponade",
+    "Myocardial ischemia",
+    "Mesenteric ischemia",
+    "Gangrene",
+    "Sepsis"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

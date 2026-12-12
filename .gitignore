@@ -1,0 +1,22 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Large raw data (re-downloadable via scripts)
+data/raw/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Regenerable / large artefacts
+data/*.npz
+data/graph/
+data/log_*.txt
+data/extract_log*.txt

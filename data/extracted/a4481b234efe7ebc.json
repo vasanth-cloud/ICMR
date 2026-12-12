@@ -1,0 +1,75 @@
+{
+ "page_id": "a4481b234efe7ebc",
+ "doc_title": "1733131852_stw_vol_4_2024",
+ "specialty": "STWs Volume IV",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1733131852_stw_vol_4_2024.pdf",
+ "page_no": 34,
+ "conditions": [
+  {
+   "name": "Intertrochanteric femoral fractures",
+   "icd10": "S72.14",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Extracapsular fractures of the proximal femur that occur between the greater and lesser trochanter",
+   "symptoms": [
+    "Severe pain in the hip after fall/Road Traffic Accident (RTA)",
+    "Limb in a deformed position (usually external rotation)",
+    "Unable to move and stand on the injured limb",
+    "Bruising and swelling around the hip",
+    "Tenderness at trochanteric level"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Osteoporosis",
+    "Advancing age",
+    "Increased number of comorbidities",
+    "Increased dependency with Activities of Daily Living (ADL)"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "AO/OTA type-31-A pertrochanteric fractures: 31-A1 fractures - simple",
+    "31-A2 fractures - multifragmentary",
+    "A2.1: detachment of the lesser trochanter",
+    "A2.2: several intermediate fragments including the lesser trochanter",
+    "A2.3: several intermediate fragments extending more than 1 cm distal to the lesser trochanter",
+    "31-A3: fractures - fracture line through the lateral femoral wall, anatomically defined as the lateral femoral cortex distal to the greater trochanter"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "X ray pelvis with bilateral hips- AP",
+     "purpose": "Radiograph"
+    },
+    {
+     "name": "Involved hip with thigh - AP and lateral",
+     "purpose": "Radiograph"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [
+    "Pain relief",
+    "Immobilisation of limb (splintage including hip, knee and ankle to minimize movements at fracture site during transport)",
+    "Fixation with a dynamic hip screw (DHS) or proximal femoral Intramedullary nail",
+    "Stable fracture with intact posteromedial cortex (AO type A1 and A2.1): DHS",
+    "Unstable fracture with broken posteromedial cortex (AO type A3 & A2.2 & A2.3): Proximal femoral Intramedullary nail",
+    "Arthroplasty for revision of failed internal fixation, associated pre-existing severe hip arthritis, or severely osteoporotic bone unlikely to hold internal fixation",
+    "Nonoperative treatment to be considered in patients with severe comorbidities not fit for surgery understanding high risks of pneumonia, urinary tract infection, decubitus ulcers, deep vein thrombosis and mortality"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Excessive bruising/hematoma or any distal neurovascular deficit"
+   ],
+   "referral_criteria": [],
+   "complications": [
+    "Pneumonia",
+    "Urinary tract infection",
+    "Decubitus ulcers",
+    "Deep vein thrombosis",
+    "Mortality"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

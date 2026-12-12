@@ -1,0 +1,124 @@
+{
+ "page_id": "ade13a69550ea81f",
+ "doc_title": "Chronic Kidney Disease(CKD)",
+ "specialty": "Nephrology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807344_chronickidneydisease-updated.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Chronic Kidney Disease",
+   "icd10": "GB61",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Abnormalities of kidney structure or function, present for >3 months, with implications for health",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Long-standing diabetes",
+    "Hypertension",
+    "Heart Disease",
+    "Stroke",
+    "PVD",
+    "Family history of kidney disease",
+    "AKI in the past",
+    "Prediabetes",
+    "HIV",
+    "Recurrent UTI in childhood",
+    "Developmental anomalies of the Kidney",
+    "Systemic diseases (eg. connective tissue disease)"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Serum creatinine",
+     "purpose": "Evaluation of newly diagnosed patient with CKD"
+    },
+    {
+     "name": "Electrolytes",
+     "purpose": "Evaluation of newly diagnosed patient with CKD"
+    },
+    {
+     "name": "Bicarbonate",
+     "purpose": "Evaluation of newly diagnosed patient with CKD"
+    },
+    {
+     "name": "eGFR",
+     "purpose": "Estimate glomerular filtration rate using CKD-EPI equation (>18 yrs) or Modified Schwartz equation (<18 yrs)"
+    },
+    {
+     "name": "Urinalysis",
+     "purpose": "Examine sediment and proteinuria quantitation"
+    },
+    {
+     "name": "Ultrasound",
+     "purpose": "Ultrasound of kidneys and urinary tract"
+    },
+    {
+     "name": "Calcium",
+     "purpose": "Evaluation of newly diagnosed patient with CKD"
+    },
+    {
+     "name": "Phosphate",
+     "purpose": "Evaluation of newly diagnosed patient with CKD"
+    },
+    {
+     "name": "Alkaline phosphatase",
+     "purpose": "Evaluation of newly diagnosed patient with CKD"
+    },
+    {
+     "name": "Albumin",
+     "purpose": "Evaluation of newly diagnosed patient with CKD"
+    },
+    {
+     "name": "CBC",
+     "purpose": "Including peripheral blood film"
+    },
+    {
+     "name": "Iron profile",
+     "purpose": "Serum iron, TIBC, TSAT"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "sodium bicarbonate",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "venous bicarbonate <18 mEq/l",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Salt restriction <5 g/day and protein intake 0.8 g/kg/day",
+    "Restrict potassium and salt substitutes in case of hyperkalemia",
+    "Avoid fruit juices, coconut water, and carbonated beverages",
+    "Weight control/weight gain monitoring in children",
+    "Regular physical activity",
+    "Stop tobacco use in all forms",
+    "Stop alcohol use",
+    "Stop using unproven health supplements",
+    "Do not use NSAIDS",
+    "Avoid untested indigenous medicines"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [
+    "Initial evaluation of all newly diagnosed cases",
+    "Rapid disease progression",
+    "New complication",
+    "Discussion for Renal Replacement Therapy (RRT)"
+   ],
+   "complications": [],
+   "follow_up": [
+    "Repeat tests after 3 months for confirmation of CKD diagnosis"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

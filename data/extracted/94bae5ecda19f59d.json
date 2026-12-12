@@ -1,0 +1,142 @@
+{
+ "page_id": "94bae5ecda19f59d",
+ "doc_title": "1793170680_1725444938_stw_manual_v1_stw_i",
+ "specialty": "STWs Volume I",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1793170680_1725444938_stw_manual_v1_stw_i.pdf",
+ "page_no": 49,
+ "conditions": [
+  {
+   "name": "Dengue fever",
+   "icd10": "A90",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Fever",
+    "Nausea",
+    "Vomiting",
+    "Rash",
+    "Myalgia",
+    "Headache",
+    "Retro orbital pain",
+    "Arthralgia",
+    "Hemorrhagic manifestations"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Live in / travel to dengue endemic area"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Hb, TLC, DLC, Platelets, PCV",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Positive tourniquet test",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "NS1 antigen (ELISA method)",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Chest X-ray",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "LFT, RFT",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "CPK, albumin",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "USG abdomen",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "Dengue IgM",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "Echocardiography",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "PCR - dengue",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "CVP monitoring",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "USG guided measurement of collapsibility of IVC",
+     "purpose": "Monitoring hypovolemia"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "paracetamol",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Fever in probable dengue without warning signs",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Symptomatic ambulatory treatment",
+    "Daily monitoring of clinical status, PCV, and platelets",
+    "Assess airway, breathing, circulation & start oxygen inhalation",
+    "Ringer's Lactate/ NS 10 ml/kg/hr for compensated shock",
+    "20 ml/ kg crystalloid or colloid in 15 minutes for hypotensive shock",
+    "Blood transfusion",
+    "Colloids 10-20ml/kg",
+    "Packed red cells transfusion",
+    "Platelets transfusion",
+    "Fresh frozen plasma / cryoprecipitate transfusion"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Abdominal pain or tenderness",
+    "Persistent vomiting",
+    "Clinical fluid accumulation - pleural effusion, ascites",
+    "Mucosal bleed - melena, epistaxis, gum bleed",
+    "Liver enlargement > 2 cms",
+    "Shock (DSS) - weak rapid pulse, pulse pressure < 20mm Hg hypotension, cold clammy skin, restlessness"
+   ],
+   "referral_criteria": [
+    "Cold extremities, restlessness",
+    "Acute abdominal pain",
+    "Decreased urine output",
+    "Bleeding and hemoconcentration",
+    "Rising PCV & thrombocytopenia without clinical symptoms",
+    "In case of shock, start bolus and arrange for urgent referral with continuous monitoring by a health professional to facilities with a PICU"
+   ],
+   "complications": [
+    "Compensated shock",
+    "Hypotensive shock",
+    "Fluid accumulation with respiratory distress",
+    "Severe bleeding",
+    "Impaired consciousness"
+   ],
+   "follow_up": [
+    "Continue IV fluids till stable for 24 hours",
+    "Once stable, observe for 24 hours, then discharge if the discharge criteria is fulfilled"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "Avoid NSAIDs",
+    "Keep a high threshold for invasive procedures"
+   ]
+  }
+ ]
+}

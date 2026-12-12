@@ -1,0 +1,204 @@
+{
+ "page_id": "4879c72ee18e35c8",
+ "doc_title": "Pharyngitis and Sore Throat",
+ "specialty": "ENT",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952349_ent_pharyngitis_and_sore_throat.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Pharyngitis and Sore Throat",
+   "icd10": "J02",
+   "synonyms": [
+    "Sore throat"
+   ],
+   "patient_groups": [],
+   "definition": "Acute onset of throat pain with a spectrum of disease varying from simple viral pharyngitis to dreaded neck space infection.",
+   "symptoms": [
+    "Acute onset of throat pain",
+    "Odynophagia",
+    "Sore throat followed by high grade fever, cough, drooling, lymphadenopathy, breathing difficulty"
+   ],
+   "clinical_signs": [
+    "Fever",
+    "Tonsillo-pharyngeal exudates",
+    "Tender cervical lymphadenopathy",
+    "Rhinitis",
+    "Conjunctivitis",
+    "Skin or mucosal rashes",
+    "Adherent membrane extending beyond the tonsillar confines with toxaemia",
+    "Generalized lymphadenopathy",
+    "Tonsillar membrane going beyond its confines",
+    "Hot potato voice",
+    "Unilateral tonsillar enlargement",
+    "Purulent productive cough with tachypnea",
+    "Cardiac murmurs",
+    "Hepatosplenomegaly",
+    "Sandpapery scarlatiniform rash",
+    "Maculopapular rashes"
+   ],
+   "risk_factors": [
+    "Smoking",
+    "GERD"
+   ],
+   "differential_diagnoses": [
+    "Viral pharyngitis",
+    "Bacterial pharyngitis",
+    "Epiglottitis",
+    "Laryngotracheobronchitis",
+    "Diphtheria",
+    "Infectious Mononucleosis",
+    "Coxsackie virus",
+    "Herpes virus",
+    "Fungal pharyngitis",
+    "Gonococcal pharyngitis"
+   ],
+   "diagnostic_criteria": [
+    "Centor score 0-1: unlikely to have GABHS, score of only 1 not to be treated with antibiotics",
+    "Centor score 4: likely to have GABHS, treated with antibiotics without waiting for antigen testing or cultures",
+    "Centor score 2-3: require lab tests to confirm GABHS infection, treated with antibiotics only if antigen testing or throat swab culture is positive"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Throat swab for culture",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Routine hemogram including total and differential leukocyte counts",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Peripheral smear",
+     "purpose": "To look for atypical lymphocytes seen in IM"
+    },
+    {
+     "name": "GABHS rapid antigen detection test (RADT)",
+     "purpose": "Optional"
+    },
+    {
+     "name": "Lab tests to rule out EB Virus, Coxsackie virus, Herpes virus, fungal or Gonococcal pharyngitis",
+     "purpose": "Desirable"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Ibuprofen",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Analgesia",
+     "patient_group": "",
+     "notes": "Recommended for analgesia"
+    },
+    {
+     "drug": "Paracetamol",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Analgesia",
+     "patient_group": "",
+     "notes": "Recommended for analgesia"
+    },
+    {
+     "drug": "Amoxicillin",
+     "dose": "50 mg/kg/d in 2-3 doses",
+     "route": "oral",
+     "frequency": "",
+     "duration": "10 days",
+     "line_of_therapy": "first-line",
+     "indication": "GABHS infection",
+     "patient_group": "",
+     "notes": "First choice for GABHS infection"
+    },
+    {
+     "drug": "Erythromycin",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "GABHS infection in patients who are sensitive for penicillin group",
+     "patient_group": "",
+     "notes": "Alternative to penicillin"
+    },
+    {
+     "drug": "Azithromycin",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "GABHS infection in patients who are sensitive for penicillin group",
+     "patient_group": "",
+     "notes": "Alternative to penicillin"
+    },
+    {
+     "drug": "Ceftriaxone",
+     "dose": "",
+     "route": "parenteral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "When the airway is compromised due to suspected epiglottis/croup",
+     "patient_group": "",
+     "notes": "Combined with steroids"
+    },
+    {
+     "drug": "Cefotaxime",
+     "dose": "",
+     "route": "parenteral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "When the airway is compromised due to suspected epiglottis/croup",
+     "patient_group": "",
+     "notes": "Combined with steroids"
+    }
+   ],
+   "non_drug_management": [
+    "Saltwater gargle",
+    "Warm liquids",
+    "Rest",
+    "Tonsillectomy for recurrent tonsillitis episodes (more than 7 episodes in previous year or 5/year in last two years or 3/year in last 3 years)"
+   ],
+   "management_steps": [
+    "Assess the patient for signs of toxicity, epiglottitis or oropharyngeal abscess.",
+    "Ensure vitals and hydration of the patient.",
+    "Provide saltwater gargle, warm liquids, and rest to help relieve symptoms.",
+    "Administer Ibuprofen or Paracetamol for analgesia.",
+    "Assess Centor criteria and ascertain its score.",
+    "Treat patients positive for all 4 Centor criteria with antibiotics without waiting for antigen testing or cultures.",
+    "Treat patients with Centor score of 2 and 3 with antibiotics only if antigen testing or throat swab culture is positive.",
+    "Do not treat patients with Centor score of only 1 with antibiotics.",
+    "Start parenteral antibiotics and steroids when the airway is compromised due to suspected epiglottitis or croup."
+   ],
+   "red_flags": [
+    "Generalized lymphadenopathy",
+    "Cardiac murmurs",
+    "Purulent productive cough with tachypnea suggestive of LRTI",
+    "Hot potato voice",
+    "Unilateral tonsillar enlargement",
+    "Tonsillar membrane going beyond its confines",
+    "Agranulocytosis",
+    "Epidemic of flu"
+   ],
+   "referral_criteria": [
+    "Management of complications at District Hospital such as deep neck space infection, diphtheria, epiglottitis, and croup"
+   ],
+   "complications": [
+    "Rheumatic fever",
+    "Acute glomerulonephritis",
+    "Deep neck space infection"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Keep a high threshold for invasive procedures"
+   ]
+  }
+ ]
+}

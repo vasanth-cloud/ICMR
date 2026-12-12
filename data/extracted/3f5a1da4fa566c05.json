@@ -1,0 +1,220 @@
+{
+ "page_id": "3f5a1da4fa566c05",
+ "doc_title": "Bradyarrythmias",
+ "specialty": "Cardiology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1771492063_bradyarrthymia13_2_2.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Bradyarrhythmias",
+   "icd10": "MC81.1",
+   "synonyms": [
+    "Symptomatic bradycardia"
+   ],
+   "patient_groups": [],
+   "definition": "Patient with any of the following symptoms, and a pulse rate < 50bpm (persistent).",
+   "symptoms": [
+    "Syncope",
+    "Presyncope",
+    "Dizziness",
+    "Lethargy",
+    "Fatigue",
+    "Breathlessness on exertion",
+    "Chest pain on exertion"
+   ],
+   "clinical_signs": [
+    "Drowsiness",
+    "Impaired consciousness",
+    "Hypotension",
+    "Ongoing chest pain",
+    "Recurrent or ongoing syncope/presyncope",
+    "Associated headache with or without neurologic deficit"
+   ],
+   "risk_factors": [
+    "Beta-blockers",
+    "Calcium Channel Blockers",
+    "Digoxin",
+    "Clonidine",
+    "Lithium",
+    "Known hypothyroidism",
+    "Kidney disease",
+    "Sleep aponea"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Pulse rate < 50bpm",
+    "Complete heart block",
+    "Sinus node disease with pauses >3 s long",
+    "Atrioventricular block",
+    "Sinus node dysfunction",
+    "Bundle branch blocks",
+    "Tri-fascicular blocks",
+    "AF with CHB"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "12-lead ECG",
+     "purpose": "Patient presenting to PHC/CHC"
+    },
+    {
+     "name": "Blood urea, serum creatinine",
+     "purpose": "Patient presenting to PHC/CHC"
+    },
+    {
+     "name": "Electrolytes",
+     "purpose": "Patient presenting to PHC/CHC"
+    },
+    {
+     "name": "Blood sugar",
+     "purpose": "Patient presenting to PHC/CHC"
+    },
+    {
+     "name": "TSH",
+     "purpose": "Patient presenting to PHC/CHC"
+    },
+    {
+     "name": "Transthoracic echocardiography",
+     "purpose": "General approach to patients with symptomatic bradycardia"
+    },
+    {
+     "name": "Advanced imaging (cMRI)",
+     "purpose": "If infiltrative disease is suspected"
+    },
+    {
+     "name": "Ambulatory ECG",
+     "purpose": "In patients with first or second degree AV block for symptom correlation, suspected sinus node disease, or symptomatic patients with LBBB or bifascicular block"
+    },
+    {
+     "name": "Implantable Loop Recorder and EPS",
+     "purpose": "Consult published society guidelines"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Suspected drug (BB or CCB) overdose",
+     "patient_group": "",
+     "notes": "Withhold the drug"
+    },
+    {
+     "drug": "calcium gluconate",
+     "dose": "10 ml of 10%",
+     "route": "IV",
+     "frequency": "over 10 mins",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Hyperkalemia (serum K+ > 6 meq/l or with ECG changes of hyperkalemia)",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "insulin",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Hyperkalemia (serum K+ > 6 meq/l or with ECG changes of hyperkalemia)",
+     "patient_group": "",
+     "notes": "Given with glucose"
+    },
+    {
+     "drug": "glucose",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Hyperkalemia (serum K+ > 6 meq/l or with ECG changes of hyperkalemia)",
+     "patient_group": "",
+     "notes": "Given with insulin"
+    },
+    {
+     "drug": "sodabicarb",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Hyperkalemia (serum K+ > 6 meq/l or with ECG changes of hyperkalemia)",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "salbutamol",
+     "dose": "",
+     "route": "inhaled",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Hyperkalemia (serum K+ > 6 meq/l or with ECG changes of hyperkalemia)",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "dopamine",
+     "dose": "",
+     "route": "iv",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Temporary pacing till TPI can be placed",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "isoprenaline",
+     "dose": "",
+     "route": "iv",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Temporary pacing till TPI can be placed",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Stop exogenous potassium",
+    "Stop K sparing diuretics, NSAID, RAAS inhibitors",
+    "Loop diuretics",
+    "Potassium binders",
+    "Temporary pacemaker insertion",
+    "Atrial-based single or dual chamber pacing",
+    "VVI pacing",
+    "VVI/Dual chamber pacing",
+    "CRT/LBBA pacing system pacing"
+   ],
+   "management_steps": [
+    "Evaluate history including syncope/presyncope frequency, exertional angina, known CAD, reversible causes, hypothyroidism, kidney disease, sleep aponea, and implanted devices.",
+    "Perform examination including drowsiness, impaired consciousness, pulse, and BP.",
+    "Perform tests including 12-lead ECG, blood urea, serum creatinine, electrolytes, blood sugar, and TSH.",
+    "For unstable patients, treat associated conditions such as drug overdose or hyperkalemia, and perform temporary pacemaker insertion.",
+    "For permanent pacing, rule out associated conditions and perform transthoracic echocardiography."
+   ],
+   "red_flags": [
+    "Hypotension (SBP <90 mmHg)",
+    "Impaired consciousness",
+    "Ongoing chest pain",
+    "Recurrent or ongoing syncope/presyncope",
+    "Associated headache with or without neurologic deficit",
+    "Complete heart block",
+    "Sinus node disease with pauses >3 s long",
+    "Bradycardia (HR < 50 bpm)"
+   ],
+   "referral_criteria": [
+    "Indications for urgent treatment/referral include hypotension (SBP <90 mmHg), impaired consciousness or ongoing chest pain, recurrent or ongoing syncope/presyncope, associated headache with or without neurologic deficit, patient with a pre-existing device, or ECG evidence of complete heart block, sinus node disease with pauses >3 s long, or bradycardia (HR < 50 bpm)."
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

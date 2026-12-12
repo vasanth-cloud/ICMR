@@ -1,0 +1,184 @@
+{
+ "page_id": "bbe57c3805516a0f",
+ "doc_title": "1793170680_1725444938_stw_manual_v1_stw_i",
+ "specialty": "STWs Volume I",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1793170680_1725444938_stw_manual_v1_stw_i.pdf",
+ "page_no": 34,
+ "conditions": [
+  {
+   "name": "Dementia",
+   "icd10": "F02,F03,G30",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Impaired memory",
+    "Apathy",
+    "Agression",
+    "Depression",
+    "Mood fluctuations",
+    "Personality change",
+    "Sleep disturbances",
+    "Hallucinations",
+    "Incontinence",
+    "Forgetting learned activities"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "TSH",
+     "purpose": "Lab investigation for suspected dementia"
+    },
+    {
+     "name": "Vit B12",
+     "purpose": "Lab investigation for suspected dementia"
+    },
+    {
+     "name": "Vit D",
+     "purpose": "Lab investigation for suspected dementia"
+    },
+    {
+     "name": "LFT",
+     "purpose": "Lab investigation for suspected dementia"
+    },
+    {
+     "name": "RFT",
+     "purpose": "Lab investigation for suspected dementia"
+    },
+    {
+     "name": "FBS",
+     "purpose": "Lab investigation for suspected dementia"
+    },
+    {
+     "name": "Neuropsychiatry testing",
+     "purpose": "Evaluation of dementia"
+    },
+    {
+     "name": "CT scan/MRI",
+     "purpose": "Neuroimaging to rule out subdural hematoma/tumors/NPH"
+    },
+    {
+     "name": "CBC",
+     "purpose": "Lab investigations"
+    },
+    {
+     "name": "Biochemistry",
+     "purpose": "Lab investigations"
+    },
+    {
+     "name": "Liver function tests",
+     "purpose": "Lab investigations"
+    },
+    {
+     "name": "Hemogram",
+     "purpose": "Lab investigations"
+    },
+    {
+     "name": "Lipid profile",
+     "purpose": "Lab investigations"
+    },
+    {
+     "name": "TFT",
+     "purpose": "Lab investigations"
+    },
+    {
+     "name": "VDRL",
+     "purpose": "Lab investigations"
+    },
+    {
+     "name": "Retrovirus test",
+     "purpose": "Lab investigations after counselling"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Donepezil",
+     "dose": "5 mg once after breakfast x 1 month, then 10 mg after breakfast to continue",
+     "route": "oral",
+     "frequency": "once daily",
+     "duration": "1 month, then to continue",
+     "line_of_therapy": "",
+     "indication": "For cognition in Alzhiemers dementia",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Rivastigmine",
+     "dose": "start dose 1.5 mg BD / 1 month then 3 mg BD x 1 month, then 4.5 mg BD x 1 month, then 6 mg twice after meals only x 1 month",
+     "route": "oral",
+     "frequency": "BD",
+     "duration": "4 months",
+     "line_of_therapy": "",
+     "indication": "For cognition if side effect or not tolerating donepezil",
+     "patient_group": "",
+     "notes": "start dose 1.5 mg BD / 1 month then 3 mg BD x 1 month, then 4.5 mg BD x 1 month, then 6 mg twice after meals only x 1 month"
+    },
+    {
+     "drug": "Memantine",
+     "dose": "5 mg BD x 1 month, then 10 mg BD to continue",
+     "route": "oral",
+     "frequency": "BD",
+     "duration": "1 month, then to continue",
+     "line_of_therapy": "",
+     "indication": "In moderate to severe dementia",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Galantamine",
+     "dose": "8 mg BD",
+     "route": "oral",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "For cognition if not tolerating 1",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Escitalopram",
+     "dose": "10 mg",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "For depression",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Identification of triggers for agitation",
+    "Non pharmacological interventions for agitation",
+    "Treatment for co-morbid conditions including depression, vision, hearing deficits and gait problems, thyroid, arthritis",
+    "Initiate therapy for vascular risk factors",
+    "Encourage healthy lifestyle",
+    "Assess for palliative care",
+    "Encouraging patient and caregiver participation in an ongoing support program"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Fever",
+    "Rapid progression",
+    "Seizures",
+    "Recent head injury",
+    "Alcoholism and falls"
+   ],
+   "referral_criteria": [
+    "Not responding to adequate dose and duration of prescribed medications",
+    "Presence of red flags"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Keep a high threshold for invasive procedures",
+    "Avoid antipsychotics until necessary"
+   ]
+  }
+ ]
+}

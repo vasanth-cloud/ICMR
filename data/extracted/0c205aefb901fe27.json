@@ -1,0 +1,189 @@
+{
+ "page_id": "0c205aefb901fe27",
+ "doc_title": "Appendicitis",
+ "specialty": "General Surgery",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567743_appendicitis.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Appendicitis",
+   "icd10": "K35",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Inflammation of the appendix presenting as acute appendicitis, appendicular mass, or recurrent appendicitis.",
+   "symptoms": [
+    "Periumbilical or epigastric colic",
+    "Shifting of pain from periumbilical region or begins from right iliac fossa",
+    "Nausea/ vomiting",
+    "Pyrexia",
+    "Loss of appetite"
+   ],
+   "clinical_signs": [
+    "Pointing sign at Mc Burney's point",
+    "Cough test pain at right iliac fossa",
+    "Tenderness at Mc Burney's point",
+    "Muscle guard at right iliac fossa",
+    "Rovsing's sign",
+    "Rebound tenderness",
+    "Generalised rigidity"
+   ],
+   "risk_factors": [
+    "Extremes of age",
+    "Immunosuppression",
+    "Diabetes Mellitus",
+    "Faecolith obstruction of appendicular lumen",
+    "Previous abdominal surgery"
+   ],
+   "differential_diagnoses": [
+    "Urinary tract infection",
+    "Ureteric calculus",
+    "Peptic perforation",
+    "Salpingitis"
+   ],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Full blood count",
+     "purpose": "Shows leucocytosis with raised polymorphs"
+    },
+    {
+     "name": "Urinalysis",
+     "purpose": "To exclude urinary tract infection"
+    },
+    {
+     "name": "Ultrasonography",
+     "purpose": "To confirm diagnosis and identify periappendicular collection of exudate or abscess"
+    },
+    {
+     "name": "Plain X-ray abdomen",
+     "purpose": "To rule out ureteric calculus or peptic perforation"
+    },
+    {
+     "name": "CT scan of abdomen",
+     "purpose": "Useful in special situation of uncertain diagnosis"
+    },
+    {
+     "name": "Blood sugar",
+     "purpose": "Essential preoperative investigation"
+    },
+    {
+     "name": "Urea",
+     "purpose": "Essential preoperative investigation"
+    },
+    {
+     "name": "Creatinine",
+     "purpose": "Essential preoperative investigation"
+    },
+    {
+     "name": "Hb%",
+     "purpose": "Essential preoperative investigation"
+    },
+    {
+     "name": "Chest X-ray",
+     "purpose": "Essential preoperative investigation in all elderly patients"
+    },
+    {
+     "name": "ECG",
+     "purpose": "Essential preoperative investigation in all elderly patients"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Diagnosed case of acute appendicitis",
+     "patient_group": "",
+     "notes": "Appendicectomy except in special situations where surgical facility could not be provided or patient presented late with appendicular mass."
+    },
+    {
+     "drug": "",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "On admission for acute appendicitis",
+     "patient_group": "",
+     "notes": "Intravenous fluid to be started on admission."
+    },
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "On admission for acute appendicitis",
+     "patient_group": "",
+     "notes": "Broad-spectrum antibiotics to be started on admission."
+    },
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Ochsner-sherren regimen for appendicular mass",
+     "patient_group": "",
+     "notes": "Conservative treatment including IV fluid, broad spectrum antibiotics, and vitamins; no purgative; no enema."
+    },
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Pus collection following appendicular mass deterioration",
+     "patient_group": "",
+     "notes": "USG guided aspiration or open drainage."
+    }
+   ],
+   "non_drug_management": [
+    "Conventional open surgery appendicectomy",
+    "Laparoscopic appendectomy",
+    "Ochsner sherren regimen",
+    "USG guided aspiration or open drainage for pus collection"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "A rising pulse and body temperature",
+    "Increasing intensity and spreading abdominal tenderness",
+    "Increasing size of the mass",
+    "Vomiting or copious gastric aspirate"
+   ],
+   "referral_criteria": [
+    "Operation for appendicular mass if indicated should always be done at higher centre and performed by an experienced surgeon"
+   ],
+   "complications": [
+    "Peritonitis",
+    "Abscess formation",
+    "Residual abscess",
+    "Pneumonia or collapse",
+    "Thrombophlebitis",
+    "Jaundice or enlarged liver",
+    "Urinary tract infection",
+    "Bleeding",
+    "Injury to caecum and ileum",
+    "Faecal fistula"
+   ],
+   "follow_up": [
+    "Examine the operation wound for induration, collection or purulent discharge",
+    "Consider residual abscess",
+    "Examine lungs for pneumonia or collapse"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "Keep a high threshold for invasive procedures",
+    "No purgative in Ochsner-sherren conservative treatment",
+    "No Enema in Ochsner-sherren conservative treatment"
+   ]
+  }
+ ]
+}

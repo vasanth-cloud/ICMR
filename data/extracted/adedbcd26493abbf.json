@@ -1,0 +1,253 @@
+{
+ "page_id": "adedbcd26493abbf",
+ "doc_title": "Interventional Radiology (All)",
+ "specialty": "Interventional Radiology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726644010_8_interventional_radiology_all.pdf",
+ "page_no": 8,
+ "conditions": [
+  {
+   "name": "Heavy menstrual bleeding",
+   "icd10": "D25",
+   "synonyms": [
+    "HMB"
+   ],
+   "patient_groups": [
+    "women of reproductive age group"
+   ],
+   "definition": "Losing 80ml or more in each period, having periods that last longer than 7 days, or both.",
+   "symptoms": [
+    "heavy menstrual cycles pain",
+    "pressure",
+    "urinary symptoms"
+   ],
+   "clinical_signs": [
+    "anaemia"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "USG",
+     "purpose": "Look for fibroids"
+    },
+    {
+     "name": "MRI",
+     "purpose": "Imaging"
+    },
+    {
+     "name": "Hb",
+     "purpose": "Hematological essential"
+    },
+    {
+     "name": "PT",
+     "purpose": "Hematological essential"
+    },
+    {
+     "name": "INR",
+     "purpose": "Hematological essential"
+    },
+    {
+     "name": "APTT",
+     "purpose": "Hematological essential"
+    },
+    {
+     "name": "Platelet count",
+     "purpose": "Hematological essential"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "NSAIDs",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Fibroid management / Medical treatment",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Tranexamic acid",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Fibroid management / Medical treatment",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "combined oral contraceptive pills",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Fibroid management / Medical treatment",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "progestogens",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Fibroid management / Medical treatment",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Morphine sulfate",
+     "dose": "30 mg",
+     "route": "SC/IM/IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Pain management after UAE",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Uterine Artery Embolisation",
+    "Myomectomy",
+    "Hysterectomy",
+    "HIFU",
+    "ablation",
+    "Hysteroscopic removal"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "PR > 120/min",
+    "Systolic BP < 100 Mm Hg",
+    "Tachypnoea >20 breaths per minute",
+    "SpO2 < 95%",
+    "Deterioration of sensorium"
+   ],
+   "referral_criteria": [],
+   "complications": [
+    "Fibroid expulsion 5%",
+    "Ovarian failure with amenorrhoea 7.5% of patients, overwhelming majority in women > 45 years of age",
+    "Uterine sepsis requiring hysterectomy 0.1%"
+   ],
+   "follow_up": [
+    "after 3 months; clinical, Hb, USG"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Postpartum haemorrhage",
+   "icd10": "072",
+   "synonyms": [
+    "PPH"
+   ],
+   "patient_groups": [
+    "Postpartum women"
+   ],
+   "definition": "500ml after vaginal delivery or 1000ml after Cesarean section.",
+   "symptoms": [
+    "Hypotension to haemorrhagic shock and multi-organ failure depending on the quantum of bleeding"
+   ],
+   "clinical_signs": [
+    "Primary PPH is within the first 24 hour of delivery and secondary PPH is more than 24 hour after delivery"
+   ],
+   "risk_factors": [
+    "increased risk of massive bleeding at delivery",
+    "retained placenta",
+    "Abnormal placenta on imaging"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "USG",
+     "purpose": "Imaging"
+    },
+    {
+     "name": "MRI",
+     "purpose": "Imaging"
+    },
+    {
+     "name": "Hb",
+     "purpose": "Hematological essential"
+    },
+    {
+     "name": "PT",
+     "purpose": "Hematological essential"
+    },
+    {
+     "name": "INR",
+     "purpose": "Hematological essential"
+    },
+    {
+     "name": "APTT",
+     "purpose": "Hematological essential"
+    },
+    {
+     "name": "Platelet count",
+     "purpose": "Hematological essential"
+    },
+    {
+     "name": "Thrombo-elastogram (TEG)",
+     "purpose": "Hematological optional"
+    },
+    {
+     "name": "Rotational Thromboelastometry (ROTEM)",
+     "purpose": "Hematological optional"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Oxytocin",
+     "dose": "20 IU in 500 ml RL/NS",
+     "route": "",
+     "frequency": "40-60 drops/minute",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Uterotonic support in PPH management",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Intensive Care Support",
+    "Transfusion of blood products",
+    "Inotropes, ventilation and other organ support",
+    "Uterine Artery Embolisation",
+    "Bilateral internal iliac artery ligation",
+    "Hysterectomy",
+    "Prophylactic balloon catheter placement of internal iliac arteries"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "PR > 120/min",
+    "Systolic BP < 100 Mm Hg",
+    "Tachypnoea >20 breaths per minute",
+    "SpO2 < 95%",
+    "Deterioration of sensorium"
+   ],
+   "referral_criteria": [
+    "Timely referral to a higher centre must be considered where facilities for ICU, surgical and IR are available"
+   ],
+   "complications": [
+    "ovarian failure",
+    "uterine sepsis",
+    "uterine infarctions (rare; less than 2%)"
+   ],
+   "follow_up": [
+    "3 days after the procedure if uneventful for discharge",
+    "after two weeks; Clinical, Hb, USG"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

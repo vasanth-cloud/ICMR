@@ -1,0 +1,132 @@
+{
+ "page_id": "ebf612bb682e0c61",
+ "doc_title": "Acute Aortic Syndrome",
+ "specialty": "Cardiothoracic and Vascular Surgery(CTVS)",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726643579_1_acute_aortic_syndrome.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Acute Aortic Syndrome",
+   "icd10": "M31.4",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Acute aortic syndrome (AAS) is a term used to describe a constellation of life-threatening aortic diseases that have similar presentation, but appear to have distinct demographic, clinical, pathological and survival characteristics.",
+   "symptoms": [
+    "Abrupt onset of severe chest and/or back pain",
+    "Sharp, ripping, tearing, knife-like pain",
+    "Anterior chest pain",
+    "Back or abdominal pain",
+    "Pain that may migrate from its point of origin",
+    "Shock",
+    "Syncope",
+    "Neurological deficit including stroke and paraplegia",
+    "Acute congestive heart failure",
+    "Myocardial ischemia",
+    "Lower extremity ischemia",
+    "Renal and visceral ischemia",
+    "Sudden death"
+   ],
+   "clinical_signs": [
+    "Diastolic murmur of aortic regurgitation",
+    "Unequal pulses",
+    "Limb ischemia",
+    "Neurological complications",
+    "Raised JVP",
+    "Muffled heart sounds",
+    "Hypotension",
+    "Diminished breath sounds",
+    "Confusion/agitation",
+    "Coma",
+    "Abdominal distension",
+    "Absent bowel sounds",
+    "Acidosis",
+    "Abnormal renal function tests",
+    "Decreased urine output",
+    "Cold and pale limbs",
+    "Gangrene",
+    "Fever",
+    "Leucocytosis"
+   ],
+   "risk_factors": [
+    "Hypertension",
+    "Marfan's syndrome",
+    "Vascular Ehlers-Danlos syndrome",
+    "Bicuspid aortic valve",
+    "Familial aortic dissection",
+    "Trauma",
+    "Iatrogenic injury"
+   ],
+   "differential_diagnoses": [
+    "Myocardial infarction"
+   ],
+   "diagnostic_criteria": [],
+   "severity_classification": [
+    "Acute dissection: within 14 days",
+    "Subacute dissection: between 15 and 90 days",
+    "Chronic dissection: more than 90 days",
+    "Type A: Dissection involves the intrapericardial aorta regardless of the site of intimal tear",
+    "Type B: Dissection does not involve the intrapericardial aorta"
+   ],
+   "investigations": [
+    {
+     "name": "ECG",
+     "purpose": "Part of diagnostic imaging combination"
+    },
+    {
+     "name": "Chest X-ray",
+     "purpose": "Part of diagnostic imaging combination and pleural effusion diagnosis"
+    },
+    {
+     "name": "Echocardiography",
+     "purpose": "Part of diagnostic imaging combination and assessment of myocardial and valvular function"
+    },
+    {
+     "name": "ECG gated CT angiography",
+     "purpose": "Comprehensive assessment of entire aorta and branches, confirmation of diagnosis, classification, assessment of branch vessels, identification of complications"
+    },
+    {
+     "name": "Vascular ultrasound examination",
+     "purpose": "Performed if clinical examination or CT angiography suggests involvement of innominate artery, common carotid arteries, subclavian arteries, and iliac arteries"
+    },
+    {
+     "name": "D-dimers",
+     "purpose": "Assessed in a stable patient with low index of suspicion of dissection"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "If Acute Aortic Syndrome is suspected kindly refer the patient to higher center.",
+    "If dissection is diagnosed with myocardial ischemia it should be managed on the line of dissection and thrombolytic therapy should NOT be initiated."
+   ],
+   "red_flags": [
+    "Abrupt onset of severe chest and/or back pain",
+    "Shock",
+    "Cardiac tamponade",
+    "Stroke",
+    "Sudden death"
+   ],
+   "referral_criteria": [
+    "If Acute Aortic Syndrome is suspected kindly refer the patient to higher center"
+   ],
+   "complications": [
+    "Aortic Regurgitation",
+    "Myocardial Ischemia",
+    "Congestive heart failure",
+    "Cardiac Tamponade",
+    "Pleural effusion",
+    "Hypotension and Shock",
+    "Neurological Complication",
+    "Mesenteric malperfusion",
+    "Renal failure",
+    "Acute Lower Limb Ischemia",
+    "Inflammatory Syndrome"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "If dissection is diagnosed with myocardial ischemia it should be managed on the line of dissection and thrombolytic therapy should NOT be initiated."
+   ]
+  }
+ ]
+}

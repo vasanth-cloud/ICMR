@@ -1,0 +1,237 @@
+{
+ "page_id": "cdc0309d9e889d9e",
+ "doc_title": "1793170680_1725444938_stw_manual_v1_stw_i",
+ "specialty": "STWs Volume I",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1793170680_1725444938_stw_manual_v1_stw_i.pdf",
+ "page_no": 65,
+ "conditions": [
+  {
+   "name": "Asthma",
+   "icd10": "J45",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "A chronic inflammatory disorder of the airways characterized by recurrent episodes of wheezing, breathlessness, chest tightness, and cough.",
+   "symptoms": [
+    "Recurrent/ episodic wheezing",
+    "Breathlessness",
+    "Cough and/ or chest tightness",
+    "Night-time symptoms/ awakening",
+    "Limitation of activities"
+   ],
+   "clinical_signs": [
+    "Presence of rhonchi on chest auscultation",
+    "Airway obstruction on spirometry",
+    "Bronchodilator reversibility on spirometry"
+   ],
+   "risk_factors": [
+    "History of atopy",
+    "Family history of asthma",
+    "Presence of triggers"
+   ],
+   "differential_diagnoses": [
+    "Other obstructive airway disorders",
+    "Chronic Obstructive Pulmonary Disease (COPD)",
+    "Foreign body aspiration"
+   ],
+   "diagnostic_criteria": [
+    "FEV1 <80% of predicted or PEF <80% of personal best for inadequately controlled",
+    "FEV1 >80% of predicted or PEF >80% of personal best for adequately controlled"
+   ],
+   "severity_classification": [
+    "Infrequent & Intermittent symptoms",
+    "Regular Symptoms (<2 per week but >2 per month)",
+    "Regular Symptoms (>2 per week) or exacerbation in past one year",
+    "Non-severe acute asthma",
+    "Severe acute asthma",
+    "Life-threatening exacerbation"
+   ],
+   "investigations": [
+    {
+     "name": "Spirometry",
+     "purpose": "To assess airway obstruction and bronchodilator reversibility"
+    },
+    {
+     "name": "Peak Expiratory Flow (PEF) monitoring",
+     "purpose": "To assess peak expiratory flow and monitor disease control"
+    },
+    {
+     "name": "Chest radiograph",
+     "purpose": "To rule out mimics"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "levosalbutamol",
+     "dose": "50 µg",
+     "route": "inhaled",
+     "frequency": "sos",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Infrequent & intermittent symptoms",
+     "patient_group": "",
+     "notes": "2 puffs sos"
+    },
+    {
+     "drug": "salbutamol",
+     "dose": "100 µg",
+     "route": "inhaled",
+     "frequency": "sos",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Infrequent & intermittent symptoms",
+     "patient_group": "",
+     "notes": "2 puffs sos"
+    },
+    {
+     "drug": "budesonide",
+     "dose": "100 µg",
+     "route": "inhaled",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Regular symptoms (<2 per week but >2 per month)",
+     "patient_group": "",
+     "notes": "2 puffs BD"
+    },
+    {
+     "drug": "levosalbutamol",
+     "dose": "50 µg",
+     "route": "inhaled",
+     "frequency": "sos",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Regular symptoms (<2 per week but >2 per month)",
+     "patient_group": "",
+     "notes": "2 puffs sos"
+    },
+    {
+     "drug": "formoterol",
+     "dose": "6 µg",
+     "route": "inhaled",
+     "frequency": "BD and sos",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Regular symptoms (>2 per week) or exacerbation in past one year",
+     "patient_group": "",
+     "notes": "Combination inhaler with budesonide, 2 puffs BD and sos"
+    },
+    {
+     "drug": "budesonide",
+     "dose": "200 µg",
+     "route": "inhaled",
+     "frequency": "BD and sos",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Regular symptoms (>2 per week) or exacerbation in past one year",
+     "patient_group": "",
+     "notes": "Combination inhaler with formoterol, 2 puffs BD and sos"
+    },
+    {
+     "drug": "tiotropium",
+     "dose": "9 µg",
+     "route": "inhaled",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Poor control on formoterol/budesonide",
+     "patient_group": "",
+     "notes": "2 puffs OD"
+    },
+    {
+     "drug": "prednisolone",
+     "dose": "0.5 mg/ kg",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "five days",
+     "line_of_therapy": "",
+     "indication": "Non-severe acute asthma or severe acute asthma",
+     "patient_group": "",
+     "notes": "Low dose oral corticosteroids"
+    },
+    {
+     "drug": "levosalbutamol",
+     "dose": "1.25 mg",
+     "route": "inhaled",
+     "frequency": "three doses at 20-minute interval, then 4-6 hourly or as needed",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Severe acute asthma",
+     "patient_group": "",
+     "notes": "Nebulized with ipratropium"
+    },
+    {
+     "drug": "ipratropium",
+     "dose": "0.5 mg",
+     "route": "inhaled",
+     "frequency": "three doses at 20-minute interval, then 4-6 hourly or as needed",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Severe acute asthma",
+     "patient_group": "",
+     "notes": "Nebulized with levosalbutamol"
+    },
+    {
+     "drug": "hydrocortisone",
+     "dose": "200 mg",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Severe acute asthma",
+     "patient_group": "",
+     "notes": "Injection hydrocortisone intravenously"
+    }
+   ],
+   "non_drug_management": [
+    "Oxygen supplementation to maintain spO2 92-95%",
+    "Patient education for compliance, warning signs, triggers, inhaler technique, PEF monitoring",
+    "Inhaler technique monitoring"
+   ],
+   "management_steps": [
+    "Assess frequency of symptoms to determine treatment initiation.",
+    "Reassess at 3-4 weeks for good response in favour of asthma diagnosis.",
+    "Follow-up at 4-12 weeks to assess disease control by clinical parameters.",
+    "Step-up or step-down treatment as per level of asthma control.",
+    "Follow up three-monthly and modulate treatment as needed."
+   ],
+   "red_flags": [
+    "Inability to complete sentences",
+    "Agitation",
+    "Use of accessory muscles",
+    "Respiratory rate >30/ min",
+    "Heart rate >110/ min",
+    "Pulsus paradoxus >25 mm Hg",
+    "Silent chest",
+    "Room air sPo2 <92%",
+    "Altered sensorium",
+    "Orthopnea",
+    "Cyanosis",
+    "Paradoxical breathing",
+    "Hypotension",
+    "Bradycardia (heart rate <60 bpm)"
+   ],
+   "referral_criteria": [
+    "Refer for further evaluation and management if asthma remains poorly controlled.",
+    "Refer if no improvement in severe acute asthma.",
+    "Immediately refer to higher centre with ICU facility for life-threatening exacerbation."
+   ],
+   "complications": [
+    "Severe acute asthma exacerbation",
+    "Life-threatening exacerbation"
+   ],
+   "follow_up": [
+    "Reassess at 3-4 weeks",
+    "Follow-up at 4-12 weeks",
+    "Follow up three-monthly",
+    "Schedule follow-up outpatient visit at one week following acute exacerbation treatment",
+    "Discharge only when symptoms improve, wheezing absent or significantly reduced, heart rate <100 bpm, respiratory rate <30/ min, room air sPo2 >94%"
+   ],
+   "prevention": [
+    "Avoid triggers"
+   ],
+   "dos_and_donts": [
+    "Keep a high threshold for invasive procedures"
+   ]
+  }
+ ]
+}

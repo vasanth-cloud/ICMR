@@ -1,0 +1,725 @@
+[
+  {
+    "question": "What are the pre-operative medication recommendations regarding beta-blockers, statins, and aspirin before elective coronary artery bypass surgery?",
+    "key_points": [
+      "Beta-blockers should not be discontinued to avoid acute ischemia",
+      "Statins should be continued till day of surgery or initiated if not previously started",
+      "Before elective surgery, discontinue Aspirin 48 hours before surgery"
+    ],
+    "gold_title": "Surgical Management of Coronary Artery Disease",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726643576_5_surgery_for_cad.pdf",
+    "gold_page_id": "18c080bccdb085af",
+    "specialty": "Cardiothoracic and Vascular Surgery(CTVS)"
+  },
+  {
+    "question": "What is the recommended target SpO2 for patients with acute exacerbation of COPD receiving oxygen therapy?",
+    "key_points": [
+      "Target SpO2 = 88-92%",
+      "Keep lower target SpO2 for patients with AECOPD"
+    ],
+    "gold_title": "Respiratory failure",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952328_pulmonology_respiratory_failure.pdf",
+    "gold_page_id": "22d3600c18f6e218",
+    "specialty": "Pulmonology"
+  },
+  {
+    "question": "What is the recommended antibiotic regimen and duration for managing an open fracture?",
+    "key_points": [
+      "Early administration of antibiotics ideally within 1 hour of injury",
+      "Cephalosporin (cefuroxime 1.5 gm) 3 doses 8 hours apart",
+      "Type III - Add aminoglycoside (gentamycin 5mg/kg every 24 hours)",
+      "Duration - 3 days after wound closure",
+      "Potential soil contamination - Add metronidazole 500 mg IV every 8 hours"
+    ],
+    "gold_title": "Open Fractures",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645314_9_open_fracture.pdf",
+    "gold_page_id": "df1f82928d98d4a2",
+    "specialty": "Orthopaedics"
+  },
+  {
+    "question": "What are the specific indications and dosage guidelines for managing alcohol withdrawal symptoms with medications like Diazepam and Thiamine?",
+    "key_points": [
+      "Tab Diazepam (20-40mg/day in divided doses) based on severity of withdrawals",
+      "Reduce dose of medication by 10% to 20% per day, taper within 7 to 10 days if patient is comfortable",
+      "Thiamine 100 mg OD",
+      "For significant liver dysfunction use Lorazepam (2 mg Lorazepam equal to 5 mg Diazepam)"
+    ],
+    "gold_title": "Alcohol Use Disorder",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952335_psychiatry_alcohol_use_disorders.pdf",
+    "gold_page_id": "b5f306249b43eb4c",
+    "specialty": "Psychiatry"
+  },
+  {
+    "question": "What is the recommended primary care management including antidepressant dosage and instructions for treating a patient with somatoform disorder?",
+    "key_points": [
+      "Low dose of antidepressant medications - Amitriptyline 12.5 mg to 50 mg (max) night dose",
+      "Explain that onset of medication effect will take 2-3 weeks",
+      "Avoid irrational use of pain medications",
+      "Validate the somatic symptoms and advise to engage in routine activities, physical exercise and relaxation techniques"
+    ],
+    "gold_title": "Somatoform Disorders",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952330_psychiatry_somatoform_disorder.pdf",
+    "gold_page_id": "00fd61c022728fb4",
+    "specialty": "Psychiatry"
+  },
+  {
+    "question": "What are the red flag signs associated with uterine fibroids that require clinical attention?",
+    "key_points": [
+      "Severe Anemia",
+      "Severe pain eg due to degeneration, torsion",
+      "Excessive bleeding not responding to medical management",
+      "Acute retention of urine"
+    ],
+    "gold_title": "Fibroids and polyps",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382529_updateduterinefibroidsandpolyps.pdf",
+    "gold_page_id": "5d92abe58742337d",
+    "specialty": "Obstetrics & Gynecology"
+  },
+  {
+    "question": "What is the recommended follow-up timeline for a patient being treated for cutaneous tuberculosis, and when should they be referred to a higher center if there is no response?",
+    "key_points": [
+      "1st follow-up after 4-6 weeks",
+      "If no response after 8 weeks",
+      "Alternate diagnosis/DR-TB; refer to higher centre"
+    ],
+    "gold_title": "Cutaneous Tuberculosis",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964688_7_skin_tuberculosis_18032022.pdf",
+    "gold_page_id": "4228e6c0cf03be85",
+    "specialty": "Adult Extrapulmonary Tuberculosis"
+  },
+  {
+    "question": "What is the recommended first-line anti-tubercular treatment regimen for adults and children diagnosed with abdominal tuberculosis?",
+    "key_points": [
+      "Start treatment & follow-up as per NTEP guidelines",
+      "1st line treatment for adults & children with abdominal TB: 2HRZE/4HRE"
+    ],
+    "gold_title": "Adult Abdominal Tuberculosis",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964690_1_adult_abdominal_tb_18032022.pdf",
+    "gold_page_id": "a6cd076df41ee855",
+    "specialty": "Adult Extrapulmonary Tuberculosis"
+  },
+  {
+    "question": "What is the recommended dose and administration for mannitol when treating high intracranial pressure or red flag signs in head injury?",
+    "key_points": [
+      "Osmotic therapy: mannitol: 0.25 - 1.00 g/kg IV bolus",
+      "Or give 200ml 20% mannitol IV over 30 minutes if red flag signs present and systolic BP > 90 mmHg"
+    ],
+    "gold_title": "Head Injury",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645069_2_head_injury.pdf",
+    "gold_page_id": "ef3bcea5fbd81ef3",
+    "specialty": "Neurosurgery"
+  },
+  {
+    "question": "When should a ventral hernia case be referred to a higher center based on the defect size or location?",
+    "key_points": [
+      "Defect size > 6 cms as it might need component separation",
+      "Uncommon site, eg subxiphoid, suprapubic, large lateral hernias",
+      "Loss of domain"
+    ],
+    "gold_title": "Ventral Hernia",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567741_ventral_hernia.pdf",
+    "gold_page_id": "530b158bd48a28f2",
+    "specialty": "General Surgery"
+  },
+  {
+    "question": "What is the initial dosing schedule for escitalopram when treating anxiety at the primary care level?",
+    "key_points": [
+      "Escitalopram 5mg / day at night",
+      "Increase to 10 mg/d in a week",
+      "May increase to 20 mg / day if no satisfactory improvement in 4-6 weeks"
+    ],
+    "gold_title": "Anxiety and OCD",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952333_psychiatry_anxiety_disorder.pdf",
+    "gold_page_id": "53d257abc2451fc5",
+    "specialty": "Psychiatry"
+  },
+  {
+    "question": "What is the recommended treatment regimen for filarial elephantiasis at the PHC or CHC level?",
+    "key_points": [
+      "DEC 100 mg TDS x 20 days",
+      "Doxycycline 100 mg BD x 20 days",
+      "Scrotal Elevation/support"
+    ],
+    "gold_title": "Scrotal swelling",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768800255_scrotalswelling3.pdf",
+    "gold_page_id": "bc0909b2576f7b0c",
+    "specialty": "Urology"
+  },
+  {
+    "question": "What is the recommended medical treatment for managing an acute bleeding episode in a patient presenting with heavy menstrual bleeding?",
+    "key_points": [
+      "IV Tranexamic acid 1g stat slowly followed by oral Tranexamic acid 0.5-1g, 6-8 hourly for 5 days",
+      "Blood transfusion if Hb <7g/dL or acute ongoing blood loss"
+    ],
+    "gold_title": "Heavy menstrual bleeding",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382529_updatedheavymenstrualbleeding.pdf",
+    "gold_page_id": "56a44f851d149f9d",
+    "specialty": "Obstetrics & Gynecology"
+  },
+  {
+    "question": "What are the initial acute management steps and discharge criteria for a patient admitted with severe acute asthma?",
+    "key_points": [
+      "Oxygen supplementation to maintain spO2 92-95%",
+      "Nebulized levosalbutamol/ipratropium (1.25 mg/0.5 mg) three doses at 20-minute interval, then 4-6 hourly or as needed",
+      "Injection hydrocortisone 200 mg intravenously, then oral prednisolone 0.5 mg/kg daily for five days",
+      "Discharge only when symptoms improve, wheezing absent or significantly reduced, heart rate <100 bpm, respiratory rate <30/min, room air sPo2 >94%"
+    ],
+    "gold_title": "Asthma",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952329_pulmonology_asthma.pdf",
+    "gold_page_id": "0d0569185319f06e",
+    "specialty": "Pulmonology"
+  },
+  {
+    "question": "What is the recommended starting dose and maintenance dose for Levetiracetam when treating generalized seizures?",
+    "key_points": [
+      "Starting dose: 250mg BD",
+      "Maintenance Dose: 1000-3000"
+    ],
+    "gold_title": "Epilepsy",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952345_neurology_epilepsy.pdf",
+    "gold_page_id": "d6d3d63a4ac8c6dd",
+    "specialty": "Neurology"
+  },
+  {
+    "question": "What is the initial fluid resuscitation dose for a newborn presenting with shock and suspected congenital heart disease?",
+    "key_points": [
+      "Intravenous/Intraosseous access and fluid resuscitation 10 ml per kg of isotonic fluid",
+      "Max 40 ml per kg until perfusion improves or hepatomegaly develops"
+    ],
+    "gold_title": "Critical Heart Disease in the Newborn",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651147_2_critical_heart_disease_in_the_newborn.pdf",
+    "gold_page_id": "7b4aeeb98676db03",
+    "specialty": "Pediatric Cardiology"
+  },
+  {
+    "question": "What are the acceptable blood sugar limits for determining surgical fitness in a patient scheduled for cataract surgery?",
+    "key_points": [
+      "Blood sugar (mg/dl) FBS < 150",
+      "PPBS < 200",
+      "RBS < 200"
+    ],
+    "gold_title": "Cataract",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569103_cataract.pdf",
+    "gold_page_id": "ed0df3985a70e10c",
+    "specialty": "Ophthalmology"
+  },
+  {
+    "question": "What is the recommended treatment schedule and duration for a pediatric patient presenting with moderate to severe carditis due to acute rheumatic fever?",
+    "key_points": [
+      "Prednisolone 2mg/kg/day once daily",
+      "Aspirin while tapering Prednisolone",
+      "Duration of 8-12 weeks"
+    ],
+    "gold_title": "Acute Rheumatic Fever",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651147_1_acute_rheumatic_fever.pdf",
+    "gold_page_id": "8fb8226489f39e0c",
+    "specialty": "Pediatric Cardiology"
+  },
+  {
+    "question": "What is the appropriate antibiotic regimen for treating infections empirically in a child with severe acute malnutrition?",
+    "key_points": [
+      "Inj. Ampicillin - 50 mg/kg/iv or im X 6hrly Plus inj. Gentamicin- 7.5 mg/kg iv or im, OD for 7-10 days",
+      "If no response within 48 hrs or critically ill give inj. Ceftriaxone 50 mg/kg, OD for 7-10 days",
+      "When accepting orally, switch to oral amoxicillin 40-45 mg/kg/dose twice a day for 7 days"
+    ],
+    "gold_title": "Severe Acute Malnutrition(SAM)",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952337_paediatrics_severe_acute_malnutrition.pdf",
+    "gold_page_id": "5955b9d20245e5fc",
+    "specialty": "Paediatrics"
+  },
+  {
+    "question": "What is the recommended pharmacological step-up protocol starting with Amlodipine 5mg according to the hypertension treatment guidelines?",
+    "key_points": [
+      "Prescribe Amlodipine 5mg and measure BP again after 4 weeks.",
+      "If still high, add Telmisartan 40mg and measure BP again after 4 weeks.",
+      "If still high, increase Telmisartan to 80mg and measure BP again after 4 weeks."
+    ],
+    "gold_title": "Hypertension in Adults",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1778941063_hypertensioninadults_final.pdf",
+    "gold_page_id": "4014b2da905146d3",
+    "specialty": "Cardiology"
+  },
+  {
+    "question": "What liver function test parameters serve as a contraindication for performing TACE in primary liver tumor patients?",
+    "key_points": [
+      "Serum bilirubin >3 mg/dl",
+      "AST > five times the upper limit of normal"
+    ],
+    "gold_title": "Image Guided Therapies for Primary Liver Tumors",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726644027_3_therapies_for_primary_liver_tumors.pdf",
+    "gold_page_id": "9f29e40e0d04692f",
+    "specialty": "Interventional Radiology"
+  },
+  {
+    "question": "What is the correct dosing and administration schedule for Inj. Methyl Ergometrine when managing atonic postpartum hemorrhage?",
+    "key_points": [
+      "Inj Methyl Ergometrine 0.2 mg IM or IV slowly",
+      "Contraindicated in hypertension, severe anemia, heart disease",
+      "Can be repeated after 15 minutes to a maximum of 5 doses (1mg)"
+    ],
+    "gold_title": "Post partum haemorrhage(PPH)",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382528_updatedpostpartumhaemorrhage.pdf",
+    "gold_page_id": "3711e5c72922c591",
+    "specialty": "Obstetrics & Gynecology"
+  },
+  {
+    "question": "What infections must be ruled out before initiating systemic immunosuppressive treatment in a psoriasis patient?",
+    "key_points": [
+      "Rule out tuberculosis",
+      "Rule out HIV",
+      "Rule out Hepatitis B and C infections"
+    ],
+    "gold_title": "Psoriasis",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967366_psoriasis.pdf",
+    "gold_page_id": "ee1e5ba08fb10edd",
+    "specialty": "Dermatology"
+  },
+  {
+    "question": "What are the systemic fitness criteria regarding blood pressure and blood sugar for a patient undergoing diabetic retinopathy surgery?",
+    "key_points": [
+      "General health stable",
+      "BP <= 150/90mm Hg",
+      "Blood sugar (mg/dl) FBS < 140, PPBS < 180 / RBS < 200"
+    ],
+    "gold_title": "Diabetic Retinopathy",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569102_diabetic_retinopathy.pdf",
+    "gold_page_id": "a2eefdae94668f5e",
+    "specialty": "Ophthalmology"
+  },
+  {
+    "question": "What empirical antibiotic options should be considered for at least two weeks if nasal purulent discharge is present and the culture is negative in a patient with chronic rhinosinusitis?",
+    "key_points": [
+      "Amoxycillin",
+      "Coamoxyclav",
+      "Fluoroquinolone",
+      "Roxithromycin"
+    ],
+    "gold_title": "Chronic Rhinosinusitis",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952351_ent_chronic_rhinosinusitis.pdf",
+    "gold_page_id": "f6f21a41504526e3",
+    "specialty": "ENT"
+  },
+  {
+    "question": "What is the recommended duration of antibiotic treatment for a neonate diagnosed with sepsis who has a CRP greater than 12 mg/L, a sterile blood culture, and a normal CSF analysis?",
+    "key_points": [
+      "Sepsis with CRP >12 mg/L AND sterile blood culture AND normal CSF analysis",
+      "Duration of antibiotics is 5-7 days"
+    ],
+    "gold_title": "Neonatal Sepsis",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568618_sepsis_neonates.pdf",
+    "gold_page_id": "d033e674fad79b38",
+    "specialty": "Neonatology"
+  },
+  {
+    "question": "What is the recommended starting dose and titration schedule for Donepezil in Alzheimer's dementia?",
+    "key_points": [
+      "5 mg once after breakfast x 1 month",
+      "Then 10 mg after breakfast to continue"
+    ],
+    "gold_title": "Dementia",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952345_neurology_dementia.pdf",
+    "gold_page_id": "095f15bd123acfe4",
+    "specialty": "Neurology"
+  },
+  {
+    "question": "What specific test results confirm a diagnosis of definite female genital tuberculosis requiring anti-tuberculosis therapy?",
+    "key_points": [
+      "AFB microscopy positive",
+      "AFB culture positive",
+      "Gene Xpert or other NAAT +ve",
+      "Histopathological demonstration of epithelioid granuloma"
+    ],
+    "gold_title": "Female Genital Tuberculosis",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964688_8_fgtm_15032022.pdf",
+    "gold_page_id": "36f890ecfbe7c295",
+    "specialty": "Adult Extrapulmonary Tuberculosis"
+  },
+  {
+    "question": "What is the recommended dosage and preparation for Furosemide in a pediatric patient with a left to right shunt lesion?",
+    "key_points": [
+      "Furosemide: 1-2 mg/kg/dose twice or thrice daily",
+      "Oral suspension contains 10 mg/ml",
+      "Can be given as 0.1 ml/kg/dose twice or thrice daily",
+      "Reduce or temporarily stop during diarrhea or vomiting"
+    ],
+    "gold_title": "Left to Right Shunt Lesions",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651145_5_left_to_right_shunt_lesions.pdf",
+    "gold_page_id": "2ed75bb95aa63fad",
+    "specialty": "Pediatric Cardiology"
+  },
+  {
+    "question": "What is the recommended dosing for nebulized tranexamic acid in the management of haemoptysis?",
+    "key_points": [
+      "1gm followed by 0.5 gm Q8H",
+      "Nebulized Tranexamic acid"
+    ],
+    "gold_title": "Image Guided Management of Haemoptysis",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726644027_2_image_guided_management_of_haemoptysis.pdf",
+    "gold_page_id": "c3c145483b7477f4",
+    "specialty": "Interventional Radiology"
+  },
+  {
+    "question": "What is the recommended duration of antibiotic therapy for septic arthritis?",
+    "key_points": [
+      "IV antibiotic to be continued for two weeks",
+      "followed by oral antibiotics for four weeks"
+    ],
+    "gold_title": "Septic arthritis",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1728474671_septic.pdf",
+    "gold_page_id": "c199913256b569b9",
+    "specialty": "Orthopaedics"
+  },
+  {
+    "question": "What is the recommended first-line treatment and dosage for acute seizures in a child presenting with acute encephalitis syndrome?",
+    "key_points": [
+      "IV Lorazepam 0.1mg/kg or Midazolam 0.2 mg/kg or Diazepam 0.3 mg/kg",
+      "If no IV access: IM Midazolam 0.2 mg/kg",
+      "2nd Line: Inj. Phenytoin 20 mg/kg in Normal saline 1mg/kg/min"
+    ],
+    "gold_title": "Acute Encephalitis Syndrome(AES)",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725959608_paediatrics_acute_encephalitis_syndrome.pdf",
+    "gold_page_id": "2cfd39dca249415f",
+    "specialty": "Paediatrics"
+  },
+  {
+    "question": "What is the recommended dosing and administration protocol for IV tPA in acute ischemic stroke patients presenting within 0 to 4.5 hours?",
+    "key_points": [
+      "Dose is 0.9 mg/kg/wt",
+      "10% given as bolus",
+      "Remaining 90% given as I/V infusion over an hour",
+      "BP maintained below 180/110 mm/Hg"
+    ],
+    "gold_title": "Image Guided Management of Stroke",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726644021_5_image_guided_management_of_stroke.pdf",
+    "gold_page_id": "bc85a297804586c9",
+    "specialty": "Interventional Radiology"
+  },
+  {
+    "question": "What are the specific red flag signs in pediatric constipation that require careful evaluation?",
+    "key_points": [
+      "Constipation reported from birth or first few weeks of life",
+      "Failure to pass meconium/delay more than 48 hours after birth in term baby",
+      "All abnormal location or calibre of anal opening",
+      "Ribbon stools"
+    ],
+    "gold_title": "Constipation",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569368_constipation.pdf",
+    "gold_page_id": "7600c770e3cca93d",
+    "specialty": "Paediatric Surgery"
+  },
+  {
+    "question": "What is the recommended daily weight-based dosage range for Isoniazid (H) and Rifampicin (R) in paediatric patients?",
+    "key_points": [
+      "Isoniazid (H): 7-15 mg/kg with a maximum dose of 300 mg/day",
+      "Rifampicin (R): 10-20 mg/kg with a maximum dose of 600 mg/day"
+    ],
+    "gold_title": "Paediatric Intrathoracic Tuberculosis",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964684_2_paediatric_intrathoracis_tb.pdf",
+    "gold_page_id": "522c5888c6028ae2",
+    "specialty": "Paediatric Tuberculosis"
+  },
+  {
+    "question": "What investigations are desirable when evaluating a female infant with an inguinal hernia?",
+    "key_points": [
+      "Ultrasonography",
+      "Karyotype (in all female inguinal hernias) to rule out complete androgen insensitivity syndrome"
+    ],
+    "gold_title": "Hernia in children/ Congenital Hernia",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569368_congenital_inguinal_hernias.pdf",
+    "gold_page_id": "cbfe0bd64cc14572",
+    "specialty": "Paediatric Surgery"
+  },
+  {
+    "question": "What are the specific conditions under which a hysterectomy should not be performed?",
+    "key_points": [
+      "White discharge per vaginum",
+      "Cervicitis",
+      "Non specific abdominal or pelvic pain",
+      "Minor degree of utero vaginal prolapse",
+      "Fibroids which are small (less than 5 cm) or Asymptomatic (less than 12 weeks size uterus)",
+      "Simple ovarian cyst less than or equal to 5 cm"
+    ],
+    "gold_title": "Hysterectomy",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382528_updatedhysterectomyforbenigngynaecologicalconditions.pdf",
+    "gold_page_id": "e009a4729e0198da",
+    "specialty": "Obstetrics & Gynecology"
+  },
+  {
+    "question": "What are the designated red flag signs to watch out for in patients presenting with immunobullous dermatoses?",
+    "key_points": [
+      "Fever ± chills and rigors",
+      "Hypotension (indicating hypovolemia due to fluid loss or sepsis)",
+      "Altered sensorium (indicating dyselectrolytemia or sepsis)"
+    ],
+    "gold_title": "Immunobullous dermatoses",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967366_immunobullous.pdf",
+    "gold_page_id": "a4547d6de40b36e1",
+    "specialty": "Dermatology"
+  },
+  {
+    "question": "What are the immediate emergency steps for managing acute bleeding from superficial varicose veins as a red flag sign?",
+    "key_points": [
+      "Leg elevation higher than the heart",
+      "Application of pressure over the bleeding site",
+      "Followed by a pressure dressing"
+    ],
+    "gold_title": "Image Guided Management of Varicose Veins (Chronic Venous Insufficiency)",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726644017_7_image_guided_management_of_varicose_veins.pdf",
+    "gold_page_id": "dd2ce89762625573",
+    "specialty": "Interventional Radiology"
+  },
+  {
+    "question": "What are the general management principles and application guidelines for moisturizers in eczema?",
+    "key_points": [
+      "Avoidance of allergens and irritant materials",
+      "Daily bath with mild soap, keep nails short, avoid scratching",
+      "Moisturizers are cornerstone in the management of eczema",
+      "To be applied immediately after bathing while the skin is still damp and apply multiple times during the day"
+    ],
+    "gold_title": "Eczema/Dermatitis",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967367_eczema.pdf",
+    "gold_page_id": "d17de1d59b18c138",
+    "specialty": "Dermatology"
+  },
+  {
+    "question": "What is the recommended treatment regimen for crusted scabies?",
+    "key_points": [
+      "Ivermectin on days 1, 2, 8, 9 and 15 (additionally on days 22, 29 days in severe cases)",
+      "Permethrin 5% cream daily for 7 days, then twice weekly until cure",
+      "A keratolytic such as 3-6% Salicylic acid may be used over crusts"
+    ],
+    "gold_title": "Scabies",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967365_scabies.pdf",
+    "gold_page_id": "bd1b39845426932d",
+    "specialty": "Dermatology"
+  },
+  {
+    "question": "What is the appropriate Tenecteplase dosage for a patient with STEMI weighing between 70 and 80 Kg?",
+    "key_points": [
+      "Tenecteplase 40 mg IV bolus if 70-80 Kg"
+    ],
+    "gold_title": "STEMI",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823342_cardiology_1-5.pdf",
+    "gold_page_id": "e24c4e05df89abdf",
+    "specialty": "Cardiology"
+  },
+  {
+    "question": "What is the recommended anti-TB drug regimen and corticosteroid dosage for treating paediatric tubercular meningitis?",
+    "key_points": [
+      "2 HRZE and 10 HRE (in appropriate doses)",
+      "Pyridoxine 10 mg/day",
+      "Prednisolone 2 mg/kg/day for 4 weeks & then taper over 4 weeks"
+    ],
+    "gold_title": "Paediatric Tubercular Meningitis",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964680_5_paediatric_tubercular_meningitis.pdf",
+    "gold_page_id": "335557c21dcd28db",
+    "specialty": "Paediatric Tuberculosis"
+  },
+  {
+    "question": "What are the specific clinical criteria for when a patient with lymph node tuberculosis should be referred to a higher center?",
+    "key_points": [
+      "Non responders",
+      "Needs treatment for Drug Resistance",
+      "Large Nodal Mass/Abscess requiring surgical intervention"
+    ],
+    "gold_title": "Adult Lymph Node Tuberculosis",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964690_2_adult_lymphadenopathy_18032022.pdf",
+    "gold_page_id": "0350085ca6c4d3e5",
+    "specialty": "Adult Extrapulmonary Tuberculosis"
+  },
+  {
+    "question": "What is the appropriate first-line topical treatment for vitiligo lesions located on the face, flexures, and genitals at the primary or secondary care level?",
+    "key_points": [
+      "Tacrolimus 0.1% ointment BD",
+      "Face, flexures, genitals"
+    ],
+    "gold_title": "Vitiligo",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967363_vitiligo.pdf",
+    "gold_page_id": "f09ee89ab8712ef8",
+    "specialty": "Dermatology"
+  },
+  {
+    "question": "What are the clinical signs that indicate serious jaundice in a newborn?",
+    "key_points": [
+      "Visible jaundice in first 24 hrs",
+      "Yellow palms and soles anytime",
+      "Signs of acute bilirubin encephalopathy (ABE) like poor suck/feeding, lethargy, hypotonia",
+      "Abnormal posturing such as arching, retrocollis, opisthotonus, convulsion, fever, high pitched cry"
+    ],
+    "gold_title": "Neonatal Jaundice",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568620_neonatal_jaundice.pdf",
+    "gold_page_id": "9874267f0d1f1c57",
+    "specialty": "Neonatology"
+  },
+  {
+    "question": "What are the clinical presentation features that should raise suspicion for spine tuberculosis in an adult patient?",
+    "key_points": [
+      "Persistent localized pain in spine region >6 weeks, night pains",
+      "Local tenderness/cold abscess",
+      "Recent onset deformity in the back",
+      "Recent neurological deficit",
+      "Persistent heaviness around the waist/Girdle pain",
+      "Fever, cough, weight loss & night pains",
+      "History of close contact with TB"
+    ],
+    "gold_title": "Adult Musculoskeletal Tuberculosis",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964689_3_eptb-musculoskeletal_18032022.pdf",
+    "gold_page_id": "c65f2c7e564534ce",
+    "specialty": "Adult Extrapulmonary Tuberculosis"
+  },
+  {
+    "question": "What is the recommended initial insulin administration dosage range and how is the total daily requirement typically split between basal and bolus components for a type 1 diabetes patient?",
+    "key_points": [
+      "Insulin administration (0.25 to 1.0U/kg depending on age and pubertal status)",
+      "Basal: glargine or detemir or NPH 40-50% of daily requirement",
+      "Bolus: regular or rapid acting 50% of daily requirement/3 injections before each meal"
+    ],
+    "gold_title": "Diabetes Type I",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567249_diabetes_mellitus_type_1.pdf",
+    "gold_page_id": "4c779c5e8106def1",
+    "specialty": "Endocrinology"
+  },
+  {
+    "question": "What is the recommended duration for administering trastuzumab in HER-2/neu positive breast cancer patients?",
+    "key_points": [
+      "All HER-2/neu positive (3+) or FISH HER-2 amplified patients should receive trastuzumab for 12 months",
+      "Shorter schedules: 9 weeks to 6 months acceptable in some patients"
+    ],
+    "gold_title": "Breast Cancer",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568905_breast_cancer.pdf",
+    "gold_page_id": "f99f11095b72d917",
+    "specialty": "Oncology"
+  },
+  {
+    "question": "What are the recommended first aid management steps for a patient with a suspected fracture of the neck of femur?",
+    "key_points": [
+      "Pain relief",
+      "Immobilisation of the hip, knee, and ankle to minimize movements at the fracture site during transport"
+    ],
+    "gold_title": "Fracture Neck of Femur",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645315_4_fracture_neck_of_femur.pdf",
+    "gold_page_id": "2f0b9f0739242158",
+    "specialty": "Orthopaedics"
+  },
+  {
+    "question": "What is the standard antitubercular treatment (ATT) regimen recommended for intraocular tuberculosis?",
+    "key_points": [
+      "2 months of RHEZ + 7 months of RH depending on clinical response and side effects to treatment",
+      "Add pyridoxine 10 mg/day"
+    ],
+    "gold_title": "Intraocular Tuberculosis",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964687_10_intraocular_tuberculosis_15032022.pdf",
+    "gold_page_id": "b41b36b9c86f5aaa",
+    "specialty": "Adult Extrapulmonary Tuberculosis"
+  },
+  {
+    "question": "When should open reduction internal fixation (ORIF) be performed in the management of tibial plateau fractures?",
+    "key_points": [
+      "Final fixation once swelling subsides/ blisters resolve/ patient physiologically fit",
+      "Open reduction internal fixation should be performed only after appearance of wrinkle sign"
+    ],
+    "gold_title": "Tibial Plateau Fractures",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1742815718_tibialplateaufractures.pdf",
+    "gold_page_id": "ffe6a5ac63e455fd",
+    "specialty": "Orthopaedics"
+  },
+  {
+    "question": "What are the specific clinical criteria for initiating empiric anti-TB therapy in a patient with a pleural effusion and an ADA level between 40-69 U/L?",
+    "key_points": [
+      "Age <40 years",
+      "Fever",
+      "Non-smoker",
+      "Alternate etiology unlikely"
+    ],
+    "gold_title": "Adult Pleural Tuberculosis",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964689_5_plural_tb_18032022.pdf",
+    "gold_page_id": "45b2eb2f0c4b6099",
+    "specialty": "Adult Extrapulmonary Tuberculosis"
+  },
+  {
+    "question": "What is the recommended vaccination schedule for a newly diagnosed Hepatitis B negative chronic kidney disease patient?",
+    "key_points": [
+      "If HBV -ve",
+      "20 g IM in each deltoid at 0, 1, 2 and 6 months",
+      "Pneumococcal, Shingles, Annual Influenza Vaccine"
+    ],
+    "gold_title": "Chronic Kidney Disease(CKD)",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807344_chronickidneydisease-updated.pdf",
+    "gold_page_id": "ade13a69550ea81f",
+    "specialty": "Nephrology"
+  },
+  {
+    "question": "What are the red flags indicating the need for urgent hearing evaluation in a 2-year-old child?",
+    "key_points": [
+      "Not pointing to pictures or body parts when named",
+      "Speaking less than 10 words",
+      "Has regressed or lost previously acquired speech or language milestones"
+    ],
+    "gold_title": "Hearing Impairment",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952350_ent_hearing_impairment.pdf",
+    "gold_page_id": "ae37d73cefaefbce",
+    "specialty": "ENT"
+  },
+  {
+    "question": "What are the recommended criteria or indications for referring a dermatophytosis patient to a specialist or tertiary centre?",
+    "key_points": [
+      "Very extensive disease",
+      "No/ minimal improvement with regular treatment after 4 weeks",
+      "Cure not achieved despite prolonged treatment and good compliance",
+      "Recurrent infection",
+      "Co-morbid conditions present: Pregnancy/lactation/hepatic disease/renal disease or cardiac disease",
+      "History of prolonged topical/ oral/parenteral/ steroid use"
+    ],
+    "gold_title": "Dermatophytosis",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967367_dermatophytoses.pdf",
+    "gold_page_id": "aaf911c4a623c6f2",
+    "specialty": "Dermatology"
+  },
+  {
+    "question": "What is the recommended acute management and dosage for a patient presenting with an acute migraine attack?",
+    "key_points": [
+      "Analgesics (Paracetamol 650 mg, or Indomethacin 50 mg)",
+      "Antiemetics (Prochlorperazine 10mg)"
+    ],
+    "gold_title": "Headache",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952344_neurology_headache.pdf",
+    "gold_page_id": "0a485e401b5ffd2c",
+    "specialty": "Neurology"
+  },
+  {
+    "question": "At what age should a female patient undergo expedited versus immediate evaluation for infertility?",
+    "key_points": [
+      "Women > 35 years require expedited evaluation",
+      "Women > 40 years require immediate evaluation"
+    ],
+    "gold_title": "Female Infertility",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568410_female_infertility.pdf",
+    "gold_page_id": "0c1b8cdb1c9e5660",
+    "specialty": "Infertility"
+  },
+  {
+    "question": "What is the recommended antibiotic treatment and dosage for a pediatric patient diagnosed with GABHS pharyngitis?",
+    "key_points": [
+      "Amoxicillin is the first choice for GABHS infection",
+      "Dosage is 50 mg/kg/d in 2-3 doses orally",
+      "Duration of treatment is 10 days",
+      "Erythromycin or Azithromycin are alternatives for patients sensitive to the penicillin group"
+    ],
+    "gold_title": "Pharyngitis and Sore Throat",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952349_ent_pharyngitis_and_sore_throat.pdf",
+    "gold_page_id": "4879c72ee18e35c8",
+    "specialty": "ENT"
+  },
+  {
+    "question": "What is the recommended starting dose and titration schedule for Tablet Risperidone when treating severe and persistent aggression in a child?",
+    "key_points": [
+      "Starting dose: 0.25 mg, single daily morning dose after breakfast",
+      "Based on response, increase by 0.25 mg weekly up to 1 mg single daily dose",
+      "Not to exceed 1 mg/day"
+    ],
+    "gold_title": "Child and Adolescent Behavioral Disorders",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952332_psychiatry_child_behavioral_disorder.pdf",
+    "gold_page_id": "a1c420bfc5e778b0",
+    "specialty": "Psychiatry"
+  }
+]

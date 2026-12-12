@@ -1,0 +1,301 @@
+{
+ "page_id": "a4547d6de40b36e1",
+ "doc_title": "Immunobullous dermatoses",
+ "specialty": "Dermatology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967366_immunobullous.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Immunobullous dermatoses",
+   "icd10": "L13.8",
+   "synonyms": [
+    "Autoimmune blistering diseases"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Fluid-filled, itchy or painful blisters on skin",
+    "Raw, erythematous erosions with or without crusting on skin",
+    "Erosions or blisters inside oral cavity, eyes, nose and genitals",
+    "Itching, pain, burning"
+   ],
+   "clinical_signs": [
+    "Flaccid or tense blisters",
+    "Crusted erosions",
+    "Blisters containing clear or hemorrhagic fluid",
+    "Umbilicated blisters",
+    "Erythematous or urticarial blister base",
+    "Blisters healing with or without scarring",
+    "Blisters healing leaving behind hyper or hypopigmentation"
+   ],
+   "risk_factors": [
+    "Recent drug intake",
+    "Prior varicella or chicken pox",
+    "Family history of similar illness"
+   ],
+   "differential_diagnoses": [
+    "Bullous Impetigo",
+    "Varicella",
+    "Stevens Johnson Syndrome/TEN",
+    "Epidermolysis bullosa",
+    "Congenital syphilis"
+   ],
+   "diagnostic_criteria": [
+    "Flaccid blisters/ erosions with or without crusting on skin with or without mucosae for pemphigus group",
+    "Tense, small to large blisters containing clear or hemorrhagic fluid on an itchy erythematous base for sub-epidermal autoimmune bullous diseases"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Tzanck smear",
+     "purpose": "Diagnosis of autoimmune bullous diseases"
+    },
+    {
+     "name": "Biopsy for histopathology",
+     "purpose": "Taken from margin of a lesion for diagnosis"
+    },
+    {
+     "name": "Peri-lesional biopsy for direct immunofluorescence",
+     "purpose": "Diagnosis of autoimmune bullous diseases if facility is available"
+    },
+    {
+     "name": "Hemogram",
+     "purpose": "General management and evaluation"
+    },
+    {
+     "name": "Basic biochemistry including renal and hepatic function tests, blood sugar",
+     "purpose": "General management and evaluation"
+    },
+    {
+     "name": "Pus culture",
+     "purpose": "If lesions are infected"
+    },
+    {
+     "name": "Blood culture",
+     "purpose": "If sepsis is suspected"
+    },
+    {
+     "name": "VDRL",
+     "purpose": "For mother and child if congenital syphilis is considered in a neonate"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "prednisolone",
+     "dose": "0.5 mg/kg/day",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Mucosal/ mucocutaneous with body surface area <5% in pemphigus",
+     "patient_group": "adults and children",
+     "notes": ""
+    },
+    {
+     "drug": "azathioprine",
+     "dose": "2-3 mg/kg/day",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Mucosal/ mucocutaneous with body surface area <5% in pemphigus",
+     "patient_group": "adults and children",
+     "notes": ""
+    },
+    {
+     "drug": "mycophenolate mofetil",
+     "dose": "35mg/kg/day",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Mucosal/ mucocutaneous with body surface area <5% in pemphigus",
+     "patient_group": "",
+     "notes": "start at a lower dose"
+    },
+    {
+     "drug": "cyclophosphamide",
+     "dose": "1-2 mg/kg/day",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Mucosal/ mucocutaneous with body surface area <5% in pemphigus",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "methotrexate",
+     "dose": "0.3mg/kg/week",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Mucosal/ mucocutaneous with body surface area <5% in pemphigus",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "dapsone",
+     "dose": "100-150 mg/day",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Mucosal/ mucocutaneous with body surface area <5% in pemphigus",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Mucocutaneous with body surface area >5% in pemphigus to be managed at a tertiary level with Dexamethasone-Cyclophosphamide pulse therapy or Rituximab",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "clobetasol propionate",
+     "dose": "upto 30 gm/day",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Limited (<10% body surface area) bullous pemphigoid",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "prednisolone",
+     "dose": "0.5 mg/kg/day",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Limited (<10% body surface area) bullous pemphigoid",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "dapsone",
+     "dose": "100-150 mg/day",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Limited (<10% body surface area) bullous pemphigoid",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "doxycycline",
+     "dose": "100- 200 mg/day",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Limited (<10% body surface area) bullous pemphigoid",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "niacinamide",
+     "dose": "500 mg thrice/day",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Limited (<10% body surface area) bullous pemphigoid",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "azathioprine",
+     "dose": "2-3 mg/kg/day",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Limited (<10% body surface area) bullous pemphigoid",
+     "patient_group": "",
+     "notes": "start at a lower dose"
+    },
+    {
+     "drug": "mycophenolate mofetil",
+     "dose": "35mg/kg/day",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Limited (<10% body surface area) bullous pemphigoid",
+     "patient_group": "",
+     "notes": "start at a lower dose"
+    },
+    {
+     "drug": "methotrexate",
+     "dose": "0.3mg/kg/week",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Limited (<10% body surface area) bullous pemphigoid",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "prednisolone",
+     "dose": "0.75- 1 mg/kg/day",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Extensive (>10% body surface area) bullous pemphigoid",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Monitor temperature, respiratory rate, pulse rate",
+    "Administer antibiotics if lesions are infected and foul smelling",
+    "Fluid-electrolytes balance",
+    "Supportive management with clean non-adherent dressings",
+    "Maintain hygiene with normal soap bath",
+    "Topical antibiotics",
+    "Aspiration of large blisters with 18G needle if needed",
+    "Avoid deroofing the blisters as the roof of the blister acts as a natural dressing",
+    "Maintain oral hygiene with chlorhexidine mouth wash and brushing teeth with pediatric brush with small head and soft bristles",
+    "Maintain skin hygiene with diluted potassium permanganate bath or compresses on localized lesions or thick crusted lesions",
+    "Emollients or coconut oil application",
+    "2% savlon scalp wash",
+    "Encourage oral intake of fluids and calories with liquid or semisolid diet for oral erosions"
+   ],
+   "management_steps": [
+    "Identify clinical signs and examine blisters and erosions",
+    "Get diagnostic tests including Tzanck smear and biopsy",
+    "Stabilize patient and initiate general measures",
+    "Start treatment only if facility for monitoring and management of complications is available",
+    "Refer to specialist or tertiary level based on extent and severity"
+   ],
+   "red_flags": [
+    "Fever with or without chills and rigors",
+    "Hypotension indicating hypovolemia due to fluid loss or sepsis",
+    "Altered sensorium indicating dyselectrolytemia or sepsis"
+   ],
+   "referral_criteria": [
+    "Mucocutaneous pemphigus with body surface area >5% to be referred to tertiary level",
+    "Bullous pemphigoid with body surface area <10% to be referred to tertiary level after starting treatment",
+    "Bullous pemphigoid with body surface area >10% to be managed at tertiary level"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [
+    "Prevention of sepsis brings best results",
+    "Regularity of treatment brings best results"
+   ],
+   "dos_and_donts": []
+  }
+ ]
+}

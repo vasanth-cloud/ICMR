@@ -1,0 +1,182 @@
+{
+ "page_id": "6b847e7fe326cf6c",
+ "doc_title": "1733131852_stw_vol_4_2024",
+ "specialty": "STWs Volume IV",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1733131852_stw_vol_4_2024.pdf",
+ "page_no": 9,
+ "conditions": [
+  {
+   "name": "Acute Aortic Syndrome",
+   "icd10": "",
+   "synonyms": [
+    "Aortic Dissection",
+    "Acute Type A dissection",
+    "Acute Type B dissection"
+   ],
+   "patient_groups": [],
+   "definition": "Acute aortic syndrome includes acute aortic dissection, intramural hematoma (IMH), and penetrating aortic ulcer (PAU), requiring urgent blood pressure and pain control or surgical/endovascular intervention.",
+   "symptoms": [
+    "Unremitting pain"
+   ],
+   "clinical_signs": [
+    "Widened mediastinum",
+    "Pleural collection",
+    "Persistent, un-controlled hypertension",
+    "Hemodynamic instability"
+   ],
+   "risk_factors": [
+    "Extremely old and moribund patients with significant co-morbidities",
+    "Deeply comatose patients",
+    "Patients with advanced features of mesenteric ischemia, gangrene, and sepsis"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [
+    "Type A dissection: Surgical emergency involving ascending aorta",
+    "Type B dissection: Descending aorta, mostly subjected to medical treatment unless complicated"
+   ],
+   "investigations": [
+    {
+     "name": "Chest X-ray",
+     "purpose": "Any evidence of leak: widened mediastinum, pleural collection"
+    },
+    {
+     "name": "CT angiography",
+     "purpose": "Confirmation of diagnosis of dissection, Anatomical extent of dissection, Localization of entry and re-entry tears, Aortic rupture, State of arch vessels, coronary arteries, visceral arteries, renal arteries, and ilio-femoral arteries, State of lungs and kidneys"
+    },
+    {
+     "name": "Transthoracic Echocardiography",
+     "purpose": "Evaluation of aortic valve, Pericardial effusion, Evidence of tamponade, Myocardial function, Mitral and Tricuspid valve function"
+    },
+    {
+     "name": "ECG",
+     "purpose": "Evidence of myocardial ischemia"
+    },
+    {
+     "name": "Vascular Ultrasound",
+     "purpose": "State of axillary, carotid and femoral arteries"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Labetalol",
+     "dose": "Loading: 20 mg IV in 2 minutes Maintenance: 1-2 mg/minute",
+     "route": "IV",
+     "frequency": "Continuous maintenance",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Control of BP and Heart Rate",
+     "patient_group": "",
+     "notes": "Hypersensitivity, Severe asthma, Heart block, Uncompensated heart failure, Severe chronic obstructive pulmonary disease, Severe Aortic Regurgitation (avoid extreme bradycardia)"
+    },
+    {
+     "drug": "Esmolol",
+     "dose": "Loading : 250-500 mcg/kg in one minute Maintenance: 50-100 mcg/kg/min (maximum upto 300 mcg/kg/min)",
+     "route": "IV",
+     "frequency": "Continuous maintenance",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Control of BP and Heart Rate",
+     "patient_group": "",
+     "notes": "Hypersensitivity, Severe asthma, Heart block, Uncompensated heart failure, Severe chronic obstructive pulmonary disease, Severe Aortic Regurgitation (avoid extreme bradycardia)"
+    },
+    {
+     "drug": "Metoprolol",
+     "dose": "Loading dose: 5mg IV over 2min, up to 3 doses; Maintenance dose: 3-5 mg every hour",
+     "route": "IV",
+     "frequency": "every 3 hour",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Control of BP and Heart Rate",
+     "patient_group": "",
+     "notes": "Hypersensitivity, Severe asthma, Heart block, Uncompensated heart failure, Severe chronic obstructive pulmonary disease, Severe Aortic Regurgitation (avoid extreme bradycardia)"
+    },
+    {
+     "drug": "Diltiazem",
+     "dose": "Loading dose: 0.25 mg/kg over 2 to 5 min, Maintenance dose: 5mg/h IV infusion",
+     "route": "IV",
+     "frequency": "hourly infusion",
+     "duration": "",
+     "line_of_therapy": "second-line",
+     "indication": "Both Systolic BP and Heart Rate are high (in addition to beta blocker)",
+     "patient_group": "",
+     "notes": "Hypersensitivity, Atrioventricular block, Sick sinus syndrome, Ventricular dysfunction, Pulmonary congestion"
+    },
+    {
+     "drug": "Nicardipine",
+     "dose": "2.5-15 mg/hour IV infusion",
+     "route": "IV",
+     "frequency": "continuous infusion",
+     "duration": "",
+     "line_of_therapy": "second-line",
+     "indication": "Both Systolic BP and Heart Rate are high (in addition to beta blocker)",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Nitroprusside",
+     "dose": "0.3-0.5 mcg/kg/min (Maximum upto 10 mcg/kg/min)",
+     "route": "IV",
+     "frequency": "continuous infusion",
+     "duration": "",
+     "line_of_therapy": "second-line",
+     "indication": "Heart Rate controlled, Systolic BP high (in addition to beta blocker)",
+     "patient_group": "",
+     "notes": "Hypersensitivity"
+    },
+    {
+     "drug": "Morphine",
+     "dose": "2-10 mg",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Pain Relief",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Fentanyl",
+     "dose": "10- 50mcg",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Pain Relief",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Surgery for acute Type A dissection",
+    "Thoracic Endo-vascular Aortic Repair (TEVAR) for Type B dissection",
+    "Optimal medical therapy",
+    "Control of blood pressure and pain"
+   ],
+   "management_steps": [
+    "Start with Beta blocker for control of BP and Heart Rate.",
+    "Use IV Morphine 2-10 mg or Fentanyl 10- 50mcg for pain relief.",
+    "If both Systolic BP and Heart Rate are high, add Calcium Channel blocker.",
+    "If Heart Rate is controlled but Systolic BP is high, add Vasodilator (Nitroprusside).",
+    "Refer patient to specialized centre as soon as possible after initiation of medical therapy."
+   ],
+   "red_flags": [
+    "Unremitting pain",
+    "Persistent, un-controlled hypertension",
+    "Hemodynamic instability",
+    "Rupture/Impending rupture/Leak",
+    "Rapid Aortic Expansion",
+    "Malperfusion",
+    "Retrograde Ascending aortic dissection",
+    "Aneurysmal dilatation (>5.5 cm)"
+   ],
+   "referral_criteria": [
+    "Dissection patients need management at specialized centers, hence after initiation of medical therapy, patient should be referred to specialized centre as soon as possible."
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

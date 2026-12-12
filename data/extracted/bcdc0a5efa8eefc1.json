@@ -1,0 +1,237 @@
+{
+ "page_id": "bcdc0a5efa8eefc1",
+ "doc_title": "Gastrointestinal Bleed Part A",
+ "specialty": "Gastroenterology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567564_gastrointestinal_bleed_part_a.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Acute Gastrointestinal Bleed",
+   "icd10": "K92.2",
+   "synonyms": [],
+   "patient_groups": [
+    "adults"
+   ],
+   "definition": "Diagnose Acute GI Bleed if there is history of Vomiting of blood (Hematemesis), Bleeding per rectum (Hematochezia), Black tarry stools (Melena), or Blood in nasogastric tube (NG) (Active GI bleed)",
+   "symptoms": [
+    "Vomiting of blood (Hematemesis)",
+    "Bleeding per rectum (Hematochezia)",
+    "Black tarry stools (Melena)",
+    "Blood in nasogastric tube (NG)",
+    "Postural giddiness",
+    "Breathlessness",
+    "Epigastric pain",
+    "Fever",
+    "Diarrhea",
+    "Syncope"
+   ],
+   "clinical_signs": [
+    "Hypotension",
+    "Systolic BP <90 mmHg",
+    "Pulse rate >100/min",
+    "Oxygen saturation <90%",
+    "Altered sensorium",
+    "Jaundice",
+    "Ascites",
+    "Splenomegaly",
+    "Fresh blood per rectum",
+    "Maroon stools",
+    "Large volume hematemesis",
+    "Frequent melena"
+   ],
+   "risk_factors": [
+    "Aspirin",
+    "NSAIDs",
+    "Antiplatelets",
+    "Anticoagulants",
+    "Cardiovascular disease",
+    "Renal disease",
+    "Malignancy",
+    "Alcohol intake",
+    "Age >60 years"
+   ],
+   "differential_diagnoses": [
+    "Variceal bleed",
+    "Ulcer bleed",
+    "Infective causes (eg: Typhoid)",
+    "Hemorrhoids/ rectal lesion"
+   ],
+   "diagnostic_criteria": [
+    "Classify as high risk if any of these are present: Pulse rate >100/min, Systolic BP <90 mmHg, H/O Syncope, Oxygen saturation <90%, Altered sensorium, Age >60 years and/ or significant co-morbid conditions"
+   ],
+   "severity_classification": [
+    "High risk: Present if pulse rate >100/min, systolic BP <90 mmHg, H/O syncope, oxygen saturation <90%, altered sensorium, or age >60 years and/or significant co-morbid conditions"
+   ],
+   "investigations": [
+    {
+     "name": "Hemoglobin, platelets, TLC, PTL, INR",
+     "purpose": "Initial evaluation"
+    },
+    {
+     "name": "Blood grouping and cross matching",
+     "purpose": "To arrange blood"
+    },
+    {
+     "name": "Prothrombin time/ INR",
+     "purpose": "Desirable Test"
+    },
+    {
+     "name": "Liver function tests",
+     "purpose": "Desirable Test"
+    },
+    {
+     "name": "Blood urea and creatinine",
+     "purpose": "Desirable Test"
+    },
+    {
+     "name": "HBsAg, Anti HCV",
+     "purpose": "Desirable Test"
+    },
+    {
+     "name": "Ultrasound abdomen",
+     "purpose": "Desirable Test"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "pantoprazole",
+     "dose": "80 mg I.V. stat, followed by 40 mg 12 hourly; if I.V. not available, give oral Pantoprazole",
+     "route": "I.V. or oral",
+     "frequency": "stat, followed by 12 hourly",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "All patients (Stop if variceal bleed is documented)",
+     "patient_group": "",
+     "notes": "Stop if variceal bleed is documented"
+    },
+    {
+     "drug": "esomeprazole",
+     "dose": "80 mg I.V. stat, followed by 40 mg 12 hourly; if I.V. not available, give oral Esomeprazole",
+     "route": "I.V. or oral",
+     "frequency": "stat, followed by 12 hourly",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "All patients (Stop if variceal bleed is documented)",
+     "patient_group": "",
+     "notes": "Stop if variceal bleed is documented"
+    },
+    {
+     "drug": "terlipressin",
+     "dose": "2 mg I.V. stat, followed by Terlipressin 1 mg 6 hourly",
+     "route": "I.V.",
+     "frequency": "stat, followed by 6 hourly",
+     "duration": "3-5 days",
+     "line_of_therapy": "",
+     "indication": "Suspected variceal bleed",
+     "patient_group": "",
+     "notes": "Avoid Terlipressin in patients with suspected heart disease or peripheral vascular disease. Examine for signs of peripheral/ cardiac ischemia regularly."
+    },
+    {
+     "drug": "somatostatin",
+     "dose": "250 μg I.V. stat, followed by 250 μg/ hr infusion",
+     "route": "I.V.",
+     "frequency": "stat, followed by hourly infusion",
+     "duration": "3-5 days",
+     "line_of_therapy": "",
+     "indication": "Suspected variceal bleed",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "octreotide",
+     "dose": "50 μg stat I.V. followed by 50 μg/ hr infusion",
+     "route": "I.V.",
+     "frequency": "stat, followed by hourly infusion",
+     "duration": "3-5 days",
+     "line_of_therapy": "",
+     "indication": "Suspected variceal bleed",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ceftriaxone",
+     "dose": "1 g",
+     "route": "I.V.",
+     "frequency": "12 hourly",
+     "duration": "3-5 days",
+     "line_of_therapy": "",
+     "indication": "Suspected variceal bleed",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cefotaxime",
+     "dose": "1 g",
+     "route": "I.V.",
+     "frequency": "8 hourly",
+     "duration": "3-5 days",
+     "line_of_therapy": "",
+     "indication": "Suspected variceal bleed",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ceftriaxone",
+     "dose": "2 g",
+     "route": "I.V.",
+     "frequency": "12 hourly",
+     "duration": "5 days",
+     "line_of_therapy": "",
+     "indication": "Lower GI bleed with fever",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "metronidazole",
+     "dose": "500 mg",
+     "route": "I.V.",
+     "frequency": "8 hourly",
+     "duration": "5 days",
+     "line_of_therapy": "",
+     "indication": "Lower GI bleed with fever",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Stop all precipitants",
+    "Start supplemental oxygen at 2 L/min in high risk cases and those in shock",
+    "Place a NG tube and perform lavage",
+    "Stop antiplatelets and anticoagulants",
+    "Place atleast one IV cannula (minimum 18 G) and start crystalloids (Ringer’s lactate or normal saline)",
+    "Give packed RBC/ whole blood if Hb <7 g/dL (or Hb <9 g/dL in case pre-existing heart disease)",
+    "Secure airway if patient is in altered sensorium and bleeding actively",
+    "Endoscopy within 24 hours of initial stabilisation for all cases of acute GI Bleed"
+   ],
+   "management_steps": [
+    "Assess for high risk features including pulse rate >100/min, systolic BP <90 mmHg, H/O syncope, oxygen saturation <90%, altered sensorium, and age >60 years and/or significant co-morbid conditions.",
+    "Resuscitate by placing at least one IV cannula (minimum 18 G), starting crystalloids (Ringer’s lactate or normal saline), placing an NG tube with lavage, and administering supplemental oxygen at 2 L/min in high risk cases and shock.",
+    "Stop antiplatelets and anticoagulants, and consult a cardiologist if there is a history of recent myocardial infarction or stent placed.",
+    "Refer all high risk cases after initial resuscitation.",
+    "Perform clinical evaluation to determine site of bleed, etiology, rate of blood loss, precipitants, and co-morbid conditions.",
+    "Order baseline and desirable investigations.",
+    "Administer pharmacotherapy based on diagnosis (PPIs, vasoconstrictors, and/or antibiotics).",
+    "Perform endoscopy within 24 hours of initial stabilisation, taking appropriate informed consent."
+   ],
+   "red_flags": [
+    "Pulse rate >100/min",
+    "Systolic BP <90 mmHg",
+    "H/O Syncope",
+    "Oxygen saturation <90%",
+    "Altered sensorium",
+    "Large volume hematemesis/ fresh blood/ frequent melena/ postural giddiness/ breathlessness/ hypotension"
+   ],
+   "referral_criteria": [
+    "Refer all high risk cases after initial resuscitation",
+    "Refer to Part B of treatment workflow for endoscopic therapy and/ or surgery"
+   ],
+   "complications": [],
+   "follow_up": [
+    "All cases of acute GI Bleed must undergo endoscopy within 24 hours of initial stabilisation",
+    "Patients with active ongoing bleed may require an earlier endoscopy"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "page_id": "bcd861ec7230732b",
+ "doc_title": "1733131852_stw_vol_4_2024",
+ "specialty": "STWs Volume IV",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1733131852_stw_vol_4_2024.pdf",
+ "page_no": 32,
+ "conditions": [
+  {
+   "name": "Fracture neck of femur",
+   "icd10": "S72.0",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Femoral neck fractures are intracapsular fractures.",
+   "symptoms": [
+    "Severe pain in the hip after fall/ Road Traffic Accident (RTA)",
+    "Limb in a deformed position (usually external rotation) and shortening",
+    "Unable to move and stand on the injured limb",
+    "Bruising and swelling around the hip"
+   ],
+   "clinical_signs": [
+    "Limb is short and externally rotated",
+    "Patient unable to stand or do active straight leg raising",
+    "Marked tenderness at hip joint"
+   ],
+   "risk_factors": [
+    "Osteoporosis",
+    "Advancing age",
+    "Increased number of comorbidities",
+    "Increased dependency with Activities of Daily Living (ADL)"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [
+    "Type I: Incomplete fracture/Valgus impacted",
+    "Type II: Complete fracture without displacement of the fracture fragments",
+    "Type III: Complete fracture with partial displacement of the fracture fragments",
+    "Type IV: Fracture is complete with total displacement of the fracture fragments"
+   ],
+   "investigations": [
+    {
+     "name": "X ray Pelvis with bilateral hips- AP",
+     "purpose": "Radiograph for initial assessment"
+    },
+    {
+     "name": "Involved hip with thigh - AP (with hips in internal rotation to see the entire neck properly) and lateral view",
+     "purpose": "Detailed radiograph of the fracture"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [
+    "Pain relief",
+    "Immobilisation of (Splintage including hip, knee & ankle to minimize movements at fracture site during transport)",
+    "In situ internal fixation at the earliest possible",
+    "Three 6.5 cancellous screws (Threads crossing fracture site) should be placed in inverted triangle or triangular configuration",
+    "Closed reduction in anatomical position",
+    "If closed reduction is not possible then open reduction should be done",
+    "Fracture fixation is performed by either multiple screw fixation or by Dynamic Hip Screw (DHS) with de-rotation screw",
+    "Unipolar (Austin Moore prosthesis)",
+    "Modular bipolar prosthesis",
+    "Total Hip Replacement (THR)"
+   ],
+   "management_steps": [
+    "Provide pain relief and immobilisation during transport.",
+    "Perform radiographic evaluation using X-ray Pelvis with bilateral hips and involved hip views.",
+    "For valgus/undisplaced (Type I & Type II) fractures, perform in situ internal fixation using three 6.5 cancellous screws.",
+    "For displaced (Type III & Type IV) fractures up to age 60 years, perform closed reduction in anatomical position or open reduction if closed reduction is not possible, followed by multiple screw fixation or DHS with de-rotation screw.",
+    "For patients more than 60 years with displaced femoral neck fractures or marked arthritis/pathological fractures, perform arthroplasty such as unipolar, modular bipolar prosthesis, or Total Hip Replacement (THR)."
+   ],
+   "red_flags": [],
+   "referral_criteria": [
+    "Early surgical treatment is desirable"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

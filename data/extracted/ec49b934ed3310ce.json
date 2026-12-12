@@ -1,0 +1,183 @@
+{
+ "page_id": "ec49b934ed3310ce",
+ "doc_title": "1733131854_icmr_stw_ptb_eptb",
+ "specialty": "STWs Volume II",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1733131854_icmr_stw_ptb_eptb.pdf",
+ "page_no": 10,
+ "conditions": [
+  {
+   "name": "Paediatric lymph node tuberculosis",
+   "icd10": "A18.2",
+   "synonyms": [],
+   "patient_groups": [
+    "Children"
+   ],
+   "definition": "Persistent enlargement of lymph node for >2 weeks in one or more areas in cervical/axillary/inguinal regions.",
+   "symptoms": [
+    "Fever",
+    "Cough",
+    "Poor appetite",
+    "Weight loss"
+   ],
+   "clinical_signs": [
+    "Size > 2 cm",
+    "Matted lymph nodes",
+    "Chronic sinus",
+    "Peripheral lymph node > 2cm in one or more sites"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [
+    "Malignancy"
+   ],
+   "diagnostic_criteria": [
+    "AFB detected on smear",
+    "Mtb detected on NAAT",
+    "Suggestive cytopathology like caseation or epitheloid granuloma present"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Lymph node aspirate for NAAT",
+     "purpose": "Essential investigation, send for NAAT and MGIT culture particularly if patient is at risk of DRTB"
+    },
+    {
+     "name": "Lymph node aspirate for AFB smear",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Lymph node cytopathology",
+     "purpose": "Desirable if NAAT and smear negative"
+    },
+    {
+     "name": "Lymph node Biopsy (Core/Excision)",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "Chest X-ray",
+     "purpose": "Desirable investigation, or if abnormal get Sputum / Induced sputum / GA for NAAT and AFB"
+    },
+    {
+     "name": "Hemogram with peripheral smear",
+     "purpose": "Desirable investigation"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "amoxicillin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Antibiotic trial for lymphadenopathy",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "isoniazid",
+     "dose": "standard doses",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "New case & Rifampicin resistance not detected or not known (2 HRZE + 4 HRE)",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "rifampicin",
+     "dose": "standard doses",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "New case & Rifampicin resistance not detected or not known (2 HRZE + 4 HRE)",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "pyrazinamide",
+     "dose": "standard doses",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "New case & Rifampicin resistance not detected or not known (2 HRZE + 4 HRE)",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ethambutol",
+     "dose": "standard doses",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "New case & Rifampicin resistance not detected or not known (2 HRZE + 4 HRE)",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Aspirate pus from sinus or pus from fluctuating lymph node",
+    "Perform FNAC if no pus",
+    "Excision/core biopsy if facility available",
+    "Treatment and follow-up as per NTEP guidelines"
+   ],
+   "management_steps": [
+    "Review after 2 weeks of antibiotics if no pus or matted lymph nodes/cold abscess/sinus.",
+    "Choose appropriate regimen based on NAAT result.",
+    "Start treatment and follow-up as per NTEP guidelines."
+   ],
+   "red_flags": [],
+   "referral_criteria": [
+    "Diagnosis is not established with FNAC/NAAT",
+    "Surgical facility is not available to do excision or core biopsy",
+    "DR is suspected due to any reason including non-response and the facility for DRTB testing are not available",
+    "If there is any pointer towards possible malignancy e.g. skin or mucosal bleed or significant pallor or generalised adenopathy irrespective of the size or associated hepato-splenomegaly"
+   ],
+   "complications": [],
+   "follow_up": [
+    "Children with disappearance of constitutional symptoms with no increase in lymphnode size at the end of 6 months therapy can be kept on follow-up with no extension of therapy."
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "Avoid Linezolid and quinolones when giving initial antibiotics",
+    "Do not treat for TB based on only positive mantoux test or FNAC suggestive of reactive lymph node with negative NAAT/AFB on smear"
+   ]
+  },
+  {
+   "name": "BCG lymphadenitis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [
+    "Children < 2 years"
+   ],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [
+    "Axillary and or supraclavicular lymph node on the same side as BCG vaccination"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [
+    "Wait and watch if small",
+    "Repeated aspiration if large and suppurative",
+    "Rarely incision and drainage if large and suppurative"
+   ],
+   "management_steps": [
+    "Assess age, location of lymph node relative to BCG site, and absence of systemic symptoms in immunocompetent children."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

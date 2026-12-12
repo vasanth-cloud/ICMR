@@ -1,0 +1,194 @@
+{
+ "page_id": "5062079420fc8ca3",
+ "doc_title": "1733131854_icmr_stw_ptb_eptb",
+ "specialty": "STWs Volume II",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1733131854_icmr_stw_ptb_eptb.pdf",
+ "page_no": 12,
+ "conditions": [
+  {
+   "name": "Paediatric tubercular meningitis",
+   "icd10": "A17.0",
+   "synonyms": [
+    "TBM"
+   ],
+   "patient_groups": [
+    "Children"
+   ],
+   "definition": "Tubercular meningitis in children presenting with subacute or insidious fever and neurological symptoms.",
+   "symptoms": [
+    "Fever",
+    "Headache",
+    "Vomiting",
+    "Seizures",
+    "Irritability/Lethargy/Drowsiness",
+    "Recent onset deviation of eyes/mouth",
+    "Weakness of arm/leg",
+    "Altered mentation",
+    "Malaise",
+    "Anorexia",
+    "Weight loss"
+   ],
+   "clinical_signs": [
+    "Full/bulging anterior fontanelle",
+    "Neck stiffness",
+    "Kernig's sign",
+    "Brudzinski's sign",
+    "Papilloedema",
+    "Choroid tubercles",
+    "Optic atrophy",
+    "Peripheral lymph nodes",
+    "Signs of pulmonary involvement on chest examination"
+   ],
+   "risk_factors": [
+    "History of exposure to infectious TB in past 2 years",
+    "HIV infection",
+    "Severe acute malnutrition"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Criterion 1: >=3 of symptoms >=5 days duration, TLC < 15,000/ cumm, CSF WBC 10-500/ cumm, CSF sugar < 50% of blood sugar, CSF lymphocytes >50%, or neuroimaging finding of basal exudates/hydrocephalus/infarct/tuberculoma",
+    "Criterion 2: 2 or more risk factors for TBM (HIV infection, severe acute malnutrition, recent contact with infectious TB)",
+    "Criterion 3: Evidence of TB elsewhere",
+    "Microbiologically confirmed TBM: AFB seen or CSF NAAT positive"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "CBC",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "CSF examination",
+     "purpose": "Cell count and differential, sugar with simultaneous blood sugar, protein, NAAT, MGIT culture, bacterial culture"
+    },
+    {
+     "name": "HIV",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Contrast enhanced CT scan of head",
+     "purpose": "Essential neuroimaging"
+    },
+    {
+     "name": "CXR",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Gastric lavage/ Induced sputum",
+     "purpose": "In patients where CXR is abnormal and CSF NAAT is negative"
+    },
+    {
+     "name": "MRI brain with contrast",
+     "purpose": "Desirable when CECT head is not contributory"
+    },
+    {
+     "name": "CSF cryptococcal antigen",
+     "purpose": "Optional"
+    },
+    {
+     "name": "Contrast CT chest/abdomen",
+     "purpose": "Optional to look for extracranial sites of infection"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "isoniazid",
+     "dose": "in appropriate doses",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Anti TB drug regimen (2 HRZE and 10 HRE)",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "rifampicin",
+     "dose": "in appropriate doses",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Anti TB drug regimen (2 HRZE and 10 HRE)",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "pyrazinamide",
+     "dose": "in appropriate doses",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Anti TB drug regimen (2 HRZE and 10 HRE)",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ethambutol",
+     "dose": "in appropriate doses",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Anti TB drug regimen (2 HRZE and 10 HRE)",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "pyridoxine",
+     "dose": "10 mg/day",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "prednisolone",
+     "dose": "2 mg/kg/day for 4 weeks & then taper over 4 weeks",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "Equivalent dose of another steroid formulation may be used either injectable or oral"
+    }
+   ],
+   "non_drug_management": [
+    "Care of unconscious child",
+    "Nasogastric feeding, if indicated",
+    "Anti edema measures (mannitol/hypertonic saline/glycerol/acetazolamide)",
+    "Anticonvulsants, if seizures",
+    "Surgical therapy (external ventricular drain, VP shunt), if indicated"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Falling CSF glucose",
+    "Dropping sensorium",
+    "New focal deficit",
+    "Unresponsive child/rapid deterioration",
+    "No improvement/deterioration after 2-4 weeks of treatment"
+   ],
+   "referral_criteria": [
+    "Cases should be managed at least at a district hospital",
+    "Early referral to Medical College/higher centre if unresponsive child/rapid deterioration, no diagnosis after initial evaluation, surgical treatment needed, MDR TB meningitis, no improvement/deterioration after 2-4 weeks of treatment, or need for ICU care"
+   ],
+   "complications": [
+    "Hydrocephalus",
+    "Thick basal exudates",
+    "Tuberculoma",
+    "Infarct"
+   ],
+   "follow_up": [
+    "Follow-up to be done as per NTEP guidelines",
+    "Repeat LP after 48-72 hours if not better"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

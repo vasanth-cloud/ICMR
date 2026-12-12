@@ -1,0 +1,122 @@
+{
+ "page_id": "2628329252d17af2",
+ "doc_title": "1733131852_stw_vol_4_2024",
+ "specialty": "STWs Volume IV",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1733131852_stw_vol_4_2024.pdf",
+ "page_no": 8,
+ "conditions": [
+  {
+   "name": "Acute aortic syndrome",
+   "icd10": "M31.4",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Acute aortic syndrome (AAS) is a term used to describe a constellation of life-threatening aortic diseases that have similar presentation, but appear to have distinct demographic, clinical, pathological and survival characteristics.",
+   "symptoms": [
+    "Abrupt onset of severe chest and/or back pain",
+    "Sharp, ripping, tearing, knife-like pain",
+    "Anterior chest pain",
+    "Back or abdominal pain",
+    "Pain migrating from its point of origin to other sites"
+   ],
+   "clinical_signs": [
+    "Shock",
+    "Syncope",
+    "Neurological deficit including stroke and paraplegia",
+    "Acute congestive heart failure",
+    "Myocardial ischemia",
+    "Lower extremity ischemia",
+    "Renal and visceral ischemia",
+    "Sudden death",
+    "Diastolic murmur of aortic regurgitation",
+    "Unequal pulses",
+    "Limb ischemia"
+   ],
+   "risk_factors": [
+    "Hypertension",
+    "Genetically mediated aortopathies like Marfan’s syndrome",
+    "Vascular Ehlers-Danlos syndrome",
+    "Bicuspid aortic valve",
+    "Familial aortic dissection",
+    "Trauma",
+    "Iatrogenic injury"
+   ],
+   "differential_diagnoses": [
+    "Primary coronary event"
+   ],
+   "diagnostic_criteria": [
+    "Acute dissection: within 14 days from onset of pain",
+    "Subacute dissection: between 15 and 90 days from onset of pain",
+    "Chronic dissection: more than 90 days from onset of pain",
+    "Stanford Type A: Dissection involves the intrapericardial aorta regardless of the site of intimal tear",
+    "Stanford Type B: Dissection does not involve the intrapericardial aorta"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "ECG",
+     "purpose": "Part of diagnostic combination and assessing myocardial ischemia"
+    },
+    {
+     "name": "Chest X-ray",
+     "purpose": "Part of diagnostic combination"
+    },
+    {
+     "name": "Echocardiography",
+     "purpose": "Part of diagnostic combination"
+    },
+    {
+     "name": "ECG gated CT angiography",
+     "purpose": "Comprehensive assessment of the entire aorta and its branches, confirmation of diagnosis, classification of dissection, assessment of branch vessels, and identification of complications"
+    },
+    {
+     "name": "Vascular ultrasound examination",
+     "purpose": "Performed additionally if clinical examination or CT angiography suggests involvement of innominate artery, common carotid arteries, subclavian arteries, and iliac arteries"
+    },
+    {
+     "name": "D-dimers",
+     "purpose": "Assessed in a stable patient with low index of suspicion of dissection"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "If Acute Aortic Syndrome is suspected kindly refer the patient to higher center.",
+    "If dissection is diagnosed with myocardial ischemia it should be managed on the line of dissection and thrombolytic therapy should NOT be initiated."
+   ],
+   "red_flags": [
+    "Shock",
+    "Syncope",
+    "Stroke",
+    "Paraplegia",
+    "Sudden death",
+    "Cardiac tamponade"
+   ],
+   "referral_criteria": [
+    "If Acute Aortic Syndrome is suspected kindly refer the patient to higher center"
+   ],
+   "complications": [
+    "Aortic rupture causing cardiac tamponade or hemothorax, shock and even death",
+    "Malperfusion syndromes such as myocardial ischemia, cerebral ischemia, spinal cord ischemia, mesenteric, renal and limb ischemia",
+    "Acute aortic valve insufficiency",
+    "Aneurysmal dilation of false lumen",
+    "Aortic Regurgitation",
+    "Myocardial Ischemia",
+    "Congestive heart failure",
+    "Cardiac Tamponade",
+    "Pleural effusion",
+    "Hypotension and Shock",
+    "Neurological Complication",
+    "Mesenteric malperfusion",
+    "Renal failure",
+    "Acute Lower Limb Ischemia",
+    "Inflammatory Syndrome"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Conventional catheter based coronary angiogram and aortogram are not needed in diagnostic work up of acute dissection",
+    "Thrombolytic therapy should NOT be initiated if dissection is diagnosed with myocardial ischemia"
+   ]
+  }
+ ]
+}

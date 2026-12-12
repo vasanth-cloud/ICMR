@@ -1,0 +1,122 @@
+{
+ "page_id": "652cd431ec9d2b05",
+ "doc_title": "Adult Pericardial Tuberculosis",
+ "specialty": "Adult Extrapulmonary Tuberculosis",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964689_4_pericardial_tb_15032022.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Adult Pericardial Tuberculosis",
+   "icd10": "A18.84",
+   "synonyms": [],
+   "patient_groups": [
+    "adults"
+   ],
+   "definition": "",
+   "symptoms": [
+    "Cough, fever, breathlessness or pleuritic chest pain",
+    "Weight loss, night sweats or difficulty lying down"
+   ],
+   "clinical_signs": [
+    "Past history or a history of contact with a patient with a diagnosis of tuberculosis",
+    "Tachycardia, increased jugular venous pressure, hepatomegaly, ascites, & peripheral edema",
+    "Pericardial friction rub and distant heart sounds present on cardiovascular examination",
+    "Kussmaul's sign",
+    "Elevated & distended jugular veins with a prominent Y descent",
+    "Pericardial knock",
+    "Sinus tachycardia",
+    "Hypotension with a narrow pulse pressure",
+    "Muffled heart sounds",
+    "Pulsus paradoxus"
+   ],
+   "risk_factors": [
+    "History of contact with a patient with a diagnosis of tuberculosis"
+   ],
+   "differential_diagnoses": [
+    "Viral infections",
+    "Systemic lupus erythematosus",
+    "Primary effusion lymphomas",
+    "Pericardial malignancies"
+   ],
+   "diagnostic_criteria": [
+    "Exudate + TB NAAT +ve OR Exudate ± ADA ≥ 40 U/L",
+    "Granulomas ± caseation TB NAAT +/-"
+   ],
+   "severity_classification": [
+    "Constrictive pericarditis",
+    "Cardiac tamponade",
+    "Myopericarditis",
+    "Effusive constrictive pericarditis"
+   ],
+   "investigations": [
+    {
+     "name": "Chest X-ray",
+     "purpose": "Essential test"
+    },
+    {
+     "name": "ECG",
+     "purpose": "Essential test"
+    },
+    {
+     "name": "Echocardiogram",
+     "purpose": "Essential test"
+    },
+    {
+     "name": "Cardiac enzymes",
+     "purpose": "Desirable"
+    },
+    {
+     "name": "CT/MRI of Thorax",
+     "purpose": "Desirable"
+    },
+    {
+     "name": "Pericardiocentesis",
+     "purpose": "Desirable"
+    },
+    {
+     "name": "Pericardial biopsy",
+     "purpose": "Desirable"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Prednisolone",
+     "dose": "60 mg/day for 4 weeks, 30 mg/day for 4 weeks, 15 mg/day for 2 weeks & 5 mg/day for 1 week",
+     "route": "oral",
+     "frequency": "",
+     "duration": "11 weeks",
+     "line_of_therapy": "",
+     "indication": "Large pericardial effusions, prominent pleocytosis & pericardial fluid with high inflammatory markers or early constriction",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Antitubercular therapy as per NTEP",
+    "Symptomatic treatment",
+    "Pericardiocentesis",
+    "Pericardiectomy"
+   ],
+   "management_steps": [
+    "Start antitubercular therapy as per NTEP.",
+    "Give Prednisolone for large pericardial effusions, prominent pleocytosis & pericardial fluid with high inflammatory markers or early constriction.",
+    "Refer for pericardiectomy if no response at 11 weeks."
+   ],
+   "red_flags": [],
+   "referral_criteria": [
+    "If clinical picture +/- heart US suggest pericarditis or pericardial effusion refer for echocardiogram",
+    "Non response to steroids & ATT should prompt a referral to a specialist center for confirmation of diagnosis",
+    "Refer for pericardiectomy"
+   ],
+   "complications": [
+    "Constrictive pericarditis",
+    "Cardiac tamponade",
+    "Myopericarditis",
+    "Effusive constrictive pericarditis"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

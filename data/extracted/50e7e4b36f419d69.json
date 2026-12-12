@@ -1,0 +1,169 @@
+{
+ "page_id": "50e7e4b36f419d69",
+ "doc_title": "Gross hematuria",
+ "specialty": "Urology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768800256_grosshaematuria-2.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Gross haematuria",
+   "icd10": "MF50.40",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Blood in urine - red coloured or dark coloured",
+    "Pain during voiding (urethra)",
+    "Pain in suprapubic region (bladder)",
+    "Pain in flank (kidney)",
+    "Acute retention of urine due to clots"
+   ],
+   "clinical_signs": [
+    "Palpable bladder",
+    "Flank mass",
+    "Enlarged prostate, hard nodular/ smooth surfaced prostate"
+   ],
+   "risk_factors": [
+    "Age > 40 years and male gender",
+    "Smoking",
+    "Occupational exposure (Textile, Chemicals, Rubber, Dye, Printing)",
+    "Family History of Genitourinary malignancy",
+    "Personal history of contact with tuberculosis",
+    "History of stone disease",
+    "Recurrent UTI"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Urine examination - routine, microscopy",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Complete Hemogram",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Kidney function tests (KFT)",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Ultrasonography of kidney urinary bladder and prostate region",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Contrast enhanced computed tomography of kidney urinary bladder region/ intravenous pyelography",
+     "purpose": "Desirable investigation if KFT normal"
+    },
+    {
+     "name": "Magnetic resonance imaging of Kidney urinary bladder region",
+     "purpose": "Desirable investigation if KFT deranged"
+    },
+    {
+     "name": "Urine cytology",
+     "purpose": "Desirable if > 40yrs or smoker"
+    },
+    {
+     "name": "Cystoscopy",
+     "purpose": "Desirable if > 40 years or smoker"
+    },
+    {
+     "name": "Urine culture",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "Urine for active sediments",
+     "purpose": "Optional if nephrotic/ nephritic syndrome suspected"
+    },
+    {
+     "name": "PT/INR",
+     "purpose": "Optional if bleeding disorder suspected"
+    },
+    {
+     "name": "Serum prostate specific antigen",
+     "purpose": "Optional if required"
+    },
+    {
+     "name": "Urine for acid fast bacilli - 3 samples",
+     "purpose": "Optional if tuberculosis suspected"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Start intravenous fluids if required",
+     "patient_group": "",
+     "notes": "PHC/DH general management"
+    },
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "If Anaemia - may transfuse blood as required",
+     "patient_group": "",
+     "notes": "PHC/DH general management"
+    },
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Manage clot colic /flank pain with analgesics",
+     "patient_group": "",
+     "notes": "PHC/DH general management"
+    },
+    {
+     "drug": "",
+     "dose": "",
+     "route": "urethral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "If Acute urinary retention - catheterise with 20/22Fr 3 way Foley and may start continuous irrigation with normal saline",
+     "patient_group": "",
+     "notes": "PHC/DH general management"
+    },
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Suspect urinary tract infection: treat with broad spectrum oral antibiotics",
+     "patient_group": "",
+     "notes": "PHC/DH general management"
+    }
+   ],
+   "non_drug_management": [
+    "Cystoscopic clot evacuation may be performed if feasible"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [
+    "Deranged kidney functions",
+    "Suspecting malignancy",
+    "Haematuria with hypertension / albuminuria",
+    "Persistent severe haematuria",
+    "Suspected nephrotic/nephritic syndrome: refer to nephrologist"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [
+    "Don't delay, get evaluated for gross hematuria today"
+   ],
+   "dos_and_donts": []
+  }
+ ]
+}

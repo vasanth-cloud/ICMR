@@ -1,0 +1,115 @@
+{
+ "page_id": "dd23246fcac47585",
+ "doc_title": "1733131852_stw_vol_4_2024",
+ "specialty": "STWs Volume IV",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1733131852_stw_vol_4_2024.pdf",
+ "page_no": 21,
+ "conditions": [
+  {
+   "name": "Stroke",
+   "icd10": "I63.9",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "An episode of neurological dysfunction caused by focal cerebral, spinal or retinal infarction or haemorrhage",
+   "symptoms": [
+    "Numbness or weakness especially on one side of the body",
+    "Loss of consciousness or altered consciousness",
+    "Language difficulties either in speaking or understanding",
+    "Decreased vision in one or both eyes",
+    "Difficulty in walking, loss of balance or coordination",
+    "Confusion or loss of memory",
+    "Neck pain",
+    "Nausea and vomiting",
+    "Swallowing difficulties",
+    "Paralysis of any part of the body, including face",
+    "Sudden severe headache with no known cause"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "CT scan head",
+     "purpose": "Essential"
+    },
+    {
+     "name": "ECG",
+     "purpose": "Essential"
+    },
+    {
+     "name": "Blood Sugar",
+     "purpose": "Essential"
+    },
+    {
+     "name": "CTA",
+     "purpose": "Desirable"
+    },
+    {
+     "name": "Echocardiogram",
+     "purpose": "Desirable"
+    },
+    {
+     "name": "Lipids",
+     "purpose": "Desirable"
+    },
+    {
+     "name": "Renal Parameter",
+     "purpose": "Desirable"
+    },
+    {
+     "name": "MRI/MRA",
+     "purpose": "Optional"
+    },
+    {
+     "name": "Holter Monitoring",
+     "purpose": "Optional"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "alteplase",
+     "dose": "0.9 mg/kg/wt",
+     "route": "IV",
+     "frequency": "single dose",
+     "duration": "infusion over an hour",
+     "line_of_therapy": "",
+     "indication": "Ischemic stroke (0-4.5 Hrs)",
+     "patient_group": "",
+     "notes": "10% as bolus, remaining 90% as IV infusion over an hour"
+    }
+   ],
+   "non_drug_management": [
+    "Assess and manage ABCs",
+    "Initiate cardiac monitoring",
+    "Maintain O2 saturation >94%",
+    "Establish IV access",
+    "Determine blood glucose and treat accordingly",
+    "Determine time of symptom onset or last known normal",
+    "Triage and rapid transfer of patient to nearest district hospital with CT scan facility or Stroke center",
+    "Endovascular treatment with Mechanical thrombectomy using stent retriever, aspiration, or hybrid techniques",
+    "Dysphagia assessment",
+    "Blood pressure and blood sugar monitoring",
+    "IV fluids",
+    "Prevention of pneumonia",
+    "Prophylaxis for deep venous thrombosis"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Loss of balance or coordination",
+    "Sudden blurred or double vision, sudden, persistent vision trouble",
+    "Deviation at the angle of the mouth",
+    "Arm drift",
+    "Slurred speech or the inability to speak or understand",
+    "Sudden new onset of headache or loss of consciousness",
+    "Sudden giddiness, vomiting and imbalance"
+   ],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

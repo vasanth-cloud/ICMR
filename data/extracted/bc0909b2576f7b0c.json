@@ -1,0 +1,153 @@
+{
+ "page_id": "bc0909b2576f7b0c",
+ "doc_title": "Scrotal swelling",
+ "specialty": "Urology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768800255_scrotalswelling3.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Scrotal swelling",
+   "icd10": "N50.89",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "A swelling, clinical or on USG, arising from any of the scrotal structures: scrotal wall &/ or intrascrotal contents.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "TLC/DLC",
+     "purpose": "Suspecting acute inflammation, chronic inflammatory disease, torsion, or varicocele"
+    },
+    {
+     "name": "Blood sugar",
+     "purpose": "Suspecting acute inflammation"
+    },
+    {
+     "name": "Anti filarial antibody",
+     "purpose": "Suspecting acute or chronic inflammatory disease"
+    },
+    {
+     "name": "ESR",
+     "purpose": "Suspecting chronic inflammatory disease"
+    },
+    {
+     "name": "Scrotal USG",
+     "purpose": "Suspecting chronic inflammatory disease or testicular tumor"
+    },
+    {
+     "name": "Beta hCG",
+     "purpose": "Suspecting testicular tumor"
+    },
+    {
+     "name": "Alfa feto protein",
+     "purpose": "Suspecting testicular tumor"
+    },
+    {
+     "name": "Serum LDH",
+     "purpose": "Suspecting testicular tumor"
+    },
+    {
+     "name": "Abdomino - Pelvic CECT Scan",
+     "purpose": "Suspecting testicular tumor"
+    },
+    {
+     "name": "Scrotal doppler",
+     "purpose": "Suspecting torsion or varicocele"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "amoxicillin + clavulanic acid",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Furuncle/abscess at PHC/CHC level",
+     "patient_group": "primary care patients",
+     "notes": ""
+    },
+    {
+     "drug": "diethylcarbamazine",
+     "dose": "100 mg",
+     "route": "",
+     "frequency": "TDS",
+     "duration": "20 days",
+     "line_of_therapy": "",
+     "indication": "Filarial elephantiasis at PHC/CHC level",
+     "patient_group": "primary care patients",
+     "notes": ""
+    },
+    {
+     "drug": "doxycycline",
+     "dose": "100 mg",
+     "route": "",
+     "frequency": "BD",
+     "duration": "20 days",
+     "line_of_therapy": "",
+     "indication": "Filarial elephantiasis at PHC/CHC level",
+     "patient_group": "primary care patients",
+     "notes": ""
+    },
+    {
+     "drug": "diethylcarbamazine",
+     "dose": "100 mg",
+     "route": "",
+     "frequency": "TDS",
+     "duration": "20 days",
+     "line_of_therapy": "",
+     "indication": "Ac. epididymo-orchitis (if no response in 48 hrs or treated as filarial) and chronic epididymo-orchitis",
+     "patient_group": "primary care patients",
+     "notes": ""
+    },
+    {
+     "drug": "doxycycline",
+     "dose": "100 mg",
+     "route": "",
+     "frequency": "BD",
+     "duration": "20 days",
+     "line_of_therapy": "",
+     "indication": "Ac. epididymo-orchitis (if no response in 48 hrs or treated as filarial) and chronic epididymo-orchitis",
+     "patient_group": "primary care patients",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Consider drainage if fluctuations+ or impending rupture for furuncle/abscess",
+    "Scrotal Elevation/support for filarial elephantiasis",
+    "Antibiotic and support for acute epididymo-orchitis with urinary tract instrumentation or dysuria",
+    "Anti-inflammatory drugs for all acute epididymo-orchitis cases",
+    "Small size hydrocele: no treatment",
+    "Aspiration can be performed under aseptic precautions in select cases for hydrocele",
+    "Moderate to large hydrocele: do hydrocelectomy",
+    "Counsel for semen analysis (2-3 times) for varicocele",
+    "Symptomatic treatment for all other varicocele cases"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Sudden onset-Severe pain, Vomiting",
+    "O/E tender enlarged testis, pain increases on elevating testis",
+    "No fever",
+    "Solid testicular swelling is felt"
+   ],
+   "referral_criteria": [
+    "Refer urgently for expert consultation for torsion testis",
+    "Refer all cases for expert consultation for testicular tumor",
+    "Refer to District Hospital if abscess appears part of underlying disease, nonresponders, or in immunocompromised patients",
+    "Refer to District Hospital for non responders or huge size in filarial elephantiasis",
+    "Refer to District Hospital for non responders in acute epididymo-orchitis",
+    "Refer to Tertiary Center for hydrocele if not trained to do the surgery",
+    "Refer to District Hospital for chronic epididymo-orchitis with no response, or epididymal abscess or local sinus discharging syrup like pus",
+    "Refer to District Hospital for varicocele if discrepancy in size of testis and/or abnormal semen parameters present and/or persistent pain & swelling"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

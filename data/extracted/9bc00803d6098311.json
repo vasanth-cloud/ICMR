@@ -1,0 +1,207 @@
+{
+ "page_id": "9bc00803d6098311",
+ "doc_title": "Paediatric Osteoarticular Tuberculosis",
+ "specialty": "Paediatric Tuberculosis",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964681_4_paediatric_osteoarticular_tb.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Paediatric osteoarticular tuberculosis",
+   "icd10": "18.0",
+   "synonyms": [],
+   "patient_groups": [
+    "children"
+   ],
+   "definition": "Standard treatment workflow for the management of paediatric osteoarticular tuberculosis.",
+   "symptoms": [
+    "Insidious onset back pain for >6 weeks",
+    "Localized or referred root pain",
+    "Fever",
+    "Anorexia",
+    "Weight loss",
+    "Insidious onset joint pain and swelling",
+    "Swelling of short tubular bones of hands and feet"
+   ],
+   "clinical_signs": [
+    "Local tenderness",
+    "Gibbus",
+    "Neurological abnormality like exaggerated DTRs or deficit",
+    "Paraparesis",
+    "Cauda equina syndrome",
+    "Paraspinal muscle wasting",
+    "Spine deformity",
+    "Kyphoscoliosis",
+    "Paraplegia",
+    "Sensory loss",
+    "Autonomic dysfunction",
+    "Monoarticular arthritis"
+   ],
+   "risk_factors": [
+    "Contact history with TB case",
+    "Immunocompromised",
+    "HIV"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "X-ray Spine",
+     "purpose": "To check for end plate erosions, joint space narrowing or collapse, decreased vertebral height, and paravertebral soft tissue shadow"
+    },
+    {
+     "name": "MRI Spine",
+     "purpose": "To evaluate marrow edema, destruction of intervertebral disc, adjacent vertebral bodies, opposing end plates, and abscesses"
+    },
+    {
+     "name": "CT Spine",
+     "purpose": "Alternative if MRI is not feasible"
+    },
+    {
+     "name": "Sputum or Gastric Aspirate NAAT and MGIT or LJ",
+     "purpose": "If chest X-ray is abnormal"
+    },
+    {
+     "name": "FNAC",
+     "purpose": "For cytology, NAAT, and MGIT or LJ if peripheral lymph nodes are enlarged"
+    },
+    {
+     "name": "Image guided aspiration of abscess",
+     "purpose": "For NAAT and MGIT or LJ"
+    },
+    {
+     "name": "Plain X-ray of involved parts",
+     "purpose": "To check for diaphyseal expansile lesion and healing by sclerosis in dactylitis"
+    },
+    {
+     "name": "X-ray of the involved joint",
+     "purpose": "To check for Phemister's triad of peri-articular osteoporosis, peripherally located osseous erosion, and gradual joint space narrowing"
+    },
+    {
+     "name": "USG or MRI of joint",
+     "purpose": "To evaluate joint effusion and synovial proliferation"
+    },
+    {
+     "name": "Chest X-ray",
+     "purpose": "Initial evaluation"
+    },
+    {
+     "name": "ESR",
+     "purpose": "Initial evaluation"
+    },
+    {
+     "name": "Blood sugar",
+     "purpose": "Initial evaluation"
+    },
+    {
+     "name": "HIV",
+     "purpose": "Initial evaluation"
+    },
+    {
+     "name": "Biopsy",
+     "purpose": "Percutaneous CT-guided or open biopsy of lesion for cytopathology or biopsy to confirm diagnosis and DST"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "isoniazid",
+     "dose": "Standard doses",
+     "route": "oral",
+     "frequency": "",
+     "duration": "12 months total (2 months intensive phase with HRZE + 10 months continuation phase with HRE)",
+     "line_of_therapy": "first-line",
+     "indication": "Microbiologically or lab confirmed TB and probable TB",
+     "patient_group": "children",
+     "notes": ""
+    },
+    {
+     "drug": "rifampicin",
+     "dose": "Standard doses",
+     "route": "oral",
+     "frequency": "",
+     "duration": "2 months",
+     "line_of_therapy": "first-line",
+     "indication": "Intensive phase of treatment",
+     "patient_group": "children",
+     "notes": ""
+    },
+    {
+     "drug": "pyrazinamide",
+     "dose": "Standard doses",
+     "route": "oral",
+     "frequency": "",
+     "duration": "2 months",
+     "line_of_therapy": "first-line",
+     "indication": "Intensive phase of treatment",
+     "patient_group": "children",
+     "notes": ""
+    },
+    {
+     "drug": "ethambutol",
+     "dose": "Standard doses",
+     "route": "oral",
+     "frequency": "",
+     "duration": "12 months total (2 months in intensive phase, 10 months in continuation phase)",
+     "line_of_therapy": "first-line",
+     "indication": "Treatment of osteoarticular TB",
+     "patient_group": "children",
+     "notes": ""
+    },
+    {
+     "drug": "pyridoxine",
+     "dose": "10 mg/day",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "adjunct",
+     "indication": "Co-prescribed with anti-tubercular treatment",
+     "patient_group": "children",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Surgical intervention when indicated by imaging suggesting compressive myelopathy or motor deficits",
+    "Synovial fluid or cold abscess aspiration against gravity with samples sent for AFB staining, histopathology, and culture with DST and NAAT"
+   ],
+   "management_steps": [
+    "Start treatment for microbiologically or lab confirmed TB and probable TB using the recommended anti-tubercular regimen plus pyridoxine.",
+    "Follow up every month during treatment and subsequently every 3 months using X-ray or MRI for Pott's spine and plain X-ray for dactylitis or arthritis.",
+    "Monitor on each visit for symptomatic improvement, weight gain, and side effects of medicines.",
+    "Monitor microbiology using sputum or gastric aspirate if chest X-ray is abnormal at the end of the intensive phase, and site samples like aspiration of pus if symptoms worsen.",
+    "Perform imaging of affected parts using MRI, CT, or X-ray at the end of treatment or earlier if worsening."
+   ],
+   "red_flags": [
+    "Progressive neurological deficit",
+    "Paraplegia of recent onset or severe paraplegia",
+    "Persistent pain with spinal instability",
+    "Severe kyphotic deformity at presentation or in children under 10 years at high risk of progression",
+    "Compressive myelopathy",
+    "Motor deficits"
+   ],
+   "referral_criteria": [
+    "Suspected osteoarticular disease if essential investigations are not available",
+    "Diagnosis not established by investigations",
+    "Surgery needed based on imaging suggesting compressive myelopathy or motor deficits",
+    "No improvement with appropriate treatment",
+    "Drug resistant TB diagnosed or high suspicion"
+   ],
+   "complications": [
+    "Paraparesis",
+    "Cauda equina syndrome",
+    "Paraspinal muscle wasting",
+    "Spine deformity",
+    "Kyphoscoliosis",
+    "Paraplegia",
+    "Sensory loss",
+    "Autonomic dysfunction"
+   ],
+   "follow_up": [
+    "Follow up every month during treatment",
+    "Follow up every 3 months subsequently after treatment",
+    "Confirm cases to undergo HIV and blood sugar testing and parent counselling"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

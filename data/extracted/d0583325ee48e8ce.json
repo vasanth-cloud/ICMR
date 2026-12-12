@@ -1,0 +1,131 @@
+{
+ "page_id": "d0583325ee48e8ce",
+ "doc_title": "1793170680_1725444938_stw_manual_v1_stw_i",
+ "specialty": "STWs Volume I",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1793170680_1725444938_stw_manual_v1_stw_i.pdf",
+ "page_no": 33,
+ "conditions": [
+  {
+   "name": "Acute paralysis",
+   "icd10": "G82, G83",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Presentation with acute onset (within hours to days) paraplegia or quadriplegia.",
+   "symptoms": [
+    "Unable to walk",
+    "Unable to swallow or choking while drinking water"
+   ],
+   "clinical_signs": [
+    "Brisk reflexes",
+    "Extensor plantar",
+    "Increased tone",
+    "Sensory level",
+    "Bladder or bowel incontinence",
+    "Wasting",
+    "Absent reflexes",
+    "Sensory impairment",
+    "Evidence of respiratory distress",
+    "Persistent tachycardia >100",
+    "Fever",
+    "Fatigable weakness",
+    "Extra ocular movements affected"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [
+    "Acute myelopathy",
+    "Tuberculosis",
+    "Trauma",
+    "Tumor",
+    "Transverse myelitis",
+    "Epidural abscess",
+    "Spinal cord stroke",
+    "Guillain Barre Syndrome (GBS)",
+    "Hypokalemic periodic paralysis",
+    "Acute onset peripheral neuropathy",
+    "Myasthenia gravis",
+    "Snake bite",
+    "Myopathy",
+    "Polymyositis"
+   ],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "NCS and EMG facilities",
+     "purpose": "Diagnosis of neuropathy or myopathy"
+    },
+    {
+     "name": "CSF for cells and biochemistry",
+     "purpose": "Evaluation of acute paralysis"
+    },
+    {
+     "name": "Serum K+ levels",
+     "purpose": "Check potassium levels"
+    },
+    {
+     "name": "MRI facility",
+     "purpose": "Evaluation of acute myelopathy and spinal cord conditions"
+    },
+    {
+     "name": "Serum electrolytes, creatine kinase",
+     "purpose": "Evaluation of myopathy"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [
+    "Intubate if unable to complete sentences, single breath count low and breath holding time low and chest expansion poor",
+    "Transfer/ refer to nearest district hospital/ medical college",
+    "After treatment follow up at CHC for medications and rehabilitation",
+    "Check pulse, BP and respiration",
+    "Check serum K+ levels",
+    "Plasma exchange",
+    "IVIg",
+    "If retention of urine present then catheterize",
+    "Check serum electrolytes, creatine kinase",
+    "Care of tracheostomy taught to care giver",
+    "Ryles tube in place and care giver has been taught feeding",
+    "Care of urinary catheter and constant turning taught to the patient",
+    "Caregiver trained for physiotherapy at home"
+   ],
+   "management_steps": [
+    "Check pulse, BP and respiration",
+    "Check serum K+ levels",
+    "Intubate if unable to complete sentences, single breath count low and breath holding time low and chest expansion poor",
+    "Transfer/ refer to nearest District Hospital/ medical college with facility for doing plasma exchange or giving IVIg and presence of ventilator",
+    "After treatment follow up at CHC for medications and rehabilitation",
+    "If retention of urine present then catheterize",
+    "Transfer/ refer to nearest district hospital/ medical college with MRI facility",
+    "Treatment will depend on MRI and other investigation"
+   ],
+   "red_flags": [
+    "Any progressive weakness",
+    "Unable to walk",
+    "Unable to swallow or choking while drinking water",
+    "Evidence of respiratory distress like unable to complete sentences, falling serial single breath count, respiratory rate >20 or SaO2 levels < 95%",
+    "Persistent tachycardia >100",
+    "Fever",
+    "Bowel and bladder involvement"
+   ],
+   "referral_criteria": [
+    "Any progressive weakness",
+    "Unable to walk",
+    "Unable to swallow or choking while drinking water",
+    "Evidence of respiratory distress",
+    "Persistent tachycardia >100",
+    "Fever",
+    "Bowel and bladder involvement"
+   ],
+   "complications": [],
+   "follow_up": [
+    "After treatment follow up at CHC for medications and rehabilitation",
+    "Cause of acute paralysis established",
+    "Progression of weakness has stopped",
+    "Able to breathe on his own"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "Keep a high threshold for invasive procedures"
+   ]
+  }
+ ]
+}

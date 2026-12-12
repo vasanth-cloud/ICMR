@@ -1,0 +1,111 @@
+{
+ "page_id": "53bfc92bb892d49f",
+ "doc_title": "Interventional Radiology (All)",
+ "specialty": "Interventional Radiology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726644010_8_interventional_radiology_all.pdf",
+ "page_no": 5,
+ "conditions": [
+  {
+   "name": "Hepatocellular carcinoma",
+   "icd10": "",
+   "synonyms": [
+    "HCC"
+   ],
+   "patient_groups": [
+    "Adults with unresectable HCC",
+    "Patients requiring bridge to transplantation or neoadjuvant therapy for resection"
+   ],
+   "definition": "Primary liver tumor managed with transarterial radioembolization and other image-guided therapies.",
+   "symptoms": [
+    "Prolonged pain",
+    "Fever",
+    "Abdominal distension",
+    "Jaundice"
+   ],
+   "clinical_signs": [
+    "Ascites",
+    "Arterial phase hyper enhancement"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Lesion with arterial phase hyper enhancement on imaging"
+   ],
+   "severity_classification": [
+    "Mild and severe radioembolization-induced liver disease (REILD)",
+    "Complete response (CR), partial response (PR), stable disease (SD) and progressive disease (PD) based on mRECIST criteria"
+   ],
+   "investigations": [
+    {
+     "name": "Lab investigations (LFT, KFT, CBC, PT/INR, AFP)",
+     "purpose": "To assess infection, liver and kidney dysfunction, and treatment response"
+    },
+    {
+     "name": "USG abdomen",
+     "purpose": "Done if there is prolonged pain, fever, and/or abdominal distension"
+    },
+    {
+     "name": "Multiphasic contrast enhanced CT/MRI",
+     "purpose": "To assess treatment response as per mRECIST criteria"
+    },
+    {
+     "name": "99mTc MAA (Macro aggregated albumin)",
+     "purpose": "Pre-procedure assessment of lung shunting"
+    },
+    {
+     "name": "Tc99 microspheres",
+     "purpose": "Pre-procedure assessment in case of rhenium-188 isotope"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "paracetamol",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Post embolization syndrome symptoms",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Transarterial radioembolization (TARE)",
+    "Prophylactic coil embolisation of gastroduodenal artery, right gastric artery, and left gastric artery",
+    "Angioplasty and/or stenting for major vessel injury",
+    "Symptomatic care for post embolization syndrome"
+   ],
+   "management_steps": [
+    "Perform pre-procedure assessment including anatomic variant, collateral vessels, and lung shunting.",
+    "Perform transarterial radioembolization in a lobar, sectorial, or segmental approach based on tumor burden and location.",
+    "Repeat lab investigations after 1-2 weeks of IR therapies.",
+    "Assess treatment response using mRECIST criteria at 1 month for ablation and TACE, and 6 or 12 weeks for TARE.",
+    "Plan repeat session if partial response at 1 month or change treatment plan if progressive disease."
+   ],
+   "red_flags": [
+    "Lung shunting > 20% or radiation doses to lungs > 30 Gy in single treatment or cumulative dose of 50 Gy",
+    "Severe liver dysfunction (Child-Pugh C) with total bilirubin > 3 mg/dl",
+    "Significant immediate life threatening extrahepatic disease",
+    "ECOG PS > 2"
+   ],
+   "referral_criteria": [
+    "Change treatment plan based on advanced HCC as per INASL-BCLC/BCLC-2022 classification if progressive disease at one month"
+   ],
+   "complications": [
+    "Arterial injury/dissection",
+    "Post embolization syndrome",
+    "Radioembolization-induced liver disease (REILD)",
+    "Gastroduodenal ulcers and pancreatitis",
+    "Radiation pneumonitis"
+   ],
+   "follow_up": [
+    "Repeat lab investigations at 1-2 weeks",
+    "Clinical, biochemical, and imaging evaluation at 1 month",
+    "Periodic follow-up at 3, 6, 9, 12 months and 6-12 months thereafter if complete response achieved"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "page_id": "6cf04032c195b623",
+ "doc_title": "2017-Candida Auris Advisory",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/candida_Auris.pdf",
+ "page_no": 2,
+ "conditions": [
+  {
+   "name": "Candida auris infection",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Candida auris is an often multidrug resistant yeast that can lead to high mortality (33-72%) in candidemia.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "caspofungin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "",
+     "patient_group": "",
+     "notes": "Shown to be inactive against C. auris biofilms."
+    },
+    {
+     "drug": "flucytosine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "urinary tract infection",
+     "patient_group": "",
+     "notes": "Should not be used alone."
+    },
+    {
+     "drug": "posaconazole",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "Shows excellent in vitro activity against C. auris, but no data available on use in patients."
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Fluconazole should be avoided."
+   ]
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

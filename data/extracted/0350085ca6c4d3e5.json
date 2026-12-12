@@ -1,0 +1,152 @@
+{
+ "page_id": "0350085ca6c4d3e5",
+ "doc_title": "Adult Lymph Node Tuberculosis",
+ "specialty": "Adult Extrapulmonary Tuberculosis",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964690_2_adult_lymphadenopathy_18032022.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Adult Lymph Node Tuberculosis",
+   "icd10": "A18.2",
+   "synonyms": [],
+   "patient_groups": [
+    "Adults"
+   ],
+   "definition": "Tuberculosis affecting the lymph nodes in adults.",
+   "symptoms": [
+    "Fever",
+    "Weight loss",
+    "Night sweats",
+    "Cough"
+   ],
+   "clinical_signs": [
+    "Swelling (>1 cm) in neck, armpit or groin (>2 cm)",
+    "Redness",
+    "Fluctuation",
+    "Sinus discharge",
+    "Tender LN",
+    "Pain"
+   ],
+   "risk_factors": [
+    "History of similar swelling in the past",
+    "Past history of tuberculosis",
+    "History of contact with a patient with a diagnosis of TB"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "FNAC / LN aspirate",
+     "purpose": "Send for NAAT"
+    },
+    {
+     "name": "LN biopsy",
+     "purpose": "LN tissue for NAAT and cultures/LPA"
+    },
+    {
+     "name": "Sputum / induced sputum",
+     "purpose": "Send for NAAT"
+    },
+    {
+     "name": "FNAB",
+     "purpose": "Tissue for NAAT and cultures/LPA"
+    },
+    {
+     "name": "Tissue cultures",
+     "purpose": "To rule out treatment failure/resistance if response is delayed"
+    },
+    {
+     "name": "Therapeutic drug monitoring",
+     "purpose": "To ensure adequate drug levels"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "As per NTEP Guidelines",
+     "patient_group": "",
+     "notes": "Treatment as per NTEP Guidelines"
+    }
+   ],
+   "non_drug_management": [
+    "Wait & watch if small (for BCG lymphadenitis)",
+    "Repeated aspiration (for BCG lymphadenitis)",
+    "Incision & drainage (for BCG lymphadenitis)",
+    "Anti-inflammatory agents",
+    "Surgical removal"
+   ],
+   "management_steps": [
+    "Assess lymph node enlargement > 1cm with or without systemic symptoms.",
+    "Perform FNAC or LN aspirate and send for NAAT.",
+    "If NAAT is positive, treat as LN TB.",
+    "If NAAT is negative, perform LN biopsy and send tissue for NAAT and cultures/LPA.",
+    "For abdominal or mediastinal presentation, send sputum or induced sputum for NAAT.",
+    "Assess response to therapy at 3-4 months.",
+    "Continue ATT if there is symptom resolution.",
+    "If there is increased size of LN or persistent constitutional symptoms, check old culture report, send new cultures, and rule out alternate diagnosis."
+   ],
+   "red_flags": [
+    "Abscess formation",
+    "Rupture leading to sinus formation"
+   ],
+   "referral_criteria": [
+    "Non responders",
+    "Needs treatment for Drug Resistance",
+    "Large Nodal Mass/Abscess requiring surgical intervention",
+    "Refer to DOTS plus centre for drug resistant TB"
+   ],
+   "complications": [
+    "Abscess formation",
+    "Sinus formation from rupture"
+   ],
+   "follow_up": [
+    "Assess response to therapy at 3-4 months"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "BCG Lymphadenitis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [
+    "Children < 2 years"
+   ],
+   "definition": "Lymphadenitis occurring following BCG vaccination.",
+   "symptoms": [],
+   "clinical_signs": [
+    "Axillary and/or supraclavicular LN on same side as BCG vaccination",
+    "No systemic symptoms in immunocompetent children"
+   ],
+   "risk_factors": [
+    "BCG vaccination usually given on left"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [
+    "Wait & watch if small",
+    "Repeated aspiration if large & suppurative",
+    "Incision & drainage rarely required if large & suppurative"
+   ],
+   "management_steps": [
+    "Wait and watch if small.",
+    "Perform repeated aspiration or rarely incision and drainage if large and suppurative."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

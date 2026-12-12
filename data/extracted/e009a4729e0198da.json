@@ -1,0 +1,159 @@
+{
+ "page_id": "e009a4729e0198da",
+ "doc_title": "Hysterectomy",
+ "specialty": "Obstetrics & Gynecology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382528_updatedhysterectomyforbenigngynaecologicalconditions.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Benign gynaecological conditions requiring hysterectomy",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [
+    "Women with completed child bearing",
+    "Women aged less than 40 and/or low parity"
+   ],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Symptomatic fibroids especially if not responding to medical management",
+    "Asymptomatic fibroids greater than or equal to 14 weeks uterine size",
+    "Fibroid causing hydroureteronephrosis",
+    "Rapidly enlarging fibroids",
+    "Any fibroid causing severe anemia",
+    "Failed medical treatment for heavy menstrual bleeding",
+    "Failed medical treatment for endometriosis",
+    "Endometriosis causing hydroureteronephrosis",
+    "Recurrence after medical/conservative surgical management for endometriosis",
+    "Third or fourth degree utero vaginal prolapse",
+    "Endometrial hyperplasia without atypia with failed medical treatment",
+    "Endometrial hyperplasia with atypia",
+    "CIN II with poor compliance or CIN III",
+    "Adnexal masses requiring individualised and justified need for hysterectomy",
+    "Recurrent post-menopausal bleeding even in the absence of malignancy"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Complete Blood Count",
+     "purpose": "Preoperative investigation"
+    },
+    {
+     "name": "Blood grouping & cross matching",
+     "purpose": "Preoperative investigation"
+    },
+    {
+     "name": "Fasting & Post Prandial Blood Sugar",
+     "purpose": "Preoperative investigation"
+    },
+    {
+     "name": "Renal Function Test",
+     "purpose": "Preoperative investigation"
+    },
+    {
+     "name": "Liver Function Test",
+     "purpose": "Preoperative investigation"
+    },
+    {
+     "name": "Urine Routine & Microscopy",
+     "purpose": "Preoperative investigation"
+    },
+    {
+     "name": "Electrocardiogram",
+     "purpose": "Preoperative investigation"
+    },
+    {
+     "name": "X ray chest",
+     "purpose": "Preoperative investigation"
+    },
+    {
+     "name": "Pre-anesthetic checkup (PAC)",
+     "purpose": "Preoperative investigation"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "iron",
+     "dose": "Adequate",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Follow up supplementation",
+     "patient_group": "",
+     "notes": "Combined with calcium and Vitamin D3"
+    },
+    {
+     "drug": "calcium",
+     "dose": "Adequate",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Follow up supplementation",
+     "patient_group": "",
+     "notes": "Combined with iron and Vitamin D3"
+    },
+    {
+     "drug": "Vitamin D3",
+     "dose": "Adequate",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Follow up supplementation",
+     "patient_group": "",
+     "notes": "Combined with iron and calcium"
+    }
+   ],
+   "non_drug_management": [
+    "Abdominal hysterectomy",
+    "Vaginal hysterectomy for pelvic organ prolapse or non descent hysterectomy",
+    "Laparoscopic hysterectomy in appropriately selected patients where expertise and equipments are available",
+    "Ovaries should be preserved in most pre-menopausal women unless diseased or removal specifically indicated",
+    "Combine hysterectomy with bilateral salpingectomy in pre-menopausal women to minimise the risk of subsequent development of ovarian malignancy",
+    "Simple ovarian cysts less than 5 cm in size and without other significant/suspicious features should be kept on observation and reviewed after 6 months"
+   ],
+   "management_steps": [
+    "Hysterectomy to be considered only when child bearing is completed and it will improve quality of life of woman.",
+    "In women aged less than 40 and/or low parity it is mandatory to have a second opinion from a qualified gynaecologist.",
+    "Conduct pre-operative counselling and informed consent covering need for hysterectomy, alternative treatment options, risks and benefits, potential complications of the procedure, removal/conservation of ovaries and tubes, route of hysterectomy, and possible need for post operative hormone therapy in selected cases.",
+    "Perform pre-operative investigations."
+   ],
+   "red_flags": [
+    "Fever",
+    "Bleeding",
+    "Any other symptoms during follow-up"
+   ],
+   "referral_criteria": [],
+   "complications": [
+    "Risk of Infection",
+    "Bleeding (primary/reactionary/secondary)",
+    "Injury to bladder/bowel/ureter",
+    "Pain",
+    "Fever",
+    "Hernia (rare and late complication)"
+   ],
+   "follow_up": [
+    "Provide discharge summary with operative details",
+    "Review for histopathology report",
+    "Report if there is fever, bleeding or any other symptoms",
+    "Avoid lifting heavy weight for 8 weeks",
+    "Abstinence for eight weeks",
+    "Evaluate need for hormone therapy in selected patients"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "Hysterectomy should not be done for white discharge per vaginum",
+    "Hysterectomy should not be done for cervicitis",
+    "Hysterectomy should not be done for non specific abdominal or pelvic pain",
+    "Hysterectomy should not be done for minor degree of utero vaginal prolapse",
+    "Hysterectomy should not be done for fibroids which are small (less than 5 cm) or asymptomatic (less than 12 weeks size uterus)",
+    "Hysterectomy should not be done for simple ovarian cyst less than or equal to 5 cm"
+   ]
+  }
+ ]
+}

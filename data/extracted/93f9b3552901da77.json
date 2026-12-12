@@ -1,0 +1,158 @@
+{
+ "page_id": "93f9b3552901da77",
+ "doc_title": "Orthopaedics (All)",
+ "specialty": "Orthopaedics",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645313_12_orthopaedics_all.pdf",
+ "page_no": 7,
+ "conditions": [
+  {
+   "name": "Lower back pain",
+   "icd10": "M54.2",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Lower back pain-acute or chronic",
+    "Severity of pain",
+    "Site and onset of pain",
+    "Radiation of pain",
+    "Associated features such as fever, trauma, weight lifting, associated tingling or numbness"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Psychosocial risk factors",
+    "Anticonvulsants and steroids intake"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Hemogram with ESR and CRP",
+     "purpose": "Lab tests based on provisional diagnosis"
+    },
+    {
+     "name": "X rays LS Spine- Anteroposterior (AP) and lateral",
+     "purpose": "Imaging based on provisional diagnosis"
+    },
+    {
+     "name": "MRI LS spine",
+     "purpose": "Imaging based on provisional diagnosis"
+    },
+    {
+     "name": "DEXA Scan",
+     "purpose": "Suspected osteoporosis"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Acetaminophen",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Acute and sub acute-duration less than 12 weeks or chronic-duration greater than 12 weeks",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "NSAIDs",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Acute and sub acute-duration less than 12 weeks or chronic-duration greater than 12 weeks",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Short course muscle relaxants for acute and sub acute-duration less than 12 weeks or short term muscle relaxant for flare-ups in chronic-duration greater than 12 weeks",
+     "patient_group": "",
+     "notes": "Short course or short term for flare-ups"
+    },
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Opioids (short duration) if not responding to above analgesics in acute and sub acute-duration less than 12 weeks or opioids for short term in severe pain in chronic-duration greater than 12 weeks",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Low dose antidepressants for short duration when pain not responding to above in chronic-duration greater than 12 weeks",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Epidural steroids for short-term relief of radicular pain at referral centre",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Recommend back strengthening exercises and/ or physical activity (when pain becomes bearable), avoid heavy weight lifting activities",
+    "Prescribe self-care strategies including alternating cold and heat therapy and continuation of Activities of Daily Living as tolerated",
+    "Encourage early return to work",
+    "Educate patient that low back pain usually resolves with time",
+    "Physiotherapy",
+    "TENS as adjunct to active therapy etc",
+    "Multidisciplinary chronic pain program/ clinic",
+    "Surgery in carefully selected patients after expert opinion and based on indications"
+   ],
+   "management_steps": [
+    "Conduct a full assessment including history taking, physical and neurological examination, evaluation of red flags, and psychosocial risk factors.",
+    "If Red Flag Signs are present, consider referral to higher center for evaluation.",
+    "For acute and sub acute duration less than 12 weeks, consider analgesics for short duration, recommend back strengthening exercises, prescribe self-care strategies, encourage early return to work, and educate patient.",
+    "Re-assess at 2-6 weeks including Red Flags if patient is not returning to normal function or symptoms are worsening.",
+    "For chronic duration greater than 12 weeks, consider lab test and imaging, prescribe back strengthening exercises or therapeutic exercise, and consider analgesic options, other modalities, and referral if pain still does not subside."
+   ],
+   "red_flags": [
+    "Features of Cauda Equina Syndrome including sudden onset of loss of bladder/ bowel control, saddle anesthesia and weakness of lower limbs",
+    "Severe worsening pain, especially at night or when lying down",
+    "Significant history of trauma",
+    "Weight loss, history of cancer, fever",
+    "Use of prolonged steroids or intravenous drugs",
+    "First episode of severe pain in patient over 50 years of age"
+   ],
+   "referral_criteria": [
+    "History related to Pelvic Inflammatory disease (PID)- if positive-refer to Gynecologist",
+    "If Red Flag Signs are present, consider referral to higher center for evaluation",
+    "Physical therapist for unresolving symptoms",
+    "Orthopeadic surgeon for unresolving radicular symptoms",
+    "Multidisciplinary pain program if not returning to work"
+   ],
+   "complications": [],
+   "follow_up": [
+    "Re-assess at 2-6 weeks (including Red Flags) if patient is not returning to normal function or symptoms are worsening"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "Keep a high threshold for invasive procedures",
+    "Avoid heavy weight lifting activities"
+   ]
+  }
+ ]
+}

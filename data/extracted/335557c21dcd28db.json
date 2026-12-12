@@ -1,0 +1,195 @@
+{
+ "page_id": "335557c21dcd28db",
+ "doc_title": "Paediatric Tubercular Meningitis",
+ "specialty": "Paediatric Tuberculosis",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964680_5_paediatric_tubercular_meningitis.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Paediatric Tubercular Meningitis",
+   "icd10": "A17.0",
+   "synonyms": [],
+   "patient_groups": [
+    "Children",
+    "Paediatric"
+   ],
+   "definition": "Tubercular meningitis affecting paediatric patients.",
+   "symptoms": [
+    "Headache",
+    "Vomiting",
+    "Seizures",
+    "Irritability/Lethargy/Drowsiness",
+    "Loss of function e.g. recent onset deviation of eyes/mouth and/or weakness of arm/leg and/or altered mentation",
+    "Malaise",
+    "Anorexia",
+    "Weight loss"
+   ],
+   "clinical_signs": [
+    "Assessment of sensorium",
+    "Full/bulging anterior fontanelle",
+    "Meningeal irritation- Neck stiffness, Kernig’s sign & Brudzinski’s sign",
+    "Papillodema/ choroid tubercles/ optic atrophy",
+    "Cranial nerve abnormalities",
+    "Motor system abnormalities including power, reflexes plantar responses",
+    "Peripheral lymphadenopathy",
+    "Chest signs of pulmonary involvement"
+   ],
+   "risk_factors": [
+    "History of exposure to infectious TB in past 2 years",
+    "HIV infection",
+    "Severe acute malnutrition",
+    "Recent contact with infectious TB"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Criterion 1: >=3 of the following: >=5 days of symptoms, TLC < 15,000/ cumm, CSF WBC 10-500/ cumm, CSF sugar < 50% of blood sugar, CSF lymphocytes >50%, Neuroimaging finding of basal exudates, hydrocephalus, infarct, or tuberculoma",
+    "Criterion 2: At least 2 of the following 3 risk factors: HIV infection, severe acute malnutrition, recent contact with infectious TB",
+    "Criterion 3: Evidence of TB elsewhere",
+    "Microbiologically confirmed TBM: AFB seen/CSF NAAT +ve",
+    "2 or more criteria met"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "CBC",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "CSF examination",
+     "purpose": "Cell count and differential, sugar, protein, NAAT, MGIT culture, bacterial culture"
+    },
+    {
+     "name": "HIV",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Contrast enhanced CT scan of head",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "CXR",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Gastric lavage/ Induced sputum",
+     "purpose": "In patients where CXR is abnormal and CSF NAAT is negative"
+    },
+    {
+     "name": "MRI brain with contrast",
+     "purpose": "Desirable when CECT head is not contributory"
+    },
+    {
+     "name": "CSF cryptococcal antigen",
+     "purpose": "Optional"
+    },
+    {
+     "name": "Contrast CT chest/abdomen",
+     "purpose": "Optional, to look for extracranial sites of infection"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "isoniazid",
+     "dose": "in appropriate doses",
+     "route": "oral",
+     "frequency": "",
+     "duration": "2 months (in HRZE phase) and 10 months (in HRE phase)",
+     "line_of_therapy": "first-line",
+     "indication": "Anti TB drug regimen",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "rifampicin",
+     "dose": "in appropriate doses",
+     "route": "oral",
+     "frequency": "",
+     "duration": "2 months",
+     "line_of_therapy": "first-line",
+     "indication": "Anti TB drug regimen (2 HRZE)",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "pyrazinamide",
+     "dose": "in appropriate doses",
+     "route": "oral",
+     "frequency": "",
+     "duration": "2 months",
+     "line_of_therapy": "first-line",
+     "indication": "Anti TB drug regimen (2 HRZE)",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ethambutol",
+     "dose": "in appropriate doses",
+     "route": "oral",
+     "frequency": "",
+     "duration": "2 months (in HRZE) and 10 months (in HRE)",
+     "line_of_therapy": "first-line",
+     "indication": "Anti TB drug regimen",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "pyridoxine",
+     "dose": "10 mg/day",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "adjunct",
+     "indication": "Anti TB regimen support",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "prednisolone",
+     "dose": "2 mg/kg/day",
+     "route": "oral",
+     "frequency": "",
+     "duration": "4 weeks & then taper over 4 weeks",
+     "line_of_therapy": "first-line",
+     "indication": "Corticosteroids for TBM",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Care of unconscious child",
+    "Nasogastric feeding, if indicated",
+    "Anti edema measures (mannitol/ hypertonic saline/glycerol/ acetazolamide)",
+    "Anticonvulsants, if seizures",
+    "Surgical therapy (External ventricular drain, VP shunt), if indicated"
+   ],
+   "management_steps": [
+    "Perform immediate investigations including CBC, HIV, CECT head, CSF examination, and CXR.",
+    "Assess criteria (Criterion 1, 2, 3, or microbiological confirmation) to start anti-TB treatment if 2 or more criteria met.",
+    "If not better, repeat lumbar puncture after 48-72 hours, expand search for TB elsewhere, and consider MRI contrast.",
+    "Start anti-TB drug regimen and follow-up as per NTEP guidelines.",
+    "Administer corticosteroids and supportive therapy as indicated."
+   ],
+   "red_flags": [],
+   "referral_criteria": [
+    "Unresponsive child/rapid deterioration indicating need for intensive care",
+    "No diagnosis after initial evaluation",
+    "Surgical treatment needed",
+    "MDR TB meningitis",
+    "No improvement/deterioration after 2-4 weeks of treatment",
+    "Need for ICU care"
+   ],
+   "complications": [
+    "Hydrocephalus",
+    "Thick basal exudates",
+    "Tuberculoma",
+    "Infarct"
+   ],
+   "follow_up": [
+    "Follow-up to be done as per NTEP guidelines",
+    "Repeat LP after 48-72 hours if not better"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

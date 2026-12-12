@@ -1,0 +1,102 @@
+{
+ "page_id": "e612540b67a5e772",
+ "doc_title": "1733131852_stw_vol_4_2024",
+ "specialty": "STWs Volume IV",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1733131852_stw_vol_4_2024.pdf",
+ "page_no": 38,
+ "conditions": [
+  {
+   "name": "Osteoarthritis of knee joint",
+   "icd10": "M19.9",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Pain that increases with activity & relieves with rest",
+    "Joint stiffness especially in the morning or after a period of rest for short duration",
+    "Decrease in Range of Motion (ROM) of the knee, making it difficult to stand from sitting position, get in and out of chair or car, stair climbing, or walk",
+    "Creaking, crackling sounds on movement of knee",
+    "Swelling and feeling of warmth in the joint may be present"
+   ],
+   "clinical_signs": [
+    "Joint line tenderness",
+    "Patello-femoral crepitus",
+    "Decreased ROM",
+    "Deformity (commonly flexion and varus)",
+    "Joint effusion and synovial thickening may be present"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [
+    "Grade 0: No radiographic features of OA are present",
+    "Grade 1: Doubtful Joint Space Narrowing (JSN) and possible osteophytic lipping",
+    "Grade 2: Definite osteophytes and possible JSN on anteroposterior weight-bearing radiograph",
+    "Grade 3: Multiple osteophytes, definite JSN, sclerosis, possible bony deformity",
+    "Grade 4: Large osteophytes, marked JSN, severe sclerosis and definite bony deformity"
+   ],
+   "investigations": [
+    {
+     "name": "X-rays",
+     "purpose": "Bilateral Knee - AP (standing) and lateral views"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "NSAIDs",
+     "dose": "",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Conservative treatment",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "acetaminophen",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Conservative treatment",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "NSAIDs",
+     "dose": "",
+     "route": "oral",
+     "frequency": "as and when required",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Conservative treatment (If not contraindicated)",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Quadriceps strengthening and Hamstring stretching exercises",
+    "Lifestyle modifications such as avoid cross legged sitting and squatting and stair climbing wherever possible",
+    "Weight loss",
+    "High tibial osteotomy may be considered in younger patients with significant varus deformity"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [
+    "Severe knee pain or stiffness that limits activities of daily living including walking, climbing stairs, and getting in and out of chairs",
+    "Patient unable to walk short distances (due to significant knee pain) and requires use of a cane/walker",
+    "Regular analgesic requirement over a long period",
+    "Moderate or severe knee pain while on rest either day or night",
+    "Severe deformity"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES"
+   ]
+  }
+ ]
+}

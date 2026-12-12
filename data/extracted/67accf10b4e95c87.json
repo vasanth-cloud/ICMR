@@ -1,0 +1,98 @@
+{
+ "page_id": "67accf10b4e95c87",
+ "doc_title": "Dilatation & Curettage(D&C)",
+ "specialty": "Obstetrics & Gynecology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382529_updateddc.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Dilatation and Curettage",
+   "icd10": "JA00",
+   "synonyms": [
+    "D&C"
+   ],
+   "patient_groups": [],
+   "definition": "A surgical procedure involving dilatation of the cervix and curettage of the uterine corpus, performed mostly for gynaecological indications or early pregnancy complications.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Histopathological examination",
+     "purpose": "To examine all tissue removed for diagnosis"
+    },
+    {
+     "name": "Microbiology",
+     "purpose": "Where indicated"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "xylocaine",
+     "dose": "1%",
+     "route": "paracervical block",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Anesthesia during procedure",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "General anesthesia",
+    "Regional anesthesia",
+    "IV sedation",
+    "IM/oral analgesics",
+    "Strict asepsis",
+    "Judicious use of antibiotics as per need of individual case"
+   ],
+   "management_steps": [
+    "Obtain a written informed consent ensuring general medical fitness and a valid indication.",
+    "Evacuate urinary bladder before procedure.",
+    "Perform safety checklist and place patient in dorsal/lithotomy position.",
+    "Perform bimanual pelvic examination prior to the procedure.",
+    "Perform sounding to measure uterocervical length ONLY in non pregnant women."
+   ],
+   "red_flags": [
+    "Severe pain",
+    "Bleeding",
+    "Foul smelling discharge",
+    "Fever"
+   ],
+   "referral_criteria": [
+    "Refer in case of a complication",
+    "Abandon the procedure in case of suspected perforation and refer to higher centre"
+   ],
+   "complications": [
+    "Excessive bleeding",
+    "Cervical laceration",
+    "Perforation of the uterus",
+    "Injury to bowel and bladder",
+    "Pelvic infection",
+    "Post-operative intra uterine adhesions"
+   ],
+   "follow_up": [
+    "Observe the patient for minimum two hours after the procedure for haemorrhage or any other symptoms or signs of complications prior to discharge",
+    "Patient can be discharged as soon as she is comfortable and alert",
+    "Follow up is done after a week with histopathology report for further advice"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "Evacuation of urinary bladder before procedure.",
+    "Safety checklist.",
+    "Dorsal/lithotomy position.",
+    "Bimanual pelvic examination prior to the procedure.",
+    "Sounding to measure uterocervical length ONLY in non pregnant women.",
+    "Sample to be sent for histopathology and microbiology (where indicated).",
+    "Over abduction of legs is not allowed.",
+    "No sounding in cases of pregnant uterus.",
+    "No forceful insertion of any instrument.",
+    "Insertion of the dilator should be just beyond the internal os and NOT till the fundus."
+   ]
+  }
+ ]
+}

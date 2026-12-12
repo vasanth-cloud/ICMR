@@ -1,0 +1,320 @@
+{
+ "page_id": "6d55ebdcb891ca6c",
+ "doc_title": "NSTEMI",
+ "specialty": "Cardiology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823342_cardiology_1-4.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Unstable angina / NSTEMI",
+   "icd10": "BA40.0",
+   "synonyms": [
+    "UA/NSTEMI",
+    "Acute Coronary Syndrome"
+   ],
+   "patient_groups": [],
+   "definition": "Acute coronary syndrome characterized by angina at rest or lasting more than 20 minutes, recent worsening of stable angina, new onset effort angina, or post infarction angina without ST elevation.",
+   "symptoms": [
+    "Diffuse retrosternal pain, heaviness or constriction",
+    "Radiation to arms or neck or back",
+    "Associated with sweating",
+    "Easily reproduced with post-meal exertion",
+    "Exertional fatigue or breathlessness or profuse sweating or epigastric discomfort"
+   ],
+   "clinical_signs": [
+    "Acute LVF",
+    "Hypotension",
+    "Systolic murmur",
+    "Arrhythmia"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [
+    "Dissection of aorta",
+    "Pleuritis",
+    "Pneumonitis",
+    "Embolism",
+    "Pneumothorax",
+    "Pericardial rub",
+    "Neuralgia",
+    "Herpes"
+   ],
+   "diagnostic_criteria": [
+    "GRACE score",
+    "TIMI score"
+   ],
+   "severity_classification": [
+    "Very high risk: Clinical instability, acute LVF, hypotension, uncontrolled ventricular arrhythmia, severe MR, GRACE > 140, or TIMI score >4",
+    "High risk: GRACE score > 140 or TIMI score >4",
+    "Intermediate risk: GRACE score 109-140 or TIMI score 2-3",
+    "Low risk: GRACE score <108 or TIMI score 0-1"
+   ],
+   "investigations": [
+    {
+     "name": "ECG",
+     "purpose": "Initial evaluation, risk stratification, and serial monitoring"
+    },
+    {
+     "name": "Troponin T / Troponin I",
+     "purpose": "Biochemical evaluation and risk stratification"
+    },
+    {
+     "name": "Hemogram",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Creatinine",
+     "purpose": "Renal function and risk scoring"
+    },
+    {
+     "name": "Sugar, HbA1C",
+     "purpose": "Glycemic evaluation"
+    },
+    {
+     "name": "Fasting lipids",
+     "purpose": "Metabolic evaluation"
+    },
+    {
+     "name": "Plain X-ray chest",
+     "purpose": "Cardiopulmonary evaluation"
+    },
+    {
+     "name": "Echocardiography",
+     "purpose": "Evaluate left ventricular function and regional wall motion"
+    },
+    {
+     "name": "Coronary Angiography",
+     "purpose": "Invasive anatomical evaluation"
+    },
+    {
+     "name": "CT scan including coronary angiography",
+     "purpose": "Non-invasive vascular evaluation"
+    },
+    {
+     "name": "Stress Radionuclide/echocardiographic imaging",
+     "purpose": "Non-invasive ischemia testing"
+    },
+    {
+     "name": "MRI",
+     "purpose": "Optional cardiac imaging"
+    },
+    {
+     "name": "Coronary Fractional Flow Reserve",
+     "purpose": "Functional assessment during angiography"
+    },
+    {
+     "name": "Intra-vascular Ultrasound",
+     "purpose": "Optional anatomical assessment"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Aspirin",
+     "dose": "Loading dose 325 mg followed by 75 mg",
+     "route": "oral",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Anti-platelet therapy",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Clopidogrel",
+     "dose": "Loading dose 300 mg followed by 75 mg",
+     "route": "oral",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Anti-platelet therapy",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Prasugrel",
+     "dose": "Loading dose 60 mg followed by 10 mg",
+     "route": "oral",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Anti-platelet therapy",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Ticagrelor",
+     "dose": "Loading dose 180 mg followed by 90 mg",
+     "route": "oral",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Anti-platelet therapy",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Enoxaparin",
+     "dose": "1 mg/Kg",
+     "route": "SC",
+     "frequency": "12 hrly",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Antithrombotic therapy",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Unfractionated heparin",
+     "dose": "Bolus of 60 U/Kg (maximum 5000 U) followed by 12 U/Kg hourly infusion",
+     "route": "IV",
+     "frequency": "hourly",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "Maintain APTT at 50-70 sec"
+    },
+    {
+     "drug": "Ramipril",
+     "dose": "2.5 -10 mg",
+     "route": "oral",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "ACE-inhibitor therapy",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Enalapril",
+     "dose": "2.5-10 mg",
+     "route": "oral",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "ACE-inhibitor therapy",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Metoprolol",
+     "dose": "Short acting 25-100 mg",
+     "route": "oral",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Anti-ischemic",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Metoprolol",
+     "dose": "Long acting 25 -100 mg",
+     "route": "oral",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Anti-ischemic",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Isosorbide mononitrate",
+     "dose": "20 to 60 mg",
+     "route": "oral",
+     "frequency": "in 2 devided dose",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Anti-ischemic",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Nitroglycerine",
+     "dose": "sustained release 2.6 to 6.5 mg",
+     "route": "oral",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Anti-ischemic",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Nitroglycerine",
+     "dose": "5-25 mcg/min",
+     "route": "IV",
+     "frequency": "infusion",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Anti-ischemic for ongoing pain",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Atorvastatin",
+     "dose": "80 mg",
+     "route": "oral",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "High dose statin therapy",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Rosuvastatin",
+     "dose": "20-40 mg",
+     "route": "oral",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "High dose statin therapy",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Life style modification",
+    "Risk factor control",
+    "Secondary prevention",
+    "Coronary revascularization (PCI or CABG)"
+   ],
+   "management_steps": [
+    "Perform ECG and check Troponin at presentation.",
+    "Start aspirin, clopidogrel, heparin or LMWH, high dose statin, and metoprolol.",
+    "Risk stratify using GRACE or TIMI score.",
+    "Admit patient to appropriate level of care depending on risk category and facility availability.",
+    "Perform revascularization strategy based on risk category (immediate for very high risk, early for high risk, delayed for intermediate risk)."
+   ],
+   "red_flags": [
+    "Pain lasting for more than 20 minutes",
+    "Recurrent or ongoing pain or rest pain",
+    "Associated breathlessness, profuse sweating or syncope",
+    "Hemodynamic instability"
+   ],
+   "referral_criteria": [
+    "Refer High or Intermediate risk patients to PCI capable centre.",
+    "Refer Low risk patients for further evaluation to District Hospital.",
+    "Refer to PCI capable centre if acute LVF, hypotension, systolic murmur, or arrhythmia present.",
+    "Very high risk: immediate transfer to PCI-capable hospital.",
+    "High risk: same-day transfer.",
+    "Intermediate risk: transfer for PCI within 72 hours."
+   ],
+   "complications": [
+    "Acute LVF",
+    "Hypotension",
+    "Arrhythmia",
+    "Severe MR"
+   ],
+   "follow_up": [
+    "Continue dual anti-platelets in patients undergoing PCI for at least 12 months in DES and for 3 months in BMS."
+   ],
+   "prevention": [
+    "Secondary prevention measures",
+    "Risk factor control",
+    "Life style modification"
+   ],
+   "dos_and_donts": []
+  }
+ ]
+}

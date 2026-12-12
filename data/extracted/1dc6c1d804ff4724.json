@@ -1,0 +1,66 @@
+{
+ "page_id": "1dc6c1d804ff4724",
+ "doc_title": "Intertrochanteric Femoral Fractures",
+ "specialty": "Orthopaedics",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645314_6_intertrochanteric_femoral_fractures.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Intertrochanteric Femoral Fractures",
+   "icd10": "S72.14",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Extracapsular fractures of the proximal femur that occur between the greater and lesser trochanter",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Osteoporosis",
+    "Advancing age",
+    "Increased number of comorbidities",
+    "Increased dependency with Activities of Daily Living (ADL)"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [
+    "AO/OTA type-31-A pertrochanteric fractures: 31-A1 fractures - simple",
+    "31-A2 fractures - multifragmentary (A2.1: detachment of the lesser trochanter; A2.2: several intermediate fragments including the lesser trochanter; A2.3: several intermediate fragments extending more than 1 cm distal to the lesser trochanter)",
+    "31-A3: fractures - fracture line through the lateral femoral wall, anatomically defined as the lateral femoral cortex distal to the greater trochanter"
+   ],
+   "investigations": [
+    {
+     "name": "X ray pelvis with bilateral hips- AP",
+     "purpose": "Radiographs for diagnosis"
+    },
+    {
+     "name": "Involved hip with thigh - AP and lateral",
+     "purpose": "Radiographs for diagnosis"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [
+    "Pain relief",
+    "Immobilisation of limb (splintage including hip, knee and ankle to minimize movements at fracture site during transport)",
+    "Fixation with a dynamic hip screw (DHS) or proximal femoral Intramedullary nail",
+    "DHS for stable fracture (intact posteromedial cortex - Association of osteosynthesis (Ao) type A1 and A2.1)",
+    "Proximal femoral Intramedullary nail for unstable fracture (broken posteromedial cortex - Association of osteosynthesis (Ao) type A3 & A2.2 & A2.3)",
+    "Arthroplasty (rare) for revision of failed internal fixation, associated pre-existing severe hip arthritis, or severely osteoporotic bone unlikely to hold internal fixation",
+    "Nonoperative treatment to be considered in patients with severe comorbidities not fit for surgery"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Excessive Bruising/hematoma or any distal neurovascular deficit"
+   ],
+   "referral_criteria": [],
+   "complications": [
+    "Pneumonia",
+    "Urinary tract infection",
+    "Decubitus ulcers",
+    "Deep vein thrombosis",
+    "Mortality"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

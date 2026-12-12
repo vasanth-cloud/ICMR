@@ -1,0 +1,101 @@
+{
+ "page_id": "7b4aeeb98676db03",
+ "doc_title": "Critical Heart Disease in the Newborn",
+ "specialty": "Pediatric Cardiology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651147_2_critical_heart_disease_in_the_newborn.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Critical Heart Disease in the Newborn",
+   "icd10": "P09.5",
+   "synonyms": [],
+   "patient_groups": [
+    "Newborns"
+   ],
+   "definition": "Standard treatment workflow for the evaluation and management of critical heart disease in newborns.",
+   "symptoms": [
+    "Decreased activity and feeding",
+    "Cyanosis",
+    "Respiratory distress",
+    "Tachypnoea"
+   ],
+   "clinical_signs": [
+    "Chest indrawing",
+    "Grunting",
+    "Use of accessory muscles",
+    "Respiratory rate more than 60 per minute",
+    "Tachycardia",
+    "Bradycardia",
+    "Peripheries cold and clammy",
+    "CRT > 3 seconds",
+    "Core-peripheral temperature difference more than 2 degrees",
+    "Tender hepatomegaly"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Pulse oximetry",
+     "purpose": "Universal screening on right arm and 1 foot around 24 hours of age or earlier if discharged"
+    },
+    {
+     "name": "Chest X-ray",
+     "purpose": "To look for whiteout lung, ground glass appearance, or pulmonary venous hypertension"
+    },
+    {
+     "name": "Echo",
+     "purpose": "Early paediatric cardiology consultation and echocardiography"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "prostaglandin E1",
+     "dose": "",
+     "route": "intravenous",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Duct dependent pulmonary circulation or TGA with intact septum",
+     "patient_group": "",
+     "notes": "Start PGE1 infusion and refer for urgent paediatric cardiology evaluation"
+    }
+   ],
+   "non_drug_management": [
+    "Intravenous/Intraosseous access and fluid resuscitation 10 ml per kg of isotonic fluid (max 40 ml per kg)",
+    "Manage Hypothermia, Hypoglycemia, hypocalcemia",
+    "Appropriate antibiotic",
+    "Monitoring to assess response",
+    "Manage shock as per Neonatal shock guidelines",
+    "Iron supplementation"
+   ],
+   "management_steps": [
+    "Perform universal pulse oximetry screening on right arm and 1 foot around 24 hours of age.",
+    "Involve a paediatric cardiologist as soon as critical CHD is suspected.",
+    "Assess for activity, feeding, cyanosis, respiration, heart rate, perfusion, and heart failure.",
+    "Provide fluid resuscitation and manage hypothermia, hypoglycemia, and hypocalcemia in shock.",
+    "Start prostaglandin E1 infusion and refer urgently for duct-dependent conditions."
+   ],
+   "red_flags": [
+    "Pulse oximetry of 89% or less in either the right arm or foot",
+    "Pulse oximetry of 94% or less or difference of 4% or more between right arm and foot",
+    "Refractory Shock"
+   ],
+   "referral_criteria": [
+    "Pulse oximetry fail or retest criteria met",
+    "Identifiable that femoral pulses are distinctly feeble compared to upper body",
+    "Right arm to foot SpO2 difference more than 3%",
+    "Refractory shock unlikely to be sepsis",
+    "Likely obstructed TAPVC"
+   ],
+   "complications": [],
+   "follow_up": [
+    "Close SpO2 monitoring through first week of life",
+    "Late discharge once diagnosis confirmed"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

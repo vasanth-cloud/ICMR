@@ -1,0 +1,198 @@
+{
+ "page_id": "4c779c5e8106def1",
+ "doc_title": "Diabetes Type I",
+ "specialty": "Endocrinology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567249_diabetes_mellitus_type_1.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Diabetes mellitus type 1",
+   "icd10": "E10",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Polydipsia",
+    "Polyuria / Nocturia",
+    "Polyphagia",
+    "Weight loss",
+    "Short duration of complaints",
+    "Diabetic ketoacidosis as first presentation",
+    "Sweating, hunger, tremors, irritability, weakness, drowsiness / seizures / unconsciousness (late stage)"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Diagnosis of diabetes: Fasting plasma glucose >= 126 mg%; post-glucose >= 200 mg%; HbA1c >= 6.5% (all to be re-confirmed); random glucose >= 200 mg% with symptoms",
+    "Characteristic of T1 diabetes; urine/blood ketones: moderate-large (in > 50%)",
+    "Continuous requirement of insulin since diagnosis",
+    "Mild / moderate hypoglycemia: glucose <70 mg% with or without symptoms",
+    "Severe hypoglycemia: coma / seizures / inability to treat oneself"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "HbA1c",
+     "purpose": "Diagnosis and monitoring every three months"
+    },
+    {
+     "name": "Creatinine",
+     "purpose": "Initial investigation and annual complications check"
+    },
+    {
+     "name": "Hemoglobin",
+     "purpose": "Initial investigation"
+    },
+    {
+     "name": "TSH",
+     "purpose": "Initial investigation and annual complications check"
+    },
+    {
+     "name": "tTG (tissue transglutaminase) antibody",
+     "purpose": "Initial investigation"
+    },
+    {
+     "name": "Lipid profile",
+     "purpose": "Initial investigation and annual complications check"
+    },
+    {
+     "name": "Fundus examination",
+     "purpose": "Retinopathy screening 5 years after diagnosis, then annually"
+    },
+    {
+     "name": "Foot examination",
+     "purpose": "Neuropathy screening 5 years after diagnosis, then annually"
+    },
+    {
+     "name": "Urine albumin/creatinine ratio",
+     "purpose": "Screening 5 years after diagnosis, then annually"
+    },
+    {
+     "name": "Urine/blood ketones",
+     "purpose": "Check if blood glucose is > 250 mg/dl or during sickness"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "glargine",
+     "dose": "",
+     "route": "subcutaneous",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Basal insulin component of basal-bolus regimen (40-50% of daily requirement)",
+     "patient_group": "",
+     "notes": "Insulin administration 0.25 to 1.0U/kg depending on age and pubertal status"
+    },
+    {
+     "drug": "detemir",
+     "dose": "",
+     "route": "subcutaneous",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Basal insulin component of basal-bolus regimen (40-50% of daily requirement)",
+     "patient_group": "",
+     "notes": "Insulin administration 0.25 to 1.0U/kg depending on age and pubertal status"
+    },
+    {
+     "drug": "NPH",
+     "dose": "",
+     "route": "subcutaneous",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Basal insulin component of basal-bolus regimen (40-50% of daily requirement)",
+     "patient_group": "",
+     "notes": "Insulin administration 0.25 to 1.0U/kg depending on age and pubertal status"
+    },
+    {
+     "drug": "regular insulin",
+     "dose": "",
+     "route": "subcutaneous",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Bolus component (50% of daily requirement / 3 injections before each meal) or extra dose during sickness",
+     "patient_group": "",
+     "notes": "Take extra regular insulin s.c. every 6 hourly (10-15% of total daily insulin dose) in case of sickness/infection"
+    },
+    {
+     "drug": "rapid acting insulin",
+     "dose": "",
+     "route": "subcutaneous",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Bolus component (50% of daily requirement / 3 injections before each meal)",
+     "patient_group": "",
+     "notes": "Insulin administration 0.25 to 1.0U/kg depending on age and pubertal status"
+    },
+    {
+     "drug": "glucagon",
+     "dose": "1 mg",
+     "route": "s.c. / i.m.",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Severe hypoglycemia given by caregiver",
+     "patient_group": "",
+     "notes": "OTHERWISE IMMEDIATELY take to hospital for intravenous glucose injection"
+    },
+    {
+     "drug": "dextrose",
+     "dose": "1-2 ml/kg of 25%",
+     "route": "intravenous",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Severe hypoglycemia at hospital",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Calories should be appropriate to the expected body weight, pubertal status, activity",
+    "Balanced diet including all food groups",
+    "Simple sugars and excessive fats to be avoided",
+    "Meals/snacks to be individualized and reflect insulin schedule (usually 3 meals, 2 snacks)",
+    "Regular exercise should be encouraged",
+    "Take 3 tsf glucose powder or sugar if glucose <70 mg%",
+    "Drink plenty of fluids, monitor urine output during sickness",
+    "Eat small light meals 4-5 times/day during sickness"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Uncontrolled hyperglycemia",
+    "Recurrent hypoglycemia",
+    "Severe diabetic ketoacidosis (altered sensorium, rapid breathing)",
+    "Chronic diabetes specific complications",
+    "Excess vomiting, low urine output, high or rising ketone during sickness"
+   ],
+   "referral_criteria": [
+    "Uncontrolled hyperglycemia",
+    "Need for education of patient & family or for insulin injection techniques/ SBGM/ identifying hypoglycemia s/s",
+    "Recurrent hypoglycemia",
+    "Severe diabetic ketoacidosis (altered sensorium, rapid breathing)",
+    "Chronic diabetes specific complications",
+    "If glucose not falling, excess vomiting, low urine output, high or rising ketone during sickness"
+   ],
+   "complications": [],
+   "follow_up": [
+    "Check SMBG before each meal and at bedtime",
+    "Check glucose at midnight (12.00-2.00 am) occasionally to rule out nocturnal hypoglycemia",
+    "Glycated hemoglobin (HbA1c) every three months (Target: <7%, should be individualized)",
+    "At every visit monitor growth & pubertal development, dietary and medication compliance, BP, weight, insulin site and injection technique, review SMBG record, and check for hypoglycemia",
+    "Complications & comorbidities screening 5 years after diagnosis, then annually"
+   ],
+   "prevention": [
+    "Identify mismatch of food, exercise, insulin to prevent hypoglycemia"
+   ],
+   "dos_and_donts": [
+    "Keep a high threshold for invasive procedures",
+    "Simple sugars and excessive fats to be avoided"
+   ]
+  }
+ ]
+}

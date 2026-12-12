@@ -1,0 +1,82 @@
+{
+ "page_id": "e5a1984a7884d980",
+ "doc_title": "Orthopaedics (All)",
+ "specialty": "Orthopaedics",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645313_12_orthopaedics_all.pdf",
+ "page_no": 5,
+ "conditions": [
+  {
+   "name": "Hip Osteoarthritis",
+   "icd10": "M16.9",
+   "synonyms": [
+    "Hip OA"
+   ],
+   "patient_groups": [],
+   "definition": "A condition involving the hip joint characterized by joint space narrowing, osteophytes, and functional impairment.",
+   "symptoms": [
+    "Pain during or after movement",
+    "Joint stiffness",
+    "Loss of flexibility and restricted range of hip movement",
+    "Grating sensation",
+    "Deformity"
+   ],
+   "clinical_signs": [
+    "Tenderness"
+   ],
+   "risk_factors": [
+    "Developmental dysplasia of hip",
+    "Osteonecrosis",
+    "Failed reconstruction",
+    "Post-traumatic",
+    "Tuberculosis",
+    "Coxa plana (Legg-Calvé-Perthes disease)",
+    "Slipped capital femoral epiphysis",
+    "Paget’s disease",
+    "Hemophilia"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [
+    "Grade 1 (doubtful OA): Possible narrowing of the joint space medially and possible osteophytes around femoral head",
+    "Grade 2 (mild OA): Definite narrowing of the joint space inferiorly, definite osteophytes and slight sclerosis",
+    "Grade 3 (moderate OA): Marked narrowing of the joint space, slight osteophytes, some sclerosis and cyst formation, and deformity of the femoral head and acetabulum",
+    "Grade 4 (severe OA): Gross loss of joint space with sclerosis and cysts, marked deformity of the femoral head and acetabulum, and large osteophytes"
+   ],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "non-opioid analgesics",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "As per need",
+     "patient_group": "",
+     "notes": "Non-opioid analgesics (as per need)"
+    }
+   ],
+   "non_drug_management": [
+    "Weight loss",
+    "Reasonable activity modification",
+    "Hip abductor and extensor muscle strengthening exercises and quadriceps exercises",
+    "Ambulatory aids like walking stick"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [
+    "Deformity and pain that significantly limits the activities of daily living",
+    "Disabling hip pains that continues even at rest",
+    "Daily requirements of analgesic",
+    "Bilateral ankylosis of hip joints"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Avoid standing for long hours, climbing stairs, squatting, sitting cross legged",
+    "Keep a high threshold for invasive procedures"
+   ]
+  }
+ ]
+}

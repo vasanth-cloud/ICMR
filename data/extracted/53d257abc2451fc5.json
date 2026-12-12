@@ -1,0 +1,189 @@
+{
+ "page_id": "53d257abc2451fc5",
+ "doc_title": "Anxiety and OCD",
+ "specialty": "Psychiatry",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952333_psychiatry_anxiety_disorder.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Anxiety and Obsessive-Compulsive Disorders",
+   "icd10": "F40-F42",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Tension, anxiety, apprehension, fear, worrying",
+    "Episodes of palpitations, difficulty in breathing, feelings of choking, light headededness, dizziness, fainting, trembling",
+    "Sadness, lack of interest, uncontrolled negative thoughts",
+    "Unexplained physical symptoms like chest pain, abdominal pain, muscular tension, headache, nausea",
+    "Attacks of fear, losing control or going \"crazy\", fear of dying",
+    "Repetitive unwanted thoughts and behaviours"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Generalized Anxiety Disorder (GAD): Chronic feeling of tension, apprehension, anxiety or worrying about a number of events or activities that involve every day routine life circumstances",
+    "Panic Disorder: Recurrent unexpected attacks of intense fear/ anxiety along with physical symptoms",
+    "Social Phobia: Marked fear and avoidance of social situations",
+    "Obsessive-compulsive disorder (OCD): Recurrent and persistent unwanted thoughts and repetitive behaviours",
+    "Agoraphobia: Fear of going out of home alone, being in enclosed spaces, open spaces, using public transportation"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "ECG",
+     "purpose": "Primary care evaluation if necessary"
+    },
+    {
+     "name": "ECHO",
+     "purpose": "Primary care evaluation if necessary"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "escitalopram",
+     "dose": "5 mg / day",
+     "route": "",
+     "frequency": "at night",
+     "duration": "increase to 10 mg/d in a week",
+     "line_of_therapy": "",
+     "indication": "No improvement in few weeks",
+     "patient_group": "",
+     "notes": "May increase to 20 mg / day if no satisfactory improvement in 4-6 weeks. Continue for at least 1-2 years after remission."
+    },
+    {
+     "drug": "diazepam",
+     "dose": "5 - 10 mg",
+     "route": "",
+     "frequency": "at night",
+     "duration": "Do not continue for > 1 month. Taper and stop over 2 weeks.",
+     "line_of_therapy": "",
+     "indication": "Severe and unbearable anxiety",
+     "patient_group": "",
+     "notes": "Long-term treatment with benzodiazepines to be avoided."
+    },
+    {
+     "drug": "sertraline",
+     "dose": "upto 200 mg/day",
+     "route": "",
+     "frequency": "",
+     "duration": "about 2-3 months",
+     "line_of_therapy": "",
+     "indication": "Second SSRI trial at secondary care level",
+     "patient_group": "",
+     "notes": "For about 2-3 months."
+    },
+    {
+     "drug": "fluoxetine",
+     "dose": "upto 60 mg/day",
+     "route": "",
+     "frequency": "",
+     "duration": "about 2-3 months",
+     "line_of_therapy": "",
+     "indication": "Second SSRI trial at secondary care level",
+     "patient_group": "",
+     "notes": "For about 2-3 months."
+    },
+    {
+     "drug": "paroxetine",
+     "dose": "upto 50 mg/day",
+     "route": "",
+     "frequency": "",
+     "duration": "about 2-3 months",
+     "line_of_therapy": "",
+     "indication": "Second SSRI trial at secondary care level",
+     "patient_group": "",
+     "notes": "For about 2-3 months."
+    },
+    {
+     "drug": "fluvoxamine",
+     "dose": "upto 300 mg/day",
+     "route": "",
+     "frequency": "",
+     "duration": "about 2-3 months",
+     "line_of_therapy": "",
+     "indication": "Second SSRI trial at secondary care level",
+     "patient_group": "",
+     "notes": "For about 2-3 months."
+    },
+    {
+     "drug": "clomipramine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Trial of third SSRI or clomipramine for OCD at tertiary centre",
+     "patient_group": "",
+     "notes": "Tertiary centre level option."
+    },
+    {
+     "drug": "venlafaxine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Trial of non-SSRIs for other anxiety disorders at tertiary centre",
+     "patient_group": "",
+     "notes": "Tertiary centre level option."
+    },
+    {
+     "drug": "duloxetine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Trial of non-SSRIs for other anxiety disorders at tertiary centre",
+     "patient_group": "",
+     "notes": "Tertiary centre level option."
+    },
+    {
+     "drug": "pregabalin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Trial of non-SSRIs for other anxiety disorders at tertiary centre",
+     "patient_group": "",
+     "notes": "Tertiary centre level option."
+    }
+   ],
+   "non_drug_management": [
+    "Psychoeducation and reassurance",
+    "Cognitive behaviour therapy (CBT) if trained therapists available",
+    "Inpatient treatment for intensive therapist-assisted daily CBT and for rationalization of medication regimen for treatment-resistant OCD"
+   ],
+   "management_steps": [
+    "Explain symptoms are of anxiety/ fear and mimic symptoms of physical illnesses.",
+    "Do not investigate excessively.",
+    "Discourage doctor shopping.",
+    "Emphasize avoidance maintains fears and phobias.",
+    "Provide mild illness management with spending time, reassurance, and psychoeducation without medications.",
+    "Review diagnosis and treatment history at secondary care level if there is no improvement.",
+    "Evaluate reasons for treatment resistance at tertiary centre."
+   ],
+   "red_flags": [
+    "Severe and unbearable anxiety"
+   ],
+   "referral_criteria": [
+    "Refer to a specialist if no significant improvement in another 4-6 weeks after dose increase.",
+    "Refer to tertiary centre if unsatisfactory response after second SSRI and / or addition of CBT."
+   ],
+   "complications": [],
+   "follow_up": [
+    "Monitor and address side-effects (sexual dysfunction, sedation, weight gain) periodically"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "Do not investigate excessively.",
+    "Do not avoid triggers of panic attacks and fear.",
+    "Do not continue benzodiazepines for > 1 month.",
+    "Long-term treatment with benzodiazepines to be avoided."
+   ]
+  }
+ ]
+}

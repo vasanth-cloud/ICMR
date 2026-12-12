@@ -1,0 +1,71 @@
+{
+ "page_id": "c406a0508efbbead",
+ "doc_title": "ICMR Guidelines on diagnosis and management of Rickettsial diseases in India",
+ "specialty": "Ricketesial Diseases",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/DHR-ICMR Guidelines on Ricketesial Diseases.pdf",
+ "page_no": 15,
+ "conditions": [
+  {
+   "name": "Rickettsial diseases",
+   "icd10": "",
+   "synonyms": [
+    "Scrub typhus",
+    "Typhus group rickettsiae",
+    "Spotted fever group rickettsiae"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Fever"
+   ],
+   "clinical_signs": [
+    "Eschar"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Weil-Felix test: Titre of 1:80 is considered possible infection (carried out after 5-7 days of onset of fever)",
+    "IgM and IgG ELISA: Cut off value is Optical Density of 0.5"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Weil-Felix test",
+     "purpose": "Helpful in establishing presumptive diagnosis in diseases caused by members of typhus and spotted fever groups of Rickettsiae at primary care level; demonstrates agglutinins to Proteus vulgaris strain OX19, OX2 and Proteus mirabilis OXK when carried out after 5-7 days of onset of fever"
+    },
+    {
+     "name": "IgM and IgG ELISA",
+     "purpose": "Most sensitive test available for rickettsial diagnosis; presence of IgM indicates recent infection. In O. tsutsugamushi infection, significant IgM titre is observed at end of 1st week, and IgG at end of 2nd week"
+    },
+    {
+     "name": "Polymerase Chain Reaction (PCR)",
+     "purpose": "Rapid and specific test to detect rickettsial DNA in whole blood and eschar samples targeted at 56 Kda and/or 47 Kda surface antigen gene; best results within first 7-10 days"
+    },
+    {
+     "name": "Immunofluoroscence Assay (IFA)",
+     "purpose": "Reference serological gold standard for diagnosis; recommended for research and reference facilities where sero-prevalence is established"
+    },
+    {
+     "name": "Indirect Immunoperoxidase Assay (IPA)",
+     "purpose": "Gives comparable results to IFA but requires special instrument and experienced personnel for interpretation"
+    },
+    {
+     "name": "Total Leucocytes Count",
+     "purpose": "Supportive hematology investigation; may be normal early in disease course but may become elevated to >11,000 / cu. mm later"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Do not recommend any rapid test for diagnosis of scrub typhus at the present stage of development"
+   ]
+  }
+ ],
+ "model": "gemini-3.6-flash"
+}

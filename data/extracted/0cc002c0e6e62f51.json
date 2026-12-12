@@ -1,0 +1,229 @@
+{
+ "page_id": "0cc002c0e6e62f51",
+ "doc_title": "1793170680_1725444938_stw_manual_v1_stw_i",
+ "specialty": "STWs Volume I",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1793170680_1725444938_stw_manual_v1_stw_i.pdf",
+ "page_no": 19,
+ "conditions": [
+  {
+   "name": "Chronic rhinosinusitis",
+   "icd10": "J32.9",
+   "synonyms": [
+    "CRS",
+    "Chronic sinusitis with nasal polypi",
+    "CRSwNP",
+    "Chronic sinusitis without nasal polypi",
+    "CRSsNP"
+   ],
+   "patient_groups": [],
+   "definition": "If symptoms persist for more than 12 weeks: nasal obstruction/ nasal discharge and facial pain/ reduced sense of smell",
+   "symptoms": [
+    "Nasal obstruction",
+    "Nasal discharge",
+    "Facial pain",
+    "Reduced sense of smell"
+   ],
+   "clinical_signs": [
+    "Nasal polypi",
+    "Purulent nasal discharge",
+    "Frontal swelling"
+   ],
+   "risk_factors": [
+    "Occupational exposure to irritants/ pollutants",
+    "Allergic rhinitis",
+    "Aspirin sensitivity",
+    "Asthma",
+    "Laryngopharyngeal reflux",
+    "Smoking",
+    "Adenoid hypertrophy",
+    "Bottle feeding",
+    "Passive smoking in children",
+    "Medications and hormones associated with nasal congestion"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Symptoms persist for more than 12 weeks",
+    "Nasal endoscopy",
+    "NCCT of paranasal sinuses"
+   ],
+   "severity_classification": [
+    "Mild/ moderate symptoms (no significant congestion/ discharge/ polypi/complications)"
+   ],
+   "investigations": [
+    {
+     "name": "Skin prick test",
+     "purpose": "Rule out allergy/allergic rhinitis"
+    },
+    {
+     "name": "Nasal endoscopy",
+     "purpose": "If no symptomatic relief to above treatment"
+    },
+    {
+     "name": "NCCT of paranasal sinuses",
+     "purpose": "If no symptomatic relief to above treatment"
+    },
+    {
+     "name": "Culture",
+     "purpose": "In presence of nasal purulent discharge"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "oxymetazoline",
+     "dose": "",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Mild/ moderate symptoms",
+     "patient_group": "",
+     "notes": "Associated with cardiovascular risks and rebound phenomenon. Careful patient selection and short course treatment to be followed."
+    },
+    {
+     "drug": "xylometazoline",
+     "dose": "",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Mild/ moderate symptoms",
+     "patient_group": "",
+     "notes": "Associated with cardiovascular risks and rebound phenomenon. Careful patient selection and short course treatment to be followed."
+    },
+    {
+     "drug": "fluticasone propionate",
+     "dose": "",
+     "route": "nasal",
+     "frequency": "6-8weeks",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Mild/ moderate symptoms",
+     "patient_group": "",
+     "notes": "Discuss risk - benefit - cost issues with patient regarding steroid sprays"
+    },
+    {
+     "drug": "fluticasone furoate",
+     "dose": "",
+     "route": "nasal",
+     "frequency": "6-8weeks",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Mild/ moderate symptoms",
+     "patient_group": "",
+     "notes": "Discuss risk - benefit - cost issues with patient regarding steroid sprays"
+    },
+    {
+     "drug": "mometasone",
+     "dose": "",
+     "route": "nasal",
+     "frequency": "6-8weeks",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Mild/ moderate symptoms",
+     "patient_group": "",
+     "notes": "Discuss risk - benefit - cost issues with patient regarding steroid sprays"
+    },
+    {
+     "drug": "amoxicillin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "at least 2weeks",
+     "line_of_therapy": "",
+     "indication": "Empirical antibiotics if culture is negative in presence of nasal purulent discharge",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "co-amoxyclav",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "at least 2weeks",
+     "line_of_therapy": "",
+     "indication": "Empirical antibiotics if culture is negative in presence of nasal purulent discharge",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "fluoroquinolone",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "at least 2weeks",
+     "line_of_therapy": "",
+     "indication": "Empirical antibiotics if culture is negative in presence of nasal purulent discharge",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "roxithromycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "at least 2weeks",
+     "line_of_therapy": "",
+     "indication": "Empirical antibiotics if culture is negative in presence of nasal purulent discharge",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "metronidazole",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Upper dental (particularly 1st molar) infection causing maxillary sinusitis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "prednisolone",
+     "dose": "0.5 mg/kg",
+     "route": "",
+     "frequency": "",
+     "duration": "5 - 10 days",
+     "line_of_therapy": "",
+     "indication": "In the presence of nasal polypi for temporary relief in nasal obstruction in extensive polypi",
+     "patient_group": "",
+     "notes": "Steroid therapy is not a replacement for surgery."
+    }
+   ],
+   "non_drug_management": [
+    "Saline nasal wash",
+    "Steam inhalation",
+    "Stretching exercises and yoga",
+    "Allergen avoidance",
+    "Endoscopic surgery"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Periorbital edema/ erythema",
+    "Displaced globe",
+    "Double or reduced vision",
+    "Ophthalmoplegia",
+    "Fever with headache",
+    "Neck stiffness",
+    "Photophobia",
+    "Altered sensorium",
+    "Vomiting",
+    "Frontal swelling",
+    "Known diabetic/ AIDS/ immunosuppressive medications suspecting invasive fungal sinusitis"
+   ],
+   "referral_criteria": [],
+   "complications": [
+    "Orbital symptoms",
+    "Meningitis/ intracranial complications"
+   ],
+   "follow_up": [],
+   "prevention": [
+    "Identification of precipitating or exacerbating factors"
+   ],
+   "dos_and_donts": [
+    "Always rule out DNS/ nasal polypi in CRS",
+    "Prolonged use of topical nasal decongestant beyond 5-7 days may cause rebound congestion and rhinitis medicamentosa and to be strongly discouraged."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,341 @@
+{
+ "page_id": "e24c4e05df89abdf",
+ "doc_title": "STEMI",
+ "specialty": "Cardiology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823342_cardiology_1-5.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "ST Elevation Myocardial Infarction",
+   "icd10": "ICD-11-BA41.0",
+   "synonyms": [
+    "STEMI"
+   ],
+   "patient_groups": [],
+   "definition": "Acute myocardial infarction with ST elevation confirmed with patient history and ECG.",
+   "symptoms": [
+    "Diffuse retrosternal pain, heaviness or constriction",
+    "Radiation to arms or neck or back",
+    "Associated with sweating",
+    "Easily reproduced with post-meal exertion",
+    "Exertional fatigue or breathlessness",
+    "Epigastric discomfort",
+    "Syncope"
+   ],
+   "clinical_signs": [
+    "ST elevation on ECG"
+   ],
+   "risk_factors": [
+    "Known patient of CAD",
+    "Multiple risk factors"
+   ],
+   "differential_diagnoses": [
+    "UA/NSTEMI",
+    "Pleuritis",
+    "Pneumonitis",
+    "Embolism",
+    "Pneumothorax",
+    "Pericardial rub",
+    "Neuralgia",
+    "Herpes",
+    "Dissection of Aorta"
+   ],
+   "diagnostic_criteria": [
+    "ECG reveals ST elevation",
+    "Diagnosis confirmed with patient history and ECG ideally within 10 mins from First Medical Contact"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Continuous ECG monitoring",
+     "purpose": "ICU monitoring"
+    },
+    {
+     "name": "Routine bio-chemistry and serial cardiac enzymes (troponin)",
+     "purpose": "Routine evaluation"
+    },
+    {
+     "name": "Echocardiography",
+     "purpose": "Particularly for mechanical complication"
+    },
+    {
+     "name": "Coronary angiography",
+     "purpose": "Diagnosis and intervention"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Aspirin",
+     "dose": "325 mg loading followed by 75 mg",
+     "route": "oral",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Acute management and anti-platelet therapy",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Clopidogrel",
+     "dose": "300 mg loading followed by 75 mg",
+     "route": "oral",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Anti-platelet therapy",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Atorvastatin",
+     "dose": "80 mg",
+     "route": "oral",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Lipid lowering",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Rosuvastatin",
+     "dose": "20-40 mg",
+     "route": "oral",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Lipid lowering",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Prasugrel",
+     "dose": "60 mg loading followed by 10 mg",
+     "route": "oral",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Anti-platelets",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Ticagrelor",
+     "dose": "180 mg loading followed by 90 mg",
+     "route": "oral",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Anti-platelets",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Metoprolol",
+     "dose": "25-100 mg",
+     "route": "oral",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Anti-ischemic, short acting",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Metoprolol",
+     "dose": "25-100 mg",
+     "route": "oral",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Anti-ischemic, long acting",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Isosorbide mononitrate",
+     "dose": "20 to 60 mg",
+     "route": "oral",
+     "frequency": "in 2 divided dose",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Nitrates",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Nitroglycerine",
+     "dose": "2.6 to 6.5 mg",
+     "route": "oral",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Sustained release nitrate",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Nitroglycerine",
+     "dose": "5-25 mcg/min",
+     "route": "IV",
+     "frequency": "infusion",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Nitrates",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Ramipril",
+     "dose": "2.5-10 mg",
+     "route": "oral",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Ace-inhibitor",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Enalapril",
+     "dose": "2.5-10 mg",
+     "route": "oral",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Ace-inhibitor",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Morphine",
+     "dose": "2-4 mg",
+     "route": "IV",
+     "frequency": "every 15 minutes",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Pain relief, titrated",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Unfractionated heparin",
+     "dose": "Bolus of 60 U/Kg (maximum 5000 U) followed by 12 U/Kg hourly infusion to maintain APTT at 50-70 sec",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Anti thrombotics",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Enoxaparin",
+     "dose": "1 mg/Kg",
+     "route": "SC",
+     "frequency": "12 hrly",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Anti thrombotics",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Tenecteplase",
+     "dose": "35 mg IV bolus if 60-70 Kg, 40 mg IV bolus if 70-80 Kg, 45 mg IV bolus if more than 80 Kg",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Thrombolytic therapy",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Reteplase",
+     "dose": "10 mg IV bolus, repeat after 30 min",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Thrombolytic therapy",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Alteplase",
+     "dose": "15 mg IV bolus followed by 0.75 mg/Kg over 30 min upto 50 Kg weight, then 0.5 mg/Kg over 60 min up to 35 mg",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Thrombolytic therapy",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Streptokinase",
+     "dose": "1.5 million units",
+     "route": "IV",
+     "frequency": "",
+     "duration": "over 60 min",
+     "line_of_therapy": "",
+     "indication": "Thrombolytic therapy",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Admit in ICU equipped with continuous ECG monitoring & defibrillation",
+    "O2 if saturation less than 90%",
+    "Primary PCI",
+    "Rescue PCI",
+    "Radial route preferred for PCI",
+    "No routine thrombosuction",
+    "Tackle culprit artery only unless shock",
+    "DES to be preferred"
+   ],
+   "management_steps": [
+    "Admit in ICU equipped with continuous ECG monitoring & defibrillation.",
+    "Perform routine bio-chemistry and serial cardiac enzymes.",
+    "Provide pain relief by opioid.",
+    "Give O2 if saturation less than 90%.",
+    "Administer Aspirin 325 mg, Clopidogrel 300 mg and Atorvastatin 80 mg or Rosuvastatin 20-40 mg.",
+    "Perform echocardiography, particularly for mechanical complication.",
+    "For patients within 12 hours at PCI incapable centre, transfer to PCI capable hospital if PCI can be performed within 120 min.",
+    "If transfer not feasible, thrombolyse preferably with fibrin specific agent within 12 hours of symptom onset.",
+    "Assess thrombolysis success with ECG at 60-90 min.",
+    "Continue dual antiplatelets for at least 1 year post procedure."
+   ],
+   "red_flags": [
+    "Ongoing pain",
+    "Recurrent anginal pain not controlled by medical therapy",
+    "Cardiogenic shock",
+    "Acute LVF",
+    "Mechanical complication",
+    "Dynamic ST-T changes",
+    "Life threatening ventricular arrhythmias"
+   ],
+   "referral_criteria": [
+    "Transfer to PCI capable hospital immediately if within 12-24 hours with ongoing pain",
+    "Transfer to PCI capable hospital if PCI can be performed within 120 min for patients within 12 hours",
+    "Transfer patient for PCI within 3-24 hours if thrombolysis is successful",
+    "Transfer patient immediately if thrombolysis failed"
+   ],
+   "complications": [
+    "Cardiogenic shock",
+    "Acute LVF",
+    "Mechanical complication"
+   ],
+   "follow_up": [
+    "Continue dual antiplatelets for at least 1 year",
+    "ECG to be done at 60-90 min after starting thrombolysis"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "No routine thrombosuction",
+    "Tackle culprit artery only unless shock"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "page_id": "6cc61bbf38d8c70e",
+ "doc_title": "1733131852_stw_vol_4_2024",
+ "specialty": "STWs Volume IV",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1733131852_stw_vol_4_2024.pdf",
+ "page_no": 13,
+ "conditions": [
+  {
+   "name": "Coronary artery disease",
+   "icd10": "I25.10",
+   "synonyms": [
+    "CAD"
+   ],
+   "patient_groups": [],
+   "definition": "Surgical management of coronary artery disease.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "ECG",
+     "purpose": "Preoperative requisites"
+    },
+    {
+     "name": "Echocardiography",
+     "purpose": "Preoperative requisites"
+    },
+    {
+     "name": "Stress testing",
+     "purpose": "Preoperative requisites"
+    },
+    {
+     "name": "Catheter coronary angiography",
+     "purpose": "Preoperative requisites"
+    },
+    {
+     "name": "Viability assessment",
+     "purpose": "Preoperative requisites"
+    },
+    {
+     "name": "Carotid Doppler",
+     "purpose": "Evaluation for co-morbidities if age > 60 yrs, h/o TIA/stroke"
+    },
+    {
+     "name": "USG for renal arteries, abdominal aorta and ilio femoral arteries",
+     "purpose": "Evaluation for co-morbidities in clinically relevant cases"
+    },
+    {
+     "name": "Pulmonary function tests",
+     "purpose": "Evaluation for co-morbidities"
+    },
+    {
+     "name": "RFT/LFT",
+     "purpose": "Evaluation for co-morbidities"
+    },
+    {
+     "name": "Lipid profile",
+     "purpose": "Evaluation for co-morbidities"
+    },
+    {
+     "name": "TSH",
+     "purpose": "Evaluation for co-morbidities"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Aspirin",
+     "dose": "75 to 325mg/day",
+     "route": "",
+     "frequency": "daily",
+     "duration": "indefinitely",
+     "line_of_therapy": "first-line",
+     "indication": "Single-antiplatelet therapy",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Aspirin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Dual antiplatelet therapy combined with Clopidogrel/Ticagrelor for one year for OPCAB patients, 6 months for on-pump CABG patients operated during acute coronary syndrome",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Clopidogrel",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Dual antiplatelet therapy combined with Aspirin for one year for OPCAB patients, 6 months for on-pump CABG patients operated during acute coronary syndrome",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Ticagrelor",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Dual antiplatelet therapy combined with Aspirin for one year for OPCAB patients, 6 months for on-pump CABG patients operated during acute coronary syndrome",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "statin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Lipid level reduction",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [
+    "Sternal wound infection",
+    "Conduit harvest site infection",
+    "Urinary tract infection",
+    "Pulmonary infection",
+    "Septicaemia",
+    "Bleeding",
+    "Peri-operative MI",
+    "Rhythm disorders",
+    "Stroke",
+    "Acute kidney injury",
+    "Post-pericardiotomy syndrome",
+    "Pericardial collection",
+    "Pneumothorax"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

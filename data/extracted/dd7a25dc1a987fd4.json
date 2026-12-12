@@ -1,0 +1,315 @@
+{
+ "page_id": "dd7a25dc1a987fd4",
+ "doc_title": "Varicella and Herpes",
+ "specialty": "Dermatology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967364_varicella__herpes_zoster.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Varicella",
+   "icd10": "B01-02",
+   "synonyms": [
+    "Chicken pox"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Fever",
+    "malaise",
+    "generalized vesicular lesions on erythematous base (dew drop on a rose petal sign)",
+    "skin lesions in different stages of evolution: erythematous macules, papules, vesicles and crusted lesions"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Recent contact with a patient with varicella",
+    "Past history of varicella/ varicella vaccination",
+    "Immunosuppression (especially if second episode of varicella): malignancy, HIV/AIDS, transplant recipient"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Tzanck smear",
+     "purpose": "from a fresh vesicle- will show multinucleate giant cells and acantholysis"
+    },
+    {
+     "name": "Chest X-ray",
+     "purpose": "Symptom directed"
+    },
+    {
+     "name": "ECG",
+     "purpose": "Symptom directed"
+    },
+    {
+     "name": "ECHO",
+     "purpose": "Symptom directed"
+    },
+    {
+     "name": "Transaminases",
+     "purpose": "Symptom directed"
+    },
+    {
+     "name": "Renal function test",
+     "purpose": "Symptom directed"
+    },
+    {
+     "name": "Brain imaging",
+     "purpose": "Symptom directed"
+    },
+    {
+     "name": "VZV PCR - skin swab",
+     "purpose": "Optional"
+    },
+    {
+     "name": "Skin biopsy",
+     "purpose": "Optional"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "paracetamol",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Antipyretics",
+     "patient_group": "",
+     "notes": "avoid aspirin as it is associated with Reye's syndrome in children"
+    },
+    {
+     "drug": "acyclovir",
+     "dose": "800mg",
+     "route": "oral",
+     "frequency": "5 times a day",
+     "duration": "5-7 days",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "adults/children >40kg",
+     "notes": "Maximum benefit if acyclovir initiated 24 hours of onset of rash"
+    },
+    {
+     "drug": "acyclovir",
+     "dose": "20mg/kg/dose max 800mg",
+     "route": "oral",
+     "frequency": "four times a day",
+     "duration": "7 days",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "Children <40kg",
+     "notes": ""
+    },
+    {
+     "drug": "valacyclovir",
+     "dose": "1g",
+     "route": "",
+     "frequency": "TDS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "adults",
+     "notes": "Alternative (if available)"
+    },
+    {
+     "drug": "acyclovir",
+     "dose": "10mg/kg/dose",
+     "route": "IV",
+     "frequency": "8 hourly",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Systemic complications, Hemorrhagic varicella, Immunosuppressed patient, Neonatal Varicella",
+     "patient_group": "",
+     "notes": "higher dose may be required in neonatal varicella"
+    }
+   ],
+   "non_drug_management": [
+    "Isolate the patient from high risk contacts",
+    "Daily bath with soap",
+    "Antihistamines"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Hemorrhagic vesicles",
+    "Difficulty in breathing",
+    "Chest pain",
+    "Abdominal pain",
+    "Stiff neck, confused behaviour (CNS symptoms)",
+    "Hemodynamic instability"
+   ],
+   "referral_criteria": [
+    "Diagnosis in doubt",
+    "Systemic complications",
+    "Hemodynamic instability",
+    "Hemorrhagic varicella",
+    "Not responding to oral Acyclovir",
+    "Immunosuppressed patient",
+    "Neonatal varicella syndrome"
+   ],
+   "complications": [
+    "Secondary skin infections",
+    "Pneumonia",
+    "Encephalitis",
+    "Hepatitis",
+    "Pancreatitis",
+    "Myocarditis",
+    "Reye's syndrome"
+   ],
+   "follow_up": [],
+   "prevention": [
+    "Active immunization (live vaccine): <13 years old: 1st dose at 12-15 months, 2nd dose at 4-6 years",
+    "Active immunization (live vaccine): >=13 years old: 2 doses weeks apart",
+    "Passive immunization: Varicella zoster immunoglobulin may be considered where active immunization is contraindicated (pregnant women, immunosuppressed patients)"
+   ],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Herpes Zoster",
+   "icd10": "B01-02",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Acute, grouped, vesiculo-pustular eruption in a dermatomal distribution",
+    "Dermatomal pain"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Previous varicella",
+    "Previous episode of herpes zoster",
+    "Immunosuppression: Diabetes mellitus, malignancy, transplant recipient, HIV"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Tzanck smear",
+     "purpose": "from a fresh vesicle- will show multinucleate giant cells and acantholysis"
+    },
+    {
+     "name": "PCR from vesicular fluid",
+     "purpose": "Optional"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "pregabalin",
+     "dose": "150-600mg/day",
+     "route": "oral",
+     "frequency": "start with 150mg HS and titrate up as required",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Uncontrolled acute pain",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "gabapentin",
+     "dose": "start with 300mg/day, gradually increase upto 1800mg/day",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Uncontrolled acute pain",
+     "patient_group": "",
+     "notes": "more adverse effects than pregabalin"
+    },
+    {
+     "drug": "amitriptyline",
+     "dose": "10-25mg",
+     "route": "oral",
+     "frequency": "HS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Uncontrolled acute pain",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "nortriptyline",
+     "dose": "start with 10-25mg/day; gradual increase upto 30-75mg/day",
+     "route": "oral",
+     "frequency": "divided doses or HS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Uncontrolled acute pain",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "carbamazepine",
+     "dose": "200 mg",
+     "route": "oral",
+     "frequency": "HS to start with",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Uncontrolled acute pain",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "acyclovir",
+     "dose": "800mg",
+     "route": "oral",
+     "frequency": "five times a day",
+     "duration": "7 days",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "Start <72 hours of onset for maximum benefit, can consider if new lesions are still appearing after 72 hours/ Herpes Zoster ophthalmicus/Ramsay Hunt syndrome"
+    },
+    {
+     "drug": "valacyclovir",
+     "dose": "1gm",
+     "route": "oral",
+     "frequency": "three times a day",
+     "duration": "7 days",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "Start <72 hours of onset for maximum benefit, can consider if new lesions are still appearing after 72 hours/ Herpes Zoster ophthalmicus/Ramsay Hunt syndrome"
+    },
+    {
+     "drug": "acyclovir",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Multi-segmental involvement or disseminated zoster or systemic complications",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Analgesics: Acute pain relief with NSAIDs"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "V1 dermatomal involvement: forehead, periorbital, nose tip: risk of eye involvement - look for watering of eye, redness, photophobia",
+    "Lesions on the ear or inside the ear canal: risk of facial/vestibulocochlear nerve palsy - look for vertigo, tinnitus, hearing loss, facial asymmetry/weakness",
+    "Multi-dermatomal involvement",
+    "Disseminated herpes zoster",
+    "Hemorrhagic/necrotic lesions"
+   ],
+   "referral_criteria": [
+    "Multi-dermatomal distribution/ disseminated Herpes Zoster syndrome",
+    "Systemic complications: Facial nerve palsy, Eye involvement, Neurological involvement",
+    "Post-herpetic neuralgia"
+   ],
+   "complications": [
+    "Secondary skin infections",
+    "Herpes zoster ophthalmicus: risk when lesions present over side/tip of nose (Hutchinson's sign)",
+    "Ramsay Hunt syndrome: Facial nerve palsy (with vesicles in the ear canal)",
+    "Aseptic meningitis, encephalitis: In elderly and immunosuppressed mainly",
+    "Post-herpetic neuralgia (pain persistent for more than three months, common in elderly)"
+   ],
+   "follow_up": [],
+   "prevention": [
+    "Active immunization may be offered to patients >50 years old, irrespective of previous history of herpes zoster"
+   ],
+   "dos_and_donts": []
+  }
+ ]
+}

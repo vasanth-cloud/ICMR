@@ -1,0 +1,289 @@
+{
+ "page_id": "67b91ebbd5f11a25",
+ "doc_title": "1793170680_1725444938_stw_manual_v1_stw_i",
+ "specialty": "STWs Volume I",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1793170680_1725444938_stw_manual_v1_stw_i.pdf",
+ "page_no": 51,
+ "conditions": [
+  {
+   "name": "Sepsis and septic shock in children",
+   "icd10": "A41.9, R65.21",
+   "synonyms": [],
+   "patient_groups": [
+    "children",
+    "2-59 months of age"
+   ],
+   "definition": "Sepsis to be suspected in children with any infections (fever with or without rashes/pneumonia/diarrhoea) and they are at risk of life threatening organ dysfunction.",
+   "symptoms": [
+    "Poor Feeding",
+    "Convulsions",
+    "Excessive vomiting",
+    "Decreased urine output",
+    "Stiff neck",
+    "Lethargy",
+    "Decreased responsiveness",
+    "Unconsciousness",
+    "Stridor",
+    "Chest in drawing",
+    "Rapid or shallow breathing",
+    "Cold/bluish peripheries",
+    "History of underlying heart disease",
+    "History of forehead sweating/ suck rest suck cycle"
+   ],
+   "clinical_signs": [
+    "Retraction, nasal flaring, grunting, crepitation on auscultation",
+    "Murmur",
+    "Gallop rhythm",
+    "Abdominal distension",
+    "Signs of meningitis",
+    "Seizures",
+    "Rashes",
+    "Swelling, redness, tenderness in bone and joints",
+    "Decreased alertness",
+    "Petechial rash",
+    "Mucosal bleeding",
+    "Pallor",
+    "Cyanosis",
+    "Skin mottling",
+    "High volume as well as low volume/feeble pulse",
+    "Heart rate outside the age range",
+    "Respiratory rate outside the age range",
+    "Capillary refilling time > 3 seconds",
+    "Pulse oximetry saturation <95%",
+    "Systolic blood Pressure < 70 in <1 year",
+    "Systolic BP < 70+ Age (yrs) x2 or lower than age range in >1 year child",
+    "Signs of severe dehydration"
+   ],
+   "risk_factors": [
+    "Prior treatment",
+    "Previous recurrent infections",
+    "Prior hospitalisation",
+    "Chronic systemic illness (congenital or acquired)",
+    "Immunization (age appropriate)"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Complete blood counts",
+     "purpose": "Essential"
+    },
+    {
+     "name": "Peripheral blood film",
+     "purpose": "Essential"
+    },
+    {
+     "name": "Urine routine",
+     "purpose": "Essential"
+    },
+    {
+     "name": "Blood sugar",
+     "purpose": "Essential"
+    },
+    {
+     "name": "CRP",
+     "purpose": "Essential"
+    },
+    {
+     "name": "Serum electrolytes",
+     "purpose": "Essential"
+    },
+    {
+     "name": "Renal function test",
+     "purpose": "Essential"
+    },
+    {
+     "name": "Liver function test",
+     "purpose": "Essential"
+    },
+    {
+     "name": "Blood culture",
+     "purpose": "Desirable"
+    },
+    {
+     "name": "Blood gas",
+     "purpose": "Desirable"
+    },
+    {
+     "name": "Relevant cultures",
+     "purpose": "Desirable based on symptoms"
+    },
+    {
+     "name": "Chest X-ray",
+     "purpose": "Desirable"
+    },
+    {
+     "name": "Rapid malarial antigen test",
+     "purpose": "Desirable for specific illness Malaria"
+    },
+    {
+     "name": "Dengue NS1, IgM",
+     "purpose": "Desirable for specific illness Dengue"
+    },
+    {
+     "name": "CSF study",
+     "purpose": "Desirable"
+    },
+    {
+     "name": "PCT",
+     "purpose": "Optional to guide the fluids"
+    },
+    {
+     "name": "USG",
+     "purpose": "Optional to guide the fluids"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Ceftriaxone",
+     "dose": "100 mg/kg/day",
+     "route": "",
+     "frequency": "2 divided doses",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": ">3 months age",
+     "patient_group": "children >3 months",
+     "notes": ""
+    },
+    {
+     "drug": "Cefotaxime",
+     "dose": "200 mg/kg",
+     "route": "",
+     "frequency": "divided 6-8hrly",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "<3 month age",
+     "patient_group": "children <3 months",
+     "notes": ""
+    },
+    {
+     "drug": "Gentamicin",
+     "dose": "5-7.5 mg/kg",
+     "route": "",
+     "frequency": "single dose /day",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "<3 month age",
+     "patient_group": "children <3 months",
+     "notes": ""
+    },
+    {
+     "drug": "Cloxacillin",
+     "dose": "200 mg/kg",
+     "route": "",
+     "frequency": "divided 6 hourly",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "soft tissue infection",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Amoxicillin-Clavulanic acid",
+     "dose": "30 mg/kg/dose",
+     "route": "",
+     "frequency": "8hrly",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "soft tissue infection",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Adrenaline",
+     "dose": "0.3x body weight in mg in 50 ml NS or 5% dextrose at 1 ml/hr will give 0.1 microgram/kg/min",
+     "route": "IV",
+     "frequency": "continuous infusion",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "If shock persists or refer to higher centre",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Dobutamine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Congestive heart failure",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Milrinone",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Congestive heart failure",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Furosemide",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Congestive heart failure",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Start O2 with face mask @ 4-6 lit/min, or hood @8-10 lit if not available nasal prongs 1-2 lit/min to maintain SpO2 >95%",
+    "Insert two IV cannulas",
+    "Give first dose of antibiotics within first one hour",
+    "Give 70 ml/kg over 5 hours in infants and over 2 1/2 hours in a child with hypovolemic shock if there is improvement after 1st bolus and history of diarrhea present",
+    "Give additional fluids if losses continue",
+    "Start maintenance fluid in case of other illness",
+    "Give 20 ml/kg of normal saline fluid bolus over 20-30 minutes",
+    "Repeat bolus of 20 ml/kg over 30 minutes with careful monitoring for hepatomegaly, oxygen saturation, crepitations in chest",
+    "Non-invasive (CPAP/BIPAP) or invasive ventilation for respiratory failure"
+   ],
+   "management_steps": [
+    "Admit or initiate treatment as per IMNCI guidelines if good peripheral perfusion.",
+    "Admit, initiate treatment, refer to centre with facility of ICU, ventilation, 24 hour monitoring if poor peripheral perfusion.",
+    "Start oxygen therapy, insert two IV cannulas, and give first dose of antibiotics within the first one hour.",
+    "Give 20 ml/kg of normal saline fluid bolus over 20-30 minutes.",
+    "Reassess for decreases in heart rate, improvement in pulse volume and warm peripheries.",
+    "Repeat bolus of 20 ml/kg over 30 minutes if no improvement, with careful monitoring for hepatomegaly, oxygen saturation, and crepitations in the chest.",
+    "Start Inj Adrenaline infusion at 0.1 microgram/kg/min and refer to higher centre if shock persists."
+   ],
+   "red_flags": [
+    "Fast pulse: HR > 180 in < 12 month old child, HR > 120 in > 12 month old child",
+    "Cold peripheries, poor pulse volume, CRT >3 seconds",
+    "Anything below A on AVPU scale should be classified as danger sign"
+   ],
+   "referral_criteria": [
+    "Shock does not improve after 2nd fluid bolus",
+    "Signs of fluid overload",
+    "No facility for continuous monitoring",
+    "Start Inj Adrenaline infusion at 0.1 microgram/kg/min and refer to higher centre"
+   ],
+   "complications": [
+    "Respiratory failure (excessive increase in the respiratory rates and inability to maintain saturation > 94% with oxygen)",
+    "Congestive heart failure",
+    "Infections on other sites"
+   ],
+   "follow_up": [
+    "Adequate urine output >1ml/kg/hr",
+    "Afebrile for 48 hours",
+    "Vitals within normal limit for age",
+    "Good oral intake",
+    "Completion of antibiotics as per culture sensitivity"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "Keep a high threshold for invasive procedures",
+    "If cardiac failure is suspected be careful in giving fluid bolus",
+    "Stop fluids if hepatomegaly, oxygen saturation drop, or crepitations in chest appear during fluid bolus"
+   ]
+  }
+ ]
+}

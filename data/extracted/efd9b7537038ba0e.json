@@ -1,0 +1,208 @@
+{
+ "page_id": "efd9b7537038ba0e",
+ "doc_title": "1793170680_1725444938_stw_manual_v1_stw_i",
+ "specialty": "STWs Volume I",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1793170680_1725444938_stw_manual_v1_stw_i.pdf",
+ "page_no": 50,
+ "conditions": [
+  {
+   "name": "Fever in children",
+   "icd10": "R50",
+   "synonyms": [],
+   "patient_groups": [
+    "Children"
+   ],
+   "definition": "Core (rectal) temperature >= 38.0degC (100.4degF) or axillary temperature > 37.5degC (100.4degF).",
+   "symptoms": [
+    "Rash",
+    "Joint symptoms",
+    "Skin/soft tissue swelling or redness",
+    "Localizing symptoms of RTI, UTI, GI tract infection, CNS infection",
+    "Cough, runny nose",
+    "Membrane over tonsils/pharynx",
+    "Paroxysmal cough",
+    "Barking cough",
+    "Red maculopapular rash",
+    "Fine generalized maculopapular rash with systemic dysfunction/shock",
+    "Itchy erythematous macules evolving to clear vesicles",
+    "Parotid gland swelling",
+    "Arthritis",
+    "Strawberry red tongue, skin peeling, lymphadenopathy, conjunctival injection"
+   ],
+   "clinical_signs": [
+    "Ear, nose, throat abnormalities",
+    "Rash (petechiae, macules, papules, vesicles, nodules, polymorphic)",
+    "Lymphadenopathy",
+    "Skin (pustules, pyoderma, impetigo, cellulitis)",
+    "Joints abnormalities",
+    "Genitalia erythema, tenderness, edema",
+    "Bones abnormalities",
+    "Chest auscultation, abdominal palpation, CNS, CVS abnormalities",
+    "Vital signs abnormalities (Temp, HR, RR, BP, CFT)",
+    "Appearance: Sick, toxic, lethargic, irritable, inconsolable, dehydrated"
+   ],
+   "risk_factors": [
+    "Vaccination within 24 hours",
+    "Drug/toxin exposure",
+    "Family/neighbourhood history of similar illness"
+   ],
+   "differential_diagnoses": [
+    "URTI",
+    "Diphtheria",
+    "Pertussis like illness",
+    "Laryngotracheobronchitis/croup",
+    "Measles",
+    "Rubella",
+    "Dengue",
+    "Meningococcemia",
+    "Varicella",
+    "Mumps",
+    "Chikungunya",
+    "Acute rheumatic fever",
+    "JIA",
+    "Kawasaki disease"
+   ],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "TLC, DLC, P.S for leukocyte morphology, malarial parasite & platelet count",
+     "purpose": "If fever > 72 hours"
+    },
+    {
+     "name": "Rapid antigen test for malaria",
+     "purpose": "Desirable for fever < 7 days alone or with localizing symptoms"
+    },
+    {
+     "name": "NS1 antigen and dengue IgM antibody",
+     "purpose": "Desirable for fever < 7 days alone or with localizing symptoms"
+    },
+    {
+     "name": "Blood culture",
+     "purpose": "Desirable for fever < 7 days alone or with localizing symptoms"
+    },
+    {
+     "name": "Clean-catch urine microscopy & culture",
+     "purpose": "Desirable for fever < 7 days and localizing symptoms present"
+    },
+    {
+     "name": "Chest Xray",
+     "purpose": "Desirable for fever < 7 days and localizing symptoms present"
+    },
+    {
+     "name": "CSF analysis",
+     "purpose": "Desirable for fever < 7 days and localizing symptoms present"
+    },
+    {
+     "name": "C reactive protein",
+     "purpose": "Optional for fever < 7 days"
+    },
+    {
+     "name": "Procalcitonin",
+     "purpose": "Optional for fever < 7 days"
+    },
+    {
+     "name": "Ultrasonography",
+     "purpose": "Optional or desirable depending on fever duration and symptoms"
+    },
+    {
+     "name": "Throat/pharyngeal swab",
+     "purpose": "Optional for < 7 days and localizing symptoms present"
+    },
+    {
+     "name": "Pus aspiration",
+     "purpose": "Optional for < 7 days and localizing symptoms present"
+    },
+    {
+     "name": "Serology for specific viral infection",
+     "purpose": "Optional/Desirable for < 7 days"
+    },
+    {
+     "name": "Serology for scrub typhus",
+     "purpose": "Desirable for < 7 days and localizing symptoms present"
+    },
+    {
+     "name": "Mantoux test",
+     "purpose": "Desirable for < 7 days and non specific symptoms"
+    },
+    {
+     "name": "Widal test",
+     "purpose": "Essential for > 7 days and fever alone or without localizing symptoms"
+    },
+    {
+     "name": "Xpert MTB RIF assay",
+     "purpose": "Optional for > 7 days"
+    },
+    {
+     "name": "Mycobacterial culture",
+     "purpose": "Optional for > 7 days"
+    },
+    {
+     "name": "Bone marrow examination",
+     "purpose": "Optional/Desirable for > 7 days"
+    },
+    {
+     "name": "ANA-profile",
+     "purpose": "Optional/Desirable for > 7 days"
+    },
+    {
+     "name": "HIV serology",
+     "purpose": "Optional/Desirable for > 7 days"
+    },
+    {
+     "name": "Echocardiography",
+     "purpose": "Optional for > 7 days"
+    },
+    {
+     "name": "CT PET scan",
+     "purpose": "Optional/Desirable for > 7 days"
+    },
+    {
+     "name": "Serology for Brucella, CMV, Herpes, Japanese encephalitis",
+     "purpose": "Desirable for > 7 days"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "paracetamol",
+     "dose": "15mg/kg",
+     "route": "any route",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Decrease body temperature",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Hydrotherapy",
+    "Appropriate stabilization and/or initial management"
+   ],
+   "management_steps": [
+    "Perform initial assessment and stabilization, manage urgent issues, decrease body temperature, manage life-threatening issues, and consider first dose antibiotic or anti-malarial where indicated.",
+    "Consider hospitalization for observation/management in neonates, young infants with toxic appearance, severe malnutrition, inability to feed, lethargy, irritability, dehydration, >14 days illness without diagnosis, or any reason deemed by the treating physician.",
+    "Consider referral to tertiary care centre after appropriate stabilization for need for intensive care, complex multi-system disease, or confirmed complications of the primary illness.",
+    "Provide empiric management based on likely diagnosis, sickness status, and availability of investigation facilities, tailoring based on investigation reports and local antimicrobial sensitivity.",
+    "Consider discharge when afebrile > 48 hours or fever is showing defervescence, feeding well, presenting symptoms resolved/resolving, physician is satisfied that further care can be continued on ambulatory basis, and duration of i.v antibiotic therapy is completed."
+   ],
+   "red_flags": [],
+   "referral_criteria": [
+    "Need for intensive care",
+    "Complex multi-system disease",
+    "Confirmed complications of the primary illness"
+   ],
+   "complications": [],
+   "follow_up": [
+    "Afebrile > 48 hours or fever is showing defervescence",
+    "Duration of i.v antibiotic therapy is completed"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "Perform investigations only where result impacts management",
+    "Keep a high threshold for invasive procedures",
+    "Anti tuberculosis treatment (ATT) should not be started on empiric basis except in suspected TBM"
+   ]
+  }
+ ]
+}

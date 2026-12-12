@@ -1,0 +1,84 @@
+{
+ "page_id": "246f77259f078205",
+ "doc_title": "Hip Osteoarthritis",
+ "specialty": "Orthopaedics",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645315_5_hip_oa.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Hip Osteoarthritis",
+   "icd10": "M16.9",
+   "synonyms": [
+    "OA"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Pain during or after movement",
+    "Joint stiffness",
+    "Loss of flexibility & restricted range of hip movement",
+    "Grating sensation",
+    "Deformity"
+   ],
+   "clinical_signs": [
+    "Tenderness"
+   ],
+   "risk_factors": [
+    "Developmental dysplasia of hip",
+    "Osteonecrosis",
+    "Failed reconstruction",
+    "Post-traumatic",
+    "Tuberculosis",
+    "Coxa plana (Legg-Calvé-Perthes disease)",
+    "Slipped capital femoral epiphysis",
+    "Paget’s disease",
+    "Hemophilia"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [
+    "Grade 1 (doubtful OA), Possible narrowing of the joint space medially and possible osteophytes around femoral head",
+    "Grade 2 (mild OA), Definite narrowing of the joint space inferiorly, definite osteophytes and slight sclerosis",
+    "Grade 3 (moderate OA), Marked narrowing of the joint space, slight osteophytes, some sclerosis and cyst formation, and deformity of the femoral head and acetabulum",
+    "Grade 4 (severe OA), Gross loss of joint space with sclerosis and cysts, marked deformity of the femoral head and acetabulum, and large osteophytes"
+   ],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "non-opioid analgesics",
+     "dose": "as per need",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Conservative management",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Weight loss",
+    "Reasonable activity modification",
+    "Avoid standing for long hours, climbing stairs, squatting, sitting cross legged",
+    "Hip abductor and extensor muscle strengthening exercises and quadriceps exercises",
+    "Ambulatory aids like walking stick"
+   ],
+   "management_steps": [
+    "Keep a high threshold for invasive procedures.",
+    "Provide conservative measures including weight loss, non-opioid analgesics, activity modification, exercises, and ambulatory aids.",
+    "Consider total hip replacement for patients with Kellgren & Lawrence Grade-IV osteoarthritis when conservative treatment has failed and specific clinical features are present."
+   ],
+   "red_flags": [],
+   "referral_criteria": [
+    "Deformity & pain that significantly limits the activities of daily living",
+    "Disabling hip pains that continues even at rest",
+    "Daily requirements of analgesic",
+    "Bilateral ankylosis of hip joints"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

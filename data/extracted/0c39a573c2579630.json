@@ -1,0 +1,134 @@
+{
+ "page_id": "0c39a573c2579630",
+ "doc_title": "1793170680_1725444938_stw_manual_v1_stw_i",
+ "specialty": "STWs Volume I",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1793170680_1725444938_stw_manual_v1_stw_i.pdf",
+ "page_no": 20,
+ "conditions": [
+  {
+   "name": "Epistaxis",
+   "icd10": "R04.0",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Acute bleeding from the nose after physical trauma/ barotrauma/ nose picking/ physical exertion",
+    "Acute bleeding from the nose in hypertensive / hematological disorders",
+    "Acute bleeding from the nose without any obvious cause",
+    "Unilateral bleeding",
+    "Nasal obstruction",
+    "Visual/orbital symptoms",
+    "Obvious mass lesion",
+    "Recurrent profuse bleeding",
+    "Persistent bleeding despite nasal packing"
+   ],
+   "clinical_signs": [
+    "Little’s area bleeder/clot/congestion",
+    "Sharp septal spur",
+    "Congested nasal mucosa as in URTI"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Hemoglobin level",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Coagulation profile",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Complete blood count",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "CT scan with contrast",
+     "purpose": "Desirable in cases with no obvious cause or suspected benign or malignant lesion"
+    },
+    {
+     "name": "DSA",
+     "purpose": "To rule out aneurysmal bleeding specially following trauma"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "xylocaine",
+     "dose": "",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Cotton pledgets soaked in 4% xylocaine with adrenaline used for bidigital compression of nose",
+     "patient_group": "",
+     "notes": "With adrenaline"
+    },
+    {
+     "drug": "adrenaline",
+     "dose": "",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Cotton pledgets soaked in 4% xylocaine with adrenaline used for bidigital compression of nose",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "labetalol",
+     "dose": "",
+     "route": "oral",
+     "frequency": "Short term",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Uncontrolled hypertension",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Ensure patent airway/ avoid aspiration by head down/lateral positioning",
+    "Restore hemodynamic stability by intravenous fluid replacement/ transfusion",
+    "Bidigital compression of nose for 10 minutes in Trotter’s position",
+    "Chemical/electrocauterization of bleeder in Little’s area",
+    "Tamponade of bleeders by anterior nasal packing/ epistaxis balloon",
+    "Posterior nasal packing if bleeding is not controlled with above measures",
+    "Antibiotic prophylaxis and hospitalization is recommended after nasal packing",
+    "H2blockers/ PPI to be given in case of blood aspiration to avoid gastritis",
+    "Arterial ligation (sphenopalatine / anterior ethmoidal artery) for persisting bleeding despite nasal packing",
+    "Selective embolization is an alternative to surgery",
+    "Address identified etiology, if any",
+    "Continued nasal lubrication for 2 weeks with liquid paraffin"
+   ],
+   "management_steps": [
+    "Ensure patent airway/ avoid aspiration by head down/lateral positioning",
+    "Restore hemodynamic stability by intravenous fluid replacement/ transfusion",
+    "Control bleeding/bleeder by bidigital compression, short term labetalol, or chemical/electrocauterization",
+    "Tamponade of bleeders by anterior nasal packing/ epistaxis balloon",
+    "Posterior nasal packing if bleeding is not controlled with above measures",
+    "Antibiotic prophylaxis and hospitalization is recommended after nasal packing",
+    "H2blockers/ PPI to be given in case of blood aspiration to avoid gastritis",
+    "Consider arterial ligation if bleeding persists despite nasal packing",
+    "Selective embolization is an alternative to surgery",
+    "Address identified etiology, if any"
+   ],
+   "red_flags": [
+    "Features suggestive of neoplasia such as unilateral bleeding, nasal obstruction, visual/orbital symptoms, obvious mass lesion",
+    "Recurrent profuse bleeding",
+    "Persistent bleeding despite nasal packing",
+    "Altered blood counts/ coagulation profile"
+   ],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [
+    "Continued nasal lubrication for 2 weeks with liquid paraffin",
+    "Repeat anterior rhinoscopy/ endoscopy to know/confirm the cause of bleeding",
+    "Oral hematinics to be considered if needed"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

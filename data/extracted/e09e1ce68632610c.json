@@ -1,0 +1,277 @@
+{
+ "page_id": "e09e1ce68632610c",
+ "doc_title": "Dengue fever",
+ "specialty": "Paediatrics",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_dengue_fever.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Dengue fever",
+   "icd10": "A90",
+   "synonyms": [],
+   "patient_groups": [
+    "Paediatrics"
+   ],
+   "definition": "",
+   "symptoms": [
+    "Fever",
+    "Nausea",
+    "Vomiting",
+    "Rash",
+    "Myalgia",
+    "Headache",
+    "Retro orbital pain",
+    "Arthalgia",
+    "Hemorrhagic manifestations"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Live in / travel to dengue endemic area"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [
+    "Dengue without warning signs",
+    "Dengue with warning signs",
+    "Severe dengue",
+    "Compensated shock (tachypnea, tachycardia, normotensive)",
+    "Hypotensive shock (tachypnea, tachycardia, hypotension, peripheral pulses not palpable)"
+   ],
+   "investigations": [
+    {
+     "name": "Hb, TLC, DLC, Platelets, PCV",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Positive tourniquet test",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "NS1 antigen (ELISA method)",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Chest X-ray",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "LFT, RFT",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "CPK, albumin",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "USG abdomen",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "Dengue IgM",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "Echocardiography",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "PCR - dengue",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "CVP monitoring",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "USG guided measurement of collapsibility of IVC for monitoring hypovolemia",
+     "purpose": "Optional investigation"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "paracetamol",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Fever in probable dengue without warning signs",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Ringer's Lactate",
+     "dose": "10 ml/kg/hr",
+     "route": "IV",
+     "frequency": "hourly",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Compensated shock",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Ringer's Lactate",
+     "dose": "10-15ml/kg/hr",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Compensated shock with no improvement after first assessment",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Ringer's Lactate",
+     "dose": "15ml/kg/hr",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Compensated shock with no improvement after second assessment",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "colloids",
+     "dose": "10ml/kg/hr",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Compensated shock with no improvement after third assessment",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Ringer's Lactate",
+     "dose": "5-7ml/kg",
+     "route": "IV",
+     "frequency": "1-2hr",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Compensated shock showing improvement",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Ringer's Lactate",
+     "dose": "3-5ml/kg/hr",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Compensated shock showing further improvement",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "crystalloid or colloid",
+     "dose": "20 ml/ kg",
+     "route": "IV",
+     "frequency": "",
+     "duration": "15 minutes",
+     "line_of_therapy": "",
+     "indication": "Hypotensive shock",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "colloids",
+     "dose": "10-20ml/kg",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Hypotensive shock with PCV increased",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Blood Transfusion",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Hypotensive shock with PCV decreased",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Packed Red Cells",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Loss of blood (overt blood) 10% or more of total blood volume, refractory shock, or fluid overload",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Platelets",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Prolonged shock, prophylactic platelet transfusion (PLT <10.000/cumm), or systemic massive bleeding",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Fresh Frozen Plasma / Cryoprecipitate",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Coagulopathy with bleeding",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Symptomatic ambulatory treatment",
+    "Assess airway, breathing, circulation & start oxygen inhalation",
+    "Continue IV fluids till stable for 24 hours",
+    "Once stable, observe for 24 hours"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Cold extremities, restlessness",
+    "Acute abdominal pain",
+    "Decreased urine output",
+    "Bleeding and hemoconcentration",
+    "Rising PCV & thrombocytopenia without clinical symptopms",
+    "Abdominal pain or tenderness",
+    "Persistent vomiting",
+    "Clinical fluid accumulation - pleural effusion, ascites",
+    "Mucosal bleed - malena, epistaxis, gum bleed",
+    "Liver enlargement > 2 cms",
+    "Shock (DSS) - weak rapid pulse, pulse pressure < 20mm Hg hypotension, cold clammy skin, restlessness",
+    "Fluid accumulation with respiratory distress",
+    "Severe bleeding",
+    "Impaired consciousness"
+   ],
+   "referral_criteria": [
+    "In case of shock, start bolus and arrange for urgent referral with continuous monitoring by a health professional to facilities with a PICU"
+   ],
+   "complications": [],
+   "follow_up": [
+    "Daily monitoring: clinical, PCV, platelets",
+    "Assess after every hour by checking HR, RR, BP, CVP and PCV",
+    "No fever for 48 hours",
+    "Improvement in clinical status (check for general well-being, appetite, haemodynamic status, urine output, respiratory distress)",
+    "Increasing trend of platelet count",
+    "Stable haematocrit without intravenous fluids"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "Avoid NSAIDs",
+    "Keep a high threshold for invasive procedures"
+   ]
+  }
+ ]
+}

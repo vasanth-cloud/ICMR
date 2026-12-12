@@ -1,0 +1,59 @@
+{
+ "page_id": "9429aa48f525063a",
+ "doc_title": "2017-Candida Auris Advisory",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/candida_Auris.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Candida auris infection",
+   "icd10": "",
+   "synonyms": [
+    "C. auris infection",
+    "C. auris candidemia"
+   ],
+   "patient_groups": [],
+   "definition": "Candida auris is a multi-drug resistant yeast that causes cutaneous and invasive infections with high mortality.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Admission in over-capacity public sector hospitals",
+    "Previous antifungal exposure",
+    "Respiratory illness",
+    "Vascular surgery",
+    "Multiple interventions",
+    "Long ICU stay"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "MALDI-TOF with upgraded database",
+     "purpose": "Definite and reliable identification of the species"
+    },
+    {
+     "name": "DNA sequencing",
+     "purpose": "Definite confirmation of the species"
+    },
+    {
+     "name": "Sequencing of internal transcribed spacer and D/D2 regions of ribosomal DNA",
+     "purpose": "Reliable identification"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [
+    "Cutaneous and invasive infections",
+    "High mortality"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

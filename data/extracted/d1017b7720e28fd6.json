@@ -1,0 +1,138 @@
+{
+ "page_id": "d1017b7720e28fd6",
+ "doc_title": "1793170680_1725444938_stw_manual_v1_stw_i",
+ "specialty": "STWs Volume I",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1793170680_1725444938_stw_manual_v1_stw_i.pdf",
+ "page_no": 58,
+ "conditions": [
+  {
+   "name": "Childhood Emotional Disorders",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [
+    "children",
+    "adolescents"
+   ],
+   "definition": "Persistent symptoms of emotional disturbance for several weeks, significantly affecting the child's life.",
+   "symptoms": [
+    "Weakness and tiredness",
+    "Aches and pains",
+    "Headache",
+    "Non-epileptic attacks of fainting",
+    "Chest pain and stomach pain",
+    "Hyperventilation- often triggered by stress or distress",
+    "Loss of interest in usual activities",
+    "Recent deterioration in school performance",
+    "Wanting to be alone, withdrawn, not interacting with people",
+    "Looks unhappy, off mood, crying for trivial or no reason, irritable, sensitive to any criticism",
+    "Decreased sleep, loss of appetite and weight loss",
+    "Talking about death and dying, self harm, or suicidal attempt",
+    "Always worrying, tense",
+    "Exam tension, performance anxiety, worries about marks and ranks",
+    "Excessive fear and avoidance of some objects or situations",
+    "Reluctance or refusal to go to school",
+    "Very shy, avoids social situations, scared of talking or interacting with strangers",
+    "Clinging to mother, scared of being separated from mother"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Home environment, family life and relationships, parenting practices and stressors",
+    "Loss, death in the family, separation, frightening experiences, traumatic abusive or shocking events, humiliating experiences, bullying in school, academic stress and interpersonal difficulties"
+   ],
+   "differential_diagnoses": [
+    "Anemia",
+    "Thyroid disturbance",
+    "Post-viral syndrome",
+    "Recurrent attacks of malaria",
+    "Chronic infections",
+    "Chronic physical illness",
+    "PCOD"
+   ],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Physical examination",
+     "purpose": "Rule out physical conditions"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "fluoxetine",
+     "dose": "start at 10 mg OD morning, increase to 20 mg OD after 2 weeks depending on response",
+     "route": "oral",
+     "frequency": "OD",
+     "duration": "dependent on response",
+     "line_of_therapy": "",
+     "indication": "Moderate case of depression or anxiety in adolescents",
+     "patient_group": "",
+     "notes": "Inform adverse effects: behavioral activation, onset of hypomanic symptoms, and worsening of suicidal ideas. Stop drug if they are troublesome."
+    },
+    {
+     "drug": "clonazepam",
+     "dose": "0.25- 1 mg /day",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "few weeks",
+     "line_of_therapy": "temporary measure",
+     "indication": "Severe anxiety attacks or panic attacks",
+     "patient_group": "",
+     "notes": "Avoid benzodiazepines except as temporary measure."
+    }
+   ],
+   "non_drug_management": [
+    "Psychoeducation for parents",
+    "Psycho-education of the child",
+    "Anxiety management and emotional regulation skills",
+    "Muscle relaxation",
+    "Deep breathing exercises",
+    "Praanaayaama / yoga",
+    "Substituting distressing thoughts with more comforting thoughts",
+    "Encourage the child to gradually return to the usual life and activities",
+    "Graded return to school",
+    "Individual therapy",
+    "Parent counselling",
+    "Family therapy",
+    "Cognitive behavior therapy",
+    "Electroconvulsive therapy on case to case basis"
+   ],
+   "management_steps": [
+    "Assess onset, duration, severity and full range of symptoms.",
+    "Conduct parent interview and history taking.",
+    "Conduct child interview.",
+    "Perform physical examination to rule out physical conditions.",
+    "Work with parents for psychoeducation and reducing stress.",
+    "Work with the child for anxiety management and emotional regulation.",
+    "Work with school for support and cooperation.",
+    "Consider pharmacotherapy for moderate cases of depression or anxiety in adolescents.",
+    "Refer to secondary care or tertiary care when indicated."
+   ],
+   "red_flags": [
+    "Frequent expression of suicidal ideation/ attempted suicide / self-harm behavior such as self-cutting",
+    "Severe symptoms",
+    "Persistent suicidality",
+    "Recurrent self-cutting"
+   ],
+   "referral_criteria": [
+    "Frequent expression of suicidal ideation/ attempted suicide / self-harm behavior such as self-cutting",
+    "Severe symptoms",
+    "Complicated picture, or features of obsessive compulsive disorder",
+    "No response to interventions in 4-6 weeks"
+   ],
+   "complications": [
+    "Obsessive compulsive disorder",
+    "Psychoses",
+    "Bipolar disorders"
+   ],
+   "follow_up": [
+    "Review and reassess diagnosis through detailed clinical examination",
+    "Review the treatment received and plan multi-modal treatment"
+   ],
+   "prevention": [
+    "Evaluate and management of the mental health issues in parents",
+    "Discuss about specific steps to reduce undue stress the child is facing"
+   ],
+   "dos_and_donts": []
+  }
+ ]
+}

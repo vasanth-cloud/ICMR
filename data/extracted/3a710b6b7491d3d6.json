@@ -1,0 +1,319 @@
+{
+ "page_id": "3a710b6b7491d3d6",
+ "doc_title": "1793170680_1725444938_stw_manual_v1_stw_i",
+ "specialty": "STWs Volume I",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1793170680_1725444938_stw_manual_v1_stw_i.pdf",
+ "page_no": 12,
+ "conditions": [
+  {
+   "name": "Heart failure",
+   "icd10": "BD10-BD1Z",
+   "synonyms": [
+    "CHF"
+   ],
+   "patient_groups": [],
+   "definition": "Standard Treatment Workflow for a breathless patient with heart failure.",
+   "symptoms": [
+    "Dyspnea/ orthopnea/PND",
+    "Pink frothy sputum",
+    "Pitting oedema",
+    "Recent weight gain",
+    "Easy fatiguability",
+    "H/o CHF/ MI"
+   ],
+   "clinical_signs": [
+    "Tachypnoea",
+    "Tachycardia or irregular pulse",
+    "Raised JVP",
+    "Basal crepitations",
+    "Cardiomegaly",
+    "Presence of murmurs",
+    "Systemic desaturation",
+    "Pulmonary Oedema",
+    "Pleural Effusions",
+    "Ascites",
+    "Hepatomegaly"
+   ],
+   "risk_factors": [
+    "HT",
+    "DM",
+    "Smoking",
+    "Hyperlipidemia",
+    "Premature CAD in first degree relatives"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "LV ejection fraction < 35%"
+   ],
+   "severity_classification": [
+    "Acute (< 3 months) vs chronic (> 3 months)",
+    "HFrEF (EF 35%) vs HFpEF (EF 35-50%)"
+   ],
+   "investigations": [
+    {
+     "name": "Hemogram, ESR",
+     "purpose": "Basic investigation"
+    },
+    {
+     "name": "Blood sugar",
+     "purpose": "Basic investigation"
+    },
+    {
+     "name": "Urine examination",
+     "purpose": "Basic investigation"
+    },
+    {
+     "name": "Urea/ Creatinine",
+     "purpose": "Basic investigation"
+    },
+    {
+     "name": "Sodium/ Potassium",
+     "purpose": "Basic investigation"
+    },
+    {
+     "name": "ECG",
+     "purpose": "Basic investigation"
+    },
+    {
+     "name": "Chest X-ray PA view",
+     "purpose": "Basic investigation"
+    },
+    {
+     "name": "2D Echocardiography",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "BNP/NT pro-BNP",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "Troponin",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "Lipid profile",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "Thyroid function test",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "Iron profile",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "Prolonged ECG monitoring",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "Coronary angiography",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "Radionuclide imaging",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "CT scan",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "MRI",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "PET",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "Myocardial biopsy",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "Electrophysiological study",
+     "purpose": "Optional investigation"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "spironolactone",
+     "dose": "25-50 mg",
+     "route": "PO",
+     "frequency": "once daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "Keep watch on serum potassium and creatinine every 2-4 weekly"
+    },
+    {
+     "drug": "sacubitril/valsartan",
+     "dose": "50 to 200 mg",
+     "route": "PO",
+     "frequency": "twice daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Start with low dose with BP >100 mmHg, normal electrolyte and creatinine less than 2.5 mg/dl",
+     "patient_group": "",
+     "notes": "Uptitrate dose 1-2 weekly till maximum tolerable dose. Keep watch on BP and electrolytes before every increment and on follow-up"
+    },
+    {
+     "drug": "furosemide",
+     "dose": "20-80 mg",
+     "route": "PO",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "Monitor serum electrolytes, creatinine and uric acid on therapy"
+    },
+    {
+     "drug": "furosemide",
+     "dose": "10-80 mg",
+     "route": "IV",
+     "frequency": "SOS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "acute stage",
+     "patient_group": "",
+     "notes": "Change to oral when symptoms subside"
+    },
+    {
+     "drug": "carvedilol",
+     "dose": "3.125 to 25 mg",
+     "route": "PO",
+     "frequency": "twice daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "Start after decongestion with low dose with BP > 100 mmHg and HR >60/min. Uptitrate dose 1-2 weekly till maximum tolerable dose. Keep watch on BP, heart rate and recipitation of CHF symptoms. Increase diuretics and reduce carvedilol to manage reappearance of CHF"
+    },
+    {
+     "drug": "metoprolol",
+     "dose": "12.5-50 mg",
+     "route": "PO",
+     "frequency": "twice daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "bisoprolol",
+     "dose": "1.25-10 mg",
+     "route": "PO",
+     "frequency": "once a day",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "aspirin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Secondary CVD prevention",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "statins",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Secondary CVD prevention",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ivabradine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "vericiguat",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "lanoxin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "O2 therapy if systemic saturation < 90%",
+    "Consider non-invasive ventilation if marked respiratory distress and O2 saturation < 90%",
+    "Pneumococcal and influenza vaccines",
+    "Consider non-pharmacological invasive therapy (ICD, BiV)",
+    "Valvular intervention",
+    "PCI/CABG",
+    "Tachyarrhythmia management",
+    "Salt restriction",
+    "Physical activity",
+    "Weight Reduction",
+    "Smoking Cessation",
+    "Moderation of alcohol"
+   ],
+   "management_steps": [
+    "Rule out respiratory cause: Breathlessness with fever, cough and expectoration or known patient of asthma or COPD.",
+    "Decongest with furosemide.",
+    "Admit and stabilize at CHC/District Hospital.",
+    "Optimise therapy with furosemide, ARNI, spironolactone, O2 and stabilize.",
+    "Search for etiological diagnosis.",
+    "Consider beta blockers after decongestion."
+   ],
+   "red_flags": [
+    "BP < 90 mmHg or > 200 mmHg",
+    "Heart rate < 50/min or > 120/min",
+    "Respiratory rate > 30/min or cyanosis",
+    "Oliguria",
+    "Altered sensorium",
+    "Low oxygen saturation",
+    "Unstable hemodynamics",
+    "Suspected ongoing ischemia"
+   ],
+   "referral_criteria": [
+    "Refer to Community Health Centre / District Hospital if low oxygen saturation, low BP, high/low heart rate, or abnormal electrolytes and renal parameters.",
+    "Refer to tertiary care if CHF is uncontrolled, unstable hemodynamics, suspected ongoing ischemia, abnormal electrolytes, abnormal renal functions, structural heart disease, or unclear etiology."
+   ],
+   "complications": [],
+   "follow_up": [
+    "Refer back to CHC/PHC after stabilization."
+   ],
+   "prevention": [
+    "Secondary CVD prevention with aspirin and statins",
+    "Control of DM/ HTN/ Lipids"
+   ],
+   "dos_and_donts": []
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "page_id": "ae37d73cefaefbce",
+ "doc_title": "Hearing Impairment",
+ "specialty": "ENT",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952350_ent_hearing_impairment.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Hearing Impairment",
+   "icd10": "H90.5",
+   "synonyms": [],
+   "patient_groups": [
+    "Pediatric age group (0 - 12 years)"
+   ],
+   "definition": "Disabling hearing impairment (31 or more dB HL in better ear) may affect language development and learning outcomes and hence needs urgent intervention",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Family history of Hearing Loss (HL)",
+    "Exposure to ototoxic drugs",
+    "Hyperbilirubinemia requiring exchange transfusion",
+    "Neonatal ICU stay for > 3days",
+    "In-utero infections (CMV/ rubella/ syphilis/ herpes/ toxoplasmosis)",
+    "Syndromes (NF) Or neurodegenerative disorders (Hunter syndrome, FA) associated with HL",
+    "Post-natal infection known to cause HL (Meningitis)",
+    "Head Trauma",
+    "Recurrent/ persistent (>/=3 months) middle ear disease",
+    "Chemo/ Radiotherapy to head and neck"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Disabling hearing impairment (31 or more dB HL in better ear)"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Clinical examination by otoscopy/ otoendoscopy",
+     "purpose": "To look for ear canal deformities, tympanic membrane and middle ear status"
+    },
+    {
+     "name": "Age appropriate audiological/ behavioral observation tests",
+     "purpose": "Conducted in a soundproof room by audiologist/ ENT specialist"
+    },
+    {
+     "name": "Tympanic membrane mobility test/ tympanometry",
+     "purpose": "Essential evaluation"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [
+    "Wax removal under direct vision by ENT specialist",
+    "Amplification by hearing aid to be reinforced in bilateral CHL for non-surgical candidates/ delayed surgical management",
+    "Appropriate surgery for tympanic membrane perforation",
+    "Appropriate amplification and preferential seating in classroom",
+    "Screening for developmental delay by pediatrician/ psychologist",
+    "Periodic evaluation for hearing aid users for mould fitting and amplification settings",
+    "Initial medical treatment and surgery to be considered for OME persisting for more than 3months/ earlier in the presence of speech and language delay",
+    "Cochlear implant / BAHA (as per ADIP guidelines) at tertiary level"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "6months- no head turning to the side of calling",
+    "1yr- no babbling/ speech like sound production",
+    "1.5yrs- not saying mama/papa/dada or other names",
+    "2yrs-not pointing to pictures/ body parts when named or speaking less than 10 words",
+    "3 yrs- does not understand action words or not asking for things by names or not speaking small sentences",
+    "At any age- has regressed or lost previously acquired speech/ language milestones"
+   ],
+   "referral_criteria": [
+    "All children who fail preliminary screen to undergo detailed evaluation at health care facility",
+    "Referral from PHC if initial evaluation is suggestive of HL"
+   ],
+   "complications": [],
+   "follow_up": [
+    "Follow up of rehabilitated/ treated patients with HL at PHC level",
+    "Home visits by Health Worker/ASHA to ensure utilization of assistive devices and support parents to enhance language development",
+    "School visits to educate teachers and normally hearing children to include their peers with hearing disability",
+    "Home/ school visit by social worker for evaluation of social/ educational/ livelihood/ justice and empowerment domains of the child"
+   ],
+   "prevention": [
+    "Prevention of HL at PHC level",
+    "Community based hearing screening co-ordinated with immunization schedule by primary health care workers using calibrated noisemakers/ toys"
+   ],
+   "dos_and_donts": [
+    "Keep a high threshold for invasive procedures"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "page_id": "18c080bccdb085af",
+ "doc_title": "Surgical Management of Coronary Artery Disease",
+ "specialty": "Cardiothoracic and Vascular Surgery(CTVS)",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726643576_5_surgery_for_cad.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Coronary Artery Disease",
+   "icd10": "I25.10",
+   "synonyms": [
+    "CAD"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "ECG",
+     "purpose": "Preoperative requisites"
+    },
+    {
+     "name": "Echocardiography",
+     "purpose": "Preoperative requisites"
+    },
+    {
+     "name": "Stress testing",
+     "purpose": "Preoperative requisites"
+    },
+    {
+     "name": "Catheter coronary angiography",
+     "purpose": "Preoperative requisites"
+    },
+    {
+     "name": "Viability assessment",
+     "purpose": "Preoperative requisites"
+    },
+    {
+     "name": "Evaluation for conduits",
+     "purpose": "Preoperative requisites"
+    },
+    {
+     "name": "Carotid Doppler",
+     "purpose": "Evaluation for co-morbidities if age > 60 yrs, h/o TIA/stroke"
+    },
+    {
+     "name": "Neurological evaluation",
+     "purpose": "Evaluation for co-morbidities"
+    },
+    {
+     "name": "USG for renal arteries, abdominal aorta and ilio femoral arteries",
+     "purpose": "Evaluation for co-morbidities in clinically relevant cases"
+    },
+    {
+     "name": "Pulmonary function tests",
+     "purpose": "Evaluation for co-morbidities"
+    },
+    {
+     "name": "RFT/LFT, lipid profile, TSH",
+     "purpose": "Evaluation for co-morbidities"
+    },
+    {
+     "name": "Screening for viral and bacterial infections",
+     "purpose": "Evaluation for co-morbidities"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Aspirin",
+     "dose": "75 to 325mg/day",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "indefinitely",
+     "line_of_therapy": "first-line",
+     "indication": "Single-antiplatelet long-term post-op management",
+     "patient_group": "",
+     "notes": "Discontinue 48 hours before elective surgery"
+    },
+    {
+     "drug": "Clopidogrel",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "one year for OPCAB patients, 6 months for on-pump CABG patients operated during acute coronary syndrome",
+     "line_of_therapy": "first-line",
+     "indication": "Dual antiplatelet therapy combined with aspirin",
+     "patient_group": "",
+     "notes": "Discontinue at least 5 days before surgery"
+    },
+    {
+     "drug": "Ticagrelor",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "one year for OPCAB patients, 6 months for on-pump CABG patients operated during acute coronary syndrome",
+     "line_of_therapy": "first-line",
+     "indication": "Dual antiplatelet therapy combined with aspirin",
+     "patient_group": "",
+     "notes": "Discontinue at least 5 days before surgery"
+    }
+   ],
+   "non_drug_management": [
+    "Diet",
+    "Exercise",
+    "Complete smoking cessation",
+    "Physical activity 30 min (5 times per week)",
+    "Weight management for BMI between 18.5 and 24.9",
+    "On-pump CABG (With Cardiopulmonary bypass)",
+    "Off-pump CABG (beating heart surgery without CPB)",
+    "Surgical ventricular restoration"
+   ],
+   "management_steps": [
+    "Decision to operate is a joint decision of the heart team consisting of a Cardiac Surgeon, Interventional Cardiologist, attending Cardiologist or primary physician and the patient.",
+    "Beta-blockers should not be discontinued to avoid acute ischemia.",
+    "Statins should be continued till day of surgery or initiated if not previously started.",
+    "Angiotensin-converting enzyme inhibitors and similar drugs might be discontinued 1-2 days prior to surgery.",
+    "Before elective surgery, discontinue Aspirin 48 hours and other anti-platelet drugs at least 5 days before surgery.",
+    "Add LMW heparin in high thrombogenic conditions like atrial fibrillation, recent coronary/renal stenting, prosthetic heart valve in-situ, limb ischaemia, and left ventricular clot."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [
+    "Sternal wound infection",
+    "Conduit harvest site infection",
+    "Urinary tract infection",
+    "Pulmonary infection",
+    "Septicaemia",
+    "Bleeding",
+    "Peri-operative MI",
+    "Rhythm disorders",
+    "Stroke",
+    "Acute kidney injury",
+    "Post-pericardiotomy syndrome",
+    "Pericardial collection",
+    "Pneumothorax"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

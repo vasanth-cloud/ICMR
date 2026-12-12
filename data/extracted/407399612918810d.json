@@ -1,0 +1,104 @@
+{
+ "page_id": "407399612918810d",
+ "doc_title": "Undescended Testes",
+ "specialty": "Paediatric Surgery",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569367_undescended_testis.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Undescended Testis",
+   "icd10": "Q53.9",
+   "synonyms": [
+    "Cryptorchidism"
+   ],
+   "patient_groups": [],
+   "definition": "Absence of one or both testis in the scrotum.",
+   "symptoms": [],
+   "clinical_signs": [
+    "Testis palpable anywhere along normal line of descent",
+    "Testis palpable outside the normal line of descent",
+    "Testis not palpable",
+    "Associated anomalies like hernia, hydrocele, hypospadias, ambiguous genitalia, poorly developed ipsilateral scrotum, contralateral testicular hypertrophy"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [
+    "Retractile testis"
+   ],
+   "diagnostic_criteria": [
+    "Diagnosis made at birth and reconfirmed at 3 and 6 months"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Routine blood and urine investigations",
+     "purpose": "Required for anaesthetic fitness"
+    },
+    {
+     "name": "Hormonal test (HCG stimulation test)",
+     "purpose": "For bilateral undescended testis"
+    },
+    {
+     "name": "MRI scan",
+     "purpose": "In cases suspected to be DSD"
+    },
+    {
+     "name": "Diagnostic laparoscopy",
+     "purpose": "In impalpable UDT, can be combined with therapeutic procedure"
+    },
+    {
+     "name": "USG Doppler",
+     "purpose": "For undescended testis with torsion"
+    },
+    {
+     "name": "Genitogram",
+     "purpose": "For DSD"
+    },
+    {
+     "name": "Karyotyping",
+     "purpose": "For DSD and syndromic child"
+    },
+    {
+     "name": "USG",
+     "purpose": "For DSD"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [
+    "Open orchiopexy for palpable testis",
+    "Laparoscopic orchiopexy or exploration for impalpable testis",
+    "Immediate exploration and orchiopexy/orchidectomy for torsion",
+    "Early surgery before waiting for 6 months for large inguinal hernia"
+   ],
+   "management_steps": [
+    "Diagnose in newborn and reconfirm at 3 and 6 months.",
+    "Perform basic lab investigations for anaesthesia fitness.",
+    "Refer to centre with paediatric surgeon and paediatric anaesthesia facilities for surgery between 6m-1 yr.",
+    "Assess for special situations and refer immediately if present.",
+    "Carry out open orchiopexy for palpable testis and laparoscopic exploration for impalpable testis under general anaesthesia at appropriate age."
+   ],
+   "red_flags": [
+    "Bilateral undescended testis with hypospadias",
+    "Unilateral undescended testis with severe hypospadias",
+    "Red painful lump in the undescended testis indicating torsion",
+    "Undescended testis with large inguinal hernia"
+   ],
+   "referral_criteria": [
+    "Refer to centre with paediatric surgeon and paediatric anaesthesia facilities for surgery between 6m-1 yr",
+    "Refer immediately to centre with paediatric surgeon if special situations are present"
+   ],
+   "complications": [],
+   "follow_up": [
+    "Discharge same evening or next day for open orchiopexy",
+    "Discharge within 24-48 hours for laparoscopic orchiopexy",
+    "1st week follow-up for local edema, hematoma, or tenderness",
+    "1st and 3rd month follow-up to ensure testis position in scrotum and normal size",
+    "Annual examination to ensure position and adequate growth till adulthood",
+    "Adult follow-up for fertility status"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "Keep a high threshold for invasive procedures"
+   ]
+  }
+ ]
+}

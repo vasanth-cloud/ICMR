@@ -1,0 +1,172 @@
+{
+ "page_id": "bd1b39845426932d",
+ "doc_title": "Scabies",
+ "specialty": "Dermatology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967365_scabies.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Scabies",
+   "icd10": "B86",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Scabies is an infestation by a mite - Sarcoptes Scabiei var hominis",
+   "symptoms": [
+    "Intense itch that is worse at night",
+    "Symptoms start 3-6 weeks after primary infestation but faster (2-3 days) after a re-infestation"
+   ],
+   "clinical_signs": [
+    "Other members of the family are often also affected",
+    "Red, itchy papules and excoriations are seen mainly over fingers (interdigital spaces), wrists, periumbilical area, breasts, buttocks, axillary folds, waist, genitalia, and extensor aspects of the limbs",
+    "The face, palms and soles are usually spared in adults; but typically involved in young children",
+    "Burrow is the most characteristic lesion of scabies, but is often not observed",
+    "Burrows should be looked for in web spaces and wrists and appear as thin, brown-grey lines of 0.5-1 cm",
+    "Sometimes, vesicles are also seen",
+    "Lesions may be sparse in those with a good hygiene",
+    "Extremely itchy, persistent nodules may develop over male genitalia",
+    "Thick, yellow brown crusts form that are densely packed with mites in crusted scabies"
+   ],
+   "risk_factors": [
+    "Skin to skin contact, sexual contact and infested fomites (like towels, clothes, beddings)",
+    "Immunosuppression (due to disease or drugs - including topical steroids)",
+    "Neurological disorders",
+    "Physical incapacitation or mental retardation- associated inability to scratch"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Diagnosis is usually clinical",
+    "Demonstration of mite, mite eggs, or mite faeces (scybala) may be attempted from burrows (if visible) or by dermoscopy (if available) and from the thick crusts in case of crusted scabies"
+   ],
+   "severity_classification": [
+    "CRUSTED SCABIES: Severe form of scabies that develops in those with predisposing factors such as immunosuppression, neurological disorders, or physical incapacitation or mental retardation- associated inability to scratch"
+   ],
+   "investigations": [
+    {
+     "name": "Dermoscopy",
+     "purpose": "Demonstration of mite, mite eggs, or mite faeces"
+    },
+    {
+     "name": "KOH smear",
+     "purpose": "Demonstration of mite"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Permethrin",
+     "dose": "5% cream; About 30 grams for adults and children >= 5 years; 15 grams for children < 5 years",
+     "route": "topical",
+     "frequency": "The application is to be repeated after 7-14 days",
+     "duration": "wash off after 8-12 hours",
+     "line_of_therapy": "first-line",
+     "indication": "Most patients are treated with topical alone",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Gamma Benzene Hexa-Chloride",
+     "dose": "1%",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "Avoid use in infants"
+    },
+    {
+     "drug": "Ivermectin",
+     "dose": "200 mcg/kg (upto 12 mg)",
+     "route": "oral",
+     "frequency": "two doses 1 week apart",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Oral treatment for patients with poor compliance or response to topicals therapy",
+     "patient_group": "",
+     "notes": "Taken with food. Avoid in infants, children < 5 years old or <15 kg, and in pregnancy"
+    },
+    {
+     "drug": "Ivermectin",
+     "dose": "",
+     "route": "oral",
+     "frequency": "on days 1, 2, 8, 9 and 15 (additionally on days 22, 29 days in severe cases)",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Treatment of crusted scabies",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Permethrin",
+     "dose": "5% cream",
+     "route": "topical",
+     "frequency": "daily for 7 days, then twice weekly until cure",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Treatment of crusted scabies",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Salicylic acid",
+     "dose": "3-6%",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Treatment of crusted scabies as a keratolytic over crusts",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Clobetasol propionate",
+     "dose": "",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Nodular lesions",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Triamcinolone acetonide",
+     "dose": "10 mg/mL",
+     "route": "intralesional",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Nodular lesions for persistent nodules",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "All family members and close contacts must be simultaneously treated to prevent re-infestation",
+    "The clothes and other fabrics such as towels and bed linen used by the patient in preceding three days must be washed with hot water and dried in the sun",
+    "The items may also be kept sealed in a plastic bag for atleast 3 days (also useful for shoes and other non washable items)"
+   ],
+   "management_steps": [
+    "Treat the entire skin, not lesions alone",
+    "Treat the family/contacts, not the patient alone",
+    "Apply Permethrin 5% cream over the whole skin surface (neck downwards) on dry and clean skin and wash off after 8-12 hours",
+    "In infants, the face and scalp must also be treated",
+    "Special attention must be given to interdigital webspaces, axillae, area under the fingernails and toenails the wrists the external genitalia and the buttocks"
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [
+    "Secondary bacterial infection (Staphylococcal/ Streptococcal)"
+   ],
+   "follow_up": [
+    "Itching can continue for several weeks after successful treatment and repeated applications are not required",
+    "Continue antihistamines for symptomatic management",
+    "If itching persists for more than 3-4 weeks/ or if new lesions are noted - a reinfestation is likely"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "TREAT THE ENTIRE SKIN, NOT LESIONS ALONE",
+    "TREAT THE FAMILY/CONTACTS, NOT THE PATIENT ALONE"
+   ]
+  }
+ ]
+}

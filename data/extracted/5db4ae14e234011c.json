@@ -1,0 +1,213 @@
+{
+ "page_id": "5db4ae14e234011c",
+ "doc_title": "1733131852_stw_vol_4_2024",
+ "specialty": "STWs Volume IV",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1733131852_stw_vol_4_2024.pdf",
+ "page_no": 15,
+ "conditions": [
+  {
+   "name": "Intra abdominal abscess",
+   "icd10": "KK65.1,K75.0",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "An abscess forms like a round to irregular collection within the liver parenchyma or other abdominal organs/peritoneal cavity",
+   "symptoms": [
+    "Pain",
+    "Fever",
+    "Weight loss",
+    "Anorexia",
+    "Right upper quadrant pain",
+    "Pleuritic right sided chest pain",
+    "Left upper quadrant pain",
+    "Upper abdominal pain"
+   ],
+   "clinical_signs": [
+    "Local tenderness",
+    "Organomegaly",
+    "Tender hepatomegaly on examination",
+    "Tender lower abdomen/signs of peritonitis on examination",
+    "Tender Splenomegaly on examination"
+   ],
+   "risk_factors": [
+    "Post operative status",
+    "Underlying acute/acute exacerbation of chronic pancreatitis"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "CBC",
+     "purpose": "Hematological investigation"
+    },
+    {
+     "name": "CRP",
+     "purpose": "Hematological investigation"
+    },
+    {
+     "name": "ESR",
+     "purpose": "Hematological investigation"
+    },
+    {
+     "name": "LFTs",
+     "purpose": "Desirable hematological investigation"
+    },
+    {
+     "name": "HIV serology",
+     "purpose": "Desirable hematological investigation"
+    },
+    {
+     "name": "HBs Ag",
+     "purpose": "Desirable hematological investigation"
+    },
+    {
+     "name": "USG Abdomen",
+     "purpose": "Imaging investigation"
+    },
+    {
+     "name": "Contrast enhanced CT study of the abdomen",
+     "purpose": "Desirable imaging investigation"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "metronidazole",
+     "dose": "500mg",
+     "route": "IV",
+     "frequency": "6-8 hourly",
+     "duration": "10-14 days",
+     "line_of_therapy": "",
+     "indication": "Liver and splenic abscess",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ceftriaxone",
+     "dose": "2gm",
+     "route": "IV",
+     "frequency": "OD",
+     "duration": "10-14 days",
+     "line_of_therapy": "",
+     "indication": "Liver and splenic abscess",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "meropenem",
+     "dose": "1-2gm",
+     "route": "IV",
+     "frequency": "8 hourly",
+     "duration": "5-7 days",
+     "line_of_therapy": "",
+     "indication": "Pancreatic and pelvic/lower abdominal abscesses",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "levofloxacin",
+     "dose": "500-750mg",
+     "route": "IV",
+     "frequency": "daily",
+     "duration": "5-7 days",
+     "line_of_therapy": "",
+     "indication": "Pancreatic and pelvic/lower abdominal abscesses",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ofloxacin",
+     "dose": "200 mg",
+     "route": "oral",
+     "frequency": "",
+     "duration": "5-7 days",
+     "line_of_therapy": "",
+     "indication": "Pancreatic and pelvic/lower abdominal abscesses",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cefoperazone",
+     "dose": "1000-2000 mg",
+     "route": "IV",
+     "frequency": "BD",
+     "duration": "5-7 days",
+     "line_of_therapy": "",
+     "indication": "Pancreatic and pelvic/lower abdominal abscesses",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "sulbactam",
+     "dose": "500-1000 mg",
+     "route": "IV",
+     "frequency": "BD",
+     "duration": "5-7 days",
+     "line_of_therapy": "",
+     "indication": "Pancreatic and pelvic/lower abdominal abscesses as a combination",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "atropine",
+     "dose": "0.6 mg",
+     "route": "IV",
+     "frequency": "single dose if heart rate is < 60/min, can be repeated after 5 min",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Treat vasovagal syncope",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Send the aspirate for microbiological analysis",
+    "Surgical management including laparotomy and chest tube placement/Video-assisted thoracoscopic surgery (VATS)",
+    "Percutaneous image guided drainage of abscess",
+    "Clamp the drainage catheter if warning signs occur",
+    "Fast fluid infusion"
+   ],
+   "management_steps": [
+    "Start medical treatment upon confirming diagnosis with laboratory and imaging investigations.",
+    "Perform percutaneous image guided drainage of abscess if volume > 100ml, superficially located liver abscess at risk of rupture, or if patient shows no improvement or develops signs such as increasing abdominal pain, tachycardia, hypotension.",
+    "Continue medical treatment if symptoms resolve after 3-5 days.",
+    "Take out the catheter when output is < 10 ml/24 hours."
+   ],
+   "red_flags": [
+    "Left lobe abscess",
+    "Segment VIII abscess: can rupture into pleura",
+    "Superficially located abscess",
+    "Abscess volume>100 ml",
+    "May deteriorate rapidly if splenic vein thrombosis occurs",
+    "Frank blood in the drainage tube (haemorrhage)",
+    "Drop in BP with tachycardia (haemorrhage)",
+    "Patient developing breathlessness/desaturation (pneumothorax)"
+   ],
+   "referral_criteria": [
+    "Cases of ruptured/impending rupture into the pericardium, peritoneal cavity and pleural cavity for surgical management"
+   ],
+   "complications": [
+    "Vasovagal syncope",
+    "Injury to vessels in vicinity of the abscess",
+    "Injury to the pleura in case of liver and splenic abscesses",
+    "Haemorrhage",
+    "Pneumothorax"
+   ],
+   "follow_up": [
+    "Follow up imaging ultrasound at 1 month",
+    "Ultrasound on day 1 and day 3 post drainage",
+    "Discharge afebrile patient with resolved leucocytosis",
+    "Repeat ultrasound at 1 month to look for residual abscess"
+   ],
+   "prevention": [
+    "Reassure the patient about the procedure to prevent vasovagal syncope",
+    "Place a large bore (18G/20G) IV cannula in the arm before the procedure",
+    "Keep normal saline infusion bag ready",
+    "Atropine IV to be available for use"
+   ],
+   "dos_and_donts": [
+    "Don't defer treatment for the result of microbiological analysis of the aspirate",
+    "Do not take out the drainage catheter immediately if warning signs occur; clamp it instead"
+   ]
+  }
+ ]
+}

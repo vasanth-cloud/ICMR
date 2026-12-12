@@ -1,0 +1,185 @@
+{
+ "page_id": "3711e5c72922c591",
+ "doc_title": "Post partum haemorrhage(PPH)",
+ "specialty": "Obstetrics & Gynecology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382528_updatedpostpartumhaemorrhage.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Post partum haemorrhage",
+   "icd10": "JA43",
+   "synonyms": [
+    "PPH"
+   ],
+   "patient_groups": [
+    "postpartum women"
+   ],
+   "definition": "More than 500 ml of blood loss or any amount of bleeding which causes derangement of vital parameters is PPH",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "More than 500 ml of blood loss",
+    "Any amount of bleeding causing derangement of vital parameters"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "grouping and cross matching",
+     "purpose": "Draw blood for grouping and cross matching"
+    },
+    {
+     "name": "coagulation defects check",
+     "purpose": "Check for coagulation defects"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "oxytocin",
+     "dose": "10 IU",
+     "route": "IM",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "if not given after delivery",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "oxytocin",
+     "dose": "20 IU in 500 ml RL/NS",
+     "route": "",
+     "frequency": "40-60 drops per minute",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Start Oxytocin infusion",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "oxytocin",
+     "dose": "@5-10 units /hr (total Oxytocin not to exceed 100 IU in 24 hours)",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Continue Oxytocin infusion",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "oxytocin",
+     "dose": "@10-20 units /hr",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Continue bimanual compression & Oxytocin infusion",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "methyl ergometrine",
+     "dose": "0.2 mg",
+     "route": "IM or IV slowly",
+     "frequency": "Can be repeated after 15 minutes to a maximum of 5 doses (1mg)",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "Contraindicated in hypertension, severe anemia, heart disease"
+    },
+    {
+     "drug": "carboprost",
+     "dose": "250 µg",
+     "route": "IM",
+     "frequency": "Can be repeated every 20 minutes to a maximum of 8 doses (2 mg)",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "Contraindicated in asthma"
+    },
+    {
+     "drug": "misoprostol",
+     "dose": "800 µg",
+     "route": "per rectal or sublingual",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "tranexamic acid",
+     "dose": "1g",
+     "route": "slow IV",
+     "frequency": "It can be repeated after 30 minutes if bleeding persists",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "routinely recommended as an adjunctive treatment for PPH to be used as early as possible irrespective of cause but definitely within three hours of delivery",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Monitoring of vitals",
+    "Measurement of input and output",
+    "Give blood transfusion as indicated",
+    "Intra uterine balloon tamponade using condom catheter",
+    "Continue Oxytocin drip",
+    "Palpate uterus",
+    "Attempt controlled cord traction if uterus is contracted",
+    "Explore for cervical/ vaginal/ perineal tears and repair if present",
+    "Shift to OT for exploration under GA and/or laparotomy",
+    "Repeat uterine massage every 15 minutes for first two hours",
+    "Monitor vitals every 10 minutes for 30 minutes, every 15 minutes for next 30 minutes and every 30 minutes for next 3-6 hours or until stable",
+    "Explore uterus for retained bits",
+    "Surgical intervention including uterine compression sutures, systematic uterine devascularisation (Uterine Ovarian Internal Iliac artery ligation), and hysterectomy",
+    "Call for help",
+    "Rapid Initial Assessment - evaluate vital signs: PR, BP, RR and Temperature",
+    "Establish two IV lines with wide bore cannula (16-18 gauge)",
+    "Start RL/ NS, infuse 1 L in 15-20 minutes",
+    "Give Oxygen @ 6-8 L /minute by mask",
+    "Insert indwelling Catheter and connect to urobag",
+    "Fundal Massage of the uterus",
+    "Inspect placenta for completeness",
+    "Explore uterus for any retained placental bits/ membranes/ clots and evacuate",
+    "Shift for manual removal of placenta (MRP)",
+    "Aortic compression as a short time measure",
+    "Non-pneumatic anti-shock garment (NASG) during transport if available",
+    "Uterine artery embolization in selected patients"
+   ],
+   "management_steps": [
+    "Call for help.",
+    "Perform rapid initial assessment and evaluate vital signs.",
+    "Establish two IV lines with wide bore cannula.",
+    "Start IV fluids and blood transfusion as indicated.",
+    "Give oxytocin and perform uterine massage."
+   ],
+   "red_flags": [
+    "PR > 120/min",
+    "Systolic BP < 100 mm Hg",
+    "Tachypnea < 95%",
+    "SpO2 < 95%",
+    "Shock index >1 (Shock index = pulse rate/systolic BP)",
+    "Deterioration of sensorium"
+   ],
+   "referral_criteria": [
+    "Timely Referral to a higher centre must be considered if facilities for blood transfusion or exploration and surgical intervention are not available."
+   ],
+   "complications": [],
+   "follow_up": [
+    "Monitor vitals frequently",
+    "Monitor input and output"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "IV bolus of oxytocin should NOT be given",
+    "Patient must be transported with I/V fluids containing oxytocin on flow and preferably with uterine/vaginal tamponade in situ."
+   ]
+  }
+ ]
+}

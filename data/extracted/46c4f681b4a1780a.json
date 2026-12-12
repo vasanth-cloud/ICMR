@@ -1,0 +1,291 @@
+{
+ "page_id": "46c4f681b4a1780a",
+ "doc_title": "1793170680_1725444938_stw_manual_v1_stw_i",
+ "specialty": "STWs Volume I",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1793170680_1725444938_stw_manual_v1_stw_i.pdf",
+ "page_no": 60,
+ "conditions": [
+  {
+   "name": "Depression",
+   "icd10": "F45",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "To make a diagnosis of depression, symptoms must present for at least 2 weeks.",
+   "symptoms": [
+    "Depressed mood",
+    "Loss of interest and enjoyment",
+    "Easy fatigability/diminished activity",
+    "Reduced concentration and attention",
+    "Reduced self-esteem and self-confidence",
+    "Ideas of guilt and unworthiness",
+    "Bleak and pessimistic views of the future",
+    "Ideas or acts of self-harm or suicide",
+    "Disturbed sleep",
+    "Diminished appetite",
+    "Hopelessness (about future)",
+    "Helplessness (about others)",
+    "Worthlessness (about self)",
+    "Suicidal thoughts",
+    "Suicidal idea",
+    "Suicidal intent",
+    "Immediate risk for attempt"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [
+    "Bipolar Disorder",
+    "Grief",
+    "Adjustment Disorder"
+   ],
+   "diagnostic_criteria": [],
+   "severity_classification": [
+    "Mild depression: 2 core symptoms and 2 or more additional symptoms",
+    "Moderate depression: 2 core symptoms and 3 or more additional symptoms",
+    "Severe depression: 3 core symptoms and 4 or more additional symptoms"
+   ],
+   "investigations": [
+    {
+     "name": "Haemogram",
+     "purpose": "Investigation for depression"
+    },
+    {
+     "name": "Thyroid function tests",
+     "purpose": "Investigation for depression"
+    },
+    {
+     "name": "Electro Cardiogram",
+     "purpose": "Investigation for depression"
+    },
+    {
+     "name": "Electrolytes (Sodium)",
+     "purpose": "Investigation for depression"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "escitalopram",
+     "dose": "10 mg-20 mg",
+     "route": "oral",
+     "frequency": "per day",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Moderate / severe depression",
+     "patient_group": "adults",
+     "notes": ""
+    },
+    {
+     "drug": "fluoxetine",
+     "dose": "20mg -40mg",
+     "route": "oral",
+     "frequency": "per day",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Moderate / severe depression",
+     "patient_group": "adults",
+     "notes": ""
+    },
+    {
+     "drug": "clonazepam",
+     "dose": "0.25mg - 0.5mg",
+     "route": "oral",
+     "frequency": "per day",
+     "duration": "2 weeks",
+     "line_of_therapy": "",
+     "indication": "Sleep disturbance / anxiety symptoms",
+     "patient_group": "",
+     "notes": "consider taper and stop after 2 weeks"
+    },
+    {
+     "drug": "venlafaxine",
+     "dose": "75 - 150 mg",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Non Responder at secondary care",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "mirtazapine",
+     "dose": "30 mg",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Non Responder at secondary care",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "amitriptyline",
+     "dose": "75 - 225mg",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Non Responder at secondary care",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "imipramine",
+     "dose": "75 -225mg",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Non Responder at secondary care",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "sertraline",
+     "dose": "50 mg",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Pregnancy / Lactation period",
+     "patient_group": "Pregnant women / Lactating women",
+     "notes": "use lowest possible dose"
+    },
+    {
+     "drug": "escitalopram",
+     "dose": "10 -20 mg",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Elderly",
+     "patient_group": "Elderly",
+     "notes": ""
+    },
+    {
+     "drug": "sertraline",
+     "dose": "100 mg",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Elderly",
+     "patient_group": "Elderly",
+     "notes": "monitor for hyponatremia"
+    },
+    {
+     "drug": "fluoxetine",
+     "dose": "20 -40 mg",
+     "route": "oral",
+     "frequency": "per day",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Adolescents",
+     "patient_group": "Adolescents",
+     "notes": "observe for switch / activation / suicidality"
+    },
+    {
+     "drug": "lithium",
+     "dose": "300 to 600mg",
+     "route": "oral",
+     "frequency": "per day",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Partial Responder at tertiary care",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "thyroxine",
+     "dose": "25 - 50 ug",
+     "route": "oral",
+     "frequency": "per day",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Partial Responder at tertiary care",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "sertraline",
+     "dose": "100mg",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Non Responder at tertiary care",
+     "patient_group": "",
+     "notes": "Add to existing Venlafaxine 150mg / Tab. Mirtazapine 30mg / Amitriptyline 225mg / Imipramine 225mg"
+    },
+    {
+     "drug": "bupropion",
+     "dose": "300mg",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Non Responder at tertiary care",
+     "patient_group": "",
+     "notes": "Add to existing Venlafaxine 150mg / Tab. Mirtazapine 30mg / Amitriptyline 225mg / Imipramine 225mg"
+    },
+    {
+     "drug": "risperidone",
+     "dose": "2 -4 mg",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Psychotic symptoms",
+     "patient_group": "",
+     "notes": "Add on low dose antipsychotic treatment"
+    },
+    {
+     "drug": "olanzapine",
+     "dose": "5 - 10 mg",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Psychotic symptoms",
+     "patient_group": "",
+     "notes": "Add on low dose antipsychotic treatment"
+    }
+   ],
+   "non_drug_management": [
+    "Advise Behavioral Activation to patients",
+    "Practicing activity monitoring - write down your activities / rate your depression / schedule activities that make you feel good / make a to do list/ set clear and specific goals",
+    "Focusing on your value categories - make time for your family / friends / set clear goals at work / contribute to community",
+    "Recommend yoga & meditation",
+    "Handling daily task - monitor sleep /diet and practice good personal hygiene",
+    "Supportive psychotherapy / Brief Counselling",
+    "Validate the problems and ensure frequent follow-up",
+    "Cognitive Behavioral Therapy / Problem Solving Therapy",
+    "Add on Yoga Therapy / Meditation",
+    "Inter Personal Therapy",
+    "Electro Convulsive Therapy for Catatonia / Suicidality"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [
+    "Difficulty in making diagnosis",
+    "No improvement after 4 to 6 weeks of treatment with first line medications",
+    "Depression in special population: Elderly / Pregnancy / Lactation / Children / Adolescents",
+    "Comorbid medical illness / Substance use",
+    "Suicidal risk assessment",
+    "No improvement in 2nd line treatment",
+    "Immediate risk for suicidal attempt / thought",
+    "Needing intense counselling / psychotherapy",
+    "Co Morbid Substance - Cannabis / Poly substance"
+   ],
+   "complications": [],
+   "follow_up": [
+    "Improvement starts in in 2nd week and expect adequate response by 6 weeks",
+    "Duration of treatment typically lasts 6-9 months and Gradual tapering of medication advised for first episode"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "Avoid TCAs like Amitriptyline / Imipramine in Elderly (due to anticholinergic side effects)",
+    "KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES"
+   ]
+  }
+ ]
+}

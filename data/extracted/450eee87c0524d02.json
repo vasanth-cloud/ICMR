@@ -1,0 +1,78 @@
+{
+ "page_id": "450eee87c0524d02",
+ "doc_title": "1733131852_stw_vol_4_2024",
+ "specialty": "STWs Volume IV",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1733131852_stw_vol_4_2024.pdf",
+ "page_no": 48,
+ "conditions": [
+  {
+   "name": "Tachyarrhythmia",
+   "icd10": "P29.11",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Palpitations/chest discomfort",
+    "Parents may report increased precordial activity or observe neck pulsations",
+    "Unexplained lethargy",
+    "Syncope/presyncope"
+   ],
+   "clinical_signs": [
+    "Tachycardia out of proportion to clinical condition",
+    "Irregular heart rate",
+    "Unexplained heart failure"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "12 lead ECG",
+     "purpose": "Precise diagnosis and treatment, obtain during arrhythmia and after treating"
+    },
+    {
+     "name": "Video recording of the monitor",
+     "purpose": "Obtained if ECG machine is unavailable"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "adenosine",
+     "dose": "100-200 mcg/kg",
+     "route": "IV",
+     "frequency": "rapid push",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Regular tachycardia",
+     "patient_group": "",
+     "notes": "Max 0.3mg/kg; follow immediately by 5-10 ml saline bolus"
+    }
+   ],
+   "non_drug_management": [
+    "Reliable IV access, proximal sites preferred",
+    "Saline bolus 5-10 cc fast push",
+    "Synchronized cardioversion",
+    "Defibrillation"
+   ],
+   "management_steps": [
+    "Always try identify and document the arrhythmia prior to treatment.",
+    "Assess hemodynamic stability to determine if the patient is stable or unstable.",
+    "Obtain a 12 lead ECG or limb leads alone if child does not cooperate.",
+    "Establish reliable IV access with proximal sites preferred.",
+    "Administer adenosine 100-200 mcg/kg rapid IV push followed immediately by 5-10 ml saline bolus if indicated.",
+    "Always record electrocardiogram during and after administering adenosine."
+   ],
+   "red_flags": [
+    "Hemodynamic instability",
+    "Distressed or in shock",
+    "Poor perfusion or pulse not felt"
+   ],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "page_id": "85f0bf26568b2c67",
+ "doc_title": "1793170680_1725444938_stw_manual_v1_stw_i",
+ "specialty": "STWs Volume I",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1793170680_1725444938_stw_manual_v1_stw_i.pdf",
+ "page_no": 38,
+ "conditions": [
+  {
+   "name": "Stroke",
+   "icd10": "I63, I64",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "An episode of neurological dysfunction caused by focal cerebral, spinal, or retinal infarction or haemorrhage",
+   "symptoms": [
+    "Numbness or weakness, especially on one side of the body",
+    "Loss of consciousness or altered consciousness",
+    "Decreased vision in one or both eyes",
+    "Language difficulties, either in speaking or understanding",
+    "Difficulty walking; loss of balance or coordination",
+    "Confusion or loss of memory",
+    "Swallowing difficulties",
+    "Paralysis of any part of the body, including face",
+    "Sudden, severe headache with no known cause",
+    "Neck pain",
+    "Nausea and vomiting"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [
+    "Ischemic stroke",
+    "Intracerebral haemorrhage",
+    "Subarachnoid haemorrhage",
+    "Cerebral venous thrombosis",
+    "Transient Ischemic Attack (TIA)"
+   ],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "CT Scan head",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "ECG",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Blood Sugar",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Lipids",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Renal parameter",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "CTA",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "Echocardiogram",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "MRI/MRA",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "Holter monitoring",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "Noncontrast brain CT or brain MRI",
+     "purpose": "Recommended diagnostic studies for all patients"
+    },
+    {
+     "name": "Blood glucose",
+     "purpose": "Recommended diagnostic studies for all patients"
+    },
+    {
+     "name": "Oxygen saturation",
+     "purpose": "Recommended diagnostic studies for all patients"
+    },
+    {
+     "name": "Serum electrolytes/renal function tests",
+     "purpose": "Recommended diagnostic studies for all patients"
+    },
+    {
+     "name": "Complete blood count, including platelet count",
+     "purpose": "Recommended diagnostic studies for all patients"
+    },
+    {
+     "name": "Markers of cardiac ischemia",
+     "purpose": "Recommended diagnostic studies for all patients"
+    },
+    {
+     "name": "BT, CT, Prothrombin time/INR",
+     "purpose": "Recommended diagnostic studies for all patients"
+    },
+    {
+     "name": "Activated partial thromboplastin time",
+     "purpose": "Recommended diagnostic studies for all patients"
+    },
+    {
+     "name": "FLP and carotid doppler (ischemic stroke)",
+     "purpose": "Recommended diagnostic studies for all patients"
+    },
+    {
+     "name": "TT and/or ECT",
+     "purpose": "Recommended diagnostic studies for selected patients if it is suspected the patient is taking direct thrombin inhibitors or direct factor Xa inhibitors"
+    },
+    {
+     "name": "Liver function tests",
+     "purpose": "Recommended diagnostic studies for selected patients"
+    },
+    {
+     "name": "Toxicology screen",
+     "purpose": "Recommended diagnostic studies for selected patients"
+    },
+    {
+     "name": "Blood alcohol level",
+     "purpose": "Recommended diagnostic studies for selected patients"
+    },
+    {
+     "name": "Pregnancy test",
+     "purpose": "Recommended diagnostic studies for selected patients"
+    },
+    {
+     "name": "Arterial blood gas test",
+     "purpose": "Recommended diagnostic studies for selected patients if hypoxia is suspected"
+    },
+    {
+     "name": "Chest radiography",
+     "purpose": "Recommended diagnostic studies for selected patients if lung disease is suspected"
+    },
+    {
+     "name": "Lumbar puncture",
+     "purpose": "Recommended diagnostic studies for selected patients if subarachnoid hemorrhage is suspected and CT scan is negative for blood"
+    },
+    {
+     "name": "Electroencephalogram",
+     "purpose": "Recommended diagnostic studies for selected patients if seizures are suspected"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Aspirin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Secondary prevention in ischemic stroke",
+     "patient_group": "adults",
+     "notes": ""
+    },
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Secondary prevention of hypertension",
+     "patient_group": "",
+     "notes": "Antihypertensives"
+    },
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Secondary prevention of diabetes",
+     "patient_group": "",
+     "notes": "Antidiabetics"
+    },
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Secondary prevention of lipids",
+     "patient_group": "",
+     "notes": "Lipid lowering agents"
+    }
+   ],
+   "non_drug_management": [
+    "Assess and manage ABCs",
+    "Initiate cardiac monitoring",
+    "Maintain O2 saturation >94%",
+    "Establish IV access",
+    "Determine blood glucose and treat accordingly",
+    "Determine time of symptom onset or last known normal, and obtain family contact information, preferably a cell phone",
+    "Triage and RAPID TRANSFER of patient to nearest district hospital with CT Scan facility or Stroke center with facility for thrombolysis",
+    "Referal hospital to be notified to handle the referred patient with stroke",
+    "IV tPA (0-4.5 hrs) or endovascular treatment according to eligibility and availability for ischemic stroke",
+    "Dysphagia assessment for haemorrhagic stroke",
+    "Blood pressure/blood sugar monitoring and IV fluids for haemorrhagic stroke",
+    "Prevention of Pneumonia for haemorrhagic stroke",
+    "Prophylaxis for deep venous thrombosis etc, monitor and record ECG for haemorrhagic stroke",
+    "Rapid Assessment, CODE Stroke, Blood pressure and Blood Sugar monitoring, NIHSS, Intravenous lines for stroke onset time >4.5 hours",
+    "Endovascular treatment with Mechanical thrombectomy using stent retriever (4.5 hrs to 24hrs) according to eligibility for stroke onset time >4.5 hours",
+    "Physiotherapy",
+    "Speech Therapy",
+    "Occupational Therapy",
+    "Vocational training",
+    "Discharge planning checklist: drugs, diet, compliance, exercises, health education"
+   ],
+   "management_steps": [
+    "Assess and manage ABCs, initiate cardiac monitoring, maintain O2 saturation >94%, and establish IV access.",
+    "Determine blood glucose and treat accordingly.",
+    "Determine time of symptom onset or last known normal, and obtain family contact information.",
+    "Triage and rapid transfer of patient to nearest district hospital with CT scan facility or stroke center.",
+    "For stroke onset time <4.5 hours, provide IV tPA or endovascular treatment for ischemic stroke, and dysphagia assessment, BP/sugar monitoring, IV fluids, pneumonia prevention, and DVT prophylaxis for haemorrhagic stroke.",
+    "For stroke onset time >4.5 hours, perform rapid assessment, CODE Stroke, BP and blood sugar monitoring, NIHSS, IV lines, and endovascular treatment with mechanical thrombectomy using stent retriever (4.5 hrs to 24hrs) according to eligibility."
+   ],
+   "red_flags": [
+    "BALANCE: Loss of balance or coordination",
+    "EYES: Sudden blurred or double vision/ sudden, persistent vision trouble",
+    "FACE: Deviation at the angle of the mouth",
+    "ARM: Arm Drift",
+    "SPEECH: Slurred speech or the inability to speak or understand",
+    "TIME: Act fast",
+    "Sudden new onset of headache or loss of consciousness",
+    "Sudden giddiness, vomiting and imbalance"
+   ],
+   "referral_criteria": [
+    "Triage and RAPID TRANSFER of patient to nearest district hospital with CT Scan facility or Stroke center with facility for thrombolysis",
+    "Referal hospital to be notified to handle the referred patient with stroke"
+   ],
+   "complications": [],
+   "follow_up": [
+    "Follow up at 2nd week, 1st month, 3rd month and 6th month"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES"
+   ]
+  }
+ ]
+}

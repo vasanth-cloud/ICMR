@@ -1,0 +1,330 @@
+{
+ "page_id": "4ac687f7e72be864",
+ "doc_title": "1793170680_1725444938_stw_manual_v1_stw_i",
+ "specialty": "STWs Volume I",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1793170680_1725444938_stw_manual_v1_stw_i.pdf",
+ "page_no": 14,
+ "conditions": [
+  {
+   "name": "Unstable angina/NSTEMI",
+   "icd10": "BA40.0",
+   "synonyms": [
+    "UA/NSTEMI",
+    "Acute Coronary Syndrome"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Angina at rest or lasting more than 20 minutes",
+    "Recent worsening of stable angina (crescendo) to CCS class III",
+    "New onset effort angina of less than 1 month in CCS class II/ III",
+    "Post infarction angina",
+    "Diffuse retrosternal pain, heaviness or constriction",
+    "Radiation to arms or neck or back",
+    "Sweating"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "ECG",
+     "purpose": "Diagnosis and risk stratification"
+    },
+    {
+     "name": "Troponin",
+     "purpose": "Diagnosis and risk stratification"
+    },
+    {
+     "name": "Hemogram",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Creatinine",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Sugar, HbA1C",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Fasting lipids",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Plain X-ray chest",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Echocardiography",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Coronary Angiography",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "CT scan including coronary angiography",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "Stress Radionuclide/ echocardiographic imaging",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "MRI",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "Coronary Fractional Flow Reserve",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "Intra-vascular Ultrasound",
+     "purpose": "Optional investigation"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "aspirin",
+     "dose": "325 mg",
+     "route": "oral",
+     "frequency": "loading dose",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Initial management",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "aspirin",
+     "dose": "75 mg",
+     "route": "oral",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Maintenance",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "clopidogrel",
+     "dose": "300 mg",
+     "route": "oral",
+     "frequency": "loading dose",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Initial management",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "clopidogrel",
+     "dose": "75 mg",
+     "route": "oral",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Maintenance",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "prasugrel",
+     "dose": "60 mg",
+     "route": "oral",
+     "frequency": "loading dose",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Initial management",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "prasugrel",
+     "dose": "10 mg",
+     "route": "oral",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Maintenance",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ticagrelor",
+     "dose": "180 mg",
+     "route": "oral",
+     "frequency": "loading dose",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Initial management",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ticagrelor",
+     "dose": "90 mg",
+     "route": "oral",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Maintenance",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "enoxaparin",
+     "dose": "1 mg/Kg",
+     "route": "SC",
+     "frequency": "12 hrly",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Antithrombotic",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "unfractionated heparin",
+     "dose": "60 U/Kg (maximum 5000 U)",
+     "route": "IV",
+     "frequency": "bolus",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Antithrombotic",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ramipril",
+     "dose": "2.5 -10 mg",
+     "route": "oral",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "ACE-inhibitor",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "enalapril",
+     "dose": "2.5-10 mg",
+     "route": "oral",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "ACE-inhibitor",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "metoprolol",
+     "dose": "25-100 mg",
+     "route": "oral",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Short acting anti-ischemic",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "metoprolol",
+     "dose": "25 -100 mg",
+     "route": "oral",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Long acting anti-ischemic",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "isosorbide mononitrate",
+     "dose": "20 to 60 mg",
+     "route": "oral",
+     "frequency": "2 divided dose",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Nitrates",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "nitroglycerin",
+     "dose": "2.6 to 6.5 mg",
+     "route": "oral",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Sustained release",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "nitroglycerin",
+     "dose": "5-25 mcg/min",
+     "route": "IV",
+     "frequency": "infusion",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Ongoing pain",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "atorvastatin",
+     "dose": "80 mg",
+     "route": "oral",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "High dose statin",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "rosuvastatin",
+     "dose": "20-40 mg",
+     "route": "oral",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "High dose statin",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Life style modification",
+    "Risk factor control",
+    "Secondary prevention",
+    "Coronary revascularization",
+    "CABG or PCI"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Pain lasting for more than 20 minutes",
+    "Recurrent or ongoing pain or rest pain",
+    "Associated breathlessness, profuse sweating or syncope",
+    "Hemodynamic instability"
+   ],
+   "referral_criteria": [
+    "Refer High/Intermediate risk to PCI capable centre from PHC/CHC",
+    "Refer Low risk for further evaluation to DH",
+    "Refer to PCI capable centre if acute LVF, hypotension, systolic murmur, or arrhythmia"
+   ],
+   "complications": [
+    "Acute LVF",
+    "Hypotension",
+    "Arrhythmia",
+    "Severe MR"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

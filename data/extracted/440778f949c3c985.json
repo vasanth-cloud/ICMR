@@ -1,0 +1,306 @@
+{
+ "page_id": "440778f949c3c985",
+ "doc_title": "Stable angina",
+ "specialty": "Cardiology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823342_cardiology_1-6.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Stable angina",
+   "icd10": "BA40.1",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Any effort related pain fitting in previous category, relieved by rest or NTG in 1-2 min",
+   "symptoms": [
+    "Diffuse retrosternal pain, heaviness or constriction, radiating to arms or neck or back",
+    "Associated with sweating",
+    "Easily reproduced with post-meal exertion",
+    "Exertional fatigue or breathlessness or profuse sweating or epigastric discomfort"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Hemogram",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Urea, Creatinine, Electrolytes",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Sugar",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Lipids",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "ECG",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Echocardiography",
+     "purpose": "Other investigation"
+    },
+    {
+     "name": "Exercise Treadmill Test",
+     "purpose": "Other investigation"
+    },
+    {
+     "name": "Thyroid Function Test",
+     "purpose": "Other investigation"
+    },
+    {
+     "name": "Iron profile",
+     "purpose": "Other investigation"
+    },
+    {
+     "name": "Uric acid",
+     "purpose": "Other investigation"
+    },
+    {
+     "name": "HbA1C",
+     "purpose": "Other investigation"
+    },
+    {
+     "name": "Stress radionuclide/ echocardiographic imaging",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "CT scan including multi-slice coronary angiography",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "Coronary Angiography",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "Coronary Fractional Flow Reserve",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "Intra-vascular Ultrasound/ OCT",
+     "purpose": "Optional investigation"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Aspirin",
+     "dose": "75 mg",
+     "route": "",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Anti-platelets",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Clopidogrel",
+     "dose": "75 mg",
+     "route": "",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "if intolerant to aspirin"
+    },
+    {
+     "drug": "Ticagrelor",
+     "dose": "90 mg",
+     "route": "",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Atorvastatin",
+     "dose": "40-80 mg",
+     "route": "",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Lipid lowering agents",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Rosuvastatin",
+     "dose": "20-40 mg",
+     "route": "",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Ramipril",
+     "dose": "2.5-10 mg",
+     "route": "",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Ace-inhibitor",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Enalapril",
+     "dose": "2.5-10 mg",
+     "route": "",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Metoprolol",
+     "dose": "25-100 mg",
+     "route": "",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Short acting anti-ischemic",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Metoprolol",
+     "dose": "25 -100 mg",
+     "route": "",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Long acting anti-ischemic",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Isosorbide mononitrate",
+     "dose": "20 to 60 mg",
+     "route": "",
+     "frequency": "in 2 devided dose",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Nitrates",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Nitroglycerine",
+     "dose": "2.6 to 6.5 mg",
+     "route": "",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "sustained release"
+    },
+    {
+     "drug": "Amlodipine",
+     "dose": "5-10mg",
+     "route": "",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Calcium channel blockers",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Verapamil",
+     "dose": "40-80 mg",
+     "route": "",
+     "frequency": "TDS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Diltiazem",
+     "dose": "30 to 90 mg",
+     "route": "",
+     "frequency": "TDS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Nicorandil",
+     "dose": "5-10 mg",
+     "route": "",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Ranolazine",
+     "dose": "500 -1000 mg",
+     "route": "",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Trimetazidine",
+     "dose": "20 mg",
+     "route": "",
+     "frequency": "TDS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Manage factors potentaiting angina",
+    "Risk factor control",
+    "Secondary prevention"
+   ],
+   "management_steps": [
+    "Control angina using Metoprolol with or without DHP Ca channel blockers, adding nitrates if symptoms not controlled",
+    "Perform ECG for Q waves, ST - T changes, BBB or chamber enlargement",
+    "Optimise anti-anginal treatment at district hospital level",
+    "Perform echocardiography for LV function or structural heart disease",
+    "Risk stratify by exercise treadmill test in low, intermediate or high risk",
+    "Reassess and optimise drug therapy at tertiary level"
+   ],
+   "red_flags": [],
+   "referral_criteria": [
+    "Refer to higher centre electively from PHC/CHC level",
+    "Refer to tertiary centres if angina uncontrolled on optimal medical therapy, echo reveals abnormality, non-ambulatory patient or un-interpretable ECG, or high risk on exercise stress test for possible re-vascularization"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [
+    "Secondary prevention with Statins, BB, ACE-I"
+   ],
+   "dos_and_donts": []
+  }
+ ]
+}

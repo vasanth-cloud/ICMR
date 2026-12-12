@@ -1,0 +1,61 @@
+{
+ "page_id": "55633ffec9e68974",
+ "doc_title": "ICMR Guidelines on diagnosis and management of Rickettsial diseases in India",
+ "specialty": "Ricketesial Diseases",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/DHR-ICMR Guidelines on Ricketesial Diseases.pdf",
+ "page_no": 12,
+ "conditions": [
+  {
+   "name": "Scrub typhus",
+   "icd10": "",
+   "synonyms": [
+    "Rickettsial infections",
+    "Rickettsial diseases"
+   ],
+   "patient_groups": [
+    "Rural population",
+    "Farmers",
+    "Individuals engaged in occupational or recreational activities near grass, bushes, or shrubs"
+   ],
+   "definition": "",
+   "symptoms": [
+    "Acute fever",
+    "Breathlessness",
+    "Cough",
+    "Nausea",
+    "Vomiting",
+    "Myalgia",
+    "Headache"
+   ],
+   "clinical_signs": [
+    "Eschar at the site of chigger bite (painless ulcer up to 1 cm in size with a black necrotic centre resembling the mark of a cigarette burn; located commonly on neck, axillae, chest, abdomen, and groin)",
+    "Shallow yellow based ulcers without surrounding hyperemia (eschars on moist intertriginous surfaces like axilla, scrotum, perianal region lacking black scab)"
+   ],
+   "risk_factors": [
+    "Exposure to rodents at home or at work",
+    "Occupational exposure (farming)",
+    "Recreational activities exposing to grass blades, bushes, or shrubs",
+    "Presence in habitats with scrub vegetation, abandoned plantations, gardens, rice fields, overgrown forest clearings, shrubby fringes, river banks, or grassy lawns"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Presence of an eschar at the site of chigger bite in early disease (frequency ranges from 7-97%)"
+   ],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [
+    "Multiple organ dysfunction",
+    "Death (case fatality rates as high as 30-45% in untreated cases)"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.6-flash"
+}

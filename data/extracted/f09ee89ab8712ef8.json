@@ -1,0 +1,192 @@
+{
+ "page_id": "f09ee89ab8712ef8",
+ "doc_title": "Vitiligo",
+ "specialty": "Dermatology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967363_vitiligo.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Vitiligo",
+   "icd10": "L80",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Vitiligo is an acquired skin disease characterized by depigmented (white) macules, with a global prevalence of 1-2%",
+   "symptoms": [],
+   "clinical_signs": [
+    "Depigmented white macules"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [
+    "Leprosy",
+    "Pityriasis alba",
+    "Nevus depigmentosus"
+   ],
+   "diagnostic_criteria": [
+    "Diagnosis is clinical"
+   ],
+   "severity_classification": [
+    "Progressive: new lesions, or spread of existing lesions",
+    "Rapidly progressive: >5 new lesions in last 1 month, or >15 lesions in last 3 months",
+    "Slowly progressive: <5 new lesions in last 1 month, or < 15 lesions in last 3 months",
+    "Stable: no new lesions, no spread of existing lesions",
+    "Limited extent: <=5%",
+    "Extensive involvement: >5%"
+   ],
+   "investigations": [
+    {
+     "name": "Complete Hemogram",
+     "purpose": "Monitoring of patients on systemic treatment such as Azathioprine, Methotrexate"
+    },
+    {
+     "name": "Liver Function Test",
+     "purpose": "Monitoring of patients on systemic treatment such as Azathioprine, Methotrexate"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "tacrolimus",
+     "dose": "0.1%",
+     "route": "topical",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Face, flexures, genitals",
+     "patient_group": "Primary /secondary Level",
+     "notes": "Ointment"
+    },
+    {
+     "drug": "betamethasone",
+     "dose": "",
+     "route": "topical",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Other body sites",
+     "patient_group": "Primary /secondary Level",
+     "notes": "Betamethasone valerate cream. Clobetasol propionate NOT to be used."
+    },
+    {
+     "drug": "mometasone",
+     "dose": "",
+     "route": "topical",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Other body sites",
+     "patient_group": "Primary /secondary Level",
+     "notes": "Cream"
+    },
+    {
+     "drug": "fluticasone",
+     "dose": "",
+     "route": "topical",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Other body sites",
+     "patient_group": "Primary /secondary Level",
+     "notes": "Cream"
+    },
+    {
+     "drug": "fluocinolone",
+     "dose": "",
+     "route": "topical",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Other body sites",
+     "patient_group": "Primary /secondary Level",
+     "notes": "Cream"
+    },
+    {
+     "drug": "psoralen",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Extensive stable/slowly progressive vitiligo",
+     "patient_group": "",
+     "notes": "Psoralen + Ultraviolet A (PUVA)/PUVAsol"
+    },
+    {
+     "drug": "azathioprine",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Rapidly progressive vitiligo (limited or extensive)",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "methotrexate",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Rapidly progressive vitiligo (limited or extensive)",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "levamisole",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Slowly progressive",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "monobenzyl ether of hydroquinone",
+     "dose": "20%",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Universal vitiligo if patient wishes for complete depigmentation",
+     "patient_group": "Tertiary Level",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Sunscreen/photoprotection",
+    "Topical PUVA/PUVAsol",
+    "Handheld NbUVB",
+    "Targeted phototherapy",
+    "Surgical management - minipunch grafting, suction blister epidermal grafting, noncultured epidermal suspension",
+    "Narrow-band ultraviolet B (NbUVB)",
+    "Whole body NbUVB",
+    "Targeted phototherapy/Excimer LASER",
+    "Camouflage for poorly responsive vitiligo lesions"
+   ],
+   "management_steps": [
+    "Educate patient about the disease.",
+    "Assess the psychosocial impact of vitiligo and counsel about the variable/ unpredictable course of disease & expected response to treatment.",
+    "In pregnancy, prefer only topical corticosteroids.",
+    "Decide the treatment plan based on disease activity and extent of involvement.",
+    "Refer non-responders to higher center after 3 months."
+   ],
+   "red_flags": [],
+   "referral_criteria": [
+    "Refer non-responders to higher center after 3 months",
+    "Refer progressive acrofacial or generalized vitiligo to higher center"
+   ],
+   "complications": [],
+   "follow_up": [
+    "Height (children), weight, blood pressure and blood sugar in patients on oral corticosteroids",
+    "Complete Hemogram, Liver Function Test in patients on drugs such as Azathioprine, Methotrexate"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "Avoid prolonged use of topical treatment in limited stable/slowly progressive vitiligo",
+    "Clobetasol propionate NOT to be used"
+   ]
+  }
+ ]
+}

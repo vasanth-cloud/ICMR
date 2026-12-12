@@ -1,0 +1,109 @@
+{
+ "page_id": "b081fa842a3d38b5",
+ "doc_title": "Thermal Care",
+ "specialty": "Neonatology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568617_thermal_care_newborn.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Hypothermia in newborns",
+   "icd10": "P81.8",
+   "synonyms": [],
+   "patient_groups": [
+    "Neonates",
+    "Low birth weight (LBW) infants",
+    "Preterms"
+   ],
+   "definition": "Low body temperature in newborns that increases mortality and requires maintenance of the warm chain.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [
+    "Mild hypothermia: 36 °C - 36.4 °C",
+    "Moderate hypothermia: 32 °C - 35.9 °C",
+    "Severe hypothermia: <32 °C"
+   ],
+   "investigations": [
+    {
+     "name": "Temperature measurement",
+     "purpose": "Mandatory using a standard digital thermometer placed in the axilla parallel to trunk to diagnose hypothermia"
+    },
+    {
+     "name": "Blood sugar",
+     "purpose": "Check if <45 mg/dL in moderate hypothermia"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Vitamin K",
+     "dose": "",
+     "route": "Inj",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Severe hypothermia",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Ensure room temperature 25-28 °C for mild hypothermia",
+    "Provide skin-to-skin (STS) contact",
+    "Continue breastfeeding",
+    "Nurse under radiant warmer if sick or if moderate/severe hypothermia",
+    "Nurse under radiant warmer in servo mode with temperature probe attached to neonate for moderate hypothermia",
+    "Start O2 if SpO2 <91%",
+    "Make nil per oral for severe hypothermia",
+    "Start IV fluids"
+   ],
+   "management_steps": [
+    "Check for possible cause of hypothermia",
+    "Assess for risk factors and clinical features of sepsis",
+    "Check room temperature",
+    "Recheck temperature in 1 hour for mild hypothermia",
+    "Recheck temperature every 15 minutes till it normalizes in moderate hypothermia"
+   ],
+   "red_flags": [
+    "Shock",
+    "Respiratory failure"
+   ],
+   "referral_criteria": [
+    "Refer to higher centre if develops shock or respiratory failure"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Hyperthermia in newborns",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Elevated body temperature due to high environmental temperature and/or overclothing.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "Move to cooler environment",
+    "Decrease clothing",
+    "Ensure adequate breastfeeding and check weight loss",
+    "If still hyperthermic, seek further evaluation"
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "page_id": "ee71cbe75d6b538d",
+ "doc_title": "Post Asphyxial Management of Neonates",
+ "specialty": "Neonatology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568619_post_asphyxial.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Hypoxic-ischemic encephalopathy",
+   "icd10": "P21.0",
+   "synonyms": [
+    "Post Asphyxial Management of Neonates",
+    "HIE"
+   ],
+   "patient_groups": [
+    "Neonates"
+   ],
+   "definition": "Post-asphyxial management and therapeutic hypothermia protocols for neonates.",
+   "symptoms": [
+    "Lethargy",
+    "Coma",
+    "Irritability",
+    "Absent spontaneous movements",
+    "Abnormal movements (limb jerks, cycling, swimming, chewing, sucking movements which are persistent and monotonous)",
+    "Respiratory distress"
+   ],
+   "clinical_signs": [
+    "Absent Suck and Moro's reflex",
+    "Features of shock",
+    "Decreased muscle tone"
+   ],
+   "risk_factors": [
+    "Placental abruption",
+    "Uterine rupture",
+    "Cord prolapse"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "pH <7 or base excess >=16 on cord or arterial blood gas done within 1 h of life",
+    "Apgar score < 5 at 10 minutes or at least 10 min of PPV",
+    "Gestational age >= 36 weeks",
+    "Birth weight >= 1800g",
+    "Age < 6 hrs old",
+    "Admission temperature 36-37.4 0C"
+   ],
+   "severity_classification": [
+    "No HIE or Mild HIE",
+    "Moderate to Severe HIE"
+   ],
+   "investigations": [
+    {
+     "name": "Temperature",
+     "purpose": "Check vitals"
+    },
+    {
+     "name": "Heart rate",
+     "purpose": "Check vitals"
+    },
+    {
+     "name": "Respiratory rate",
+     "purpose": "Check vitals"
+    },
+    {
+     "name": "Oxygen saturation (SpO2)",
+     "purpose": "Check vitals"
+    },
+    {
+     "name": "Capillary refill time",
+     "purpose": "Check vitals"
+    },
+    {
+     "name": "Blood glucose",
+     "purpose": "Check blood glucose and target 50-125 mg/dL"
+    },
+    {
+     "name": "Cord or arterial blood gas",
+     "purpose": "Assess pH and base excess within 1 h of life"
+    },
+    {
+     "name": "Continuous rectal temperature",
+     "purpose": "Monitoring required from initiation until 8 hrs after rewarming during therapeutic hypothermia"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "dextrose",
+     "dose": "10% at 60 mL/kg/day",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Supportive treatment for asphyxiated neonates",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Secure airway",
+    "Start O2 by prongs/ hood if SpO2 <91%",
+    "Maintain normal temperature; avoid hyperthermia",
+    "Initiate whole body cooling using a servo-controlled mattress / phase-change material (PCM) based device / ice or gel packs",
+    "Ensure presence of nurse in 1:1 ratio for the neonate being cooled if using gel or ice packs/PCM",
+    "Initiate feeds once vitals are stable",
+    "Switch to breastfeeding as early as possible",
+    "Shift to mother's side",
+    "Initiate breastfeeding",
+    "Skin-to-skin contact"
+   ],
+   "management_steps": [
+    "Assess for moderate to severe HIE based on lethargy/coma with seizures, decreased muscle tone, or absent/weak suck or Moro's reflex.",
+    "Check vitals and blood glucose.",
+    "Provide supportive treatment including securing airway, administering O2 if SpO2 <91%, starting IV 10% dextrose at 60 mL/kg/day, maintaining normal temperature, and targeting blood glucose of 50-125 mg/dL.",
+    "Initiate whole body cooling if criteria for moderate to severe HIE and therapeutic hypothermia are fulfilled."
+   ],
+   "red_flags": [
+    "SpO2 <91%",
+    "Infant has seizures",
+    "Respiratory distress persists",
+    "Features of shock"
+   ],
+   "referral_criteria": [
+    "Refer to higher centre if written protocol and facility for therapeutic hypothermia and level-3 intensive care are not available",
+    "If any value is abnormal, follow appropriate STW for Neonatal Triage"
+   ],
+   "complications": [
+    "Hypoxic-ischemic encephalopathy"
+   ],
+   "follow_up": [
+    "Continue monitoring for 24hrs",
+    "Observe every 15 minutes for 1 hour for mild/no HIE",
+    "Target rectal temperature of 33-34 deg C",
+    "Induction: aim to attain target temperature in the first 30 minutes",
+    "Maintenance: continue to maintain target temperature for 72 hrs after initiation",
+    "Rewarming: increase rectal temperature to 36.5 deg C over 6-12 hrs, at a rate <= 0.5 deg C per hour"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "Maintain normal temperature; avoid hyperthermia"
+   ]
+  }
+ ]
+}

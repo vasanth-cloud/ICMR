@@ -1,0 +1,103 @@
+{
+ "page_id": "994359262ad3896b",
+ "doc_title": "Acute Rheumatic Fever",
+ "specialty": "Pediatric Cardiology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651147_1_acute_rheumatic_fever.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Acute Rheumatic Fever",
+   "icd10": "I01.9",
+   "synonyms": [],
+   "patient_groups": [
+    "School going children (5-15 years age)"
+   ],
+   "definition": "Rheumatic fever is an acute, nonsuppurative inflammatory disease complicating untreated or partially treated Group A Streptococcus pharyngitis.",
+   "symptoms": [
+    "Migratory arthritis in large joints",
+    "Quasipurposive, involuntary movements with emotional lability",
+    "Polyarthralgia",
+    "Monoarthralgia",
+    "Fever"
+   ],
+   "clinical_signs": [
+    "Tachycardia",
+    "Dyspnoea",
+    "Heart Failure",
+    "Murmur on auscultation",
+    "Multiple joints involvement with exquisite tenderness, redness, and swelling",
+    "Chorea affecting fine motor movement like handwriting",
+    "Transient pink macule with fading centre known as erythema marginatum",
+    "Painless, pea-sized, hard subcutaneous nodules on extensor surfaces"
+   ],
+   "risk_factors": [
+    "Overcrowding",
+    "Poor orodental and personal hygiene",
+    "Limited access to healthcare",
+    "School going children aged 5-15 years"
+   ],
+   "differential_diagnoses": [
+    "Pediatric autoimmune neuropsychiatric disorders (PANDAS)",
+    "Post streptococcal reactive arthritis (PSRA)",
+    "Juvenile rheumatoid arthritis",
+    "Infective endocarditis"
+   ],
+   "diagnostic_criteria": [
+    "Initial ARF: 2 major or 1 major plus 2 minor criteria",
+    "Recurrent ARF: 2 major or 1 major and 2 minor or 3 minor criteria",
+    "Recurrent ARF in RHD: 2 minor with no major criteria needed",
+    "Essential criteria: Throat culture or antigen positive for streptococcal sore throat OR elevated ASO titers (>320 U)"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "TLC, DLC",
+     "purpose": "Essential laboratory investigation"
+    },
+    {
+     "name": "ESR, CRP",
+     "purpose": "Essential laboratory investigation"
+    },
+    {
+     "name": "ECG (12 lead)",
+     "purpose": "Essential laboratory investigation"
+    },
+    {
+     "name": "Chest X ray",
+     "purpose": "Essential laboratory investigation"
+    },
+    {
+     "name": "Anti-streptolysin O",
+     "purpose": "Essential laboratory investigation"
+    },
+    {
+     "name": "Echocardiogram",
+     "purpose": "Essential laboratory investigation"
+    },
+    {
+     "name": "Throat swab antigen",
+     "purpose": "Optional laboratory investigation"
+    },
+    {
+     "name": "Throat swab culture",
+     "purpose": "Optional laboratory investigation"
+    },
+    {
+     "name": "Anti DNAse-B",
+     "purpose": "Optional laboratory investigation"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [
+    "Rheumatic heart disease"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

@@ -1,0 +1,183 @@
+{
+ "page_id": "edbffbfdc2d1840e",
+ "doc_title": "Male infertility",
+ "specialty": "Urology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1765885318_maleinfertility2.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Male infertility",
+   "icd10": "GB04",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Inability to conceive even after one year of regular unprotected intercourse.",
+   "symptoms": [
+    "Inability to conceive"
+   ],
+   "clinical_signs": [
+    "Body habitus (obesity, Klinefelter’s)",
+    "Secondary sexual characters",
+    "Gynecomastia",
+    "Hypospadias",
+    "Epispadias",
+    "Chordee",
+    "Testicular volume, consistency, masses, contours abnormalities",
+    "Epididymal flat, turgid, nodularity",
+    "Vas deferens absent, thickened, or beaded",
+    "Varicocele",
+    "Inguinal or scrotal scar",
+    "Rectal examination: cyst, dilated seminal vesicles"
+   ],
+   "risk_factors": [
+    "Smoking",
+    "Tobacco",
+    "Alcohol",
+    "Caffeine",
+    "Drug abuse",
+    "Anabolic steroids",
+    "Exposure to environmental toxins (pesticides, herbicides, chronic heat and radiation, sauna bath, tight non cotton undergarments, laptops & mobile phone)",
+    "History of chemotherapy or radiotherapy"
+   ],
+   "differential_diagnoses": [
+    "Female factor infertility",
+    "Unconsummation",
+    "Sexual dysfunction",
+    "Anatomic abnormalities"
+   ],
+   "diagnostic_criteria": [
+    "At least 2 samples 2-4 weeks apart",
+    "Abstinence of 1-3 days",
+    "WHO Semen criteria (2021, 6th edition): Volume 1.4 (1.3 - 1.5 mL), Total count 39 (35-40), Total motility 42 % (40-43), Progressive motility 30 % (29-31), Immotile sperms 20% (19-20), Vitality 54% (50-56), Morphology 4% (3.9-4)"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Semen analysis",
+     "purpose": "Essential baseline evaluation (at least 2 samples 2-4 weeks apart)"
+    },
+    {
+     "name": "Hormonal assay",
+     "purpose": "Serum FSH, LH, Prolactin, Testosterone, Estradiol, T/E ratio"
+    },
+    {
+     "name": "Extended testing",
+     "purpose": "SDF (sperm DNA fragmentation) test, ROS (reactive oxygen species)"
+    },
+    {
+     "name": "Genetic studies",
+     "purpose": "Karyotyping, Y chromosome micro deletion, CFTR mutation in Congenital absence of Vas deferens"
+    },
+    {
+     "name": "Culture",
+     "purpose": "Urine, Semen, Prostatic fluid"
+    },
+    {
+     "name": "Antisperm antibodies",
+     "purpose": "Check for immunological factors"
+    },
+    {
+     "name": "Viability assay and Sperm function tests",
+     "purpose": "Assess sperm quality"
+    },
+    {
+     "name": "Scrotal USG & doppler and TRUS",
+     "purpose": "Anatomical imaging"
+    },
+    {
+     "name": "Testicular biopsy",
+     "purpose": "Multiple bilateral biopsies preferably in a center with facility for cryopreservation"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Establish Infection",
+     "patient_group": "",
+     "notes": "Antibiotics"
+    },
+    {
+     "drug": "Clomiphene",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Idiopathic oligo-astheno-teratospermia",
+     "patient_group": "",
+     "notes": "Empirical Medical Rx"
+    },
+    {
+     "drug": "Tamoxifen",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Idiopathic oligo-astheno-teratospermia",
+     "patient_group": "",
+     "notes": "Empirical Medical Rx"
+    },
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Idiopathic oligo-astheno-teratospermia",
+     "patient_group": "",
+     "notes": "Empirical Medical Rx using HCG, aromatase inhibitors, antioxidants"
+    }
+   ],
+   "non_drug_management": [
+    "Management of reversible nonsurgical causes and surgical causes i.e. varicocoele",
+    "Varicocelectomy",
+    "Microsurgical VVA (Vaso vasostomy)",
+    "Microsurgical VEA (Vasoepididymal Anastomosis)",
+    "TURED (Trans Urethral Resection of Ejaculatory Duct)",
+    "Sperm retrieval techniques (PESA, TESE)",
+    "Cryopreservation and sperm banking",
+    "Assisted Reproductive Techniques (AIH, AID, IUI, IVF-ET, ICSI)"
+   ],
+   "management_steps": [
+    "Both partners must be examined simultaneously.",
+    "Ensure marriage is consummated and couple has frequent timed intercourse with the knowledge of ovulatory cycle.",
+    "Perform history and physical examination.",
+    "Evaluate female partner by a gynecologist.",
+    "For abnormal semen report, manage reversible nonsurgical causes and surgical causes like varicocele.",
+    "Encourage preventive measures and healthy lifestyle: nutritious diet, regular physical exercise, avoid stress, use of antioxidants and vitamins.",
+    "Refer for further evaluation to district or tertiary hospital if required."
+   ],
+   "red_flags": [
+    "Inability to conceive even after one year of regular unprotected intercourse",
+    "Female age >35 years",
+    "Family history of infertility",
+    "Very anxious couples",
+    "Signs of pituitary tumors, adrenal tumors, testicular cancer, GUTB, CKD, hypogonadism"
+   ],
+   "referral_criteria": [
+    "Refer for further evaluation to district or tertiary hospital",
+    "Refer for Assisted Reproductive Technique (IUI/IVF/ICSI)"
+   ],
+   "complications": [
+    "Social and psychological adverse effects"
+   ],
+   "follow_up": [
+    "Follow up based on specific condition and treatment response as decided by treating physician"
+   ],
+   "prevention": [
+    "Avoid gonadotoxins, gonadotoxic drugs, smoking, tobacco, chronic heat, excess use of mobiles",
+    "Encourage healthy lifestyle: nutritious diet, regular physical exercise, avoid stress, use of antioxidants and vitamins (Vit. C, Vit. E, Zinc)"
+   ],
+   "dos_and_donts": [
+    "Never miss examining the male partner in a case of infertile couple",
+    "Avoid gonadotoxins, gonadotoxic drugs, smoking, tobacco, chronic heat, excess use of mobiles"
+   ]
+  }
+ ]
+}

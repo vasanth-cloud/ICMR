@@ -1,0 +1,78 @@
+{
+ "page_id": "7600c770e3cca93d",
+ "doc_title": "Constipation",
+ "specialty": "Paediatric Surgery",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569368_constipation.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Constipation",
+   "icd10": "K59.0",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Decreased frequency of bowel motions, passage of hard or large stools, and painful bowel motions with difficulty in pushing out.",
+   "symptoms": [
+    "Fewer than three complete stools per week",
+    "Passage of hard or large stools",
+    "Painful bowel motions with difficulty in pushing out",
+    "Distress on stooling",
+    "Bleeding or straining",
+    "Poor appetite",
+    "Waxing and waning of abdominal pain with passage of stools",
+    "Previous or current anal fissure",
+    "Retentive posturing, straight legged, tiptoed"
+   ],
+   "clinical_signs": [
+    "Abdominal distension",
+    "Absent or ectopic anal opening",
+    "Overflow soiling",
+    "Thick, sticky, or dry stools",
+    "Rabbit droppings stools",
+    "Large infrequent stools that can block toilet",
+    "Abnormal perineal appearance, position, or patency",
+    "Gross abdominal distension",
+    "Spine, lumbosacral, or gluteal abnormalities such as sacral agenesis, discoloured skin, naevi, sinus, hairy patch, lipoma, or central pit",
+    "Lower limb deformity such as talipes",
+    "Abnormal neuromuscular signs",
+    "Abnormal reflexes"
+   ],
+   "risk_factors": [
+    "Changes in infant formula, weaning, insufficient fluid intake",
+    "Bottle fed or change of diet",
+    "Poor fibre diet",
+    "Timing of potty/toilet training"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [
+    "Constipation reported from birth or first few weeks of life",
+    "Failure to pass meconium/delay more than 48 hours after birth in term baby",
+    "All abnormal location or calibre of anal opening",
+    "Ribbon stools",
+    "Previously unknown/undiagnosed weakness in legs, locomotor delay, signs of hypothyroidism",
+    "Abdominal distension with vomiting"
+   ],
+   "referral_criteria": [
+    "Not responding to stool softeners or enema",
+    "Refer to higher center for contrast enema"
+   ],
+   "complications": [
+    "Fecaloma",
+    "Anal fissure"
+   ],
+   "follow_up": [],
+   "prevention": [
+    "Proper toilet training",
+    "Adequate liquids and fibre in diet"
+   ],
+   "dos_and_donts": [
+    "Keep a high threshold for invasive procedures"
+   ]
+  }
+ ]
+}

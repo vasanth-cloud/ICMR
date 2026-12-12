@@ -1,0 +1,322 @@
+{
+ "page_id": "d6bd79fbc81cc2d6",
+ "doc_title": "Lung Cancer",
+ "specialty": "Oncology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568902_lung_cancer.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Lung Cancer",
+   "icd10": "C34.90",
+   "synonyms": [
+    "Non Small Cell Lung Carcinoma",
+    "Small Cell Lung Carcinoma"
+   ],
+   "patient_groups": [
+    "Adults"
+   ],
+   "definition": "Malignant tumor of the lung characterized by pulmonary and systemic manifestations requiring multi-modality evaluation and staging.",
+   "symptoms": [
+    "Cough",
+    "Chest pain",
+    "Hemoptysis",
+    "Hoarseness",
+    "Breathlessness",
+    "Non resolving pneumonia",
+    "Mass lesion",
+    "Symptoms persist even after treating pneumonia"
+   ],
+   "clinical_signs": [
+    "Palpable lymph nodes",
+    "Chest wall tenderness",
+    "Skeletal tenderness",
+    "Pleural effusion"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "CXR",
+     "purpose": "Initial evaluation"
+    },
+    {
+     "name": "Sputum cytology",
+     "purpose": "Initial evaluation"
+    },
+    {
+     "name": "Pulmonary function tests",
+     "purpose": "Assess pulmonary reserve"
+    },
+    {
+     "name": "CECT thorax and abdomen",
+     "purpose": "Staging and assessment"
+    },
+    {
+     "name": "PET CT and MRI brain",
+     "purpose": "Metastatic workup"
+    },
+    {
+     "name": "Pleural fluid cytology",
+     "purpose": "Diagnostic confirmation"
+    },
+    {
+     "name": "Pleural biopsy",
+     "purpose": "Diagnostic confirmation"
+    },
+    {
+     "name": "Cervical lymph node aspiration cytology / biopsy",
+     "purpose": "Diagnostic confirmation"
+    },
+    {
+     "name": "Histopathology",
+     "purpose": "Pathology assessment"
+    },
+    {
+     "name": "Immunohistochemistry",
+     "purpose": "Pathology assessment"
+    },
+    {
+     "name": "Molecular tests for adenocarcinoma: EGFR, ALK, ROS-1",
+     "purpose": "Molecular analysis"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "carboplatin",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Small cell lung cancer metastatic disease",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "etoposide",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Small cell lung cancer metastatic disease",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "osimertinib",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "adjuvant / first-line",
+     "indication": "EGFR mutation positive",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "gefitinib",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "EGFR mutation positive",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "afatinib",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "EGFR mutation positive",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "erlotinib",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "EGFR mutation positive",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "dacomitinib",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "EGFR mutation positive",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "morphine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Pain management",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "tramadol",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Pain management",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "oxycodone",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Pain management",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "paracetamol",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Pain management",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "pemetrexed",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Chemotherapy doublet",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "paclitaxel",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Chemotherapy doublet",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "gemcitabine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Chemotherapy doublet",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "nivolumab",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Immune checkpoint inhibitor",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "atezolizumab",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Immune checkpoint inhibitor",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "pembrolizumab",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Immune checkpoint inhibitor",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ipilimumab",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Immune checkpoint inhibitor",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Symptomatic and supportive care",
+    "Radiotherapy",
+    "Prophylactic cranial irradiation",
+    "Lung resection- lobectomy with SMLND",
+    "SBRT/ RFA",
+    "Concurrent CT + RT",
+    "Palliative radiation",
+    "Bisphosphonates for bone metastases",
+    "Cough suppressants",
+    "Treatment of chronic obstructive pulmonary disease",
+    "Treatment of anemia, anorexia, electrolyte abnormalities"
+   ],
+   "management_steps": [
+    "Obtain diagnostic investigations before starting empirical ATT.",
+    "Perform clinical examination and initial evaluation including CXR and pulmonary reserve tests.",
+    "Perform CECT thorax and abdomen for initial staging.",
+    "Conduct metastatic workup with PET-CT scan and MRI brain.",
+    "Obtain tissue for pathology assessment and molecular testing.",
+    "Evaluate and manage by multidisciplinary team of oncology experts."
+   ],
+   "red_flags": [
+    "Hemoptysis",
+    "Hoarseness",
+    "Breathlessness",
+    "Bone metastases symptoms"
+   ],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "All lung shadows are not tuberculosis ! Obtain diagnostic investigations before starting empirical ATT !",
+    "Keep a high threshold for invasive procedures."
+   ]
+  }
+ ]
+}

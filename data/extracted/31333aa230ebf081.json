@@ -1,0 +1,119 @@
+{
+ "page_id": "31333aa230ebf081",
+ "doc_title": "1733131852_stw_vol_4_2024",
+ "specialty": "STWs Volume IV",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1733131852_stw_vol_4_2024.pdf",
+ "page_no": 37,
+ "conditions": [
+  {
+   "name": "Open fractures",
+   "icd10": "S82.891B",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "A fracture is considered open when there is communication between the fracture and/or the fracture hematoma and the external environment.",
+   "symptoms": [],
+   "clinical_signs": [
+    "Pain on passive stretching",
+    "Pallor",
+    "Paraesthesia",
+    "Paralysis",
+    "Pulselessness"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "cefuroxime",
+     "dose": "1.5 gm",
+     "route": "",
+     "frequency": "3 doses 8 hours apart",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Early administration of antibiotics for open fractures",
+     "patient_group": "",
+     "notes": "Single most important factor in reducing infection rate - ideally within 1 hour of injury"
+    },
+    {
+     "drug": "gentamycin",
+     "dose": "5 mg/kg",
+     "route": "",
+     "frequency": "every 24 hours",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Type III open fractures",
+     "patient_group": "",
+     "notes": "Duration - 3 days after wound closure"
+    },
+    {
+     "drug": "metronidazole",
+     "dose": "500 mg",
+     "route": "IV",
+     "frequency": "every 8 hours",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Potential soil contamination",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Aspirin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Prolonged immobilisation",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Diclofenac",
+     "dose": "single dose",
+     "route": "IV/IM",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Analgesia at primary centre",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Apply local pressure for obvious bleed",
+    "Pack the wound if bleeding does not stop",
+    "Remove gross contamination with gentle saline wash",
+    "Cover with saline gauze",
+    "Reduction, realignment, splintage",
+    "Irrigation with normal saline using low to medium pressure",
+    "Rule of 3 for irrigation volume (Type 1 - 3L; Type 2 - 6L; Type 3 - 9L)",
+    "Debride all devitalized structures - skin, muscle, bones",
+    "Fracture stabilization with fresh instruments",
+    "Early internal fixation with definitive skin cover for Grade I to IIIA",
+    "Provisional stabilization of fracture with wound management for Grade IIIA and IIIB when definitive skin cover is not possible",
+    "Primary closure of Type I, Type II and a few selected Type IIIA fractures",
+    "Definitve soft tissue closure or coverage within 72 hours of injury",
+    "External fixation or IM nailing depending on fracture type and stability",
+    "Intravenous fluid (Ringer's Lactate) started"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Obvious bleed",
+    "Compartment syndrome signs (pain on passive stretching, pallor, paraesthesia, paralysis, pulselessness)"
+   ],
+   "referral_criteria": [
+    "Urgent referral to higher centre for immediate fasciotomy if compartment syndrome is suspected",
+    "Refer to secondary centre for GA Type I to III A",
+    "Refer to tertiary centre for GA Type III B and III C"
+   ],
+   "complications": [],
+   "follow_up": [
+    "Look for signs of DVT and embolism"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

@@ -1,0 +1,232 @@
+{
+ "page_id": "9a8fb16530627147",
+ "doc_title": "Adult Tubercular Meningitis",
+ "specialty": "Adult Extrapulmonary Tuberculosis",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964688_6_adult_tbm_21032022.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Adult Tubercular Meningitis",
+   "icd10": "A17.0",
+   "synonyms": [
+    "TBM"
+   ],
+   "patient_groups": [
+    "Adults"
+   ],
+   "definition": "Tubercular infection of the meninges affecting the central nervous system.",
+   "symptoms": [
+    "Fever",
+    "Headache",
+    "Vomiting",
+    "Altered sensorium",
+    "Cranial nerve palsy",
+    "Hemiparesis/any limb weakness",
+    "Seizures",
+    "Neck pain and stiffness",
+    "Constitutional symptoms"
+   ],
+   "clinical_signs": [
+    "Neck rigidity",
+    "Kernig’s sign",
+    "Papilledema"
+   ],
+   "risk_factors": [
+    "Active TB elsewhere",
+    "Past history of TB & ATT",
+    "Contact with TB patient",
+    "HIV seropositivity",
+    "Low socio-economic status",
+    "High endemic area"
+   ],
+   "differential_diagnoses": [
+    "Pyogenic meningitis",
+    "Fungal meningitis",
+    "Viral meningitis",
+    "Cryptococcal meningitis",
+    "Carcinomatous meningitis"
+   ],
+   "diagnostic_criteria": [
+    "CSF cell count usually <500 with lymphocytic predominance",
+    "CSF high protein",
+    "CSF low sugar",
+    "Positive AFB smear & culture or NAAT"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "CBC, ESR, CRP",
+     "purpose": "Laboratory evaluation"
+    },
+    {
+     "name": "LFT, RFT, Electrolytes",
+     "purpose": "Laboratory evaluation"
+    },
+    {
+     "name": "Blood sugar, HIV",
+     "purpose": "Laboratory evaluation"
+    },
+    {
+     "name": "Chest X Ray- PA view",
+     "purpose": "Laboratory evaluation"
+    },
+    {
+     "name": "USG whole abdomen",
+     "purpose": "Laboratory evaluation"
+    },
+    {
+     "name": "Mantoux",
+     "purpose": "Optional evaluation"
+    },
+    {
+     "name": "NCCT/CECT head",
+     "purpose": "Preferred as initial neuroimaging investigation"
+    },
+    {
+     "name": "MRI brain and spine",
+     "purpose": "In selective cases"
+    },
+    {
+     "name": "CSF analysis",
+     "purpose": "Essential cell count, protein, sugar, NAAT, Gram stain, bacterial culture, AFB stain, culture/sensitivity, India Ink, cryptococcal antigen"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "isoniazid",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Intensive Phase and Continuation phase of anti-tubercular treatment",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "rifampicin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Intensive Phase and Continuation phase of anti-tubercular treatment",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "pyrazinamide",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Intensive Phase and Continuation phase of anti-tubercular treatment",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ethambutol",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Intensive Phase of anti-tubercular treatment",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "streptomycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Intensive Phase alternative of anti-tubercular treatment",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "dexamethasone",
+     "dose": "0.4 mg/kg/day",
+     "route": "IV",
+     "frequency": "in 3-4 divided doses",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "During hospital stay",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "dexamethasone",
+     "dose": "0.4 mg/kg/day",
+     "route": "oral",
+     "frequency": "in divided doses",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Alternative if IV not feasible",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "prednisolone",
+     "dose": "1 mg/kg/day",
+     "route": "oral",
+     "frequency": "single morning dose",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Alternative steroid therapy",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Refer to a centre where facility of evaluation (at least Lumbar puncture & CT scan) is available",
+    "Discharge on oral steroids on tapering doses for a total duration of 8-12 weeks"
+   ],
+   "management_steps": [
+    "Suspend TBM based on clinical features and history.",
+    "Perform clinical history, examination, and laboratory evaluations.",
+    "Perform NCCT/CECT head prior to lumbar puncture in presence of papilledema and/or focal deficits.",
+    "Send mandatory CSF analysis for essential analysis.",
+    "Administer intensive phase anti-tubercular treatment for 2 months of RHZE or RHZS.",
+    "Administer continuation phase anti-tubercular treatment with 3 drugs (RHZ) for at least 10 months.",
+    "Administer steroids as Dexamethasone or Prednisolone during hospital stay and taper upon discharge."
+   ],
+   "red_flags": [
+    "Worsening of headache with vomitings and/or altered sensorium",
+    "Vision loss in one or both eyes with or without headache",
+    "Development of paraparesis or quadriplegia with/without sensory disturbances, bladder involvement",
+    "Back pain and/or weakness in one/both lower limbs/ bladder/ bowel disturbances",
+    "Seizures, new onset focal deficits",
+    "Sudden onset weakness of one half of body, new onset confusion"
+   ],
+   "referral_criteria": [
+    "Refer to a centre where facility of evaluation (at least Lumbar puncture & CT scan) is available."
+   ],
+   "complications": [
+    "Hydrocephalus and raised ICP",
+    "Optico-chiasmatic arachnoiditis",
+    "Myelitis and or arachnoiditis",
+    "Epidural abscess/Pott’s spine",
+    "Tuberculoma",
+    "Seizures",
+    "Cerebral infarction and stroke",
+    "Hyponatremia, SIADH"
+   ],
+   "follow_up": [
+    "Regular follow up is essential every month for at least first 3 months & can be increased thereafter till treatment is stopped",
+    "Monitor liver function tests & any other features of drug toxicity",
+    "Observe for clinical improvement or any deterioration",
+    "Closely observe for development of any complications"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "Prudent to perform CT head prior to CSF in presence of papilledema & /or focal deficits",
+    "A negative NAAT result does not rule out TBM",
+    "Delaying work up for meningitis is not recommended"
+   ]
+  }
+ ]
+}

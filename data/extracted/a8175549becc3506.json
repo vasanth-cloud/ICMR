@@ -1,0 +1,149 @@
+{
+ "page_id": "a8175549becc3506",
+ "doc_title": "Hyponatremia",
+ "specialty": "Endocrinology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567243_approach_to_hyponatremia.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Hyponatremia",
+   "icd10": "E87.1",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Serum sodium less than 125 mmol/L defines severe hyponatremia.",
+   "symptoms": [
+    "Headache",
+    "Irritability",
+    "Difficulty in concentration",
+    "Altered mood",
+    "Depression",
+    "Vomiting",
+    "Seizures",
+    "Obtundation",
+    "Coma",
+    "Respiratory distress",
+    "Unstable gait",
+    "Falls"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Renal failure",
+    "Nephrotic syndrome",
+    "Cirrhosis",
+    "Cardiac failure",
+    "Diuretic excess",
+    "Mineralocorticoid deficiency",
+    "Salt losing deficiency",
+    "Bicarbonaturia with renal tubal acidosis and metabolic alkalosis",
+    "Ketonuria",
+    "Osmotic diuresis",
+    "Cerebral salt wasting syndrome",
+    "Vomiting",
+    "Diarrhea",
+    "Third spacing of fluids",
+    "Burns",
+    "Pancreatitis",
+    "Trauma",
+    "Glucocorticoid deficiency",
+    "Hypothyroidism",
+    "Stress",
+    "Drugs",
+    "SIADH"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Is Hyponatremia severe? (<125 mmol/L)",
+    "Acute < 48 hours",
+    "Chronic/Unknown (> 48 hours)"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Urinary sodium",
+     "purpose": "Assessment of volume status and renal vs extrarenal losses"
+    },
+    {
+     "name": "Serum Na",
+     "purpose": "Monitoring correction rate and target sodium levels"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "sodium chloride",
+     "dose": "1-2 ml/kg/hr",
+     "route": "IV",
+     "frequency": "continuous",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Severe acute hyponatremia (< 48 hours)",
+     "patient_group": "",
+     "notes": "Emergency correction with hypertonic 3% saline until safe Na target to a total 4-6 mM"
+    },
+    {
+     "drug": "sodium chloride",
+     "dose": "0.5-1 ml/kg/hour",
+     "route": "IV",
+     "frequency": "continuous",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Chronic/Unknown (> 48 hours) hyponatremia",
+     "patient_group": "",
+     "notes": "Correction not > 8-10 mM within first 24 hours"
+    },
+    {
+     "drug": "tolvaptan",
+     "dose": "15 mg on day one and then 30-60 mg per day",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "If serum Na remains below 135 or rise is less than 5 mmol per 24 hours",
+     "patient_group": "",
+     "notes": "6-8 hourly monitoring of serum Na to be done"
+    },
+    {
+     "drug": "sodium chloride",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Hypovolemic hyponatremia",
+     "patient_group": "",
+     "notes": "Intravenous hydration with isotonic normal saline"
+    }
+   ],
+   "non_drug_management": [
+    "Restrict fluid intake to 500-1000 ml/ 24 hour",
+    "Treatment of underlying disease in hypervolemic hyponatremia"
+   ],
+   "management_steps": [
+    "Assess ECF Volume status.",
+    "Determine if hyponatremia is severe (<125 mmol/L).",
+    "Assess duration as acute (< 48 hours) or chronic (> 48 hours).",
+    "Administer hypertonic 3% saline for severe cases targeting a modest increase to alleviate symptoms.",
+    "Restrict fluid intake to 500-1000 ml/ 24 hour if urgent intervention is unnecessary."
+   ],
+   "red_flags": [
+    "Vomiting",
+    "Seizures",
+    "Obtundation",
+    "Coma",
+    "Respiratory distress",
+    "Unstable gait/ falls"
+   ],
+   "referral_criteria": [],
+   "complications": [
+    "Central pontine myelinolysis from rapid correction of sodium"
+   ],
+   "follow_up": [
+    "6-8 hourly monitoring of serum Na to be done"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "Keep a high threshold for invasive procedures",
+    "Rapid correction of sodium is not advisable as it may lead to central pontine myelinolysis"
+   ]
+  }
+ ]
+}

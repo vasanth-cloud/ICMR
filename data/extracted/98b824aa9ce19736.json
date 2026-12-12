@@ -1,0 +1,164 @@
+{
+ "page_id": "98b824aa9ce19736",
+ "doc_title": "Gastrointestinal Bleed Part B",
+ "specialty": "Gastroenterology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567564_gastrointestinal_bleed_part_b.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Acute Gastrointestinal Bleed",
+   "icd10": "K92.2",
+   "synonyms": [],
+   "patient_groups": [
+    "adults",
+    "elderly patients"
+   ],
+   "definition": "Standard Treatment Workflow for acute gastrointestinal bleed in adults.",
+   "symptoms": [
+    "hematochezia",
+    "melena",
+    "hematemesis"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [
+    "portal hypertension",
+    "gastric or duodenal ulcer",
+    "infectious etiology"
+   ],
+   "differential_diagnoses": [
+    "malignancy"
+   ],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Upper GI endoscopy",
+     "purpose": "Initial evaluation of upper gastrointestinal bleed"
+    },
+    {
+     "name": "Colonoscopy",
+     "purpose": "Evaluation of active lower GI bleeding if facility available"
+    },
+    {
+     "name": "Small bowel evaluation",
+     "purpose": "If colonoscopy is normal in lower GI bleed"
+    },
+    {
+     "name": "LFT and viral markers",
+     "purpose": "Further management in portal hypertension"
+    },
+    {
+     "name": "USG abdomen",
+     "purpose": "Further management in portal hypertension"
+    },
+    {
+     "name": "Relook endoscopy",
+     "purpose": "Done after 24 hours if index endoscopy showed active bleeding and endoscopic hemostasis was inadequate"
+    },
+    {
+     "name": "H. pylori testing",
+     "purpose": "Repeat testing at 4-6 weeks for gastric or duodenal ulcer"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Adrenaline",
+     "dose": "1:10000",
+     "route": "injection",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Ulcer with active spurt/ slow oozing/ visible vessel",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Propranolol",
+     "dose": "20 mg",
+     "route": "",
+     "frequency": "12 hourly",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Treatment at discharge for portal hypertension",
+     "patient_group": "",
+     "notes": "Increase incrementally to achieve a heart rate of 60/min unless contraindicated"
+    },
+    {
+     "drug": "Pantoprazole",
+     "dose": "40 mg",
+     "route": "",
+     "frequency": "twice a day",
+     "duration": "4 weeks",
+     "line_of_therapy": "",
+     "indication": "Treatment at discharge for gastric or duodenal ulcer",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Omeprazole",
+     "dose": "40 mg",
+     "route": "",
+     "frequency": "twice a day",
+     "duration": "4 weeks",
+     "line_of_therapy": "",
+     "indication": "Treatment at discharge for gastric or duodenal ulcer",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Aspirin",
+     "dose": "low dose",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Restarting of antiplatelets/anticoagulants after control of bleed",
+     "patient_group": "",
+     "notes": "Resume on day 1"
+    }
+   ],
+   "non_drug_management": [
+    "Variceal band ligation for esophageal varices",
+    "Sclerotherapy for esophageal varices if band ligation not feasible/available",
+    "Cyanoacrylate glue injection (0.5 - 1 mL per varix) for fundal varices",
+    "Hemoclips or thermal device (APC/electrocoagulation) for ulcer with active spurt/slow oozing/visible vessel",
+    "Prepare bowel with polyethylene glycol solution before colonoscopy",
+    "Fully covered large bore esophageal metal stent or TIPS for failure to control bleeding",
+    "Transfuse platelets if platelet count is <50000/ mm3",
+    "Consider blood transfusion in case of active bleeding"
+   ],
+   "management_steps": [
+    "In elderly patients with GI bleeding, ensure that malignancy has been ruled out.",
+    "After control of bleed, resume low dose Aspirin on day 1.",
+    "Other antiplatelets or anticoagulants may be resumed by day 3-5 after consultation with a cardiologist.",
+    "Continue oral antibiotics for a total of 10-14 days in case of infectious etiology.",
+    "Prepare bowel with polyethylene glycol solution before colonoscopy if active lower GI bleeding and facility available."
+   ],
+   "red_flags": [
+    "Active bleeding on endoscopy",
+    "Rebleeding",
+    "Failure to control bleeding"
+   ],
+   "referral_criteria": [
+    "If facility for colonoscopy not available, stabilise and refer to a centre with facility for surgery and colonoscopy.",
+    "Failure to control bleeding: refer to higher centre where surgical treatment is available.",
+    "If unidentified source on UGIE and colonoscopy, refer to higher centre.",
+    "In case of rebleeding, refer to a centre with surgery/angiography."
+   ],
+   "complications": [
+    "Rebleeding",
+    "Failure to control bleeding"
+   ],
+   "follow_up": [
+    "Repeat endoscopy and assessment for EVL after 2 weeks, continue EVL every 2 to 3 weekly till varices are eradicated.",
+    "Repeat endoscopy and H. pylori testing at 4-6 weeks and appropriate treatment."
+   ],
+   "prevention": [
+    "Plan for long term care of patients for underlying liver disease"
+   ],
+   "dos_and_donts": [
+    "Reconsider need for NSAIDs at discharge."
+   ]
+  }
+ ]
+}

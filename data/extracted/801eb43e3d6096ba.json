@@ -1,0 +1,204 @@
+{
+ "page_id": "801eb43e3d6096ba",
+ "doc_title": "Cutaneous adverse drug reactions Part A",
+ "specialty": "Dermatology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967367_cutaneous_part_a.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Cutaneous adverse drug reactions",
+   "icd10": "L27.0",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Cutaneous adverse drug reactions (cADR) are undesirable clinical manifestations to a drug, which include predictable or unanticipated side effects, with or without systemic involvement",
+   "symptoms": [
+    "Itchy rash that is symmetrically distributed and spreads rapidly",
+    "Mucosal lesions",
+    "Purpuric lesions",
+    "Skin tenderness",
+    "Bullous lesions",
+    "High grade fever",
+    "Jaundice",
+    "Decreased urine output"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [
+    "History of prior adverse drug reaction",
+    "Patients on polypharmacy",
+    "Concomitant viral infection or illnesses affecting drug metabolism or excretion"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [
+    "Mucosal lesions, purpuric lesions, skin tenderness, bullous lesions",
+    "Systemic symptoms: High grade fever, jaundice, decreased urine output"
+   ],
+   "referral_criteria": [
+    "Prompt and urgent care at a specialised centre"
+   ],
+   "complications": [
+    "Secondary infection/ sepsis"
+   ],
+   "follow_up": [],
+   "prevention": [
+    "Record on patient's medical chart",
+    "Educate",
+    "Provide allergy card"
+   ],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Fixed drug eruption",
+   "icd10": "L27.0",
+   "synonyms": [
+    "FDE"
+   ],
+   "patient_groups": [],
+   "definition": "Distinctive drug eruption: usually recur at the same site on drug re-exposure",
+   "symptoms": [
+    "Pruritus, burning, and pain"
+   ],
+   "clinical_signs": [
+    "Dusky red-violaceous plaques with or without vesiculation or bullae",
+    "Bullae, generalised, pure mucosal variants"
+   ],
+   "risk_factors": [
+    "Sulfonamides",
+    "Tetracyclines",
+    "Quinolones",
+    "NSAIDS",
+    "Dapsone",
+    "Antimalarials",
+    "Barbiturates",
+    "Nitroimidazoles"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Histopathology",
+     "purpose": "In doubtful cases"
+    },
+    {
+     "name": "Oral challenge / Provocation test",
+     "purpose": "To detect the responsible drug after resolution of symptoms"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "betamethasone",
+     "dose": "Betamethasone valerate cream BD",
+     "route": "topical",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Cutaneous lesions",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "pheniramine",
+     "dose": "25 mg",
+     "route": "oral",
+     "frequency": "BD/TID",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Itching",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "prednisolone",
+     "dose": "",
+     "route": "parenteral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Severe oral mucositis",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Withdraw the drug",
+    "Normal saline compresses for bullous/ moist/ oozy lesions",
+    "Admit the patient if the episode is generalized and severe"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [
+    "There are atypical symptoms",
+    "Uncertain diagnosis",
+    "Severe reaction (multiple lesions, bullae, severe mucosal lesions, systemic symptoms)"
+   ],
+   "complications": [],
+   "follow_up": [
+    "Review patient in 1 week"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Maculopapular/Exanthematous reactions",
+   "icd10": "L27.0",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Abrupt onset, erythematous maculopapular eruption typically starting on the trunk and spreading symmetrically to extremities",
+   "symptoms": [
+    "Pruritus",
+    "Low grade fever",
+    "Mild eosinophilia"
+   ],
+   "clinical_signs": [
+    "Erythematous maculopapular eruption",
+    "Dependent areas may have purpuric lesions"
+   ],
+   "risk_factors": [
+    "Co-trimoxazole",
+    "Cephalosporins",
+    "Anti-tubercular drugs",
+    "Aminopenicillins",
+    "Quinolones",
+    "Dapsone",
+    "NSAIDS",
+    "Anticonvulsants",
+    "Nevirapine",
+    "Abacavir",
+    "Allopurinol",
+    "Leflunomide"
+   ],
+   "differential_diagnoses": [
+    "Viral exanthem",
+    "Rickettsial rash",
+    "HIV",
+    "Kawasaki disease (in children)"
+   ],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [
+    "Mucosal involvement",
+    "Purpuric lesions",
+    "Bullous lesions",
+    "Skin tenderness",
+    "Facial/ acral edema",
+    "Erythroderma",
+    "Systemic symptoms - High grade fever, hepatitis, renal involvement, significant eosinophilia"
+   ],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

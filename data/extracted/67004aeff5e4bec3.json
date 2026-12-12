@@ -1,0 +1,502 @@
+{
+ "page_id": "67004aeff5e4bec3",
+ "doc_title": "1733131850_stw_vol_3_20222",
+ "specialty": "STWs Volume III",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1733131850_stw_vol_3_20222.pdf",
+ "page_no": 11,
+ "conditions": [
+  {
+   "name": "Impetigo",
+   "icd10": "L01",
+   "synonyms": [],
+   "patient_groups": [
+    "children"
+   ],
+   "definition": "Wet yellow brown crusts overlying red inflamed skin.",
+   "symptoms": [
+    "Wet yellow brown crusts overlying red inflamed skin"
+   ],
+   "clinical_signs": [
+    "Non bullous (NBI; commoner), bullous (BI)"
+   ],
+   "risk_factors": [
+    "scabies",
+    "atopic eczema"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "mupirocin",
+     "dose": "",
+     "route": "topical",
+     "frequency": "",
+     "duration": "5 days",
+     "line_of_therapy": "",
+     "indication": "Topical antibiotics for 5 days",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "fusidic acid",
+     "dose": "",
+     "route": "topical",
+     "frequency": "",
+     "duration": "5 days",
+     "line_of_therapy": "",
+     "indication": "Topical antibiotics for 5 days",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "framycetin",
+     "dose": "",
+     "route": "topical",
+     "frequency": "",
+     "duration": "5 days",
+     "line_of_therapy": "",
+     "indication": "Topical antibiotics for 5 days",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [
+    "Topical antibiotics for 5 days",
+    "Oral antibiotics for extensive involvement or numerous lesions, lymphadenopathy or in outbreaks to prevent transmission"
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Ecthyma",
+   "icd10": "L08",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Black thick crust (eschar) with underlying ulcer & surrounding redness & edema.",
+   "symptoms": [
+    "Black thick crust (eschar) with underlying ulcer & surrounding redness & edema"
+   ],
+   "clinical_signs": [
+    "Black thick crust (eschar) with underlying ulcer & surrounding redness & edema"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Treat with oral antibiotics for 7 days",
+     "patient_group": "",
+     "notes": "Gentle crust removal may be attempted after soakage with sterile saline; topical antibiotics over the exposed ulcer"
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [
+    "Treat with oral antibiotics for 7 days",
+    "Gentle crust removal may be attempted after soakage with sterile saline; topical antibiotics over the exposed ulcer"
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Folliculitis",
+   "icd10": "L73.9",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Hair follicle centred pustule/ papule.",
+   "symptoms": [
+    "Hair follicle centred pustule/ papule"
+   ],
+   "clinical_signs": [
+    "Hair follicle centred pustule/ papule"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [
+    "oils",
+    "chemicals",
+    "waxing",
+    "epilation",
+    "occlusive dressing"
+   ],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "paracetamol",
+     "dose": "500mg",
+     "route": "oral",
+     "frequency": "SOS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "pain relief",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ibuprofen",
+     "dose": "400mg",
+     "route": "oral",
+     "frequency": "SOS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "pain relief",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [
+    "Topical antibiotics for 5 days",
+    "Oral antibiotics for multiple lesions",
+    "Anti-inflammatory: Paracetamol 500mg/ Ibuprofen 400mg SOS for pain relief"
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Furuncle",
+   "icd10": "L02",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Painful follicle centric nodule/ pus point/ impending bulla/ ulcer with marked surrounding erythema, edema and induration.",
+   "symptoms": [
+    "Painful follicle centric nodule/ pus point/ impending bulla/ ulcer with marked surrounding erythema, edema and induration"
+   ],
+   "clinical_signs": [
+    "Painful follicle centric nodule/ pus point/ impending bulla/ ulcer with marked surrounding erythema, edema and induration"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "Oral antibiotics + Topical antibiotics to reduce contamination of surrounding skin"
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Carbuncle",
+   "icd10": "L02",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Confluence of multiple closely spaced furuncles + pus draining from multiple follicular orifices.",
+   "symptoms": [
+    "Confluence of multiple closely spaced furuncles + pus draining from multiple follicular orifices"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [
+    "uncontrolled diabetes"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [
+    "Incision and drainage/ debridement"
+   ],
+   "management_steps": [
+    "Incision and drainage/ debridement",
+    "Ancillary antibiotics if systemic inflammatory signs, associated septic phlebitis, multiple/ large abscesses, prominent cellulitis & immunocompromised state"
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Cutaneous abscess",
+   "icd10": "L02",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Painful, warm, red fluctuant skin swelling.",
+   "symptoms": [
+    "Painful, warm, red fluctuant skin swelling"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "ceftriaxone",
+     "dose": "2g",
+     "route": "IV",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "severely ill patients",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "amoxicillin-clavulanate",
+     "dose": "1.2gm",
+     "route": "IV",
+     "frequency": "TDS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "severely ill patients",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "clindamycin",
+     "dose": "600-900mg",
+     "route": "IV",
+     "frequency": "TDS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "severely ill patients, alternative",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Hospitalization and IV treatment"
+   ],
+   "management_steps": [
+    "Hospitalization and IV treatment for severely ill patients"
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Cellulitis",
+   "icd10": "L03",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Acute spreading infection of skin involving subcutaneous tissue; Painful, red, tender, diffuse swelling mostly involving the limbs.",
+   "symptoms": [
+    "Painful, red, tender, diffuse swelling mostly involving the limbs"
+   ],
+   "clinical_signs": [
+    "Acute spreading infection of skin involving subcutaneous tissue"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [
+    "Mild: Typical cellulitis/ erysipelas with no focus of purulence",
+    "Moderate: Typical cellulitis/ erysipelas with systemic signs of infection",
+    "Severe: With poor response to oral antibiotics, immunocompromised, signs of deeper infection like bullae, skin sloughing or systemic signs of infection like hypotension, or with organ dysfunction"
+   ],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "ibuprofen",
+     "dose": "400mg",
+     "route": "oral",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Mild cellulitis anti-inflammatory",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "indomethacin",
+     "dose": "75mg",
+     "route": "oral",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Mild cellulitis anti-inflammatory",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ceftriaxone",
+     "dose": "2g",
+     "route": "IV",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Moderate cellulitis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "amoxicillin-clavulanate",
+     "dose": "1.2gm",
+     "route": "IV",
+     "frequency": "TDS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Moderate cellulitis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "clindamycin",
+     "dose": "600-900mg",
+     "route": "IV",
+     "frequency": "TDS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Moderate cellulitis, allergic to penicillins",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "vancomycin",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Severe cellulitis, empiric broad spectrum",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "piperacillin",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Severe cellulitis, empiric broad spectrum",
+     "patient_group": "",
+     "notes": "combined with tazobactum"
+    }
+   ],
+   "non_drug_management": [
+    "Elevation of affected area",
+    "Treatment of predisposing factors",
+    "Surgical debridement"
+   ],
+   "management_steps": [
+    "Outpatient treatment with oral antibiotics for mild cases",
+    "Hospitalization and parenteral antibiotics for moderate cases",
+    "Empiric broad spectrum IV antibiotic coverage and surgical debridement for severe cases"
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Erysipelas",
+   "icd10": "A46",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "A more superficial, bright red, edematous, painful area with a clear demarcated edge.",
+   "symptoms": [
+    "bright red, edematous, painful area"
+   ],
+   "clinical_signs": [
+    "clear demarcated edge",
+    "lymphangitis and lymphadenopathy"
+   ],
+   "risk_factors": [
+    "broken skin/ portal of entry"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "Outpatient treatment with oral antibiotics for mild cases",
+    "Hospitalization and parenteral antibiotics for moderate cases"
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Staphylococcal scalded skin syndrome",
+   "icd10": "L00",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Superficial peeling of skin due to toxin producing strains of staphylococcus.",
+   "symptoms": [
+    "tender and warm erythema",
+    "fever",
+    "malaise",
+    "dehydration and electrolyte disturbances"
+   ],
+   "clinical_signs": [
+    "localised or generalised exfoliation"
+   ],
+   "risk_factors": [
+    "local staphylococcal infection of either skin, throat, nose, umbilicus, or gut"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Mild cases: oral anti-staphylococcal antibiotics; severe cases: IV antibiotic",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [
+    "Treatment preferably in-patient",
+    "Mild cases: oral anti-staphylococcal antibiotics; severe cases: IV antibiotic",
+    "Consider methicillin resistant Staphylococcus aureus (MRSA) coverage"
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

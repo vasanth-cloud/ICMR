@@ -1,0 +1,161 @@
+{
+ "page_id": "73780deac070db01",
+ "doc_title": "Diabetes Type II",
+ "specialty": "Endocrinology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567245_diabetes_mellitus_type_2.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Diabetes mellitus type 2",
+   "icd10": "E11",
+   "synonyms": [
+    "Diabetes Type II"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Osmotic symptoms ie., polyuria, polydipsia and polyphagia",
+    "Weight loss",
+    "Non healing wounds",
+    "Paraesthesia",
+    "Recurrent infections",
+    "Blurring of vision",
+    "May be asymptomatic"
+   ],
+   "clinical_signs": [
+    "Hypertension",
+    "Dyslipidaemia"
+   ],
+   "risk_factors": [
+    "First degree relative with diabetes",
+    "History of cardiovascular disease",
+    "BP (>= 140/90 mmHg)",
+    "Dyslipidemia (TG > 250 mg/dL, HDL <40 mg/dl in male, <50 mg/dl in female",
+    "Physical inactivity",
+    "Polycystic ovary syndrome (PCOS)",
+    "Insulin resistance (acanthosis nigricans)",
+    "Adults > 30 years of age",
+    "Previous history of GDM"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "FPG >= 126 mg/dl (after 8hr fasting)",
+    "2-h plasma glucose >=200 mg/dl during OGTT",
+    "HbA1C >= 6.5%",
+    "Diabetes symptoms + random plasma glucose >= 200 mg/dl"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "HbA1c",
+     "purpose": "Diagnosis and monitoring"
+    },
+    {
+     "name": "Creatinine",
+     "purpose": "Assess renal function"
+    },
+    {
+     "name": "K+",
+     "purpose": "Assess electrolyte levels"
+    },
+    {
+     "name": "Fasting lipid profile",
+     "purpose": "Assess cardiovascular risk"
+    },
+    {
+     "name": "Urine routine examination and spot albumin: creatinine ratio",
+     "purpose": "Assess renal complications"
+    },
+    {
+     "name": "LFT/ ALT, AST",
+     "purpose": "Assess liver function"
+    },
+    {
+     "name": "ECG",
+     "purpose": "Assess cardiac status"
+    },
+    {
+     "name": "Echo",
+     "purpose": "As indicated"
+    },
+    {
+     "name": "USG abdomen",
+     "purpose": "As indicated"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "metformin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "HbA1c < 8.5% (Monotherapy)",
+     "patient_group": "",
+     "notes": "Part of initial pharmacotherapy"
+    },
+    {
+     "drug": "metformin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "HbA1c 8.5-10% (Dual therapy)",
+     "patient_group": "",
+     "notes": "Combined with SU's/TZD/ DPPIVi/SGLT2i /AGI/GLP-1RA"
+    },
+    {
+     "drug": "insulin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "HbA1c > 10%",
+     "patient_group": "",
+     "notes": "Basal Insulin + Metformin + another OAD / triple OAD combination"
+    },
+    {
+     "drug": "metformin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "HbA1c > 10%",
+     "patient_group": "",
+     "notes": "Combined with Basal Insulin + another OAD / triple OAD combination"
+    }
+   ],
+   "non_drug_management": [
+    "Dietary modification",
+    "Avoidance of tobacco and restriction/ avoidance of alcohol",
+    "Physical activity"
+   ],
+   "management_steps": [
+    "Keep low threshold for diagnosis.",
+    "Make sure to follow up to meet targets."
+   ],
+   "red_flags": [],
+   "referral_criteria": [
+    "Endocrinology: for uncontrolled hyperglycemia",
+    "Ophthalmology: at initial evaluation and every year",
+    "Nephrology: for deranged renal function",
+    "Cardiology: for CAD/HF/arrhythmia"
+   ],
+   "complications": [
+    "CAD",
+    "CKD"
+   ],
+   "follow_up": [
+    "Blood glucose; FPG and 2 hours PPG once monthly more frequent as required including SMBG or CGM",
+    "HbA1c every 6-12 months ( 3 monthly if uncontrolled)",
+    "Annual monitoring : ECG, urine ACR (albumin creatinine ratio),dilated fundoscopy,foot examination"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

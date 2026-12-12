@@ -1,0 +1,186 @@
+{
+ "page_id": "89b6996b52157c8a",
+ "doc_title": "Acute Kidney Injury(AKI)",
+ "specialty": "Nephrology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807239_acutekidneyinjury-updated.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Acute Kidney Injury",
+   "icd10": "GB60",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Increase in serum creatinine ≥0.3 mg/dL in 48 hours OR ≥1.5× baseline within 7 days AND/OR urine output <0.5 mL/kg/h for 6 hours.",
+   "symptoms": [
+    "Reduced urine output",
+    "Dark, concentrated urine",
+    "Swelling over feet/face",
+    "Breathlessness",
+    "Nausea, vomiting, reduced appetite",
+    "Confusion or altered sensorium"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Hypotension",
+    "Volume loss",
+    "Heat exposure or heat stroke",
+    "Low effective arterial volume",
+    "Nephrotoxic/ indigenous drug use",
+    "Plant and chemical toxins",
+    "Radio contrast exposure",
+    "Infections",
+    "Animal bites/ stings",
+    "Oligohydramnios/birth asphyxia, respiratory distress in neonates",
+    "Hemolysis",
+    "Rhabdomyolysis",
+    "Pregnancy-related complications",
+    "Multiorgan failure"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Increase in serum creatinine ≥0.3 mg/dL in 48 hours",
+    "Increase in serum creatinine ≥1.5× baseline within 7 days",
+    "Urine output <0.5 mL/kg/h for 6 hours"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Serum creatinine and electrolytes",
+     "purpose": "Stage AKI and check acid-base status including serum calcium, phosphate, and uric acid"
+    },
+    {
+     "name": "Urinalysis",
+     "purpose": "Rule out glomerulonephritis if proteinuria or hematuria is present"
+    },
+    {
+     "name": "Complete Blood Count",
+     "purpose": "Check for hemolysis and low platelets suggesting TMA"
+    },
+    {
+     "name": "Ultrasound of KUB region",
+     "purpose": "Rule out pre-existing kidney disease or urinary obstruction"
+    },
+    {
+     "name": "CPK level",
+     "purpose": "In suspected rhabdomyolysis"
+    },
+    {
+     "name": "LDH and bilirubin",
+     "purpose": "For hemolysis"
+    },
+    {
+     "name": "ECG and Chest X-ray",
+     "purpose": "Baseline assessment and cardiovascular/pulmonary evaluation"
+    },
+    {
+     "name": "CECT",
+     "purpose": "Exclude cortical necrosis if AKI not resolving for >2 weeks"
+    },
+    {
+     "name": "Kidney biopsy",
+     "purpose": "As indicated for unresolved AKI or underlying disease"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "calcium gluconate",
+     "dose": "10 ml of 10%",
+     "route": "IV",
+     "frequency": "over 2-5 minutes slow, can be repeated upto 3 times",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Treatment of hyperkalemia",
+     "patient_group": "",
+     "notes": "Under ECG monitoring"
+    },
+    {
+     "drug": "salbutamol",
+     "dose": "10mg (4 respules of 2.5ml Salbutamol)",
+     "route": "inhaled",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Treatment of hyperkalemia",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "insulin",
+     "dose": "10U",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Treatment of hyperkalemia",
+     "patient_group": "",
+     "notes": "In 50ml of 50% dextrose or 100ml of 25% dextrose"
+    },
+    {
+     "drug": "dextrose",
+     "dose": "50ml of 50% or 100ml of 25%",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Treatment of hyperkalemia with insulin",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Monitor urine volume & body weight",
+    "Identify and treat complications",
+    "Correct hydration status",
+    "Stop nephrotoxic drugs",
+    "Exclude urinary outflow obstruction",
+    "Stabilize blood pressure",
+    "Treat infection",
+    "Assess dialysis need",
+    "Optimize blood sugar level",
+    "Avoid high potassium diet",
+    "Withold medication likely to contribute to hyperkalemia (ACEi/ARB)",
+    "Urgent dialysis if life threatening",
+    "Potassium binders if dialysis unavailable",
+    "IV loop diuretics if fluid overload",
+    "Oxygen if pulmonary edema",
+    "Peritoneal dialysis or hemodialysis if indicated",
+    "Plasma exchange where indicated"
+   ],
+   "management_steps": [
+    "Carefully review history and medications.",
+    "Determine whether pre-renal, renal or post-renal.",
+    "Identify and correct reversible factors.",
+    "Determine severity of AKI and stage using KDIGO criteria.",
+    "Provide primary, secondary, or tertiary care depending on facility level and patient stabilization."
+   ],
+   "red_flags": [
+    "Indications for dialysis",
+    "Unexplained AKI",
+    "Involvement of other organs",
+    "Sepsis",
+    "Systemic disease",
+    "Complicated pregnancy",
+    "Post Transplant"
+   ],
+   "referral_criteria": [
+    "Timely referral after stabilisation",
+    "Neonates to paediatrician",
+    "Kidney transplant recipient to nephrologist",
+    "Unexplained AKI, sepsis, systemic disease, complicated pregnancy, post transplant for urgent referral"
+   ],
+   "complications": [
+    "Refractory acidosis",
+    "Hyperkalemia",
+    "Intoxications",
+    "Refractory overload",
+    "Uremic encephalopathy pericarditis"
+   ],
+   "follow_up": [
+    "Stop dialysis if UO > 1L, stable or falling creatinine, no symptoms.",
+    "Check serum creatinine and urine protein every 6-12 months for life."
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "page_id": "bdc21d51a2b3a362",
+ "doc_title": "Orthopaedics (All)",
+ "specialty": "Orthopaedics",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645313_12_orthopaedics_all.pdf",
+ "page_no": 11,
+ "conditions": [
+  {
+   "name": "Tibial Plateau Fractures",
+   "icd10": "S82.109A",
+   "synonyms": [
+    "Tibial Plateau Fracture"
+   ],
+   "patient_groups": [],
+   "definition": "A fracture involving the proximal end of the tibia which may or may not extend to the articular surface and/or diaphyseal region.",
+   "symptoms": [
+    "Pain",
+    "swelling",
+    "deformity at or below the knee",
+    "pain out of proportion"
+   ],
+   "clinical_signs": [
+    "Tenderness below the knee",
+    "blisters",
+    "ecchymosis",
+    "distal neurovascular deficit",
+    "active bleed"
+   ],
+   "risk_factors": [
+    "High-energy trauma in young patients (RTA)",
+    "Low-energy falls in elderly"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "AP View - Schatzker classification",
+    "Lateral View - Posterior fracture component",
+    "Detailed assessment of fracture pathoanatomy & Preoperative planning via CT scan",
+    "Three column classification (Luo)"
+   ],
+   "severity_classification": [
+    "Schatzker 1: Lateral split fracture",
+    "Schatzker 2: Lateral Split-depressed fracture",
+    "Schatzker 3: Lateral Pure depression fracture",
+    "Schatzker 4: Medial plateau fracture",
+    "Schatzker 5: Bicondylar fracture",
+    "Schatzker 6: Metaphyseal-diaphyseal dissociation"
+   ],
+   "investigations": [
+    {
+     "name": "X-Ray",
+     "purpose": "Initial imaging and Schatzker classification"
+    },
+    {
+     "name": "CT Scan",
+     "purpose": "Detailed assessment of fracture pathoanatomy, preoperative planning, and column classification"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Analgesics for pain management",
+     "patient_group": "",
+     "notes": "Part of initial management alongside limb elevation, ice packs, and splintage"
+    }
+   ],
+   "non_drug_management": [
+    "ATLS Management",
+    "Limb elevation",
+    "Ice packs",
+    "Splintage",
+    "External Fixator application",
+    "Fasciotomy",
+    "Vascular repair",
+    "Open reduction internal fixation (ORIF)",
+    "Bone graft substitutes"
+   ],
+   "management_steps": [
+    "Manage patient as per ATLS protocols.",
+    "Perform physical examination including checking for open injuries, tenderness, distal neurovascular status, and ruling out compartment syndrome.",
+    "Perform initial investigations using X-rays and consider CT scans for high-energy injuries.",
+    "Provide initial supportive care including limb elevation, ice packs, splintage, and analgesics.",
+    "Assess need for external fixator based on skin condition, swelling, blisters, and compartment syndrome.",
+    "Perform definitive open reduction internal fixation only after appearance of wrinkle sign once swelling subsides and blisters resolve.",
+    "Reconstruct articular surface and fix columns using anatomical locking plates, antiglide plates, or screws according to the fracture type and column concept."
+   ],
+   "red_flags": [
+    "Active bleed",
+    "Suspected compartment syndrome",
+    "Open fracture",
+    "Vascular injury",
+    "Complex fracture dislocation",
+    "Multi-system injury"
+   ],
+   "referral_criteria": [
+    "Urgent referral to higher centre for consideration for Fasciotomy and External Fixator application in open fractures",
+    "Refer to secondary or tertiary centre based on facility level and injury complexity"
+   ],
+   "complications": [
+    "Compartment syndrome",
+    "Vascular injury"
+   ],
+   "follow_up": [
+    "Final fixation once swelling subsides, blisters resolve, and patient is physiologically fit"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "Do look circumferentially to rule out an open injury",
+    "Do perform open reduction internal fixation only after appearance of wrinkle sign"
+   ]
+  }
+ ]
+}

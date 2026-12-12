@@ -1,0 +1,323 @@
+{
+ "page_id": "1235ba713899bf20",
+ "doc_title": "Rationale use of Topical Steroids",
+ "specialty": "Dermatology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967365_rational_use_of_topical_medications.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Eczema",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "fusidic acid",
+     "dose": "2%",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "impetiginized eczematous lesions",
+     "patient_group": "",
+     "notes": "Used in combination with topical corticosteroids"
+    },
+    {
+     "drug": "salicylic acid",
+     "dose": "3-6%",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "thick hyperkeratotic eczema",
+     "patient_group": "",
+     "notes": "Used in combination with topical corticosteroids"
+    }
+   ],
+   "non_drug_management": [
+    "Use finger tip unit (FTU) method for application of TCS for larger surface area",
+    "Moisturizers alone are therapeutic in conditions like eczema",
+    "Bland, fragrance-free moisturizer should be preferred",
+    "Moisturizers in common use include white soft paraffin, light liquid paraffin, glycerin with water, and coconut oil"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [
+    "TCS induced striae",
+    "TCS damaged face",
+    "Local and systemic adverse effects from unmonitored use"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Before prescribing, make sure the dermatosis is steroid responsive",
+    "Rule out fungal and bacterial infections at the local site",
+    "Super potent and potent TCS usually for a maximum duration of 2 weeks",
+    "For children and over face, only use low potency TCS",
+    "Treatment under occlusion should be avoided and only prescribed by specialists"
+   ]
+  },
+  {
+   "name": "Psoriasis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "salicylic acid",
+     "dose": "3-6%",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "thick hyperkeratotic psoriasis",
+     "patient_group": "",
+     "notes": "Used in combination with topical corticosteroids"
+    },
+    {
+     "drug": "calcipotriene",
+     "dose": "",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "mild to moderate psoriasis",
+     "patient_group": "",
+     "notes": "Used in combination with topical corticosteroids"
+    }
+   ],
+   "non_drug_management": [
+    "Moisturizers alone are therapeutic in conditions like psoriasis",
+    "Bland, fragrance-free moisturizer should be preferred"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Melasma",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "hydroquinone",
+     "dose": "2%",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "melasma",
+     "patient_group": "",
+     "notes": "Use with great caution - high abuse potential; combined with Tretinoin 0.025% and Fluocinolone Acetonide 0.1%"
+    },
+    {
+     "drug": "tretinoin",
+     "dose": "0.025%",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "melasma",
+     "patient_group": "",
+     "notes": "Use with great caution; combined with Hydroquinone 2% and Fluocinolone Acetonide 0.1%"
+    },
+    {
+     "drug": "fluocinolone acetonide",
+     "dose": "0.1%",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "melasma",
+     "patient_group": "",
+     "notes": "Use with great caution; combined with Hydroquinone 2% and Tretinoin 0.025%"
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Acne",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "benzoyl peroxide",
+     "dose": "",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "mild acne, or in conjunction with a topical retinoid or systemic antibiotic therapy for moderate to severe acne",
+     "patient_group": "",
+     "notes": "Effective in the prevention of bacterial resistance"
+    },
+    {
+     "drug": "clindamycin",
+     "dose": "1%",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "acne",
+     "patient_group": "",
+     "notes": "Not recommended as monotherapy because of the risk of bacterial resistance"
+    },
+    {
+     "drug": "clindamycin",
+     "dose": "1%",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "acne",
+     "patient_group": "",
+     "notes": "Combined with Tretinoin 0.025% gel"
+    },
+    {
+     "drug": "tretinoin",
+     "dose": "0.025%",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "acne",
+     "patient_group": "",
+     "notes": "Combined as Clindamycin 1% + Tretinoin 0.025% gel"
+    },
+    {
+     "drug": "adapalene",
+     "dose": "0.1%",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "acne",
+     "patient_group": "",
+     "notes": "Combined with Clindamycin phosphate 1% or Benzoyl peroxide 2.5% gel"
+    },
+    {
+     "drug": "clindamycin",
+     "dose": "",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "acne",
+     "patient_group": "",
+     "notes": "Combined as Adapalene 0.1% + Clindamycin phosphate 1%"
+    },
+    {
+     "drug": "benzoyl peroxide",
+     "dose": "5%",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "acne",
+     "patient_group": "",
+     "notes": "Combined with Clindamycin 1% cream"
+    },
+    {
+     "drug": "benzoyl peroxide",
+     "dose": "2.5%",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "acne",
+     "patient_group": "",
+     "notes": "Combined as Adapalene 0.1% + Benzoyl peroxide 2.5% gel"
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Photosensitive dermatoses",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "sunscreen",
+     "dose": "2 mg/cm2",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "photosensitive dermatoses like lupus erythematosus",
+     "patient_group": "",
+     "notes": "Liberal uniform film should be applied on sun-exposed sites at least 15 minutes before sun exposure"
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

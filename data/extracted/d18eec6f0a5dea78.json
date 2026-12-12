@@ -1,0 +1,128 @@
+{
+ "page_id": "d18eec6f0a5dea78",
+ "doc_title": "Pediatric Heart Failure",
+ "specialty": "Pediatric Cardiology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651147_3_pediatric_heart_failure.pdf",
+ "page_no": 2,
+ "conditions": [
+  {
+   "name": "Pediatric Heart Failure",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [
+    "Children",
+    "Infants"
+   ],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Complete blood count",
+     "purpose": "Identifying Sepsis, Anemia"
+    },
+    {
+     "name": "CRP",
+     "purpose": "Identifying Sepsis, Anemia"
+    },
+    {
+     "name": "Electrolytes and urea, creatinine",
+     "purpose": "Elevated urea, creatinine may indicate decompensated HF or may result from medication side effects. Electrolyte imbalance is a common association of HF and diuretic use. Hypocalcemia can cause ventricular dysfunction leading to HF"
+    },
+    {
+     "name": "Liver function test",
+     "purpose": "Elevated bilirubin, liver enzymes and prolonged prothrombin time points towards congestive hepatopathy. Hypoalbuminemia points to chronic HF and poor nutrition"
+    },
+    {
+     "name": "Arterial blood gas with lactate",
+     "purpose": "Lactic acidosis- as a marker of tissue perfusion and helps monitor response to treatment; It is also elevated in specific inborn errors of metabolism"
+    },
+    {
+     "name": "Thyroid function test",
+     "purpose": "Thyroid hormone imbalance could be a primary cause or may lead to worsening of symptoms"
+    },
+    {
+     "name": "Brain Natriuretic Peptide (BNP)",
+     "purpose": "It helps differentiate HF from respiratory disease. Useful in monitoring response to therapy"
+    },
+    {
+     "name": "Cardiac enzymes (troponin I, T, CKMB) and Viral Panel",
+     "purpose": "In suspected cases of myocarditis"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "adrenaline",
+     "dose": "< 0.1",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "Preferably adrenaline < 0.1; avoid using very high doses for sustained periods"
+    },
+    {
+     "drug": "dopamine",
+     "dose": "< 15 mcg/g/min",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "Avoid using very high doses for sustained periods"
+    },
+    {
+     "drug": "dobutamine",
+     "dose": "< 15 mcg/g/min",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "Avoid using very high doses for sustained periods"
+    }
+   ],
+   "non_drug_management": [
+    "Fluid restriction in acute HF with lung congestion, peripheral edema despite diuretics and in presence of hyponatremia",
+    "Rest and restriction of activity (activity as tolerated for older children with chronic compensated HF)",
+    "Correction of Anaemia (hematinics; blood transfusion only for severe anemia Hb < 7gm/dl)",
+    "Nutrition: NG feeds for infants in acute severe HF",
+    "Nutrition: In infants calorie intake of 120-150kcal/kg/with a fluid intake of 100 ml/kg/day (thickening of feeds or by adding coconut oil/medium chain triglyceride)",
+    "Nutrition: In older children increase protein content of diet while optimizing the fat and carbohydrate intake",
+    "Nutrition: Supplement Ca and Vit D3",
+    "Nutrition: Dietary restriction of sodium is generally not recommended in children unless there is severe edema unresponsive to diuretic therapy",
+    "Supplementary oxygen may be necessary when there is respiratory distress but must be used with caution in L-R shunts and avoided in neonates with duct dependent lesions",
+    "Admit in ward for intermediate-risk patients and use loop diuretics",
+    "Admit in ICU for high-risk patients, use I/V loop diuretic, inotrope/vasodilator, and optional non-invasive PPV",
+    "Ventilation and epinephrine for high-risk patients with no improvement",
+    "Consider advanced circulatory support for intermediate patients with no improvement"
+   ],
+   "management_steps": [
+    "Correct the underlying cause",
+    "Reduce associated morbidity and mortality",
+    "Improve functional status and quality of life",
+    "Assess for hypotension, tachycardia, and respiratory distress to risk-stratify patients into low, intermediate, or high risk",
+    "For low risk patients with LV dysfunction, use ACE inhibitor and optional beta blockers",
+    "For intermediate risk patients, admit in ward and use loop diuretics, then reassess symptoms in 2-3 days",
+    "For high risk patients, admit in ICU, give IV loop diuretic and inotrope/vasodilator, and consider non-invasive PPV"
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Avoid vasodilators in presence of fixed outflow obstruction (AS)",
+    "Use vasodilators for regurgitant lesions, pump failure and large shunts",
+    "Avoid using very high doses of inotropes for sustained periods"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,217 @@
+{
+ "page_id": "f0ae9870db9c0912",
+ "doc_title": "Heart failure",
+ "specialty": "Cardiology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823345_cardiology_1-3.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Heart failure",
+   "icd10": "BD10-BD1Z",
+   "synonyms": [
+    "CHF"
+   ],
+   "patient_groups": [],
+   "definition": "Standard Treatment Workflow for a breathless patient with heart failure.",
+   "symptoms": [
+    "Dyspnea/ orthopnea/PND",
+    "Pink frothy sputum",
+    "Pitting oedema",
+    "Recent weight gain",
+    "Easy fatiguability",
+    "H/o CHF/ MI"
+   ],
+   "clinical_signs": [
+    "Tachypnoea",
+    "Tachycardia or irregular pulse",
+    "Raised JVP",
+    "Basal crepitations",
+    "Cardiomegaly",
+    "Presence of murmurs",
+    "Systemic desaturation"
+   ],
+   "risk_factors": [
+    "HT",
+    "DM",
+    "smoking",
+    "hyperlipidemia",
+    "premature CAD in first degree relatives"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Hemogram, ESR",
+     "purpose": "Basic investigations"
+    },
+    {
+     "name": "Blood sugar",
+     "purpose": "Basic investigations"
+    },
+    {
+     "name": "Urine examination",
+     "purpose": "Basic investigations"
+    },
+    {
+     "name": "Urea/ Creatinine",
+     "purpose": "Basic investigations"
+    },
+    {
+     "name": "Sodium/ Potassium",
+     "purpose": "Basic investigations"
+    },
+    {
+     "name": "ECG",
+     "purpose": "Basic investigations"
+    },
+    {
+     "name": "Chest X-ray PA view",
+     "purpose": "Basic investigations"
+    },
+    {
+     "name": "2D Echocardiography",
+     "purpose": "Desirable investigations"
+    },
+    {
+     "name": "BNP/NT pro-BNP",
+     "purpose": "Desirable investigations"
+    },
+    {
+     "name": "Troponin",
+     "purpose": "Desirable investigations"
+    },
+    {
+     "name": "Lipid profile",
+     "purpose": "Desirable investigations"
+    },
+    {
+     "name": "Thyroid function test",
+     "purpose": "Desirable investigations"
+    },
+    {
+     "name": "Iron profile",
+     "purpose": "Desirable investigations"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "spironolactone",
+     "dose": "25-50 mg",
+     "route": "PO",
+     "frequency": "once daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ARNI",
+     "dose": "50 to 200 mg",
+     "route": "PO",
+     "frequency": "twice daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "Start with low dose with BP >100 mmHg, normal electrolyte and creatinine less than 2.5 mg/dl. Uptitrate dose 1-2 weekly till maximum tolerable dose"
+    },
+    {
+     "drug": "furosemide",
+     "dose": "20-80 mg",
+     "route": "PO",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "furosemide",
+     "dose": "10-80 mg",
+     "route": "IV",
+     "frequency": "SOS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "acute stage",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "carvedilol",
+     "dose": "3.125 to 25 mg",
+     "route": "PO",
+     "frequency": "twice daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "metoprolol",
+     "dose": "12.5-50mg",
+     "route": "PO",
+     "frequency": "twice daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "bisoprolol",
+     "dose": "1.25-10mg",
+     "route": "PO",
+     "frequency": "once a day",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Salt restriction",
+    "Physical activity",
+    "Weight Reduction",
+    "Smoking Cessation",
+    "Secondary CVD prevention with aspirin and statins",
+    "Moderation of alcohol",
+    "Control of DM/ HTN/ Lipids",
+    "O2 therapy",
+    "Non-invasive ventilation"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "BP < 90 mmHg or > 200 mmHg",
+    "Heart rate < 50/min or > 120/min",
+    "Respiratory rate > 30/min or cyanosis",
+    "Oliguria",
+    "Altered sensorium",
+    "Low oxygen saturation"
+   ],
+   "referral_criteria": [
+    "Refer if BP < 90 mmHg or > 200 mmHg",
+    "Refer if heart rate < 50/min or > 120/min",
+    "Refer if respiratory rate > 30/min or cyanosis",
+    "Refer if oliguria or altered sensorium",
+    "Refer to tertiary care if CHF uncontrolled, unstable hemodynamics, suspected ongoing ischemia, abnormal electrolytes, abnormal renal functions, structural heart disease, or unclear etiology"
+   ],
+   "complications": [
+    "Pulmonary Oedema",
+    "Pleural Effusions",
+    "Ascites",
+    "Hepatomegaly",
+    "Pitting Oedema"
+   ],
+   "follow_up": [],
+   "prevention": [
+    "Pneumococcal and influenza vaccines"
+   ],
+   "dos_and_donts": []
+  }
+ ]
+}

@@ -1,0 +1,209 @@
+{
+ "page_id": "d17de1d59b18c138",
+ "doc_title": "Eczema/Dermatitis",
+ "specialty": "Dermatology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967367_eczema.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Eczema/Dermatitis",
+   "icd10": "L20",
+   "synonyms": [
+    "Dermatitis"
+   ],
+   "patient_groups": [],
+   "definition": "Avoidance of provoking agents, moisturizers and early treatment are the aim of eczema management.",
+   "symptoms": [
+    "Pruritus"
+   ],
+   "clinical_signs": [
+    "Red, edematous plaques with small, grouped vesicles in acute phase",
+    "Erythematous plaques with scaling or crusting in subacute phase",
+    "Lesions may have scaling or lichenification in chronic phase"
+   ],
+   "risk_factors": [
+    "Associated history of atopy, allergic rhinitis or asthma in patient and family members",
+    "High risk occupations with increased exposure to allergens or irritants such as agricultural work, masons, hair-dressers etc.",
+    "Associated photosensitivity, especially in parthenium dermatitis"
+   ],
+   "differential_diagnoses": [
+    "Tinea corporis",
+    "Psoriasis",
+    "Cutaneous t-cell lymphoma (CTCL)"
+   ],
+   "diagnostic_criteria": [
+    "Most cases of eczema can be diagnosed clinically",
+    "Secondary infection is common, may cause eczema to flare and can be confirmed by taking swabs for culture and sensitivity",
+    "Patch tests are designed to detect allergens in cases of suspected allergic contact dermatitis",
+    "Potassium hydroxide (KOH) preparation or biopsy when dermatophyte infection or other diagnoses are suspected"
+   ],
+   "severity_classification": [
+    "Acute: Red, edematous plaques with small, grouped vesicles",
+    "Subacute: Erythematous plaques with scaling or crusting",
+    "Chronic: Lesions may have scaling or lichenification",
+    "Severe disease: May require phototherapy or systemic treatment"
+   ],
+   "investigations": [
+    {
+     "name": "Swabs for culture and sensitivity",
+     "purpose": "To confirm secondary infection"
+    },
+    {
+     "name": "Patch tests",
+     "purpose": "To detect allergens in cases of suspected allergic contact dermatitis"
+    },
+    {
+     "name": "Potassium hydroxide (KOH) preparation or biopsy",
+     "purpose": "When dermatophyte infection or other diagnoses are suspected"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "levocetirizine",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Control of pruritus",
+     "patient_group": "",
+     "notes": "Antihistamines used for sedative/antipruritic effects"
+    },
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Mild eczema over face, flexures, genitals",
+     "patient_group": "",
+     "notes": "Topical corticosteroids (TCS) mild"
+    },
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Over palms, soles and lichenified lesions",
+     "patient_group": "",
+     "notes": "Mid potent topical corticosteroids (TCS)"
+    },
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Face, flexures, genitals and/or as maintenance treatment",
+     "patient_group": "",
+     "notes": "Topical calcineurin inhibitors (TCIs)"
+    },
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Secondary infection (pain, pus discharge, yellow crust)",
+     "patient_group": "",
+     "notes": "Topical/ oral antibiotic as needed"
+    },
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "Daily",
+     "duration": "Until completely clear",
+     "line_of_therapy": "",
+     "indication": "Treatment of active eczema",
+     "patient_group": "",
+     "notes": "Daily use of TCS of appropriate strength plus or minus antihistamine plus or minus oral antibiotic course"
+    },
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "2-3 days/week",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Maintenance treatment for area where lesions are more resistant to treatment or there is propensity for relapse, like flexural skin",
+     "patient_group": "",
+     "notes": "Intermittent use of mid-potency TCS"
+    },
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "3-5 days/week",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Maintenance treatment for area where lesions are more resistant to treatment or there is propensity for relapse, like flexural skin",
+     "patient_group": "",
+     "notes": "Topical calcineurin inhibitors (TCI)"
+    },
+    {
+     "drug": "cyclosporine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "systemic treatment",
+     "indication": "Severe disease",
+     "patient_group": "",
+     "notes": "Tertiary level care"
+    },
+    {
+     "drug": "azathioprine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "systemic treatment",
+     "indication": "Severe disease",
+     "patient_group": "",
+     "notes": "Tertiary level care"
+    }
+   ],
+   "non_drug_management": [
+    "Avoidance of allergens and irritant materials",
+    "Daily bath with mild soap, keep nails short, avoid scratching",
+    "Moisturizers applied immediately after bathing while the skin is still damp and apply multiple times during the day",
+    "Phototherapy for severe disease"
+   ],
+   "management_steps": [
+    "Avoid allergens and irritant materials.",
+    "Take a daily bath with mild soap, keep nails short, and avoid scratching.",
+    "Apply moisturizers immediately after bathing while the skin is still damp and apply multiple times during the day.",
+    "Use antihistamines for control of pruritus.",
+    "Use topical corticosteroids or topical calcineurin inhibitors according to the affected site.",
+    "Treat secondary infections with topical or oral antibiotics as needed."
+   ],
+   "red_flags": [
+    "Secondary infection signs such as pain, pus discharge, yellow crust"
+   ],
+   "referral_criteria": [
+    "Severe disease in addition to standard care may require phototherapy or systemic treatment at the tertiary level"
+   ],
+   "complications": [
+    "Secondary infection"
+   ],
+   "follow_up": [
+    "Intermittent use of mid-potency TCS (e.g. 2-3 days/week) and/or TCI (e.g. 3-5 days/week) for maintenance treatment in areas with propensity for relapse"
+   ],
+   "prevention": [
+    "Avoidance of provoking agents, moisturizers and early treatment"
+   ],
+   "dos_and_donts": [
+    "Do avoid allergens and irritant materials",
+    "Do apply moisturizers immediately after bathing while skin is still damp",
+    "Do keep nails short",
+    "Do not scratch"
+   ]
+  }
+ ]
+}

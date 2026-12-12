@@ -1,0 +1,287 @@
+{
+ "page_id": "d6d3d63a4ac8c6dd",
+ "doc_title": "Epilepsy",
+ "specialty": "Neurology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952345_neurology_epilepsy.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Epilepsy",
+   "icd10": "G40",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Episodic, few secs-mins",
+    "Abnormal jerky movements",
+    "Loss of consciousness/awareness",
+    "Blank staring",
+    "Sudden drops/falls, brief jerks",
+    "With or without urine/stool incontinence, tongue bite, drooling",
+    "Bizzare activity out of context",
+    "Any other episode lasting for few mins (usually<5 mins)"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "CBC",
+     "purpose": "Laboratory investigations"
+    },
+    {
+     "name": "liver function tests",
+     "purpose": "Laboratory investigations"
+    },
+    {
+     "name": "routine biochemistry",
+     "purpose": "Laboratory investigations"
+    },
+    {
+     "name": "hemogram",
+     "purpose": "Laboratory investigations"
+    },
+    {
+     "name": "lipid profile",
+     "purpose": "Laboratory investigations"
+    },
+    {
+     "name": "vit D levels",
+     "purpose": "Laboratory investigations"
+    },
+    {
+     "name": "TFT",
+     "purpose": "Laboratory investigations"
+    },
+    {
+     "name": "CT brain",
+     "purpose": "when necesary"
+    },
+    {
+     "name": "antiepileptic drug levels",
+     "purpose": "District Hospitals investigation"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Sodium Valproate",
+     "dose": "Starting dose :200mg TDS, Maintenance Dose: 600-2400",
+     "route": "oral",
+     "frequency": "TDS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Generalized seizures",
+     "patient_group": "",
+     "notes": "avoid in women of child bearing age unless non responsive to other drugs"
+    },
+    {
+     "drug": "Lamotrigine",
+     "dose": "Starting dose: 25mg HS, Maintenance Dose: 100-300",
+     "route": "oral",
+     "frequency": "HS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Generalized seizures",
+     "patient_group": "",
+     "notes": "Lower dose with VPA"
+    },
+    {
+     "drug": "Levetiracetam",
+     "dose": "Starting dose: 250mg BD, Maintenance Dose: 1000-3000",
+     "route": "oral",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Generalized seizures",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Topiramate",
+     "dose": "Starting dose: 25mg OD, Maintenance Dose: 100-400",
+     "route": "oral",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Generalized seizures",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Carbamazepine",
+     "dose": "Starting dose: 100mg BD, Maintenance dose: 400-1200",
+     "route": "oral",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Focal seizures",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Oxcarbazepine",
+     "dose": "Starting dose: 150mg BD, Maintenance dose: 600 to 1800",
+     "route": "oral",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Focal seizures",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Phenobarbitone",
+     "dose": "Starting dose: 30mg HS, Maintenance dose: 60-180",
+     "route": "oral",
+     "frequency": "HS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Can be used for generalized also",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Phenytoin",
+     "dose": "Starting dose: 200mg HS, Maintenance dose:200-400",
+     "route": "oral",
+     "frequency": "HS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Focal seizures",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Folic Acid",
+     "dose": "5 mg/day",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "to be added along with AEDs in all women of child bearing age",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Midazolam",
+     "dose": "0.3-0.5 mg/kg",
+     "route": "Buccal/Intranasal",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Out of Hospital/home with acute repititive seizures/status",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Lorazepam",
+     "dose": "up to 0.1 mg/kg @ 2mg/min",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Emergency room status epilepticus",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Midazolam",
+     "dose": "0.1-0.2 mg/kg bolus or 0.05-0.5 mg/kg/hr in CIV",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Emergency room status epilepticus",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Diazepam",
+     "dose": "upto 0.25-0.4 mg/kg over 2-3 min",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Emergency room status epilepticus",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Phenytoin",
+     "dose": "@50 mg/min 20 mg/kg repeat plus 10 mg/kg if seizures do not stop in 15-20 min",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Emergency room status epilepticus",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Valproate",
+     "dose": "25-40 mg/kg @3-6 mg/kg/min",
+     "route": "Intravenous",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "If seizures not controlled or contra indiction (CI) to PHT",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Phenobarbitone",
+     "dose": "20 mg/kg IV @ less than 5-60 mg/min",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "If CI to above two",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [
+    "Fever",
+    "Headache",
+    "Vomiting",
+    "Altered Sensorium",
+    "Severe Giddiness",
+    "Loss of function of body",
+    "Progressive problems, rapid appearance of new symptoms",
+    "Recent injury",
+    "Symptoms appearing after alcohol binge",
+    "Status epilepticus after stabilization",
+    "Non response to adequate dose and duration of medication",
+    "Serious side effects"
+   ],
+   "referral_criteria": [
+    "Clinical diagnosis of epilepsy: detailed history from an eyewitness",
+    "Redflag Signs",
+    "Progressive problems, rapid appearance of new symptoms",
+    "Recent injury",
+    "Symptoms appearing after alcohol binge",
+    "Status epilepticus after stabilization",
+    "Non response to adequate dose and duration of medication",
+    "Serious side effects",
+    "Neuroimaging"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [
+    "regular medication",
+    "sleep 7-8 hrs",
+    "avoid excess TV/mobile/ photic stimulation",
+    "regular diet",
+    "lifestyle choices(avoid alcohol)"
+   ],
+   "dos_and_donts": [
+    "KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES",
+    "Polytherapy and valproate to be avoided in women with epilepsy"
+   ]
+  }
+ ]
+}

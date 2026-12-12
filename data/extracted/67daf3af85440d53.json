@@ -1,0 +1,193 @@
+{
+ "page_id": "67daf3af85440d53",
+ "doc_title": "1733131852_stw_vol_4_2024",
+ "specialty": "STWs Volume IV",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1733131852_stw_vol_4_2024.pdf",
+ "page_no": 26,
+ "conditions": [
+  {
+   "name": "Head injury",
+   "icd10": "S09.90XA",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Headache/vomiting",
+    "Brief or persistent loss of consciousness",
+    "Confusion/amnesia/inability to remember events related to trauma",
+    "Moderate-severe headache",
+    "Persistent headache, vomiting, or restlessness"
+   ],
+   "clinical_signs": [
+    "Seizures",
+    "Local signs of scalp hematoma/laceration",
+    "Blood/blood stained/clear watery fluid leak from nose/ear",
+    "Labored breathing",
+    "Accessory muscles of respiration active",
+    "Bradycardia",
+    "Hypertension"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "GCS Score = (E[4] + V[5] + M[6])",
+    "Score range: 3 to 15",
+    "Mild: GCS 13-15",
+    "Moderate: GCS 9-12",
+    "Severe: GCS 3-8"
+   ],
+   "severity_classification": [
+    "Mild head injury (GCS: 13 - 15)",
+    "Moderate head injury (GCS: 9 - 12)",
+    "Severe head injury (GCS: 3 - 8)"
+   ],
+   "investigations": [
+    {
+     "name": "Chest X ray",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Ultrasound abdomen and chest",
+     "purpose": "To rule out abdominal free fluid/hemothorax"
+    },
+    {
+     "name": "NCCT Head with Cervical Spine",
+     "purpose": "As soon as possible in all head injury patients"
+    },
+    {
+     "name": "Skull X-Ray",
+     "purpose": "Mild head injury assessment"
+    },
+    {
+     "name": "Cervical spine X-Ray",
+     "purpose": "Mild head injury assessment"
+    },
+    {
+     "name": "CT Head",
+     "purpose": "Ideally in all except completely asymptomatic pts"
+    },
+    {
+     "name": "X rays long bone and pelvis",
+     "purpose": "Desirable if indicated"
+    },
+    {
+     "name": "Blood alcohol levels",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "Plain MRI brain",
+     "purpose": "For prognostication (not in acute cases)"
+    },
+    {
+     "name": "Biomarkers like serum S100b",
+     "purpose": "Optional investigation"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "mannitol",
+     "dose": "0.25 - 1.00 g/kg",
+     "route": "IV",
+     "frequency": "bolus",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Treatment of high intracranial pressure",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "hypertonic saline",
+     "dose": "3 ml/kg",
+     "route": "IV",
+     "frequency": "8 hourly",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Treatment of high intracranial pressure",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "phenytoin",
+     "dose": "20 mg/kg over 30 min, followed by 5 mg/kg in 2-3 divided doses",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Antiepileptic drugs",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "levetiracetam",
+     "dose": "500 mg",
+     "route": "oral",
+     "frequency": "BD",
+     "duration": "1-3 months",
+     "line_of_therapy": "",
+     "indication": "Antiepileptic drugs",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "mannitol",
+     "dose": "200ml (to adult patients or as per weight to children) 20%",
+     "route": "IV",
+     "frequency": "over 30 minutes",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Red flag signs present and systolic BP >= 90 mmHg",
+     "patient_group": "",
+     "notes": "Give only if systolic BP >= 90 mmHg and refer to higher centre immediately after stabilisation of ABC"
+    }
+   ],
+   "non_drug_management": [
+    "Sedation, analgesia and mild to moderate hyperventilation (PaCO2 30-35 mmHg)",
+    "Elevate Head end",
+    "Maintain PaO2 100 mmHg",
+    "Maintain PaCO2 30-32 mmHg",
+    "Surgical lesion (decompressive craniectomy)",
+    "Extradural hematoma > 30cc in volume evacuation",
+    "Subdural hematoma >= 10mm thick with midline shift >= 5 mm evacuation",
+    "Decompressive craniotomy with hematoma evacuation and/or removal of large bone flap (15x12cm)"
+   ],
+   "management_steps": [
+    "Golden hour of head injury management: ABC as in trauma guidelines.",
+    "Look for associated injuries to pelvis/long bones/chest/abdomen.",
+    "Any external bleeding controlled with local pressure.",
+    "All suspected head injury cases: shift to higher centre where CT SCAN and neurosurgeon are available.",
+    "Transfer only when ABC are stable.",
+    "Initial assessment and CT scan in all cases for moderate head injury.",
+    "Admit moderate head injury even if CT is normal.",
+    "Intubate, sedate, resuscitate severe head injury."
+   ],
+   "red_flags": [
+    "Unconscious",
+    "Irregular respiration",
+    "Pupil size asymmetric",
+    "Deterioration of GCS score",
+    "New onset or worsening focal neurological deficit",
+    "Persistent headache, vomiting, or restlessness",
+    "Bradycardia, hypertension",
+    "Abnormal initial CT SCAN"
+   ],
+   "referral_criteria": [
+    "Refer to higher centre if < 2 hrs",
+    "If red flag signs present, refer to higher centre immediately after stabilisation of ABC"
+   ],
+   "complications": [
+    "Posttraumatic seizures"
+   ],
+   "follow_up": [
+    "Frequent neurological examinations",
+    "Follow up CT SCAN if deteriorates/before discharge",
+    "Repeat CT SCAN if patient deteriorates",
+    "Discharge when stable"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "Steroids NOT useful in Head Injury",
+    "Keep a high threshold for invasive procedures"
+   ]
+  }
+ ]
+}

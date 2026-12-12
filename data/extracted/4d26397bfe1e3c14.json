@@ -1,0 +1,465 @@
+{
+ "page_id": "4d26397bfe1e3c14",
+ "doc_title": "ATT Drug Dosages",
+ "specialty": "Investigations Treatment",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964686_2_ntep_18032022.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Drug-sensitive tuberculosis",
+   "icd10": "",
+   "synonyms": [
+    "DS-TB"
+   ],
+   "patient_groups": [],
+   "definition": "Regimen for H & R sensitive TB cases and cases where the sensitivity pattern can not be established.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "isoniazid",
+     "dose": "5 mg/kg daily (4 to 6 mg/kg)",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Intensive phase and continuation phase for drug-sensitive TB",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "rifampicin",
+     "dose": "10 mg/kg daily (8 to 12 mg/kg)",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Intensive phase and continuation phase for drug-sensitive TB",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "pyrazinamide",
+     "dose": "25 mg/kg daily (20 to 30 mg/kg)",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Intensive phase for drug-sensitive TB",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ethambutol",
+     "dose": "15 mg/kg daily (12 to 18 mg/kg)",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Intensive phase and continuation phase for drug-sensitive TB",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "streptomycin",
+     "dose": "15 mg/kg daily (15 to 20 mg/kg)",
+     "route": "IM",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Administered only in certain situations, like TB meningitis or if any first line drug needs to be replaced due to ADR",
+     "patient_group": "",
+     "notes": "Administered based on weight of the patient"
+    },
+    {
+     "drug": "pyridoxine",
+     "dose": "10 mg per day",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [
+    "Intensive phase consists of 8 weeks (56 doses) of isoniazid, rifampicin, pyrazinamide and ethambutol given under direct observation in daily dosages as per weight band categories.",
+    "Continuation phase consists of 16 weeks (112 doses) of isoniazid, rifampicin and ethambutol in daily dosages.",
+    "The continuation phase needs to be extended up to 24 weeks in certain forms of TB like CNS TB, Skeletal TB.",
+    "In disseminated TB or slow response treating physician may extend on case to case basis."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Tuberculous meningitis",
+   "icd10": "",
+   "synonyms": [
+    "TB Meningitis"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "dexamethasone",
+     "dose": "0.4 mg/kg/day",
+     "route": "IV",
+     "frequency": "3-4 divided doses",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Adult TB meningitis during hospital stay",
+     "patient_group": "",
+     "notes": "If not feasible, give oral Dexamethasone 0.4 mg/kg/day in divided doses or oral Prednisolone 1 mg/kg/day in a single morning dose; discharge on oral steroids on tapering doses for total duration of 8-12 weeks"
+    },
+    {
+     "drug": "prednisolone",
+     "dose": "1 mg/kg/day",
+     "route": "oral",
+     "frequency": "single morning dose",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Adult TB meningitis if IV dexamethasone is not feasible",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [
+    "Regular follow up is essential every month for at least first 3 months & can be increased thereafter till treatment is stopped",
+    "Monitor liver function tests & any other features of drug toxicity",
+    "Observe for clinical improvement or any deterioration",
+    "Closely observe for development of any complications"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Abdominal tuberculosis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [
+    "Extend duration of treatment in cases of inadequate response",
+    "Refer for surgical management for complications [intestinal obstruction (due to strictures), perforation]",
+    "Consider endoscopic dilatation for treatment for accessible strictures",
+    "Refer for biliary drainage in case of Jaundice due to biliary obstruction (hepatobiliary obstruction/pancreatic TB)"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Paediatric tuberculosis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [
+    "Children & adolescents up to 18 years of age weighing less than 39 kg"
+   ],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "rifampicin",
+     "dose": "7-15 mg/kg",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "maximum dose 300 mg/day for isoniazid, wait check max doses"
+    },
+    {
+     "drug": "isoniazid",
+     "dose": "7-15 mg/kg",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "maximum dose 300 mg/day"
+    },
+    {
+     "drug": "rifampicin",
+     "dose": "10-20 mg/kg",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "maximum dose 600 mg/day"
+    },
+    {
+     "drug": "pyrazinamide",
+     "dose": "30-40 mg/kg",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "maximum 2000 mg/day"
+    },
+    {
+     "drug": "ethambutol",
+     "dose": "15-25 mg/kg",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "maximum 1500 mg/day"
+    },
+    {
+     "drug": "pyridoxine",
+     "dose": "10 mg per day",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [
+    "Paediatric cases are to be treated under NTEP in daily dosages as per 6 weight band categories.",
+    "ATT consists of 2 months of RHEZ + 7 months of RH depending on clinical response & side effects to treatment."
+   ],
+   "red_flags": [],
+   "referral_criteria": [
+    "For treatment in children refer to paediatrician"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Intra-ocular tuberculosis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "pyridoxine",
+     "dose": "10 mg/day",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Topical steroids eye drops for severe/anterior chamber inflammation",
+    "Systemic corticosteroids for severe inflammation in consultation with Uveitis expert"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [
+    "For treatment in children refer to paediatrician",
+    "Systemic corticosteroids for severe inflammation in consultation with Uveitis expert"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Paediatric abdominal tuberculosis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [
+    "Supportive treatment: Management of SAM/Malnutrition as per national guidelines",
+    "Surgical treatment for acute intestinal obstruction, bowel perforation",
+    "Surgical treatment for persistence of obstructive symptoms despite conservative management & ATT"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "DO NOT start Empirical ATT with isolated: Recurrent/Chronic abdominal pain without danger signs, Chronic diarrhoea without proper evaluation"
+   ]
+  },
+  {
+   "name": "Paediatric osteoarticular tuberculosis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "isoniazid",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Part of 2HRZE + 10HRE regimen",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "rifampicin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Part of 2HRZE + 10HRE regimen",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "pyrazinamide",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Part of 2HRZE regimen",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ethambutol",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Part of 2HRZE + 10HRE regimen",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [
+    "Regimen: 2HRZE + 10HRE"
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [
+    "Follow up every month during treatment & subsequently every 3 months: Potts spine with X-ray or MRI & Tubercular dactylitis or arthritis with plain X-ray"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Paediatric tuberculous meningitis",
+   "icd10": "",
+   "synonyms": [
+    "Paediatric TB Meningitis"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "prednisolone",
+     "dose": "2 mg/kg/day",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "4 weeks & then taper over 4 weeks",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "Equivalent dose of another steroid formulation may be used either injectable/oral; slower taper needed in some patients"
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [
+    "ATT for paediatric TB Meningitis: 2 HRZE and 10 HRE in appropriate doses"
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

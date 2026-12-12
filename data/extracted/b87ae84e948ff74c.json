@@ -1,0 +1,160 @@
+{
+ "page_id": "b87ae84e948ff74c",
+ "doc_title": "Jaundice",
+ "specialty": "Gastroenterology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567564_jaundice.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Jaundice",
+   "icd10": "R17",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Viral prodrome",
+    "Loss of appetite",
+    "Nausea",
+    "Vomiting",
+    "High coloured urine",
+    "Pain abdomen",
+    "Fever",
+    "Itching",
+    "Clay coloured stools",
+    "Pruritus"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [
+    "Hemolytic anaemia",
+    "Congenital hyperbilirubinemia",
+    "Common bile duct stone",
+    "Biliary stricture",
+    "Carcinoma gall bladder",
+    "Carcinoma pancreas",
+    "Peri-ampullary carcinoma",
+    "Cholangiocarcinoma",
+    "Viral hepatitis",
+    "Alcoholic hepatitis",
+    "Drug induced hepatitis",
+    "Autoimmune hepatitis",
+    "Complicated malaria",
+    "Enteric fever",
+    "Dengue fever",
+    "Scrub typhus",
+    "Leptospirosis"
+   ],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Serum Bilirubin",
+     "purpose": "Initial screening test (> 1.5 mg/DL)"
+    },
+    {
+     "name": "LFT",
+     "purpose": "Liver function test"
+    },
+    {
+     "name": "SGOT",
+     "purpose": "Assess liver enzymes"
+    },
+    {
+     "name": "SGPT",
+     "purpose": "Assess liver enzymes"
+    },
+    {
+     "name": "SAP",
+     "purpose": "Serum Alkaline Phosphatase"
+    },
+    {
+     "name": "GGT",
+     "purpose": "gamma-glutamyl transferase"
+    },
+    {
+     "name": "USG",
+     "purpose": "Ultrasonography of liver and biliary system"
+    },
+    {
+     "name": "Peripheral smear for malarial parasite",
+     "purpose": "In appropriate clinical setting for systemic infections"
+    },
+    {
+     "name": "Blood culture",
+     "purpose": "In appropriate clinical setting for systemic infections"
+    },
+    {
+     "name": "Widal test",
+     "purpose": "In appropriate clinical setting for systemic infections"
+    },
+    {
+     "name": "Appropriate serology",
+     "purpose": "In appropriate clinical setting for systemic infections"
+    },
+    {
+     "name": "CT scan",
+     "purpose": "Further work up for obstructive jaundice"
+    },
+    {
+     "name": "MRCP",
+     "purpose": "Magnetic resonance cholangiopancreatography for obstructive jaundice work up"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Folic acid",
+     "dose": "5 mg",
+     "route": "oral",
+     "frequency": "once a day",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Hemolytic disease",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Thiamine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Alcoholic hepatitis",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Reassurance",
+    "Normal diet",
+    "Start IV antibiotics if patient has fever and/or elevated TLC for suspected cholangitis",
+    "Start IV fluids if patient dehydrated",
+    "ERCP",
+    "PTBD",
+    "Surgery",
+    "Maintain hydration",
+    "Symptomatic Rx eg. antiemetics",
+    "Treat specific infectious illness",
+    "Treat specific systemic infection"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [
+    "Refer to a hematologist for hemolytic disease",
+    "Refer to higher center for confirmation of congenital hyperbilirubinemia",
+    "Refer to higher centre with facility for CT scan/MRCP for further work up",
+    "INR >1.5 or rising INR",
+    "Altered sensorium",
+    "Bleeding",
+    "Recurrent vomiting with dehydration",
+    "Hypotension (systolic BP <90 mmHg)"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "AVOID ALCOHOL AND ALL NON PRESCRIPTION DRUGS"
+   ]
+  }
+ ]
+}

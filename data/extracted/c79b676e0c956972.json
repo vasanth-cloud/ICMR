@@ -1,0 +1,167 @@
+{
+ "page_id": "c79b676e0c956972",
+ "doc_title": "Renal & Ureteric Stones",
+ "specialty": "Urology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768800256_renalanduretericstones3.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Renal and Ureteric Stones",
+   "icd10": "GB70",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Flank pain",
+    "Colicky pain starting from back and radiating to front",
+    "Colicky pain starting from back and radiating upto groin",
+    "Colicky pain starting from back and radiating to upper thigh and scrotum/vulva",
+    "Haematuria",
+    "Difficulty in passing urine",
+    "Nausea and vomiting",
+    "Anuria"
+   ],
+   "clinical_signs": [
+    "Fever with chills and rigors"
+   ],
+   "risk_factors": [
+    "Family history of stone",
+    "History of gut surgery",
+    "Solitary kidney",
+    "Cysteine stones",
+    "Recurrent stone former",
+    "Stone in children"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "X-KUB",
+     "purpose": "Order X-KUB and Ultrasound in all patients of suspected renal stones"
+    },
+    {
+     "name": "USG Abdomen",
+     "purpose": "Detects radiolucent stones, high sensitivity for hydronephrosis"
+    },
+    {
+     "name": "IVP",
+     "purpose": "Once the stone is detected, get Intravenous pyelography if stone is seen on X-ray"
+    },
+    {
+     "name": "CT Scan",
+     "purpose": "In acute colic NCCT should be preferred if available; CT urography if stone is radiolucent"
+    },
+    {
+     "name": "Urine analysis",
+     "purpose": "Initial biochemical evaluation in all stone formers"
+    },
+    {
+     "name": "Serum creatinine",
+     "purpose": "Initial biochemical evaluation in all stone formers"
+    },
+    {
+     "name": "Electrolytes (calcium, phosphorous and uric acid)",
+     "purpose": "Initial biochemical evaluation in all stone formers"
+    },
+    {
+     "name": "Intact parathyroid hormone",
+     "purpose": "Preferable in initial and extended metabolic evaluation"
+    },
+    {
+     "name": "Stone analysis",
+     "purpose": "Initial biochemical evaluation in all stone formers"
+    },
+    {
+     "name": "24-hour urinary levels of calcium, uric acid, and creatinine",
+     "purpose": "Extended metabolic evaluation"
+    },
+    {
+     "name": "Urinary oxalate and citrate levels",
+     "purpose": "Extended metabolic evaluation"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Tamsulosin",
+     "dose": "0.4 mg/day",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "upto 4 weeks",
+     "line_of_therapy": "",
+     "indication": "Medical Expulsive Therapy in ureteric stones <10mm in the absence of infection, obstruction or deranged renal function",
+     "patient_group": "",
+     "notes": "Alpha blocker"
+    },
+    {
+     "drug": "Alfuzosin",
+     "dose": "10 mg/day",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "upto 4 weeks",
+     "line_of_therapy": "",
+     "indication": "Medical Expulsive Therapy in ureteric stones <10mm in the absence of infection, obstruction or deranged renal function",
+     "patient_group": "",
+     "notes": "Alpha blocker"
+    },
+    {
+     "drug": "Silodosin",
+     "dose": "8 mg/day",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "upto 4 weeks",
+     "line_of_therapy": "",
+     "indication": "Medical Expulsive Therapy in ureteric stones <10mm in the absence of infection, obstruction or deranged renal function",
+     "patient_group": "",
+     "notes": "Alpha blocker"
+    },
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Fevers with chills and rigors/Anuria",
+     "patient_group": "",
+     "notes": "Empiric antibiotic and hydration"
+    },
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Flank pain, Hematuria",
+     "patient_group": "",
+     "notes": "Analgesics and hydration"
+    }
+   ],
+   "non_drug_management": [
+    "Increase daily fluid intake to ensure a urine output >2 lit/day",
+    "Restrict extra salt intake and increase dietary fibre",
+    "Do not restrict calcium intake",
+    "Increase citrate rich food such as lemon, orange juice etc.",
+    "Decrease consumption of food rich in oxalates like spinach, nuts, beet root, potato chips, French fries",
+    "Avoid purine rich foods like animal protein, alcoholic drinks like beer"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Anuria",
+    "Fever with chills and rigors",
+    "Suspected renal failure",
+    "Persistent haematuria"
+   ],
+   "referral_criteria": [
+    "Higher centre referral to tertiary center for kidney/ureteric stone >1cm or warning signs for immediate referral"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [
+    "Follow preventive strategies as stone reoccurrence is common"
+   ],
+   "dos_and_donts": []
+  }
+ ]
+}

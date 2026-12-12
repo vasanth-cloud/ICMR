@@ -1,0 +1,173 @@
+{
+ "page_id": "c65f2c7e564534ce",
+ "doc_title": "Adult Musculoskeletal Tuberculosis",
+ "specialty": "Adult Extrapulmonary Tuberculosis",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964689_3_eptb-musculoskeletal_18032022.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Adult Musculoskeletal Tuberculosis",
+   "icd10": "A18.0",
+   "synonyms": [
+    "Spine tuberculosis",
+    "Other joints/bones tuberculosis"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Persistent localized pain in spine region >6 weeks",
+    "Night pains",
+    "Recent onset deformity in the back",
+    "Recent neurological deficit",
+    "Persistent heaviness around the waist",
+    "Girdle pain",
+    "Fever",
+    "Cough",
+    "Weight loss",
+    "Persistent localized pain and swelling >6 weeks",
+    "Mono-articular joint involvement",
+    "Discharging sinus",
+    "Fluctuant swelling with or without inflammation",
+    "Painful restriction of involved joint movements"
+   ],
+   "clinical_signs": [
+    "Local tenderness",
+    "Cold abscess",
+    "Wasting around the area"
+   ],
+   "risk_factors": [
+    "History of close contact with TB"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "TB +ve on any test",
+    "NAAT sensitive to Rifampicin",
+    "GeneXpert resistant to Rifampicin"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "ESR",
+     "purpose": "Presumptive TB evaluation and follow-up"
+    },
+    {
+     "name": "CRP",
+     "purpose": "Presumptive TB evaluation and follow-up"
+    },
+    {
+     "name": "LFT",
+     "purpose": "Presumptive TB evaluation and monthly/3-monthly monitoring"
+    },
+    {
+     "name": "KFT",
+     "purpose": "Presumptive TB evaluation"
+    },
+    {
+     "name": "HIV",
+     "purpose": "Presumptive TB evaluation"
+    },
+    {
+     "name": "X-rays spine and chest",
+     "purpose": "Imaging for presumptive TB"
+    },
+    {
+     "name": "MRI",
+     "purpose": "Imaging for presumptive TB if feasible"
+    },
+    {
+     "name": "USG guided biopsy, bone/joint biopsy",
+     "purpose": "In case of psoas abscess or soft tissue abscess"
+    },
+    {
+     "name": "Gram staining and culture sensitivity",
+     "purpose": "Send samples from biopsy"
+    },
+    {
+     "name": "AFB staining",
+     "purpose": "Send samples from biopsy"
+    },
+    {
+     "name": "HPE",
+     "purpose": "Send samples from biopsy"
+    },
+    {
+     "name": "NAAT",
+     "purpose": "Send samples from biopsy"
+    },
+    {
+     "name": "Solid and liquid mycobacterium culture",
+     "purpose": "Send samples from biopsy"
+    },
+    {
+     "name": "LPA",
+     "purpose": "Send samples from biopsy if feasible"
+    },
+    {
+     "name": "Contrast MRI",
+     "purpose": "Evaluating healed status in spine to stop ATT"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "anti-tubercular treatment",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "not more than 4 months",
+     "line_of_therapy": "first-line",
+     "indication": "Intensive 4 drug regime for NAAT sensitive to Rifampicin",
+     "patient_group": "",
+     "notes": "Start 4 drug first line ATT"
+    },
+    {
+     "drug": "anti-tubercular treatment",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "12 months",
+     "line_of_therapy": "",
+     "indication": "Standard regime when clinical symptoms improve and CRP decreases",
+     "patient_group": "",
+     "notes": "Stop ATT after 12 months if all three parameters clinical, Lab(ESR, CRP) and radiological return to normal"
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [
+    "Start ATT if NAAT is sensitive to Rifampicin.",
+    "Refer to higher centre if GeneXpert is resistant to Rifampicin or culture for TB is needed.",
+    "Refer to higher centre if index of suspicion is high with raised ESR and CRP, but TB is negative on all tests.",
+    "Provide reassurance if index of suspicion is low and CRP is normal.",
+    "Refer to higher centre if clinical symptoms are not improving and ESR and CRP are increasing.",
+    "Follow up every month with CRP and LFT during intensive phase.",
+    "Follow up every 3 months during continuation phase with CRP and LFT.",
+    "Refer to higher centre if there is any aberrance in course such as appearance of neural deficit."
+   ],
+   "red_flags": [
+    "Recent neurological deficit",
+    "On treatment worsening of symptoms",
+    "Appearance of neural deficit"
+   ],
+   "referral_criteria": [
+    "Recent neurological deficit",
+    "GeneXpert resistant to Rifampicin",
+    "Index of suspicion high ESR, CRP raised",
+    "Clinical symptoms not improving, ESR, CRP increasing",
+    "Biopsy facilities not available",
+    "Lesion not accessible for biopsy",
+    "Any aberrance in course such as appearance of neural deficit"
+   ],
+   "complications": [
+    "Psoas abscess",
+    "Soft tissue abscess",
+    "Paradoxical worsening early (<3 months)",
+    "Drug resistance late (>4 months)"
+   ],
+   "follow_up": [
+    "Follow up every month with CRP, LFT during intensive phase",
+    "Follow up every 3 months during continuation phase with CRP/LFT"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

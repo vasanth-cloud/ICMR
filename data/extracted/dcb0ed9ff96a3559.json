@@ -1,0 +1,254 @@
+{
+ "page_id": "dcb0ed9ff96a3559",
+ "doc_title": "1793170680_1725444938_stw_manual_v1_stw_i",
+ "specialty": "STWs Volume I",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1793170680_1725444938_stw_manual_v1_stw_i.pdf",
+ "page_no": 66,
+ "conditions": [
+  {
+   "name": "Chronic obstructive pulmonary disease",
+   "icd10": "J44.9",
+   "synonyms": [
+    "COPD"
+   ],
+   "patient_groups": [
+    "Adults >35 years"
+   ],
+   "definition": "A chronic condition characterized by airflow obstruction documented on spirometry with post-bronchodilator FEV1/FVC <0.70.",
+   "symptoms": [
+    "Chronic cough",
+    "Progressively worsening breathlessness"
+   ],
+   "clinical_signs": [
+    "Barrel shaped chest",
+    "Hyperresonant note",
+    "Diminished breath sounds",
+    "Rhonchi on chest auscultation",
+    "Forced expiratory time > 6 seconds",
+    "Loud P2",
+    "Elevated JVP",
+    "Edema"
+   ],
+   "risk_factors": [
+    "Tobacco smoking",
+    "Use of solid fuels for cooking",
+    "Occupational exposures",
+    "Age >35 years"
+   ],
+   "differential_diagnoses": [
+    "Other obstructive airway disorders",
+    "Pulmonary tuberculosis"
+   ],
+   "diagnostic_criteria": [
+    "Post-bronchodilator FEV1/FVC <0.70 defines airflow obstruction"
+   ],
+   "severity_classification": [
+    "Mild: Post-bronchodilator FEV1 (% predicted) > 80, mMRC grade <2, exacerbations in last one year < 2, no complications",
+    "Moderate: Post-bronchodilator FEV1 (% predicted) 50-79, mMRC grade >= 2, exacerbations in last one year < 2, no complications",
+    "Severe: Post-bronchodilator FEV1 (% predicted) < 50, mMRC grade >= 2, exacerbations in last one year >= 2, yes complications",
+    "Mild Exacerbation: Increase in dyspnea, increase in sputum volume and/or increase in sputum purulence without severe features",
+    "Severe Exacerbation: Cyanosis, respiratory rate >30/min, heart rate >110/min, systolic blood pressure <90 mm Hg, SpO2 <90%, paradoxical respiratory movements, altered sensorium, asterixis, presence of severe co-morbid conditions"
+   ],
+   "investigations": [
+    {
+     "name": "Spirometry",
+     "purpose": "To document airway obstruction and assess severity"
+    },
+    {
+     "name": "Sputum AFB examination",
+     "purpose": "In case of cough >2 weeks to rule out pulmonary tuberculosis"
+    },
+    {
+     "name": "Chest radiograph",
+     "purpose": "To consider alternative diagnosis or complication"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "levosalbutamol",
+     "dose": "50 µg",
+     "route": "inhaled",
+     "frequency": "prn",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Mild COPD",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "tiotropium",
+     "dose": "9 µg",
+     "route": "inhaled",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Moderate COPD",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "levosalbutamol",
+     "dose": "50 µg",
+     "route": "inhaled",
+     "frequency": "prn",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Moderate COPD",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "formoterol",
+     "dose": "6 µg",
+     "route": "inhaled",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Severe COPD",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "budesonide",
+     "dose": "200 µg",
+     "route": "inhaled",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Severe COPD",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "levosalbutamol",
+     "dose": "50 µg",
+     "route": "inhaled",
+     "frequency": "prn",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Severe COPD",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "tiotropium",
+     "dose": "9 µg",
+     "route": "inhaled",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Persistent symptoms after initial mild COPD treatment",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "methylxanthines",
+     "dose": "low dose",
+     "route": "oral",
+     "frequency": "as needed",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Persistent symptoms after moderate or severe COPD treatment",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "levosalbutamol",
+     "dose": "1.25 mg / 0.5 mg",
+     "route": "nebulized",
+     "frequency": "repeated as needed at 20-minute interval",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Mild or severe exacerbation",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "amoxicillin",
+     "dose": "500 mg",
+     "route": "oral",
+     "frequency": "TDS",
+     "duration": "5 days",
+     "line_of_therapy": "",
+     "indication": "Mild or severe exacerbation",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "azithromycin",
+     "dose": "500 mg",
+     "route": "oral",
+     "frequency": "OD",
+     "duration": "5 days",
+     "line_of_therapy": "",
+     "indication": "Mild or severe exacerbation",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "doxycycline",
+     "dose": "100 mg",
+     "route": "oral",
+     "frequency": "OD (BD on day 1)",
+     "duration": "5 days",
+     "line_of_therapy": "",
+     "indication": "Mild or severe exacerbation",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "prednisolone",
+     "dose": "30 mg",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "5 days",
+     "line_of_therapy": "",
+     "indication": "Mild or severe exacerbation",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Advice smoking cessation and counsel for other risk factors",
+    "Supplement oxygen with target SpO2 of 92% for severe exacerbation"
+   ],
+   "management_steps": [
+    "Assess severity based on spirometry, severity of dyspnea, exacerbation frequency, and complications.",
+    "Document airway obstruction on spirometry on all patients provisionally diagnosed as having COPD.",
+    "Initiate treatment based on severity assessment using inhaled drugs as the mainstay.",
+    "Schedule follow up visit one week after discharge."
+   ],
+   "red_flags": [
+    "Altered sensorium",
+    "SpO2 <88% despite therapy",
+    "Heart rate >110 bpm",
+    "Systolic blood pressure <90 mm Hg",
+    "High risk comorbid conditions"
+   ],
+   "referral_criteria": [
+    "Inadequate response, onset of new complications, or suspicion of alternative diagnosis",
+    "Severe symptoms or sudden worsening of resting dyspnea",
+    "Fall in oxygen saturation, cyanosis, confusion, drowsiness",
+    "Failure of an exacerbation to respond to initial medical management",
+    "Presence of serious comorbidities"
+   ],
+   "complications": [
+    "Respiratory failure",
+    "Cor pulmonale",
+    "Secondary polycythemia"
+   ],
+   "follow_up": [
+    "Mild to moderate disease follow-up every 3 to 6 months",
+    "Severe disease follow-up every 1 to 3 months",
+    "Schedule follow up visit one week after discharge",
+    "Ensure compliance and proper inhaler technique at each visit"
+   ],
+   "prevention": [
+    "Smoking cessation and counseling for other risk factors"
+   ],
+   "dos_and_donts": [
+    "Keep a high threshold for invasive procedures"
+   ]
+  }
+ ]
+}

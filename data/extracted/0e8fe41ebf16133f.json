@@ -1,0 +1,330 @@
+{
+ "page_id": "0e8fe41ebf16133f",
+ "doc_title": "Neuro-infections",
+ "specialty": "Neurology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952343_neurology_neuroinfections.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Neuro-infections",
+   "icd10": "G03.9",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Acute onset-hours to days",
+    "Alteration in sensorium",
+    "With/ without fever/ headache/vomiting/seizures"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [
+    "Vascular-ischemic/hemorrhagic stroke",
+    "Infections viral/bacterial/fungal/protozoal meningoencephalits/brain abscess",
+    "Metabolic encephalopathies",
+    "Seizures/postictal state",
+    "Intoxications-drugs/toxins"
+   ],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "hemogram",
+     "purpose": "urgent blood test"
+    },
+    {
+     "name": "sugar",
+     "purpose": "urgent blood test"
+    },
+    {
+     "name": "electrolytes",
+     "purpose": "urgent blood test"
+    },
+    {
+     "name": "malaria testing-peripheral smear/rapid antigen detection",
+     "purpose": "urgent blood test"
+    },
+    {
+     "name": "CT with contrast",
+     "purpose": "to rule out hemorrhage/infarcts/focal edema or lesions"
+    },
+    {
+     "name": "Fundus examination",
+     "purpose": "to rule out meningoencephalitis"
+    },
+    {
+     "name": "CSF study",
+     "purpose": "to rule out meningoencephalitis"
+    },
+    {
+     "name": "MRI/CT with contrast",
+     "purpose": "to rule out abscess/herniations"
+    },
+    {
+     "name": "Blood cultures-aerobic/anaerobic",
+     "purpose": "identify causative organism"
+    },
+    {
+     "name": "CSF analysis-biocehmistry/cytology/gram staining/culture-bacterial , AFB and fungal/viral PCR/TB-PCR/fungal antigen",
+     "purpose": "diagnostic analysis"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Mannitol",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Intoxications-drugs/toxins",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Midazolam",
+     "dose": "0.2 mg/kg",
+     "route": "intra nasal or buccal",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "When IV access not available",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Diazepam",
+     "dose": "0.3-0.4 mg/kg",
+     "route": "intra rectal",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "When IV access not available",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Lorazepam",
+     "dose": "0.1 mg/kg",
+     "route": "IV/IM",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "If seizing",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Phenytoin",
+     "dose": "20 mg/kg weight",
+     "route": "",
+     "frequency": "at a rate of 50 mg/minute",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "loading after Lorazepam if seizing",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "dextrose",
+     "dose": "100ml of 25%",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Correct hypoglycemia (blood sugar 50 mg/dl)",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Thiamine",
+     "dose": "100 mg",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Artesunate",
+     "dose": "2.4 mg/kg",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "cerebral malaria",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Quinine",
+     "dose": "20 mg/kg",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "cerebral malaria",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Ceftriaxone",
+     "dose": "2 g",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "empirical treatment of pyogenic meningitis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Vancomycin",
+     "dose": "500 mg",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "empirical treatment of pyogenic meningitis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Ampicillin",
+     "dose": "2 g",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "if older than 50 years or immunocompromised",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Dexamethasone",
+     "dose": "8 mg",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "suspecting pyogenic meningitis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Acyclovir",
+     "dose": "500 mg",
+     "route": "IV",
+     "frequency": "8 hourly",
+     "duration": "10 days",
+     "line_of_therapy": "",
+     "indication": "Viral-Herpes simplex/Zoster",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Artesunate",
+     "dose": "2.4 mg/kg",
+     "route": "IM or IV",
+     "frequency": "3 doses 12 hours apart and then OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Cerebral malaria",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Quinine",
+     "dose": "20 mg/kg",
+     "route": "IV",
+     "frequency": "stat followed by 10mg/kg TDS till patient can take orally",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Cerebral malaria",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Artesunate",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "after oral tolerance in cerebral malaria",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Pyrimethamine",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "3 days",
+     "line_of_therapy": "",
+     "indication": "Cerebral malaria combination",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Sulphadoxine",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "3 days",
+     "line_of_therapy": "",
+     "indication": "Cerebral malaria combination",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Quinine",
+     "dose": "10 mg/kg",
+     "route": "oral",
+     "frequency": "TDS",
+     "duration": "total 7 days",
+     "line_of_therapy": "",
+     "indication": "Cerebral malaria alternative",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Doxycycline",
+     "dose": "3 mg/kg",
+     "route": "oral",
+     "frequency": "OD",
+     "duration": "7 days",
+     "line_of_therapy": "",
+     "indication": "Cerebral malaria adjunct",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Stomach wash",
+    "Check Airway/Breathing/Circulation",
+    "Establish and maintain airway: Intubate if GCS<8, impaired airway reflexes, abnormal respiratory pattern, signs of raised ICP, oxygen saturation <92% despite high flow oxygen, and fluid refractory shock",
+    "Stomach wash/activated charcoal administration-if history or suspicion of drug overdose/ non corrosive poison intake",
+    "Emergency neurosurgical consultation for favour of aspiration -open/stereotactic if abscess present"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [
+    "Raised ICP",
+    "SIADH",
+    "Vasculitis",
+    "Hydrocephalus"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "NOT RECOMMENDED at primary care: Stomach wash",
+    "NOT RECOMMENDED at primary care: Inj Mannitol",
+    "NOT RECOMMENDED at primary care: Inj Steroids"
+   ]
+  }
+ ]
+}

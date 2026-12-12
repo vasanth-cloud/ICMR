@@ -1,0 +1,155 @@
+{
+ "page_id": "85222b54351381bf",
+ "doc_title": "1733131852_stw_vol_4_2024",
+ "specialty": "STWs Volume IV",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1733131852_stw_vol_4_2024.pdf",
+ "page_no": 35,
+ "conditions": [
+  {
+   "name": "Lower back pain",
+   "icd10": "M54.2",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Severity of pain",
+    "Site and onset of pain",
+    "Radiation of pain",
+    "Fever",
+    "Tingling or numbness"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Trauma",
+    "Weight lifting",
+    "Pelvic Inflammatory disease",
+    "Anticonvulsants and steroids intake"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Hemogram with ESR and CRP",
+     "purpose": "Lab tests based on provisional diagnosis"
+    },
+    {
+     "name": "X rays LS Spine- Anteroposterior (AP) and lateral",
+     "purpose": "Imaging based on provisional diagnosis"
+    },
+    {
+     "name": "MRI LS spine",
+     "purpose": "Imaging based on provisional diagnosis"
+    },
+    {
+     "name": "DEXA Scan",
+     "purpose": "Suspected osteoporosis"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "acetaminophen",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Analgesics for short duration in acute/sub-acute or chronic lower back pain",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "NSAIDs",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Analgesics for short duration in acute/sub-acute or chronic lower back pain",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "muscle relaxants",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "short course",
+     "line_of_therapy": "",
+     "indication": "Acute/sub-acute pain or flare-ups",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "opioids",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "short duration",
+     "line_of_therapy": "",
+     "indication": "If not responding to above analgesics or severe pain",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "antidepressants",
+     "dose": "Low dose",
+     "route": "",
+     "frequency": "",
+     "duration": "short duration",
+     "line_of_therapy": "",
+     "indication": "Pain not responding to initial options",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "epidural steroids",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "For short-term relief of radicular pain at referral centre",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Back strengthening exercises and/or physical activity",
+    "Avoid heavy weight lifting activities",
+    "Alternating cold and heat therapy",
+    "Continuation of Activities of Daily Living as tolerated",
+    "Encourage early return to work",
+    "Physiotherapy",
+    "TENS as adjunct to active therapy",
+    "Multidisciplinary chronic pain program/ clinic",
+    "Surgery in carefully selected patients after expert opinion and based on indications"
+   ],
+   "management_steps": [
+    "Conduct a full assessment including history taking, physical and neurological examination, evaluation of red flags, and psychosocial risk factors.",
+    "Re-assess at 2-6 weeks including red flags if patient is not returning to normal function or symptoms are worsening.",
+    "Educate patient that low back pain usually resolves with time."
+   ],
+   "red_flags": [
+    "Features of Cauda Equina Syndrome including sudden onset of loss of bladder/ bowel control, saddle anesthesia and weakness of lower limbs",
+    "Severe worsening pain, especially at night or when lying down",
+    "Significant history of trauma",
+    "Weight loss, history of cancer, fever",
+    "Use of prolonged steroids or intravenous drugs",
+    "First episode of severe pain in patient over 50 years of age"
+   ],
+   "referral_criteria": [
+    "History related to Pelvic Inflammatory disease - if positive refer to Gynecologist",
+    "If red flag signs are present, consider referral to higher center for evaluation",
+    "If pain still does not subside, consider referral",
+    "Physical therapist",
+    "Orthopeadic surgeon for unresolving radicular symptoms",
+    "Multidisciplinary pain program if not returning to work"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

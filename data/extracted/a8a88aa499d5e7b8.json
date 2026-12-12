@@ -1,0 +1,199 @@
+{
+ "page_id": "a8a88aa499d5e7b8",
+ "doc_title": "1793170680_1725444938_stw_manual_v1_stw_i",
+ "specialty": "STWs Volume I",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1793170680_1725444938_stw_manual_v1_stw_i.pdf",
+ "page_no": 23,
+ "conditions": [
+  {
+   "name": "Otorrhoea",
+   "icd10": "H92.10",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [
+    "Serous/purulent discharge with significant tenderness of external ear amidst edema",
+    "Thick discharge with itching",
+    "Scanty serous discharge & itching with desquamated debris in ear canal",
+    "Mucopurulent discharge > 12 weeks",
+    "Recurrent painless profuse mucopurulent discharge with pale granulations/ multiple perforations",
+    "Bloody otorrhoea following Trauma",
+    "Acute onset bloody discharge with neural deficits/ neck nodes",
+    "Watery otorrhoea"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Pure tone audiometry",
+     "purpose": ""
+    },
+    {
+     "name": "Routine hemogram including blood sugar (fasting and postprandial)",
+     "purpose": ""
+    },
+    {
+     "name": "CT/ MRI",
+     "purpose": "in suspected complications"
+    },
+    {
+     "name": "Soft tissue x ray nasopharynx",
+     "purpose": "To examine adenoid enlargement in children"
+    },
+    {
+     "name": "Culture & sensitivity of aural secretions",
+     "purpose": ""
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "ciprofloxacin",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "7-10 days (2 weeks maximum)",
+     "line_of_therapy": "",
+     "indication": "Acute otitis externa",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "amoxicillin and clavulanic acid",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "7-10 days (2 weeks maximum)",
+     "line_of_therapy": "",
+     "indication": "Acute otitis externa",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "clotrimazole",
+     "dose": "",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Otomycosis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ciprofloxacin",
+     "dose": "",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Eczematous otitis externa",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "amoxicillin",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "10 days",
+     "line_of_therapy": "",
+     "indication": "AOM / Resolving AOM",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "erythromycin",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "10 days",
+     "line_of_therapy": "",
+     "indication": "AOM / Resolving AOM",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "clarithromycin",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "10 days",
+     "line_of_therapy": "",
+     "indication": "AOM / Resolving AOM",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "amoxicillin and clavulanic acid",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "10 days",
+     "line_of_therapy": "",
+     "indication": "AOM / Resolving AOM with no response in 3 days",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ciprofloxacin",
+     "dose": "",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Active CSOM",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "amoxicillin and clavulanic acid",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "In case of suspicion of complications",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Analgesics",
+    "Ichthammol glycerine (1:9) packing of EAC in moderate to severe edema",
+    "Cleaning",
+    "Dry mopping",
+    "Maintain ear dry till healing complete"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Periaural abscess or cellulitis",
+    "High grade fever, dizziness and toxic appearance",
+    "Severe headache with neck stiffness/ vomiting / altered sensorium",
+    "Facial palsy/ Neurological deficits",
+    "Diabetic with severe deep seated ear pain / neural deficits (Skull base osteomyelitis)",
+    "Physical trauma with bloody/ watery discharge (suspected CSF leak)",
+    "Suspected tuberculosis/ neoplasm"
+   ],
+   "referral_criteria": [
+    "Refer pus pointing furuncle to DH",
+    "Refer to DH if no resolution in AOM / Resolving AOM",
+    "Referral to DH for surgery in Inactive CSOM",
+    "Referral to DH for surgery in Active CSOM",
+    "Refer to DH in case of suspicion of complications"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [
+    "To ensure adequate immunization (measles/ H.Influenza/ Pneumococcus) in recurrent AOM",
+    "Adopt correct posture during breastfeeding while avoiding bottle feeding"
+   ],
+   "dos_and_donts": [
+    "Patient to be educated for proper technique of ear mopping, contralateral lie (10 min) following instillation of drops & avoiding water entry e.g ear-plugs during bathing",
+    "Patient education to refrain from indigenous (oil/ hot water/ acid etc) ear treatments"
+   ]
+  }
+ ]
+}

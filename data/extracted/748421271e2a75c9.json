@@ -1,0 +1,461 @@
+{
+ "page_id": "748421271e2a75c9",
+ "doc_title": "Chest Trauma",
+ "specialty": "Cardiothoracic and Vascular Surgery(CTVS)",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726643578_3_chest_trauma.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Chest Trauma",
+   "icd10": "S29.9",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Initial assessment and management of trauma patients with immediate and potentially life-threatening chest injuries.",
+   "symptoms": [
+    "Pain over the chest",
+    "Shortness of breath",
+    "Cyanosis",
+    "Unconsciousness"
+   ],
+   "clinical_signs": [
+    "Swelling of chest wall",
+    "Facial/limb puffiness",
+    "Associated blood loss/pallor",
+    "Respiratory distress",
+    "Tachypnoea",
+    "Low SpO2"
+   ],
+   "risk_factors": [
+    "Body acceleration and deceleration (Road traffic injury)",
+    "Body compression (Crush injuries fall from height)",
+    "Penetrating injuries (Missile injuries, stabs)"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "SpO2",
+     "purpose": "Monitor vitals during primary survey"
+    },
+    {
+     "name": "ABG",
+     "purpose": "Monitor vitals during primary survey"
+    },
+    {
+     "name": "Hb%",
+     "purpose": "Monitor vitals during primary survey"
+    },
+    {
+     "name": "CXR",
+     "purpose": "Monitor vitals / adjunct to primary survey"
+    },
+    {
+     "name": "X-ray Pelvis",
+     "purpose": "Adjunct to primary survey"
+    },
+    {
+     "name": "FAST",
+     "purpose": "Focused Assessment with Sonography in Trauma"
+    },
+    {
+     "name": "DPL",
+     "purpose": "Diagnostic Peritoneal Lavage"
+    },
+    {
+     "name": "CT Scan",
+     "purpose": "Detailed secondary survey"
+    },
+    {
+     "name": "MRI",
+     "purpose": "Detailed secondary survey"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "Perform primary survey using ABCDE approach.",
+    "Airway maintenance with cervical spine control.",
+    "Assess breathing and ventilation.",
+    "Circulation with haemorrhage control.",
+    "Perform disability brief neurological assessment.",
+    "Exposure and environmental control to prevent hypothermia.",
+    "Obtain a portable AP chest x-ray to assess intra-thoracic injuries, endotracheal tube placement, and post chest tube insertion.",
+    "Perform detailed secondary survey and re-evaluation."
+   ],
+   "red_flags": [
+    "Change in voice",
+    "Absent breath sounds",
+    "Hypotension",
+    "Hyper-resonance",
+    "Dull note",
+    "Chest wall defect",
+    "Massive Air leak on ICD/emphysema",
+    "Muffled Heart sounds"
+   ],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Airway obstruction",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "Removal of foreign body if any.",
+    "Provide definitive airway via endotracheal intubation or surgical airway."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Tension Pneumothorax",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "Immediate decompression with wide bore needle in 4th/5th intercostal space in anterior axillary line followed by chest tube insertion."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Massive Hemothorax",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "Fluid resuscitation to correct haemorrhagic shock.",
+    "Insert chest tube."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Open pneumothorax",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "Cover the defect with sterile dressing and secure from 3 sides followed by chest tube (size >=28Fr) insertion and secure the dressing on all 4 sides."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Tracheobronchial injury",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "Perform ICD and surgery."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Cardiac tamponade",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "Perform surgical drainage or pericardiocentesis."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Oesophageal injury",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Diagnosed by food particles in ICD drainage or leak of dye in pleural cavity"
+   ],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [
+    "Surgery"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Flail chest",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [
+    "Dyspnoea",
+    "Tachypnoea",
+    "Tachycardia",
+    "Chest wall bruising",
+    "Flail Chest"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Diagnosed on Chest x-ray"
+   ],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [
+    "Pain control",
+    "Humidified oxygenation",
+    "Consider endotracheal intubation",
+    "Chest tube insertion if associated with pneumothorax/hemothorax",
+    "Consider transfer to closest appropriate facility"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Pulmonary contusion",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [
+    "Dyspnoea",
+    "Tachypnoea",
+    "Tachycardia",
+    "Chest wall bruising",
+    "Flail Chest"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Diagnosed on Chest x-ray"
+   ],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [
+    "Adequate analgesia",
+    "Humidified oxygenation",
+    "Consider endotracheal intubation",
+    "Consider transfer to closest appropriate facility"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Ruptured thoracic aorta",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Suspected on Chest x-ray",
+    "Confirmation on CT angiography chest"
+   ],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [
+    "Stenting/open surgery"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Cardiac contusion",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "By ECG, Echocardiograph and troponin levels"
+   ],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [
+    "Give supportive treatment",
+    "Consider transfer to closest appropriate facility"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Simple pneumothorax",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [
+    "Chest tube insertion (> 28Fr) in 4th/5th intercostal space just anterior to midaxillary line"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Ruptured diaphragm",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [
+    "Surgery"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

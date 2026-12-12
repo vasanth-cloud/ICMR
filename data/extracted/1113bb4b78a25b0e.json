@@ -1,0 +1,169 @@
+{
+ "page_id": "1113bb4b78a25b0e",
+ "doc_title": "Hypothyroidism",
+ "specialty": "Endocrinology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567243_hypothyroidism.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Hypothyroidism",
+   "icd10": "E03.9",
+   "synonyms": [],
+   "patient_groups": [
+    "Adults",
+    "Elderly",
+    "Neonates / Children",
+    "Pregnant women"
+   ],
+   "definition": "",
+   "symptoms": [
+    "Fatigue",
+    "Weight gain with poor appetite",
+    "Dry skin and cold intolerance",
+    "Hair loss",
+    "Constipation",
+    "Hoarseness of voice",
+    "Dyspnea",
+    "Muscle weakness and cramps",
+    "Menorrhagia (later oligomenorrhea or amenorrhea)",
+    "Infertility",
+    "Difficulty concentration and poor memory",
+    "Paraesthesia",
+    "Impaired hearing"
+   ],
+   "clinical_signs": [
+    "Dry coarse skin",
+    "Cool peripheral extremities",
+    "Puffy face, hands and feet (myxoedema)",
+    "Diffuse alopecia",
+    "Goitre",
+    "Bradycardia",
+    "Peripheral Oedema",
+    "Delayed tendon reflex relaxation",
+    "Carpel tunnel syndrome",
+    "Serous cavity effusions"
+   ],
+   "risk_factors": [
+    "Female gender younger than 55 years"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Billewicz score hypothyroid >=6 points",
+    "Billewicz score intermediate 3-5 points",
+    "Billewicz score euthyroid <=2 points",
+    "Overt hypothyroidism - TSH elevated with low FT4 or T4 levels",
+    "Subclinical hypothyroidism - TSH elevated with normal FT4 or T4 levels",
+    "Congenital screening - TSH > 30 mU/ L; T4 < 10th centile",
+    "Congenital confirmatory - TSH > 9 mU/L; FT4 < 0.6 ng/ml",
+    "Central hypothyroidism - TSH levels normal or low with low FT4 or T4 levels"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "TSH",
+     "purpose": "Confirm clinical suspicion and monitor therapy"
+    },
+    {
+     "name": "FT4 or Total T4",
+     "purpose": "Confirm clinical suspicion and monitor therapy"
+    },
+    {
+     "name": "TPO antibodies",
+     "purpose": "If available, assess autoimmune etiology"
+    },
+    {
+     "name": "USG neck, nuclear imaging",
+     "purpose": "For congenital hypothyroidism after 72 hours, not a must"
+    },
+    {
+     "name": "Other pituitary profile",
+     "purpose": "For central hypothyroidism evaluation"
+    },
+    {
+     "name": "Imaging of sella",
+     "purpose": "For central hypothyroidism evaluation"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Levothyroxine",
+     "dose": "1.6 to 1.8 mcg per kg per day",
+     "route": "oral",
+     "frequency": "Single dose",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Primary hypothyroidism",
+     "patient_group": "adults",
+     "notes": "Fasting status, no calorie intake for 1 hour thereafter. Titrate based on TSH levels."
+    },
+    {
+     "drug": "Levothyroxine",
+     "dose": "12.5-25 mcg/d with 12.5 - 25mcg/d incremental dose every 3-4 wk",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Primary hypothyroidism in elderly and CAD patients",
+     "patient_group": "Elderly and CAD patients",
+     "notes": "Start low and titrate slowly."
+    },
+    {
+     "drug": "Levothyroxine",
+     "dose": "10 to 15 mcg per kg per day",
+     "route": "oral",
+     "frequency": "Single daily dosing",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Congenital hypothyroidism",
+     "patient_group": "Neonates / Children",
+     "notes": "Given with breast milk in powdered form. Titrate based on FT4 levels and TSH initially, later based on TSH levels."
+    },
+    {
+     "drug": "Levothyroxine",
+     "dose": "1.3 mcg per kg per day",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Central (Secondary) hypothyroidism",
+     "patient_group": "",
+     "notes": "Treatment to be initiated only after treating co existing adrenal insufficiency with Hydrocortisone replacement as there is risk of precipitating adrenal crisis."
+    },
+    {
+     "drug": "Hydrocortisone",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Coexisting adrenal insufficiency in central hypothyroidism",
+     "patient_group": "",
+     "notes": "Must be given before initiating levothyroxine replacement."
+    }
+   ],
+   "non_drug_management": [
+    "Keep a high threshold for invasive procedures"
+   ],
+   "management_steps": [
+    "Evaluate clinical signs and symptoms to suspect hypothyroidism.",
+    "Perform diagnostic tests including TSH and FT4 or Total T4.",
+    "Initiate appropriate levothyroxine therapy based on the type of hypothyroidism.",
+    "Follow up periodically and titrate dosage based on target hormone levels."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [
+    "Primary hypothyroidism target TSH: Young patients 1-2.5 mU/L, Middle-aged patients 1.5-3, Elderly < 60 y: > 4.5 mU/L, 60-70 y: > 6.0 mU/L, 70-80 y: > 7.0 to 8.0 mU/L",
+    "Primary hypothyroidism follow up once in 3 to 6 months initially, once stable dose is achieved, annual follow up",
+    "Congenital hypothyroidism initial follow up at 2 and 4 weeks",
+    "Congenital hypothyroidism follow up every 1 to 2 months in first 6 months",
+    "Congenital hypothyroidism follow up every 3 to 4 months from 6 months to 3 years of age",
+    "Congenital hypothyroidism follow up every 6 to 12 months till growth is complete",
+    "Central hypothyroidism follow up once in 3 to 6 months initially, once stable dose is achieved, annual follow up"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

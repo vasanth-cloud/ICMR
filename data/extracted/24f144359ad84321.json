@@ -1,0 +1,229 @@
+{
+ "page_id": "24f144359ad84321",
+ "doc_title": "1733131854_icmr_stw_ptb_eptb",
+ "specialty": "STWs Volume II",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1733131854_icmr_stw_ptb_eptb.pdf",
+ "page_no": 9,
+ "conditions": [
+  {
+   "name": "Paediatric Intrathoracic Tuberculosis",
+   "icd10": "A15",
+   "synonyms": [
+    "Pulmonary Tuberculosis",
+    "Pleural Tuberculosis",
+    "Mediastinal Tuberculosis"
+   ],
+   "patient_groups": [
+    "Children"
+   ],
+   "definition": "Infection caused by Mycobacterium Tuberculosis affecting intrathoracic structures including pulmonary, pleural, and mediastinal sites in children.",
+   "symptoms": [
+    "Unremitting cough for 2 weeks or more",
+    "Documented, persistent unexplained fever for 2 weeks or more",
+    "Unexplained documented weight loss of >= 5% in last 3 months",
+    "No weight gain despite adequate nutrition",
+    "Unexplained loss of appetite",
+    "Chest pain specific to pleural effusion"
+   ],
+   "clinical_signs": [
+    "Temperature",
+    "Weight",
+    "Mid Arm Circumference (MAC)",
+    "Lymphadenopathy",
+    "Cold abscess",
+    "Discharging sinus",
+    "Chest examination findings depend upon underlying pathology like consolidation, pleural effusion"
+   ],
+   "risk_factors": [
+    "Contact with TB patients in past 2 years",
+    "Severe acute malnutrition"
+   ],
+   "differential_diagnoses": [
+    "Pneumonia",
+    "Bronchopneumonia"
+   ],
+   "diagnostic_criteria": [
+    "Persistent Fever >=2weeks, without a known cause and/or unremitting cough for >=2weeks and/or weight loss >=5%; or no weight gain in past 3 months despite adequate nutrition; or failure of nutritional rehabilitation in babies with SAM"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Chest x-ray",
+     "purpose": "Essential imaging to detect hilar/paratracheal lymph nodes, fibrocavitory disease, miliary pattern, effusion, or consolidation"
+    },
+    {
+     "name": "Sputum/Induced Sputum/Gastric Lavage/Aspirate/pleural fluid for NAAT",
+     "purpose": "Microbiological confirmation and detection of rifampicin resistance"
+    },
+    {
+     "name": "Smear examination",
+     "purpose": "If NAAT unavailable"
+    },
+    {
+     "name": "Culture",
+     "purpose": "If facilities exist, send aliquot of sample for culture if NAAT negative for MTB"
+    },
+    {
+     "name": "Pleural tap",
+     "purpose": "Gross, Cytology, Biochemistry, NAAT, MGIT/LJ, ZN if NAAT not available"
+    },
+    {
+     "name": "HIV testing",
+     "purpose": "Do HIV testing for all cases with TB"
+    },
+    {
+     "name": "CECT scan",
+     "purpose": "Optional investigation to be done in institutions"
+    },
+    {
+     "name": "Pleural Biopsy",
+     "purpose": "To look for caseating granulomas with Langerhans giant cells, epithelioid cells and lymphocytes"
+    },
+    {
+     "name": "Image guided (USG/CT) mediastinal LN biopsy",
+     "purpose": "Optional investigation in institutions"
+    },
+    {
+     "name": "Bronchoscopy & BAL",
+     "purpose": "Optional investigation in institutions"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "amoxicillin and clavulanic acid",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Empiric antibiotic trial for non-specific chest X-ray shadows",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "amoxicillin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Empiric antibiotic trial for non-specific chest X-ray shadows",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "isoniazid",
+     "dose": "7-15 mg/kg",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "Maximum dose 300mg/day"
+    },
+    {
+     "drug": "rifampicin",
+     "dose": "10-20 mg/kg",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "Maximum dose 600mg/day"
+    },
+    {
+     "drug": "pyrazinamide",
+     "dose": "30-40 mg/kg",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "Maximum 2000mg/day"
+    },
+    {
+     "drug": "ethambutol",
+     "dose": "15-25 mg/kg",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "Maximum 1500mg/day"
+    },
+    {
+     "drug": "pyridoxine",
+     "dose": "10 mg/day",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "6 months",
+     "line_of_therapy": "",
+     "indication": "Add with standard regimen for TB",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "prednisone",
+     "dose": "2 mg/kg",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "4 weeks",
+     "line_of_therapy": "",
+     "indication": "Consider steroids in miliary TB with hypoxia, Endobronchial TB",
+     "patient_group": "",
+     "notes": "Reduce dose gradually over next 4 weeks before stopping"
+    },
+    {
+     "drug": "dexamethasone",
+     "dose": "0.6 mg/kg/day",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "4 weeks",
+     "line_of_therapy": "",
+     "indication": "Consider steroids in miliary TB with hypoxia, Endobronchial TB",
+     "patient_group": "",
+     "notes": "Reduce dose gradually over next 4 weeks before stopping"
+    }
+   ],
+   "non_drug_management": [
+    "Nutritional support",
+    "Treat co-morbid conditions like HIV and SAM"
+   ],
+   "management_steps": [
+    "Evaluate children presenting with persistent fever, unremitting cough, or weight loss using a chest X-ray.",
+    "Give antibiotics (Amoxyclav or Amoxicillin) if CXR shows non-specific shadows and skip if already taken.",
+    "Send Sputum, Gastric Aspirate, or Induced Sputum for approved NAAT for MTB if CXR is suggestive.",
+    "Treat microbiologically confirmed or clinically diagnosed TB cases with standard first-line anti-tubercular therapy (2HRZE/4HRE)."
+   ],
+   "red_flags": [
+    "Worsening at any time",
+    "Slow resolution",
+    "Persistent symptoms at end of Intensive Phase"
+   ],
+   "referral_criteria": [
+    "If pleural tap can't be done at primary level then refer",
+    "Consider referral to higher center for further investigations in case of persistent shadows and symptoms"
+   ],
+   "complications": [
+    "Drug resistant tuberculosis"
+   ],
+   "follow_up": [
+    "Assess at 2 weeks for adherence, correct dose, combination and tolerance to drugs",
+    "Assess every month till completion of treatment",
+    "X-ray at end of therapy",
+    "Follow up patients clinically at end of 6, 12, 18 and 24 months after treatment completion"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "DO NOT use TST/Mantoux test as overemphasized, supportive only, and not to diagnose TB or to start ATT on basis of positive TST only",
+    "DO NOT use serological tests like IGRA",
+    "DO NOT use pleural fluid ADA",
+    "DO NOT use NAAT as an appropriate follow up tool for monitoring progress of disease"
+   ]
+  }
+ ]
+}

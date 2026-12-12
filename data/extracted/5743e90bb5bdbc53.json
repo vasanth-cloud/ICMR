@@ -1,0 +1,164 @@
+{
+ "page_id": "5743e90bb5bdbc53",
+ "doc_title": "1793170680_1725444938_stw_manual_v1_stw_i",
+ "specialty": "STWs Volume I",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1793170680_1725444938_stw_manual_v1_stw_i.pdf",
+ "page_no": 57,
+ "conditions": [
+  {
+   "name": "Childhood Behavioral Disorders",
+   "icd10": "F90-98",
+   "synonyms": [
+    "Attention Deficit Hyperactivity Disorder",
+    "Oppositional Defiant Disorder",
+    "Conduct Disorder"
+   ],
+   "patient_groups": [],
+   "definition": "Behavioral disorders in children characterized by symptoms present and persistent over several months including ADHD, ODD, and CD.",
+   "symptoms": [
+    "Doesn't obey or listen, back-answers, rude behaviors",
+    "Demanding, stubborn, throws tantrums when demands are not met",
+    "Aggressive - angry, abusive, fights, hits or hurts people, bullies other children, damages articles",
+    "Stealing, lying, threatening or misbehaving with people, truant, runs away from home, bad company, cruelty to animals",
+    "Restless, always on the move / running, can't sit in a place, talkative",
+    "Can't focus attention on a task, poor concentration, gets easily distracted, disorganized, does not complete school work",
+    "Too mischievous, can't be left alone, troubles people or damages things, or gets injured",
+    "Impatient, always in a hurry, can't wait for his turn, does not care for danger, acts without thinking"
+   ],
+   "clinical_signs": [
+    "Poor or erratic school performance and / or complaints about behaviour from school"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Clinical evaluation using Rutter's multi-axial system",
+     "purpose": "Review and reassess diagnosis at tertiary care level"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "risperidone",
+     "dose": "starting dose-0.25 mg",
+     "route": "oral",
+     "frequency": "single daily morning dose after breakfast",
+     "duration": "3 months if positive response",
+     "line_of_therapy": "first-line",
+     "indication": "Severe and persistant aggression",
+     "patient_group": "",
+     "notes": "Based on response, increase by 0.25 mg weekly up to 1 mg single daily dose. Not to exceed 1 mg/day. Monitor adverse effects: weight gain, extra-pyramidal symptoms (EPS)"
+    },
+    {
+     "drug": "trihexyphenidyl",
+     "dose": "1 mg",
+     "route": "oral",
+     "frequency": "OD morning",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Extra-pyramidal symptoms (EPS) due to risperidone",
+     "patient_group": "",
+     "notes": "Add if EPS occurs"
+    },
+    {
+     "drug": "clonidine",
+     "dose": "starting dose-25 µg",
+     "route": "oral",
+     "frequency": "single daily dose before sleep",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Severe hyperactivity and impulsivity",
+     "patient_group": "",
+     "notes": "Increase by 25 µg weekly up to 100 µg per day in 2-3 divided doses. Monitor BP and drowsiness. Advise against sudden discontinuation"
+    },
+    {
+     "drug": "methylphenidate",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Moderate / severe ADHD under expert supervision",
+     "patient_group": "",
+     "notes": "Trial at secondary care level"
+    },
+    {
+     "drug": "risperidone",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Pharmacological management of older children / adolescents with severe aggression / impulsivity at secondary/tertiary care",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "lithium",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Pharmacological management of older children / adolescents with severe aggression / impulsivity at secondary/tertiary care",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "atomoxetine",
+     "dose": "starting dose-10 mg",
+     "route": "oral",
+     "frequency": "single daily morning dose after breakfast",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Failed trial of Clonidine / Moderate ADHD at tertiary care",
+     "patient_group": "",
+     "notes": "Increase up to 1 mg/ kg/day under close supervision. Monitor adverse effects and response"
+    }
+   ],
+   "non_drug_management": [
+    "Psychoeducation for parents",
+    "Parent management training",
+    "Anger management techniques",
+    "Stop-think-act or halt and proceed technique for children with ADHD",
+    "Feedback to school regarding child's condition",
+    "Extra coaching for learning problems",
+    "Engage with child in mutually enjoyable, pleasurable activities",
+    "Set clear do's and don'ts with star-charting and rewards",
+    "Develop clear daily routines and supervise activities",
+    "Limit screen time/ monitor use of electronic devices",
+    "Family therapy for dysfunctional / discordant families"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Abrupt onset",
+    "Recent onset (few weeks to few months)",
+    "Sudden increase in severity"
+   ],
+   "referral_criteria": [
+    "Severe, complicated presentation",
+    "Lack of response to treatment",
+    "Severe aggression",
+    "Highly dysfunctional family",
+    "Alcohol and substance abuse"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Consistency in enforcing rules",
+    "Catch the child being good and praise",
+    "Ignore negative behaviours",
+    "Time-out: child can be put in a boring place till he/she becomes quiet for a few minutes",
+    "Encourage age appropriate responsibilities",
+    "Do not bribe",
+    "Do not use false promises and threats",
+    "Do not use harsh punishments",
+    "Do not use excessive criticism and blaming especially in front of others",
+    "Do not use unfair comparison",
+    "Do not yield to unreasonable demands"
+   ]
+  }
+ ]
+}

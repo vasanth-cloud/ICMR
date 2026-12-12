@@ -1,0 +1,117 @@
+{
+ "page_id": "2ec1b1753c93cddd",
+ "doc_title": "Psychotic Disorders",
+ "specialty": "Psychiatry",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952331_psychiatry_psychosis.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Psychotic Disorders",
+   "icd10": "F20-29",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Presence of delusions",
+    "Hallucinations",
+    "Disorganized behaviour",
+    "Poor self-care"
+   ],
+   "clinical_signs": [
+    "Social and occupational dysfunction"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "brain CT Scan or MRI",
+     "purpose": "Clarification of history and neuroimaging if organicity is suspected"
+    },
+    {
+     "name": "urine toxicology screen",
+     "purpose": "Diagnostic confusion or suspicion of organic condition"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "risperidone",
+     "dose": "2mg HSx1 week f/b 3 - 4 mg HS",
+     "route": "oral",
+     "frequency": "HS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Initiate treatment",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "trihexyphenidyl",
+     "dose": "2mg",
+     "route": "oral",
+     "frequency": "morning",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Initiate treatment alongside risperidone",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "clozapine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "No cause found or poor response despite treatment of the cause",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "lorazepam",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Catatonia",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Psychoeducation",
+    "Family therapy",
+    "Cognitive remediation",
+    "Cognitive behavior therapy",
+    "Social skills training",
+    "Vocational rehabilitation and supported education",
+    "Day care with interventions",
+    "Electroconvulsive therapy"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Immediate threat to self or others",
+    "Substantial risk of harm to self or others and catatonic symptoms",
+    "Serious suicidal risk",
+    "Severe aggression or violence"
+   ],
+   "referral_criteria": [
+    "Diagnostic confusion / suspicion of organic condition",
+    "Substantial risk of harm to self or others and catatonic symptoms",
+    "Comorbid substance use, depression/anxiety, intellectual disability",
+    "Poor symptom-control or functioning despite regular treatment or poor treatment adherence",
+    "Significant adverse effects: weight-gain, metabolic adverse effects, tardive dyskinesia",
+    "Questions regarding marriage, pregnancy, sexual dysfunction"
+   ],
+   "complications": [],
+   "follow_up": [
+    "2 weeks after initial contact: Check for changes in symptoms and adverse effects",
+    "Once in 1 - 2 months: Check for symptoms, functioning and adverse effects"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

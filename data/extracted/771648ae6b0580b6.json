@@ -1,0 +1,101 @@
+{
+ "page_id": "771648ae6b0580b6",
+ "doc_title": "Orthopaedics (All)",
+ "specialty": "Orthopaedics",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645313_12_orthopaedics_all.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Ankle fractures",
+   "icd10": "S82",
+   "synonyms": [
+    "Malleolar fractures"
+   ],
+   "patient_groups": [],
+   "definition": "Classically called the Malleolar fractures, these are fractures of distal tibia/fibula or both",
+   "symptoms": [
+    "Pain, swelling, deformity at the ankle"
+   ],
+   "clinical_signs": [
+    "Tenderness at the ankle",
+    "Pain on passive stretching of toes"
+   ],
+   "risk_factors": [
+    "High-energy trauma in young patients (RTA)",
+    "Low-energy twisting injuries in elderly"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Webers classification",
+    "Lauge Hansen classification"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "AP View",
+     "purpose": "Up to knee joint to look for high fibula fractures"
+    },
+    {
+     "name": "Lateral View",
+     "purpose": ""
+    },
+    {
+     "name": "Mortise view",
+     "purpose": ""
+    },
+    {
+     "name": "Stress views",
+     "purpose": "Weight-bearing and external rotation stress views in suspected syndesmotic injuries"
+    },
+    {
+     "name": "CT scan",
+     "purpose": "Detailed assessment of fracture patho-anatomy, to look for suspected posterior malleolar fracture and impaction, and preoperative planning"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [
+    "Management of patient as per ATLS protocols",
+    "Limb elevation/ice packs/splintage",
+    "Fasciotomy and external fixator application",
+    "Urgent reduction and immobilization",
+    "B/K Slab/Cast",
+    "Open reduction internal fixation",
+    "Non weight bearing mobilisation and exercises"
+   ],
+   "management_steps": [
+    "Manage patient as per ATLS protocols.",
+    "Perform physical examination including inspecting circumferentially to rule out an open fracture and palpating for tenderness.",
+    "Obtain radiographs including AP, lateral, mortise, and stress views.",
+    "Assess fracture stability and dislocation status using X-ray.",
+    "Perform closed reduction for dislocated ankles and check X-ray.",
+    "Assess need for external fixator based on skin condition, swelling, blisters, and compartment syndrome.",
+    "Perform open reduction internal fixation only after appearance of wrinkle sign and after CT scan."
+   ],
+   "red_flags": [
+    "Active bleed",
+    "Suspected compartment syndrome",
+    "Open fracture",
+    "Vascular injury",
+    "Complex fracture dislocation",
+    "Multi system injury",
+    "Tendon injury"
+   ],
+   "referral_criteria": [
+    "Refer to secondary centre from primary centre for vascular injury, complex fracture dislocation, multi system injury, or tendon injury",
+    "Refer to tertiary centre from secondary centre for complex injuries"
+   ],
+   "complications": [
+    "Vascular injury",
+    "Compartment syndrome",
+    "Tendon injury",
+    "Nerve injury"
+   ],
+   "follow_up": [
+    "Review in out patient department at 5-7 days for stable fractures",
+    "Convert to cast and keep for 6 weeks"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

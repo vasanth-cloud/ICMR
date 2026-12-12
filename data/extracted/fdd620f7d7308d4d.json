@@ -1,0 +1,164 @@
+{
+ "page_id": "fdd620f7d7308d4d",
+ "doc_title": "Diabetic Ketoacidosis",
+ "specialty": "Endocrinology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567244_diabetic_ketoacidosis.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Diabetic ketoacidosis",
+   "icd10": "E11.10",
+   "synonyms": [
+    "DKA"
+   ],
+   "patient_groups": [
+    "adults",
+    "children"
+   ],
+   "definition": "An acute metabolic complication of diabetes characterized by hyperglycemia, ketosis, and metabolic acidosis.",
+   "symptoms": [
+    "Pain abdomen",
+    "Recurrent vomiting",
+    "Rapid/labored breathing",
+    "Altered sensorium"
+   ],
+   "clinical_signs": [
+    "Sensorium (GCS)",
+    "Pulse rate",
+    "Blood pressure",
+    "Respiratory rate",
+    "Temperature",
+    "Signs of dehydration (dry tongue, sunken eyes, skin turgor, urine output)"
+   ],
+   "risk_factors": [
+    "Skipping/missing insulin doses",
+    "Initial presentation in T1DM",
+    "Fever/cough/loose stools/burning micturition"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [
+    "Mild: pH 7.25-7.3, HCO3 15-18, Level of Sensorium Alert",
+    "Moderate: pH 7.0-7.25, HCO3 10-15, Level of Sensorium Drowsiness",
+    "Severe: pH <7.0, HCO3 <10, Level of Sensorium Stupor/Coma"
+   ],
+   "investigations": [
+    {
+     "name": "Spot capillary blood glucose",
+     "purpose": "Initial blood glucose assessment (venous blood preferable in case of shock)"
+    },
+    {
+     "name": "Serum ketone/urine ketone",
+     "purpose": "Detection of ketones by dipstick"
+    },
+    {
+     "name": "VBG",
+     "purpose": "For pH, bicarbonate, anion gap"
+    },
+    {
+     "name": "Na+/K+/BUN/Creatinine/ECG",
+     "purpose": "Electrolytes, renal function, and cardiac evaluation"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "sodium chloride",
+     "dose": "1 l over first hour followed by 250-500 ml/hour (10-20ml/kg/hour initially for children)",
+     "route": "IV",
+     "frequency": "continuous",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Fluid replacement",
+     "patient_group": "",
+     "notes": "0.9% saline"
+    },
+    {
+     "drug": "insulin",
+     "dose": "0.1 IU/kg then 0.1 IU/kg/hour",
+     "route": "IV",
+     "frequency": "continuous infusion",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Regular insulin administration",
+     "patient_group": "",
+     "notes": "Double infusion rate if less than 10% fall in blood glucose after 1 hour"
+    },
+    {
+     "drug": "dextrose",
+     "dose": "50 ml/hour",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "When blood glucose < 250 mg/dl",
+     "patient_group": "",
+     "notes": "5% dextrose"
+    },
+    {
+     "drug": "potassium",
+     "dose": "10-20 mEq/hour",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Supplement potassium before insulin if serum K+ < 3.3 mEq/L or ECG changes; replace with insulin infusion if serum K+ < 5.5 mEq/L",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "sodium bicarbonate",
+     "dose": "50 mmol in 200 ml sterile water over 2 hour",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "If pH < 7.0, or if pH is less than 6.9, or if pH is less than 7.1 along with hypotension, or if hyperkalemia is present",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "insulin",
+     "dose": "",
+     "route": "SC",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Patient accepting orally, blood glucose consistently < 250 mg/dl, normalization of anion gap and correction of metabolic acidosis",
+     "patient_group": "",
+     "notes": "Administer SC dose of long/intermediate-acting & short acting insulin at least 30 mins before stopping insulin infusion. Shift to basal-bolus/pre-mixed insulin regimen"
+    }
+   ],
+   "non_drug_management": [
+    "Strict input/ output charting: every 1 hour",
+    "BP and vital signs: every 1 hour",
+    "Blood glucose monitoring every 1 hour"
+   ],
+   "management_steps": [
+    "Assess sensorium, pulse rate, blood pressure, respiratory rate, temperature, and signs of dehydration.",
+    "Look and address for precipitating factors.",
+    "Perform investigations including spot capillary blood glucose, serum/urine ketones, VBG, and Na/K/BUN/Creatinine/ECG.",
+    "Replace fluids with 0.9% saline.",
+    "Administer regular insulin IV.",
+    "Monitor blood glucose, electrolytes, and vital signs regularly."
+   ],
+   "red_flags": [
+    "Urine output <30ml/hour for 2 consecutive hours"
+   ],
+   "referral_criteria": [
+    "Severe case: ICU Admission"
+   ],
+   "complications": [
+    "Cerebral edema especially in children"
+   ],
+   "follow_up": [
+    "Blood glucose monitoring every 4 hours after resolution of DKA"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "Do not initiate insulin therapy before I/V fluid therapy",
+    "Do not stop I/V insulin before S/C insulin given",
+    "Keep a low threshold for timely diagnosis and management of DKA"
+   ]
+  }
+ ]
+}

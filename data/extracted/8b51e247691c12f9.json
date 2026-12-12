@@ -1,0 +1,141 @@
+{
+ "page_id": "8b51e247691c12f9",
+ "doc_title": "Acute Urinary Retention",
+ "specialty": "Urology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768800257_acuteurinaryretentioninmen3.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Acute urinary retention in men",
+   "icd10": "MF50.3",
+   "synonyms": [
+    "AUR"
+   ],
+   "patient_groups": [
+    "Men"
+   ],
+   "definition": "Emergency condition characterized by a sudden and painful inability to void voluntarily despite having a full bladder",
+   "symptoms": [
+    "Severe lower urinary tract symptoms",
+    "Symptom worsening",
+    "Suprapubic pain with pericatheteric leak"
+   ],
+   "clinical_signs": [
+    "Fever",
+    "Enlarged tender palpable bladder dull on percussion",
+    "Phimosis, meatal stenosis, urethral induration, stone, urethral discharge",
+    "High postvoid residual urine"
+   ],
+   "risk_factors": [
+    "Old age",
+    "Low peak flow rate",
+    "High postvoid residual urine",
+    "Enlarged prostate or large median lobe",
+    "High serum PSA",
+    "Symptom worsening",
+    "Increasing PVR during medical therapy",
+    "Surgical procedure with general or loco-regional anaesthesia",
+    "Bladder over-distension",
+    "Exposure to cold",
+    "Medications with sympathomimetic or anticholinergic effects, diuretics, alcohol intake",
+    "Faecal impaction"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "CBC",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "S. Glucose",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "S. Creatinine and Electrolytes",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "USG KUB",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "Urine analysis and Urine culture of the drained urine",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "Cystoscopy",
+     "purpose": "Optional, only by specialists, not to be done routinely"
+    },
+    {
+     "name": "CT / MRI",
+     "purpose": "Optional, only by specialists, not to be done routinely"
+    },
+    {
+     "name": "RGU + MCU",
+     "purpose": "Optional, only by specialists, not to be done routinely"
+    },
+    {
+     "name": "Urodynamic studies",
+     "purpose": "Optional, only by specialists, not to be done routinely"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "alpha blockers",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "2-4 days",
+     "line_of_therapy": "first-line",
+     "indication": "Spontaneous AUR due to BPH with no prior history before T.W.O.C",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Attempt gentle urethral catheterization",
+    "Suprapubic cystostomy if adequately trained",
+    "Trial without catheter",
+    "Surgery",
+    "Continue medical management"
+   ],
+   "management_steps": [
+    "Attempt gentle urethral catheterization at PHC/CHC or DH/Tertiary center.",
+    "Keep catheter for 1-3 days.",
+    "If catheterization fails, perform suprapubic cystostomy if adequately trained or refer to urologist.",
+    "For precipitated AUR due to various causes, treat the cause and perform a trial without catheter.",
+    "For spontaneous AUR due to BPH with no prior history, give alpha blockers for 2-4 days followed by a trial without catheter.",
+    "For spontaneous AUR due to BPH with prior history of recurrent acute retention or severe obstructive lower urinary tract symptoms, proceed to surgery."
+   ],
+   "red_flags": [
+    "Fever",
+    "Suprapubic pain with pericatheteric leak"
+   ],
+   "referral_criteria": [
+    "Patients of AUR with significant comorbidities",
+    "Patient of AUR with complications listed",
+    "Refer to urologist if catheterization fails"
+   ],
+   "complications": [
+    "Urinary tract infection",
+    "Acute kidney injury",
+    "Post obstructive diuresis with dys-electrolytemia",
+    "Transient decompression hematuria",
+    "Urethral injury during catheterization"
+   ],
+   "follow_up": [],
+   "prevention": [
+    "Aseptic and atraumatic catheterization"
+   ],
+   "dos_and_donts": [
+    "Use a aseptic technique with proper cleaning",
+    "Use adequate lubrication",
+    "Use a 14 or 12 Fr Foley urethral catheter",
+    "Do not remove catheter earlier than a day",
+    "Don't change catheter unless blocked"
+   ]
+  }
+ ]
+}

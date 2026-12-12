@@ -1,0 +1,107 @@
+{
+ "page_id": "b4e76a40ae80957b",
+ "doc_title": "1733131852_stw_vol_4_2024",
+ "specialty": "STWs Volume IV",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1733131852_stw_vol_4_2024.pdf",
+ "page_no": 29,
+ "conditions": [
+  {
+   "name": "Ankle fractures",
+   "icd10": "S82",
+   "synonyms": [
+    "Malleolar fractures"
+   ],
+   "patient_groups": [],
+   "definition": "Fractures of distal tibia/fibula or both.",
+   "symptoms": [
+    "Pain, swelling, deformity at the ankle"
+   ],
+   "clinical_signs": [
+    "Tenderness at the ankle",
+    "Pain on passive stretching of toes",
+    "Differences in pulse examination between extremities",
+    "Inability to move toes actively",
+    "Dislocated ankle"
+   ],
+   "risk_factors": [
+    "High-energy trauma in young patients",
+    "Low-energy twisting injuries in elderly"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Webers classification",
+    "Lauge Hansen classification"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "AP view radiograph",
+     "purpose": "Up to knee joint to look for high fibula fractures"
+    },
+    {
+     "name": "Lateral view radiograph",
+     "purpose": "Assessment of ankle fracture"
+    },
+    {
+     "name": "Mortise view radiograph",
+     "purpose": "Assessment of ankle fracture"
+    },
+    {
+     "name": "Stress views",
+     "purpose": "Weight-bearing and external rotation stress views in suspected syndesmotic injuries"
+    },
+    {
+     "name": "CT scan",
+     "purpose": "Detailed assessment of fracture patho-anatomy, to look for suspected posterior malleolar fracture, to look for impaction, and preoperative planning"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [
+    "Airway and cervical spine management",
+    "Breathing and ventilation management",
+    "Circulation and haemorrhage control",
+    "Disability and neurological status assessment",
+    "Exposure and environment control",
+    "Limb elevation/ice packs/splintage",
+    "Stop the bleed",
+    "Debridement for open fracture",
+    "Fasciotomy if warranted for impending compartment syndrome",
+    "External fixator application",
+    "B/K Slab/Cast",
+    "Open reduction internal fixation",
+    "Non weight bearing mobilisation and exercises"
+   ],
+   "management_steps": [
+    "Manage patient as per ATLS protocols.",
+    "Perform clinical examination including inspection, palpation, and assessment.",
+    "Obtain radiographs and desirable CT scan.",
+    "Perform closed reduction and check X-ray if ankle is dislocated.",
+    "Assess need for external fixator based on skin condition, swelling, blisters, and compartment syndrome.",
+    "Perform open reduction internal fixation only after appearance of wrinkle sign.",
+    "For stable fractures, apply B/K slab, review in outpatient department at 5-7 days, and convert to cast for 6 weeks if reduction is satisfactory."
+   ],
+   "red_flags": [
+    "Active bleed",
+    "Suspected compartment syndrome",
+    "Open fracture",
+    "Differences in pulse examination between extremities",
+    "Inability to move toes actively"
+   ],
+   "referral_criteria": [
+    "Refer to secondary or tertiary centre for vascular injury, complex fracture dislocation, multi-system injury, or tendon injury."
+   ],
+   "complications": [
+    "Vascular injury",
+    "Complex fracture dislocation",
+    "Multi system injury",
+    "Tendon injury"
+   ],
+   "follow_up": [
+    "Review in out patient department at 5-7 days for stable fractures",
+    "Hip, knee, toes ROM during cast application and ankle ROM after removal of plaster"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

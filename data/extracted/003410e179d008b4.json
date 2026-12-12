@@ -1,0 +1,119 @@
+{
+ "page_id": "003410e179d008b4",
+ "doc_title": "Orthopaedics (All)",
+ "specialty": "Orthopaedics",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645313_12_orthopaedics_all.pdf",
+ "page_no": 4,
+ "conditions": [
+  {
+   "name": "Fracture neck of femur",
+   "icd10": "S72.0",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Femoral neck fractures are intracapsular fractures",
+   "symptoms": [
+    "Severe pain in the hip after fall/ Road Traffic Accident (RTA)",
+    "Limb in a deformed position (usually external rotation) and shortening",
+    "Unable to move and stand on the injured limb",
+    "Bruising and swelling around the hip"
+   ],
+   "clinical_signs": [
+    "Limb is short and externally rotated",
+    "Patient unable to stand or do active straight leg raising",
+    "Marked tenderness at hip joint"
+   ],
+   "risk_factors": [
+    "Osteoporosis",
+    "Advancing age",
+    "Increased number of comorbidities",
+    "Increased dependency with Activities of Daily Living (ADL)"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Type I: Incomplete fracture/Valgus impacted",
+    "Type II: Complete fracture without displacement of the fracture fragments",
+    "Type III: Complete fracture with partial displacement of the fracture fragments",
+    "Type IV: Fracture is complete with total displacement of the fracture fragments"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "X ray Pelvis with bilateral hips - AP",
+     "purpose": "Radiographic evaluation"
+    },
+    {
+     "name": "Involved hip with thigh - AP and lateral view",
+     "purpose": "Evaluate entire neck properly, with hips in internal rotation for AP view"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Valgus/undisplaced (Type I & Type II) fractures",
+     "patient_group": "",
+     "notes": "In situ internal fixation at the earliest possible using three 6.5 cancellous screws placed in inverted triangle or triangular configuration"
+    },
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Displaced (Type III & Type IV) up to age 60 years",
+     "patient_group": "",
+     "notes": "Closed reduction in anatomical position; if not possible, open reduction. Fracture fixation performed by multiple screw fixation or Dynamic Hip Screw (DHS) with de-rotation screw"
+    },
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Cervicotrochanteric basal neck femur and Pauwel's type III fracture",
+     "patient_group": "",
+     "notes": "DHS with de-rotation screw"
+    },
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Displaced femoral neck fractures in patients more than 60 years",
+     "patient_group": "",
+     "notes": "Require arthroplasty: Unipolar (Austin Moore prosthesis), Modular bipolar prosthesis, or Total Hip Replacement (THR)"
+    }
+   ],
+   "non_drug_management": [
+    "Pain relief",
+    "Immobilisation of splintage including hip, knee & ankle to minimize movements at fracture site during transport",
+    "Early surgical treatment is desirable"
+   ],
+   "management_steps": [
+    "Provide first aid including pain relief and immobilisation during transport.",
+    "Perform radiographic evaluation with X-ray pelvis and involved hip.",
+    "Classify the fracture using Garden classification.",
+    "Perform in situ internal fixation for valgus/undisplaced fractures.",
+    "Perform closed or open reduction and fixation with multiple screws or DHS for displaced fractures up to age 60.",
+    "Perform arthroplasty for displaced fractures in patients over 60 years."
+   ],
+   "red_flags": [],
+   "referral_criteria": [
+    "Displaced femoral neck fractures in patients more than 60 years require arthroplasty",
+    "Indications of THR include intracapsular fracture associated with marked arthritis of the hip and pathological fractures in patients more than 60 years"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

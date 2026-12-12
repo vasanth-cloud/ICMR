@@ -1,0 +1,580 @@
+{
+ "page_id": "0a485e401b5ffd2c",
+ "doc_title": "Headache",
+ "specialty": "Neurology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952344_neurology_headache.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Headache",
+   "icd10": "G43-44",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [
+    "First or worst headache of the patient's life",
+    "Focal neurologic signs (not typical aura)",
+    "Severe headache awakening from sleep",
+    "Headache with fever, change in personality, mental status, level of consciousness",
+    "Fever, neck stiffness or meningism",
+    "New onset of severe headache in pregnancy or postpartum or while on hormone treatment",
+    "Rapid onset with strenuous exercise",
+    "Sudden onset (maximal intensity occurs within seconds to minutes, thunderclap headache)",
+    "New headache type in a patient with malignancy or immunosuppression"
+   ],
+   "referral_criteria": [
+    "Non responding headaches",
+    "Headaches with danger signs should be immediately referred and investigated for potentially dangerous conditions"
+   ],
+   "complications": [
+    "Intra cerebral hemorrhage",
+    "Seizures",
+    "Cerebral venous sinus thrombosis",
+    "Migraine"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES"
+   ]
+  },
+  {
+   "name": "Continuous Headaches",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Progressive headache of acute or subacute onset persisting more than 1 week",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [
+    "Cerebral Venous Thrombosis",
+    "Intra Cranial Space Occupying Lesion",
+    "Meningitis",
+    "Brain abscess"
+   ],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "CT with CT Angiogram",
+     "purpose": "Evaluate continuous headaches"
+    },
+    {
+     "name": "MRI with MR angiogram",
+     "purpose": "Evaluate continuous headaches"
+    },
+    {
+     "name": "Lumbar puncture",
+     "purpose": "Evaluate continuous headaches"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [
+    "Refer to tertiary care centre"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Chronic Tension Headache",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Continuous bilateral headache for many years with significant insomnia and psychosomatic complaints.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "amitriptyline",
+     "dose": "10 mg",
+     "route": "",
+     "frequency": "HS",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Chronic tension headache",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "indomethacin",
+     "dose": "25 mg",
+     "route": "",
+     "frequency": "TID",
+     "duration": "7 days",
+     "line_of_therapy": "",
+     "indication": "Chronic tension headache",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Advice on lifestyle"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [
+    "Refer to tertiary care centre"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Migraine",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Side alternating",
+    "Associated visual aura",
+    "Photo-phono phobia",
+    "Nausea"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Frequency > 2 /month"
+   ],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "propranolol",
+     "dose": "40 mg",
+     "route": "",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Migraine prophylaxis for 2 months",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "flunarizine",
+     "dose": "10 mg",
+     "route": "",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Migraine prophylaxis for 2 months",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "paracetamol",
+     "dose": "650 mg",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Acute management of pain",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "indomethacin",
+     "dose": "50 mg",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Acute management of pain",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "prochlorperazine",
+     "dose": "10 mg",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Acute management of nausea",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Relieved by sleep or analgesics",
+    "Good sleep at least 6 hrs",
+    "Food habit modification",
+    "Avoiding triggers of migraine"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [
+    "Start prophylaxis trial for 2 months",
+    "Migraine prophylaxis after ruling out stroke and other diseases"
+   ],
+   "prevention": [
+    "Good sleep at least 6 hrs",
+    "Food habit modification",
+    "Avoiding triggers of migraine"
+   ],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Atypical Migraine",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [
+    "Hemiplegia",
+    "Visual impairment",
+    "Vertigo"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "CT/ MRI with MR angiogram or CT angiogram",
+     "purpose": "Brain imaging if atypical features exist"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "analgesics",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Pain management",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [
+    "Refer to higher centre with imaging facility"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Trigeminal Autonomic Cephalgias",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Rapid onset peri orbital and temporal pain with autonomic features",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [
+    "Refer to tertiary care centre"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Cluster Headache, Paroxysmal Hemicranias, Short Lasting Unilateral Neuralgiform Pain with Conjunctival Injection and Tearing Syndrome (SUNCT)",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [
+    "Refer to tertiary care centre"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Subarachnoid Hemorrhage",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Sudden severe headache",
+    "First or worst headache of life"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "CT with CT Angiogram",
+     "purpose": "Diagnosis"
+    },
+    {
+     "name": "MRI with MR angiogram",
+     "purpose": "Diagnosis"
+    },
+    {
+     "name": "Angiogram",
+     "purpose": "Pre-procedure assessment"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [
+    "Clipping or coiling of aneurysm to prevent rebleed"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Intracerebral Hemorrhage",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Sudden severe headache",
+    "First or worst headache of life"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "CT with CT Angiogram",
+     "purpose": "Diagnosis"
+    },
+    {
+     "name": "MRI with MR angiogram",
+     "purpose": "Diagnosis"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [
+    "Stroke unit admission",
+    "Neurosurgery for cortical hemorrhages or large hemorrhage with herniation"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Cerebral Venous Thrombosis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Progressive headache"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "MR venogram",
+     "purpose": "Diagnosis"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "unfractionated heparin",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Cerebral venous thrombosis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "heparin",
+     "dose": "",
+     "route": "subcutaneous",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Cerebral venous thrombosis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "low molecular weight heparin",
+     "dose": "",
+     "route": "subcutaneous",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Cerebral venous thrombosis",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Meningoencephalitis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Headache with fever",
+    "Personality change",
+    "Altered sensorium",
+    "Neck stiffness"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "CT scan",
+     "purpose": "Initial imaging"
+    },
+    {
+     "name": "CSF study",
+     "purpose": "Diagnosis following CT scan"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "antibiotics",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Meningoencephalitis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "antivirals",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Meningoencephalitis",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Brain Tumors",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Progressive headache with seizure or focal deficit"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "CT with contrast",
+     "purpose": "Diagnosis"
+    },
+    {
+     "name": "MRI with contrast",
+     "purpose": "Diagnosis"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [
+    "Surgery",
+    "Radiation",
+    "Chemotherapy"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

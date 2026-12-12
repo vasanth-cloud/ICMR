@@ -1,0 +1,235 @@
+{
+ "page_id": "1042a1a9aa1acb81",
+ "doc_title": "Kawasaki Disease",
+ "specialty": "Pediatric Cardiology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651146_4_kawasaki_disease_new.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Kawasaki disease",
+   "icd10": "M30.3",
+   "synonyms": [],
+   "patient_groups": [
+    "children",
+    "infants"
+   ],
+   "definition": "An acute systemic vasculitis of unknown etiology affecting medium-sized arteries, particularly the coronary arteries in children.",
+   "symptoms": [
+    "Fever",
+    "Diarrhea",
+    "Vomiting",
+    "Abdominal pain",
+    "Cough",
+    "Rhinorrhea",
+    "Arthritis",
+    "Arthralgia",
+    "Extreme irritability"
+   ],
+   "clinical_signs": [
+    "Erythema & lip cracking",
+    "Strawberry tongue and/or diffuse erythema of oral & pharyngeal mucosa",
+    "Erythema of palms, soles",
+    "Dorsal edema of hands & feet",
+    "Periungual peeling of fingers, toes",
+    "Maculopapular or erythema multiforme-like rash",
+    "Bilateral conjunctival injection without exudate",
+    "Cervical lymphadenopathy",
+    "Signs of CCF",
+    "New onset murmur",
+    "Gallop",
+    "Induration at BCG scar site"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [
+    "Measles",
+    "Adenovirus",
+    "Enterovirus",
+    "EBV",
+    "CMV",
+    "Scarlet fever",
+    "Bacterial cervical lymphadenitis",
+    "Meningococcemia",
+    "Leptospirosis",
+    "Systemic onset juvenile idiopathic arthritis",
+    "TSS",
+    "SSSS",
+    "Drug hypersensitivity reaction",
+    "SJS"
+   ],
+   "diagnostic_criteria": [
+    "Fever (>= 5 days) & < 4 signs or Infants with fever (>= 7 days) with incomplete KD criteria",
+    ">= 4 signs for classical KD"
+   ],
+   "severity_classification": [
+    "Normal: Z score < 2",
+    "Only dilatation: Z score 2-2.5",
+    "Small aneurysm: Z score >= 2.5 to < 5",
+    "Medium aneurysm: Z score >= 5 to < 10",
+    "Giant aneurysm: Z score >= 10"
+   ],
+   "investigations": [
+    {
+     "name": "CBC",
+     "purpose": "To check for leukocytosis, neutrophilia, anemia, and thrombocytosis"
+    },
+    {
+     "name": "CRP",
+     "purpose": "To assess systemic inflammation"
+    },
+    {
+     "name": "ESR",
+     "purpose": "To assess systemic inflammation"
+    },
+    {
+     "name": "Serum electrolytes",
+     "purpose": "To check for sodium levels"
+    },
+    {
+     "name": "LFT",
+     "purpose": "To check SGOT, SGPT, and albumin"
+    },
+    {
+     "name": "Urine microscopy",
+     "purpose": "To check for sterile pyuria"
+    },
+    {
+     "name": "Echocardiogram",
+     "purpose": "To evaluate coronary artery dimensions, perivascular brightness, lack of tapering, LV dysfunction, mitral regurgitation, and pericardial effusion"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Immunoglobulin",
+     "dose": "2g/kg",
+     "route": "IV",
+     "frequency": "single infusion over 10-12 hours",
+     "duration": "Single dose",
+     "line_of_therapy": "",
+     "indication": "Initial treatment for Kawasaki disease",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Aspirin",
+     "dose": "80-100 mg/kg/day",
+     "route": "",
+     "frequency": "4 divided doses",
+     "duration": "till child is afebrile or 48 to 72 hrs after cessation of fever",
+     "line_of_therapy": "",
+     "indication": "Initial acute phase treatment",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Aspirin",
+     "dose": "3-5 mg/kg/day",
+     "route": "",
+     "frequency": "",
+     "duration": "6 to 8 weeks",
+     "line_of_therapy": "",
+     "indication": "Long term thromboprophylaxis for no involvement or only dilatation",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Clopidogrel",
+     "dose": "0.2-1 mg/kg/day",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Medium aneurysm, alternative if intolerant/resistant to Aspirin",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Warfarin",
+     "dose": "0.2 mg/kg/day loading, then 0.1 mg/kg/day",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Giant aneurysm anticoagulation",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Heparin",
+     "dose": "1 mg/kg/day",
+     "route": "LMWH",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Giant aneurysm anticoagulation",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Methylprednisolone",
+     "dose": "10-30 mg/kg/day",
+     "route": "Intravenously",
+     "frequency": "",
+     "duration": "3-5 days",
+     "line_of_therapy": "",
+     "indication": "Treatment options for IVIG resistance",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Prednisolone",
+     "dose": "2 mg/kg",
+     "route": "oral",
+     "frequency": "",
+     "duration": "taper over 2-3 weeks",
+     "line_of_therapy": "",
+     "indication": "Follows pulse methyl prednisolone in IVIG resistance until CRP is normal",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Infliximab",
+     "dose": "5 mg/kg",
+     "route": "IV",
+     "frequency": "over 3-4 hours",
+     "duration": "Single dose",
+     "line_of_therapy": "",
+     "indication": "Treatment options for IVIG resistance or primary intensification",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [
+    "Evaluate any child with fever for more than 5 days for Kawasaki disease.",
+    "Assess patient characteristics and diagnostic criteria for classical or incomplete Kawasaki disease.",
+    "Perform investigations including CBC, CRP, ESR, LFT, serum electrolytes, urine microscopy, and echocardiography.",
+    "Administer IVIG and Aspirin as soon as possible, ideally within 10 days of fever onset.",
+    "Perform serial clinical and lab re-evaluations if fever persists.",
+    "Provide long-term thromboprophylaxis based on coronary artery involvement Z-score classification."
+   ],
+   "red_flags": [
+    "Prolonged fever in infants < 6 months with irritability",
+    "Infants with unexplained aseptic meningitis",
+    "Infants or children with unexplained or culture-negative shock",
+    "Infants or children with cervical lymphadenitis unresponsive to antibiotics",
+    "Infants or children with retropharyngeal phlegmon unresponsive to antibiotics"
+   ],
+   "referral_criteria": [
+    "Refer to a District Hospital or Tertiary Pediatric Hospital for incomplete KD or when specialized management is required."
+   ],
+   "complications": [
+    "Coronary artery aneurysm",
+    "LV dysfunction",
+    "Mitral regurgitation",
+    "Pericardial effusion",
+    "Macrophage activation syndrome"
+   ],
+   "follow_up": [
+    "Serial clinical and lab re-evaluation if fever persists",
+    "Echocardiogram if peeling develops under nailbeds"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

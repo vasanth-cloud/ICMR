@@ -1,0 +1,118 @@
+{
+ "page_id": "c4ce87d699947fa7",
+ "doc_title": "CTVS (All)",
+ "specialty": "Cardiothoracic and Vascular Surgery(CTVS)",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726643576_6_ctvs_all.pdf",
+ "page_no": 3,
+ "conditions": [
+  {
+   "name": "Acute limb ischemia",
+   "icd10": "M62.262",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "A sudden decrease in limb perfusion that threatens limb viability and requires urgent evaluation and management.",
+   "symptoms": [
+    "Pain at rest",
+    "Paresthesia",
+    "Muscle weakness/paralysis of the affected limb",
+    "Severe pain"
+   ],
+   "clinical_signs": [
+    "Absence of pulses distal to the occlusion",
+    "Cool and pale or mottled skin",
+    "Reduced sensation",
+    "Decreased strength",
+    "Pain, Pallor, Pulselessness, Paresthesia, and Paralysis",
+    "Frank gangrene"
+   ],
+   "risk_factors": [
+    "Atrial fibrillation",
+    "Acute myocardial infarction",
+    "Mitral stenosis",
+    "Left ventricular dysfunction",
+    "Left atrial myxoma",
+    "Prosthetic heart valves",
+    "Endocarditis",
+    "Atherosclerotic plaque",
+    "Diabetes",
+    "Hypertension",
+    "Smoking",
+    "Oral contraceptive pills",
+    "Hormone replacement therapy"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Arterial and venous duplex ultrasound/Doppler",
+     "purpose": "Evaluation of flow in the arteries and veins and condition of arterial wall"
+    },
+    {
+     "name": "CT angiography",
+     "purpose": "Radiological imaging for non-traumatic thrombosis"
+    },
+    {
+     "name": "MR angiography",
+     "purpose": "Radiological imaging for non-traumatic thrombosis"
+    },
+    {
+     "name": "Catheter angiography",
+     "purpose": "Radiological imaging for non-traumatic thrombosis"
+    },
+    {
+     "name": "Microscopic/microbiological/histopathological examination",
+     "purpose": "Examine retrieved thrombus after surgical embolectomy"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "heparin",
+     "dose": "100 units/Kg",
+     "route": "Intravenous",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Management of non-traumatic acute limb ischemia",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Control bleeding by applying pressure bandage over the wound",
+    "Resuscitation",
+    "Vascular repair",
+    "Amputation",
+    "Concomitant bone/nerve injury management",
+    "Supportive treatment, pain relief/antibiotic prophylaxis/tetanus prophylaxis",
+    "Surgical Embolectomy",
+    "Catheter directed Thrombolysis",
+    "Thrombolysis/Heparinization",
+    "Surgical/Endovascular Revascularization",
+    "Four-compartment fasciotomy",
+    "Proper hydration"
+   ],
+   "management_steps": [
+    "Administer Injection Heparin 100 units/Kg Intravenous for non-traumatic acute limb ischemia.",
+    "Perform vascular repair for Stage I, IIa, and IIb ischemia, and amputation for Stage III ischemia in traumatic or non-traumatic cases.",
+    "Perform surgical embolectomy or catheter directed thrombolysis for embolic non-traumatic ischemia.",
+    "Perform thrombolysis/heparinization followed by radiological imaging and surgical/endovascular revascularization for thrombotic non-traumatic ischemia."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [
+    "Compartment syndrome",
+    "Reperfusion injury",
+    "Hyperkalemia",
+    "Acidosis",
+    "Myoglobinuria",
+    "Cardiopulmonary depression"
+   ],
+   "follow_up": [
+    "Patients require monitoring and proper hydration"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

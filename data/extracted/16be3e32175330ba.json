@@ -1,0 +1,151 @@
+{
+ "page_id": "16be3e32175330ba",
+ "doc_title": "Acute paralysis",
+ "specialty": "Neurology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952346_neurology_acute_paralysis.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Acute paralysis",
+   "icd10": "G82, G83",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Acute onset paraplegia or quadriplegia",
+    "Weakness",
+    "Inability to complete sentences",
+    "Single breath count low",
+    "Breath holding time low",
+    "Chest expansion poor",
+    "Retention of urine",
+    "Fatigable weakness",
+    "Extra ocular movements affected",
+    "Unable to walk",
+    "Unable to swallow or choking while drinking water",
+    "Respiratory distress",
+    "Falling serial single breath count",
+    "Respiratory rate >20",
+    "SaO2 levels < 95%",
+    "Persistent tachycardia >100",
+    "Fever",
+    "Bowel and bladder involvement"
+   ],
+   "clinical_signs": [
+    "Brisk reflexes",
+    "Extensor plantar",
+    "Increased tone",
+    "Sensory level",
+    "Bladder or bowel incontinence",
+    "Proximal or distal weakness",
+    "Wasting",
+    "Absent reflexes",
+    "Sensory impairment",
+    "Reflexes absent",
+    "Reflexes present"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [
+    "Acute myelopathy like tuberculosis",
+    "Trauma",
+    "Tumor",
+    "Transverse myelitis",
+    "Epidural abscess",
+    "Spinal cord stroke",
+    "Guillain Barre Syndrome (GBS)",
+    "Hypokalemic periodic paralysis",
+    "Acute onset peripheral neuropathy (due to toxin/drug)",
+    "Myasthenia gravis",
+    "Snake bite",
+    "Myopathy (eg polymyositis)"
+   ],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "MRI",
+     "purpose": "Diagnosis of acute myelopathy and related conditions"
+    },
+    {
+     "name": "NCS and EMG facilities",
+     "purpose": "Evaluation of peripheral neuropathy and myopathy"
+    },
+    {
+     "name": "CSF for cells and biochemistry",
+     "purpose": "Evaluation of acute paralysis"
+    },
+    {
+     "name": "Serum K+ levels",
+     "purpose": "Check potassium levels in weakness"
+    },
+    {
+     "name": "Serum electrolytes, creatine kinase",
+     "purpose": "Evaluation of myopathy"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "IVIg",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Guillain Barre Syndrome or Myasthenia gravis or Snake bite with respiratory or bulbar involvement",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Intubation if unable to complete sentences, single breath count low and breath holding time low and chest expansion poor",
+    "Catheterize if retention of urine present",
+    "Plasma exchange",
+    "Ventilator support",
+    "Physiotherapy at home",
+    "Care of tracheostomy",
+    "Ryles tube feeding",
+    "Care of urinary catheter and constant turning"
+   ],
+   "management_steps": [
+    "Check pulse, BP and respiration",
+    "Check serum K+ levels",
+    "Intubate if unable to complete sentences, single breath count low and breath holding time low and chest expansion poor",
+    "Transfer/ refer to nearest District Hospital/ medical college with facility for doing plasma exchange or giving IVIg and presence of ventilator",
+    "After treatment follow up at CHC for medications and rehabilitation",
+    "If retention of urine present then catheterize",
+    "Transfer/ refer to nearest district hospital/ medical college with MRI facility",
+    "Treatment will depend on MRI and other investigation",
+    "Check serum electrolytes, creatine kinase"
+   ],
+   "red_flags": [
+    "Any progressive weakness",
+    "Unable to walk",
+    "Unable to swallow or choking while drinking water",
+    "Evidence of respiratory distress like unable to complete sentences, falling serial single breath count, respiratory rate >20 or SaO2 levels < 95%",
+    "Persistent tachycardia >100",
+    "Fever",
+    "Bowel and bladder involvement"
+   ],
+   "referral_criteria": [
+    "Transfer/ refer to nearest district hospital/ medical college with NCS and EMG facilities",
+    "Transfer/ refer to nearest District Hospital/ medical college with facility for doing plasma exchange or giving IVIg and presence of ventilator",
+    "Transfer/ refer to nearest district hospital/ medical college with MRI facility"
+   ],
+   "complications": [],
+   "follow_up": [
+    "After treatment follow up at CHC for medications and rehabilitation",
+    "Cause of acute paralysis established",
+    "Progression of weakness has stopped",
+    "Able to breathe on his own",
+    "If present care of tracheostomy taught to care giver",
+    "If not swallowing- Ryles tube in place and care giver has been taught feeding",
+    "Care of urinary catheter and constant turning taught to the patient",
+    "Caregiver trained for physiotherapy at home"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES"
+   ]
+  }
+ ]
+}

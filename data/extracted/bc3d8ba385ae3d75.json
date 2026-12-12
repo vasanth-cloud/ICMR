@@ -1,0 +1,232 @@
+{
+ "page_id": "bc3d8ba385ae3d75",
+ "doc_title": "1793170680_1725444938_stw_manual_v1_stw_i",
+ "specialty": "STWs Volume I",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1793170680_1725444938_stw_manual_v1_stw_i.pdf",
+ "page_no": 62,
+ "conditions": [
+  {
+   "name": "Somatoform Disorder",
+   "icd10": "F45",
+   "synonyms": [
+    "Somatization Disorder",
+    "Medically Unexplained Symptoms"
+   ],
+   "patient_groups": [],
+   "definition": "Repeated subjective experience of physical symptoms which are not explained by any recognizable physical disease.",
+   "symptoms": [
+    "Pain symptoms at multiple sites (such as abdominal, back, chest, dysmenorrhea, dysuria, extremity, head, joint, rectal)",
+    "Gastrointestinal sensations (pain, belching, regurgitation, vomiting, nausea)",
+    "Abnormal skin sensations (itching, burning, tingling, numbness, soreness) and blotchiness",
+    "Sexual and menstrual complaints (ejaculatory or erectile dysfunction, hyperemesis of pregnancy, irregular menses, menorrhagia, sexual indifference)",
+    "Pain at multiple sites",
+    "Fatigue and exhaustion",
+    "Functional disturbance of different organ systems"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Poor coping skills",
+    "Anxiety",
+    "Life events",
+    "Health anxiety",
+    "Medical illnesses",
+    "Substance use in family",
+    "Interpersonal relationship with family",
+    "Financial status",
+    "Poor support system",
+    "Poor peer relationship",
+    "Stressful work environment"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "A. One or more somatic symptoms that are distressing or result in significant disruption of daily life.",
+    "B. Excessive thoughts, feelings, or behaviours related to the somatic symptoms or associated health concerns as manifested by at least one of the following: 1. Disproportionate and persistent thoughts about the seriousness of one's symptoms, 2. Persistently high level of anxiety about health or symptoms, 3. Excessive time and energy devoted to these symptoms or health concerns",
+    "C. Although only one somatic symptom may not be continuously present, the state of being symptomatic is persistent (typically more than 6 months)"
+   ],
+   "severity_classification": [
+    "Mild - only one of the symptoms specified in criterion B is fulfilled",
+    "Moderate - Two or more of the symptoms specified in criterion B is fulfilled",
+    "Severe - Two or more of the symptoms specified in criterion B are fulfilled, plus there are multiple somatic symptoms (or one very severe somatic symptom)"
+   ],
+   "investigations": [
+    {
+     "name": "Detailed physical examination",
+     "purpose": "To rule out any medical illnesses which might explain the symptoms"
+    },
+    {
+     "name": "Investigations",
+     "purpose": "To rule out any medical illnesses that might explain the symptoms"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Amitriptyline",
+     "dose": "12.5 mg to 50 mg (max)",
+     "route": "oral",
+     "frequency": "night dose",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Primary care management",
+     "patient_group": "",
+     "notes": "Low dose of antidepressant medications"
+    },
+    {
+     "drug": "Escitalopram",
+     "dose": "10-20 mg",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Secondary care 2nd line medications",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Sertraline",
+     "dose": "50-100 mg",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Secondary care 2nd line medications",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Fluoxetine",
+     "dose": "20 mg",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Secondary care 2nd line medications",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Venlafaxine",
+     "dose": "75 - 150 mg",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Secondary care SNRIs",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Duloxetine",
+     "dose": "30- 60 mg",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Secondary care SNRIs / Tertiary care add on",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Mirtazapine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Tertiary care add on",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Lamotrigine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Tertiary care anticonvulsants",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Pregabalin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Tertiary care anticonvulsants",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Gabapentin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Tertiary care if chronic pain symptom predominates",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Carbamazepine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Tertiary care if chronic pain symptom predominates",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Management of anemia and nutritional deficiencies",
+    "Validate the somatic symptoms",
+    "Advise to engage in routine activities, physical exercise and relaxation techniques like deep breathing",
+    "Discuss with family members that the symptom, distress and disability are genuine",
+    "Strengthen supports",
+    "Brief counselling",
+    "Psycho education - focusing on relationship between stress and physical symptoms",
+    "Relaxation training, regular exercise, yoga and meditation",
+    "Structured Cognitive Behavioural Therapy, Cognitive restructuring, Mindfulness and acceptance based approach",
+    "Use of alternative medicine approach - Yoga",
+    "Collaborative approach - involve Physician, Neurology team and Pain Clinic referral (where indicated)",
+    "Vocational rehabilitation if needed",
+    "Physical therapies - guided exercise and physiotherapy"
+   ],
+   "management_steps": [
+    "Conduct a detailed clinical examination and complete history.",
+    "Assess for psychosocial stressors and psychiatric illnesses.",
+    "Provide primary care management including reassurance, validation, low-dose amitriptyline, and lifestyle advice.",
+    "Refer to secondary care if there is no improvement after 4 weeks of first-line treatment, difficulty in making diagnosis, comorbid medical/psychiatric illness, or suicidal risk.",
+    "Use 2nd line medications (SSRIs and SNRIs) and brief counseling at secondary care.",
+    "Refer to tertiary care if there is no improvement in 2nd line treatment, high suicidal risk, need for intense counseling/psychotherapy, or difficult patients.",
+    "Provide tertiary care including inpatient care, combination psychotropic medications, CBT, and physical therapies."
+   ],
+   "red_flags": [
+    "High suicidal risk"
+   ],
+   "referral_criteria": [
+    "Difficulty in making diagnosis",
+    "No improvement after 4 weeks of treatment with first line medications",
+    "Comorbid medical illness",
+    "Suicidal risk",
+    "Comorbid psychiatric illness",
+    "No improvement in 2nd line treatment",
+    "Needing intense counselling/psychotherapy",
+    "Difficult patients"
+   ],
+   "complications": [],
+   "follow_up": [
+    "Regular follow up"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "Avoid irrational use of pain medications",
+    "Keep a high threshold for invasive procedures"
+   ]
+  }
+ ]
+}

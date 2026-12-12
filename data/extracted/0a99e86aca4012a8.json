@@ -1,0 +1,146 @@
+{
+ "page_id": "0a99e86aca4012a8",
+ "doc_title": "2017-Candida Auris Advisory",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/candida_Auris.pdf",
+ "page_no": 3,
+ "conditions": [
+  {
+   "name": "Candida auris infection",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Patient is from ICU or high-dependency area",
+    "Transferred from another hospital after a long stay",
+    "Multiple intervention and prior antifungal exposure"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Identified in a commercial system as Candida haemulonii, C. famata, C. guilliermondii, C. lusitaniae, C. parapsilosis, Rhodotorulaglutinis, Candida sake, or Saccharomyces cerevisiae",
+    "Candida appears to be resistant to fluconazole and high MIC to voriconazole"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "axilla swab",
+     "purpose": "colonization screening"
+    },
+    {
+     "name": "groin swab",
+     "purpose": "colonization screening"
+    },
+    {
+     "name": "oral mucosa swab",
+     "purpose": "colonization screening"
+    },
+    {
+     "name": "urine/urethral swab",
+     "purpose": "colonization screening"
+    },
+    {
+     "name": "perineal or low vaginal swab",
+     "purpose": "colonization screening"
+    },
+    {
+     "name": "sputum/endotracheal secretions",
+     "purpose": "colonization screening"
+    },
+    {
+     "name": "drain fluid (abdominal/pelvic/mediastinal)",
+     "purpose": "colonization screening"
+    },
+    {
+     "name": "cannula entry sites",
+     "purpose": "colonization screening"
+    },
+    {
+     "name": "wounds",
+     "purpose": "colonization screening"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "chlorhexidine gluconate",
+     "dose": "2%",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "decolonization of skin",
+     "patient_group": "",
+     "notes": "patients should be sponged"
+    },
+    {
+     "drug": "chlorhexidine",
+     "dose": "0.2%",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "oral decolonization in patients on ventilator support",
+     "patient_group": "",
+     "notes": "mouthwash"
+    },
+    {
+     "drug": "chlorhexidine",
+     "dose": "1%",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "oral decolonization in patients on ventilator support",
+     "patient_group": "",
+     "notes": "dental gel"
+    },
+    {
+     "drug": "nystatin",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "oropharyngeal colonization",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "chlorhexidine",
+     "dose": "",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "to reduce line-associated C. auris bloodstream infections",
+     "patient_group": "",
+     "notes": "Chlorhexidine-impregnated protective disks for central vascular catheter exit sites"
+    }
+   ],
+   "non_drug_management": [
+    "All patient care equipment should be cleaned and disinfected daily",
+    "Single use devices should be preferred",
+    "Autoclaving or ethylene oxide/gas plasma sterilization should be preferred over high-level disinfection of reusable items",
+    "Prompt removal of body fluid spills followed by routine disinfection"
+   ],
+   "management_steps": [
+    "Test at least the axilla, groin, and body site from which C. auris was previously isolated at periodic intervals",
+    "Use a composite swab of the axilla and groin to reduce resources utilized",
+    "If a site is positive, there is no need to test for three months",
+    "Notify details of suspected or confirmed cases to Prof. Arunaloke Chakrabarti at PGIMER, Chandigarh",
+    "Send suspected C. auris isolates to PGIMER Chandigarh and/or Vallabhbhai Patel Chest Institute, Delhi for identification and characterisation"
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [
+    "If a site is positive, there is no need to test for three months"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

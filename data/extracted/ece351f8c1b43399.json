@@ -1,0 +1,188 @@
+{
+ "page_id": "ece351f8c1b43399",
+ "doc_title": "Fragility Fractures",
+ "specialty": "Endocrinology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567244_fragility_fractures.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Fragility Fractures",
+   "icd10": "Z87.310",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Fractures resulting from trivial trauma or fall from a standing height or less.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Postmenopausal females",
+    "Family history of fracture",
+    "Previous history of fracture",
+    "Renal stone disease",
+    "Pancreatitis",
+    "Steroid abuse or alternative medications or clinical stigma of cushing's",
+    "Premature ovarian failure (less than 40 years)",
+    "Diabetes",
+    "Chronic diarrhoea or bloating sensation",
+    "Use of antiepileptics like phenytoin etc",
+    "Cushings with hypogonadism",
+    "Chronic systemic illnesses like rheumatoid arthritis",
+    "Smoking, chronic systemic diseases, CKD, CLD, Endocrine disorders, Thyroid disorders, Hypogonadism"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "DXA scan osteoporosis T score-osteoporosis ≥ -2.5",
+    "Severe osteoporosis = fracture or T score ≥ -3.0",
+    "Use Z score for age less than 50 for men and premenopausal women"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Fasting serum calcium, phosphate, alkaline phosphate and albumin (if available)",
+     "purpose": "Biochemical assessment"
+    },
+    {
+     "name": "Hemogram",
+     "purpose": "Biochemical assessment"
+    },
+    {
+     "name": "Myeloma-proteins in serum or urine",
+     "purpose": "Biochemical assessment"
+    },
+    {
+     "name": "Fasting blood glucose",
+     "purpose": "Biochemical assessment"
+    },
+    {
+     "name": "PTH (parathyroid)",
+     "purpose": "Biochemical assessment"
+    },
+    {
+     "name": "25 hydroxy Vitamin D",
+     "purpose": "Biochemical assessment"
+    },
+    {
+     "name": "IgA tTg",
+     "purpose": "Biochemical assessment"
+    },
+    {
+     "name": "Renal function tests",
+     "purpose": "Biochemical assessment"
+    },
+    {
+     "name": "Bone markers beta cross LAP",
+     "purpose": "Biochemical assessment"
+    },
+    {
+     "name": "DXA scan",
+     "purpose": "Bone imaging"
+    },
+    {
+     "name": "X-ray of fracture site",
+     "purpose": "Bone imaging"
+    },
+    {
+     "name": "X-ray lumbar spine (Lateral)",
+     "purpose": "Bone imaging"
+    },
+    {
+     "name": "Pelvis (AP)",
+     "purpose": "Bone imaging"
+    },
+    {
+     "name": "Skull (lateral)",
+     "purpose": "Bone imaging"
+    },
+    {
+     "name": "Both hands",
+     "purpose": "Bone imaging"
+    },
+    {
+     "name": "Ultrasound abdomen",
+     "purpose": "Check for gall stones, renal stones and nephrocalcinosis"
+    },
+    {
+     "name": "Ultrasound neck",
+     "purpose": "Check for enlarged parathyroid"
+    },
+    {
+     "name": "Sestamibi scan",
+     "purpose": "Check for parathyroid enlargement and parathyroid adenoma"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "calcium",
+     "dose": "1-1.5 gm/day",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Treatment of fragility fractures",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Vitamin D",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Supplementation to maintain serum 25OHD levels of 30.0-50 ng/ml",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Zoledronic acid",
+     "dose": "5 mg",
+     "route": "IV",
+     "frequency": "infusion",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Treatment of fragility fractures",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Denosumab",
+     "dose": "60 mg",
+     "route": "S/C",
+     "frequency": "every 6 months",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Treatment of fragility fractures",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "recombinant Parathyroid hormone",
+     "dose": "20 µg",
+     "route": "S/C",
+     "frequency": "daily",
+     "duration": "maximum 2 years",
+     "line_of_therapy": "alternative",
+     "indication": "Treatment of fragility fractures",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Stop smoking alcohol",
+    "Resuscitate the patient if needed",
+    "Stabilize the fracture"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [
+    "Refer to orthopaedician for fracture management surgical management",
+    "Refer to endocrinologist for evaluation and treatment of osteoporosis"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES"
+   ]
+  }
+ ]
+}

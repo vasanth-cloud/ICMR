@@ -1,0 +1,139 @@
+{
+ "page_id": "5d92abe58742337d",
+ "doc_title": "Fibroids and polyps",
+ "specialty": "Obstetrics & Gynecology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382529_updateduterinefibroidsandpolyps.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Uterine fibroids and polyps",
+   "icd10": "2E86.0 & 2D70.Z",
+   "synonyms": [
+    "Uterine leiomyomas",
+    "Fibroids",
+    "Polyps"
+   ],
+   "patient_groups": [],
+   "definition": "Fibroids are commonest benign uterine tumours and risk of malignancy is very low.",
+   "symptoms": [
+    "Heavy menstrual bleeding",
+    "Irregular bleeding or spotting",
+    "Urinary symptoms",
+    "Heaviness in lower abdomen",
+    "Awareness of mass",
+    "Pain abdomen, dysmenorrhea",
+    "Infertility",
+    "Asymptomatic/ USG diagnosis"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "CBC",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Ultrasound",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "TFT",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "MRI",
+     "purpose": "Optional higher imaging"
+    },
+    {
+     "name": "Transvaginal ultrasound",
+     "purpose": "Advanced diagnostics at tertiary care"
+    },
+    {
+     "name": "Saline infusion sonography",
+     "purpose": "Advanced diagnostics at tertiary care"
+    },
+    {
+     "name": "Hysteroscopy",
+     "purpose": "Advanced diagnostics at tertiary care"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "norethisterone",
+     "dose": "max daily dose 40 mg",
+     "route": "oral",
+     "frequency": "daily in divided doses",
+     "duration": "three weeks and repeated in a cyclical manner for total of 4-6 cycles of treatment",
+     "line_of_therapy": "",
+     "indication": "progestogenic agents for medical management",
+     "patient_group": "adults",
+     "notes": ""
+    },
+    {
+     "drug": "medroxyprogesterone acetate",
+     "dose": "max daily dose 40 mg",
+     "route": "oral",
+     "frequency": "daily in divided doses",
+     "duration": "three weeks and repeated in a cyclical manner for total of 4-6 cycles of treatment",
+     "line_of_therapy": "",
+     "indication": "progestogenic agents for medical management",
+     "patient_group": "adults",
+     "notes": ""
+    },
+    {
+     "drug": "tranexamic acid",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Medical Management",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "levonorgestrel-releasing intrauterine system",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Medical Management if uterine cavity normal",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Non-Steroidal Anti-Inflammatory Drugs (NSAIDs)",
+    "iron and folic acid",
+    "oral contraceptives or progestin for abnormal bleeding",
+    "Myomectomy",
+    "Hysterectomy",
+    "Laparoscopic or hysteroscopic myomectomy and polypectomy",
+    "Uterine artery embolization (UAE)",
+    "radiofrequency ablation (RFA)",
+    "MRI-guided focused ultrasound surgery (FUS)",
+    "Observation",
+    "Polypectomy",
+    "Hysteroscopic removal"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Severe Anemia",
+    "Severe pain eg due to degeneration, torsion",
+    "Excessive bleeding not responding to medical management",
+    "Acute retention of urine"
+   ],
+   "referral_criteria": [
+    "Cases requiring definitive diagnosis, specialized treatment, or surgery"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

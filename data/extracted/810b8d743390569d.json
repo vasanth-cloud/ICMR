@@ -1,0 +1,97 @@
+{
+ "page_id": "810b8d743390569d",
+ "doc_title": "Pediatric Cardiology (All)",
+ "specialty": "Pediatric Cardiology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651145_7_pediatric_cardiology_all.pdf",
+ "page_no": 3,
+ "conditions": [
+  {
+   "name": "Critical Congenital Heart Disease in the Newborn",
+   "icd10": "P09.5",
+   "synonyms": [],
+   "patient_groups": [
+    "Newborns"
+   ],
+   "definition": "",
+   "symptoms": [
+    "Decreased activity",
+    "Feeding poorly",
+    "Cyanosis",
+    "Respiratory distress",
+    "Tachypnoea"
+   ],
+   "clinical_signs": [
+    "Bluish discolouration of fingers and tongue",
+    "Chest indrawing",
+    "Grunting",
+    "Use of accessory muscles",
+    "Respiratory rate more than 60 per minute",
+    "Tachycardia",
+    "Bradycardia",
+    "Peripheries cold and clammy",
+    "Capillary refill time > 3 seconds",
+    "Core-peripheral temperature difference more than 2 degrees",
+    "Tender hepatomegaly",
+    "Prolonged feeding times",
+    "Forehead sweating while feeding"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Pulse oximetry",
+     "purpose": "Universal screening on right arm and 1 foot around 24 hours of age"
+    },
+    {
+     "name": "Chest X-ray",
+     "purpose": "Assess for whiteout lung, ground glass appearance, or pulmonary venous hypertension"
+    },
+    {
+     "name": "Echocardiogram",
+     "purpose": "Early paediatric cardiology consultation and evaluation"
+    },
+    {
+     "name": "Sepsis screen",
+     "purpose": "To evaluate for septic shock"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "alprostadil",
+     "dose": "",
+     "route": "intravenous",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Duct dependent pulmonary circulation or systemic circulation",
+     "patient_group": "",
+     "notes": "Start PGE1 infusion and refer for urgent paediatric cardiology evaluation"
+    }
+   ],
+   "non_drug_management": [
+    "Intravenous/Intraosseous access and fluid resuscitation 10 ml per kg of isotonic fluid (max 40 ml per kg until perfusion improves or hepatomegaly develops)",
+    "Manage hypothermia, hypoglycemia, and hypocalcemia",
+    "Appropriate antibiotic therapy",
+    "Monitoring to assess response",
+    "Iron supplementation"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Pulse oximetry of 89% or less in either the right arm or foot",
+    "Pulse oximetry of 94% or less in either the right arm or foot with a difference of 4% or more between right arm and foot",
+    "Femoral pulses distinctly feeble compared to upper body",
+    "Right arm to foot SpO2 difference more than 3%"
+   ],
+   "referral_criteria": [
+    "Refractory shock unlikely to be sepsis requires urgent referral to pediatric cardiologist",
+    "Likely obstructed TAPVC requires immediate referral"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

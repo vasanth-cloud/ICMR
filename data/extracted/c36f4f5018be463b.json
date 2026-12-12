@@ -1,0 +1,250 @@
+{
+ "page_id": "c36f4f5018be463b",
+ "doc_title": "1733131852_stw_vol_4_2024",
+ "specialty": "STWs Volume IV",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1733131852_stw_vol_4_2024.pdf",
+ "page_no": 46,
+ "conditions": [
+  {
+   "name": "Kawasaki Disease",
+   "icd10": "M30.3",
+   "synonyms": [
+    "KD"
+   ],
+   "patient_groups": [
+    "Children",
+    "Infants"
+   ],
+   "definition": "An acute systemic vasculitis of childhood affecting medium-sized arteries, particularly the coronary arteries.",
+   "symptoms": [
+    "Fever (>= 5 days)",
+    "Diarrhea",
+    "Vomiting",
+    "Abdominal pain",
+    "Cough",
+    "Rhinorrhea",
+    "Arthritis",
+    "Arthralgia",
+    "Extreme irritability"
+   ],
+   "clinical_signs": [
+    "Erythema & lip cracking",
+    "Strawberry tongue and/or diffuse erythema of oral & pharyngeal mucosa",
+    "Erythema of palms, soles",
+    "Dorsal edema of hands & feet",
+    "Periungual peeling of fingers, toes (2nd & 3rd week)",
+    "Rash - maculopapular or erythema multiforme-like",
+    "Bilateral conjunctival injection without exudate",
+    "Cervical lymphadenopathy (>1.5cm diameter) - mostly unilateral",
+    "Induration at BCG scar site",
+    "Signs of CCF, new onset murmur, gallop"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [
+    "Measles",
+    "Adenovirus",
+    "Enterovirus",
+    "EBV",
+    "CMV",
+    "Scarlet fever",
+    "Bacterial cervical lymphadenitis",
+    "Meningococcemia",
+    "Leptospirosis",
+    "Systemic onset juvenile idiopathic arthritis",
+    "TSS",
+    "SSSS",
+    "Drug hypersensitivity reaction",
+    "SJS"
+   ],
+   "diagnostic_criteria": [
+    "Fever (>= 5 days) & >= 4 signs for classical KD",
+    "Infants with fever (>= 7 days) and incomplete criteria with supportive lab/ECHO findings"
+   ],
+   "severity_classification": [
+    "Z < 2: Normal",
+    "2-2.5: Only dilatation",
+    ">= 2.5 to < 5: Small aneurysm",
+    ">= 5 to < 10: Medium aneurysm",
+    ">= 10: Giant aneurysm"
+   ],
+   "investigations": [
+    {
+     "name": "CBC",
+     "purpose": "To look for leukocytosis, neutrophilia, anemia, thrombocytosis"
+    },
+    {
+     "name": "CRP",
+     "purpose": "To assess systemic inflammation"
+    },
+    {
+     "name": "ESR",
+     "purpose": "To assess systemic inflammation"
+    },
+    {
+     "name": "Serum electrolytes",
+     "purpose": "To check sodium levels"
+    },
+    {
+     "name": "LFT",
+     "purpose": "To check SGOT, SGPT, albumin"
+    },
+    {
+     "name": "Urine microscopy",
+     "purpose": "To check for sterile pyuria"
+    },
+    {
+     "name": "Echocardiogram",
+     "purpose": "To assess coronary artery dimensions, perivascular brightness, lack of tapering, LV dysfunction, mitral regurgitation, pericardial effusion"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Intravenous Immunoglobulin",
+     "dose": "2g/kg",
+     "route": "IV",
+     "frequency": "Single infusion over 10-12 hours",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Initial treatment for Kawasaki disease",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Aspirin",
+     "dose": "80-100 mg/kg/day",
+     "route": "oral",
+     "frequency": "4 divided doses",
+     "duration": "Till child is afebrile or 48 to 72 hrs after cessation of fever",
+     "line_of_therapy": "",
+     "indication": "Initial treatment",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Aspirin",
+     "dose": "3-5 mg/kg/day",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "6 to 8 weeks",
+     "line_of_therapy": "",
+     "indication": "No involvement or only dilatation or small/medium/giant aneurysm",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Clopidogrel",
+     "dose": "0.2-1 mg/kg/day",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "Till aneurysm resolves",
+     "line_of_therapy": "",
+     "indication": "Medium aneurysm with Aspirin",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Warfarin",
+     "dose": "0.2 mg/kg/day loading, then 0.1 mg/kg/day",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Giant aneurysm anticoagulation",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Low Molecular Weight Heparin",
+     "dose": "1 mg/kg/day",
+     "route": "SC",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Giant aneurysm anticoagulation",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Intravenous Immunoglobulin",
+     "dose": "2g/kg",
+     "route": "IV",
+     "frequency": "Single infusion",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "IVIG resistance (second infusion)",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Methylprednisolone",
+     "dose": "10-30 mg/kg/day",
+     "route": "IV",
+     "frequency": "daily",
+     "duration": "3-5 days",
+     "line_of_therapy": "",
+     "indication": "IVIG resistance (pulse therapy)",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Prednisolone",
+     "dose": "2 mg/kg",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "Till CRP is normal, then taper over 2-3 weeks",
+     "line_of_therapy": "",
+     "indication": "Follows pulse methylprednisolone",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Infliximab",
+     "dose": "5 mg/kg",
+     "route": "IV",
+     "frequency": "Single dose over 3-4 hours",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "IVIG resistance or primary intensification",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Maintain hydration",
+    "Supportive care"
+   ],
+   "management_steps": [
+    "Evaluate any child with fever for more than 5 days for KD.",
+    "Assess for classical or incomplete KD criteria.",
+    "Perform baseline investigations including CBC, CRP, ESR, LFT, serum electrolytes, urine microscopy, and Echocardiogram.",
+    "Administer IVIG and Aspirin as soon as possible, ideally within 10 days of fever onset.",
+    "Perform follow-up echocardiography and manage coronary artery involvement based on Z-score classification."
+   ],
+   "red_flags": [
+    "Persistent or recrudescent fever 36 hours after therapy with IVIG",
+    "Coronary artery aneurysm",
+    "LV dysfunction"
+   ],
+   "referral_criteria": [
+    "Refer to a District Hospital or Tertiary Pediatric Hospital if incomplete KD suspected or for specialized management"
+   ],
+   "complications": [
+    "Coronary artery dilatation",
+    "Coronary artery aneurysm",
+    "Myocarditis",
+    "Macrophage Activation Syndrome (MAS)",
+    "Congestive Cardiac Failure (CCF)"
+   ],
+   "follow_up": [
+    "Serial clinical and lab re-evaluation if fever persists",
+    "ECHO if peeling develops under nailbeds",
+    "Long term thromboprophylaxis for coronary artery involvement"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "Unavailability of ECHO should not delay IVIG if diagnostic criteria are met",
+    "If patient is intolerant or resistant to Aspirin, use Clopidogrel"
+   ]
+  }
+ ]
+}

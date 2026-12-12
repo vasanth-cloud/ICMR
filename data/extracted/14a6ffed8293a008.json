@@ -1,0 +1,163 @@
+{
+ "page_id": "14a6ffed8293a008",
+ "doc_title": "Hemodialysis",
+ "specialty": "Nephrology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807343_hemodialysis-new2.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Hemodialysis",
+   "icd10": "N005.9",
+   "synonyms": [
+    "HD"
+   ],
+   "patient_groups": [],
+   "definition": "A standard treatment workflow for safe, effective, and standardized hemodialysis in patients with kidney failure or specific indications.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "CBC",
+     "purpose": "Baseline workup"
+    },
+    {
+     "name": "RFT",
+     "purpose": "Baseline workup"
+    },
+    {
+     "name": "LFT",
+     "purpose": "Baseline workup"
+    },
+    {
+     "name": "Ca",
+     "purpose": "Baseline workup"
+    },
+    {
+     "name": "Phosphate",
+     "purpose": "Baseline workup"
+    },
+    {
+     "name": "iPTH",
+     "purpose": "Baseline workup"
+    },
+    {
+     "name": "Hepatitis B & C and HIV status",
+     "purpose": "Baseline workup"
+    },
+    {
+     "name": "Blood group",
+     "purpose": "Baseline workup"
+    },
+    {
+     "name": "Blood cultures (catheter + peripheral)",
+     "purpose": "For fever/rigors during or after dialysis in a catheter patient"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "calcium",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Refractory hyperkalaemia/ECG changes",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "insulin",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Refractory hyperkalaemia/ECG changes",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "dextrose",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Refractory hyperkalaemia/ECG changes",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "salbutamol",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Refractory hyperkalaemia/ECG changes",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "saline",
+     "dose": "100-250 mL",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Hypotension during dialysis",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Plan access early and preserve veins",
+    "Perform machine and circuit checks before a safe session",
+    "Set blood flow, dialysate, time (~4 h x 3/wk), UF to dry weight, and anticoagulation",
+    "Stop or reduce UF, lay head-down, give oxygen if needed for hypotension",
+    "Clamp venous line and stop pump for air embolism, lay on left side, head-down, give oxygen",
+    "Stop dialysis and do not return blood for haemolysis",
+    "Apply firm pressure for post-needle bleeding"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Refractory hyperkalaemia/ECG changes",
+    "Pulmonary oedema not responding to diuretics",
+    "Severe acidosis or uraemic emergency",
+    "Air embolism, haemolysis, anaphylaxis",
+    "Clotted/failing access or uncontrolled access bleeding",
+    "CRBSI/sepsis",
+    "Chest pain/arrhythmia"
+   ],
+   "referral_criteria": [
+    "Refer for refractory hyperkalaemia/ECG changes, pulmonary oedema, air embolism, haemolysis, anaphylaxis, clotted/failing access, or sepsis",
+    "Refer for access creation/salvage and vein mapping",
+    "Refer for inadequate dialysis or repeated intradialytic hypotension"
+   ],
+   "complications": [
+    "Hypotension",
+    "Intradialytic hypertension",
+    "Cramps/nausea/headache",
+    "Disequilibrium syndrome",
+    "Air embolism",
+    "Haemolysis",
+    "Fistula/graft problems",
+    "Catheter bloodstream infection (CRBSI)"
+   ],
+   "follow_up": [
+    "Track Kt/V or URR periodically",
+    "Periodic viral markers, haemoglobin, Ca-PO4-PTH, and dry-weight review"
+   ],
+   "prevention": [
+    "Start vaccination for HBV",
+    "Hand hygiene and gloves",
+    "No shared multidose vials/supplies"
+   ],
+   "dos_and_donts": []
+  }
+ ]
+}

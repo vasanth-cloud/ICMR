@@ -1,0 +1,61 @@
+{
+ "page_id": "2e2fd3780953db6a",
+ "doc_title": "2022- Guidance on Diagnosis & Management of Carbapenem Resistant Gram-negative Infections",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Diagnosis_and_management_of_CROs.pdf",
+ "page_no": 20,
+ "conditions": [
+  {
+   "name": "Carbapenem-resistant Gram-negative infections",
+   "icd10": "",
+   "synonyms": [
+    "CRE",
+    "CRAP",
+    "CRPA",
+    "Carbapenem-resistant Enterobacterales",
+    "Carbapenem-resistant Acinetobacter baumannii",
+    "Carbapenem-resistant Pseudomonas aeruginosa"
+   ],
+   "patient_groups": [
+    "All hospitalized patients",
+    "Patients infected or colonized with CRE, CRAP, or CRPA"
+   ],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Active surveillance rectal samples",
+     "purpose": "To detect CRE colonization and subsequently isolate patients as part of hospital policy to mitigate organism spread"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [
+    "Standard precautions including hand-hygiene (horizontal intervention for all patients)",
+    "Adherence to device insertion and maintenance bundles for prevention of device-related infections including VAP, CLABI, and CAUTI (horizontal intervention for all patients)",
+    "Isolating infected or colonized patients or cohorting into a single room or separate area if multiple patients harbor the same organism (vertical intervention for CRE, CRAP, CRPA)",
+    "Adherence to contact precautions as per WHO guidelines (vertical intervention for CRE, CRAP, CRPA)",
+    "Active surveillance using rectal samples to screen for CRE followed by patient isolation per hospital policy (vertical intervention)",
+    "Implementation of an active hospital Antimicrobial Stewardship (AMS) programme run by a multidisciplinary team (Infectious Disease physician, Clinical Microbiologist, Clinical Pharmacist, Hospital Administrator, Infection Control Nurse) to stop irrational antibiotic use and optimize prescribing"
+   ],
+   "dos_and_donts": [
+    "Do isolate or cohort patients infected or colonized with CRE, CRAP, or CRPA into a single room or designated separate area",
+    "Do follow contact precautions as per WHO guidelines for patients infected or colonized with CRE, CRAP, or CRPA",
+    "Do adhere strictly to device insertion and maintenance bundles to prevent device-related infections (VAP, CLABI, CAUTI)",
+    "Do establish an active multidisciplinary antimicrobial stewardship programme in all hospitals to halt irrational antibiotic use",
+    "Do not use plazomicin, cefiderocol, meropenem-vaborbactam, or imipenem-relebactam as they are unavailable in India at the time of writing this guideline"
+   ]
+  }
+ ],
+ "model": "gemini-3.8-flash"
+}

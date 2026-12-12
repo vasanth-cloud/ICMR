@@ -1,0 +1,271 @@
+{
+ "page_id": "ec0684c73175ba20",
+ "doc_title": "Antenatal Diagnosis and Management",
+ "specialty": "Obstetrics & Gynecology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1771568619_ante-natalmanagementofnormalpregnancy-7.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Normal pregnancy",
+   "icd10": "ICD-11-QA42",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Ante-natal management of normal pregnancy across regular routine visits.",
+   "symptoms": [
+    "Excessive nausea and vomiting",
+    "Bleeding PV",
+    "Fever",
+    "Persistent vomiting",
+    "Abnormal vaginal discharge",
+    "Palpitations, easy fatigability and breathlessness at rest and/ or on mild exertion",
+    "Vaginal bleeding",
+    "Decreased or absent fetal movements at > 28 weeks gestation",
+    "Leaking of watery fluid per vaginum (P/V)",
+    "Severe headache/ blurring of vision/ convulsion",
+    "Passing lesser amounts of urine and/ or burning sensation during micturition",
+    "Itching all over the body"
+   ],
+   "clinical_signs": [
+    "Pallor",
+    "Jaundice",
+    "Pedal edema",
+    "Thyroid enlargement",
+    "Generalized swelling of the body/ puffiness of the face"
+   ],
+   "risk_factors": [
+    "Age > 35 years or < 19 years or parity > 4",
+    "Consanguinity",
+    "Multiple pregnancy",
+    "H/o medical illness : diabetes, hypertension, cardiac problem, TB, epilepsy or any other chronic illness",
+    "H/o blood transfusion and H/o prior surgical intervention",
+    "Tobacco/ alcohol intake",
+    "Family history : diabetes, hypertension, genetic disorders/ congenital problems, multiple pregnancy, infections including tuberculosis",
+    "Previous caesarean section",
+    "Past obstetric mishap or congenital malformation",
+    "Past H/o PPH",
+    "Malnourished (BMI < 18.5 kg/m 2 or > 30 kg/m 2)",
+    "Hemoglobin < 7g%",
+    "BP > 140/90mm Hg on 2 occasions 6 hours apart",
+    "APH",
+    "Discrepancy between fundal height and period of gestation > 4 weeks",
+    "GDM/ overt DM",
+    "Malpresentation at term",
+    "Previous uterine surgery"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "At 12 th week : Just palpable above the symphysis pubis",
+    "At 16 th week : At lower one-third of the distance between the symphysis pubis and umbilicus",
+    "At 20th week : At two-thirds of the distance between symphysis pubis and umbilicus",
+    "At 24th week : At the level of umbilicus",
+    "At 28th week : At lower one-third of the distance between the umbilicus and xiphisternum",
+    "At 32 nd week : At two-thirds of the distance between the umbilicus and xiphisternum",
+    "At 36 th week : At the level of xiphisternum",
+    "At 40th week : Sinks back to the level of the 32 nd week, but the flanks are full"
+   ],
+   "severity_classification": [
+    "High risk pregnancy: Any H/o medical illness, previous caesarean section, past obstetric mishap or congenital malformation, past H/o PPH, age > 35 years or < 19 years or parity > 4, malnourished (BMI < 18.5 kg/m 2 or > 30 kg/m 2), hemoglobin < 7g%, BP > 140/90mm Hg on 2 occasions 6 hours apart, APH, discrepancy between fundal height and period of gestation > 4 weeks, GDM/ overt DM, multiple pregnancy, malpresentation at term, previous uterine surgery"
+   ],
+   "investigations": [
+    {
+     "name": "Hemoglobin",
+     "purpose": "Essential test across multiple visits to check anemia status"
+    },
+    {
+     "name": "Urine R & M",
+     "purpose": "Essential test at first visit"
+    },
+    {
+     "name": "ABO & Rh grouping",
+     "purpose": "Essential test at first visit"
+    },
+    {
+     "name": "VDRL/ RPR",
+     "purpose": "Desirable test"
+    },
+    {
+     "name": "HIV",
+     "purpose": "Desirable test"
+    },
+    {
+     "name": "HBsAg",
+     "purpose": "Desirable test"
+    },
+    {
+     "name": "DIPSI test",
+     "purpose": "Desirable test for gestational diabetes"
+    },
+    {
+     "name": "TSH",
+     "purpose": "Desirable in high risk cases (BOH, goiter, obesity or residing in iodine deficiency prone areas)"
+    },
+    {
+     "name": "Aneuploidy screen by USG & double marker",
+     "purpose": "Optional test"
+    },
+    {
+     "name": "Urine albumin",
+     "purpose": "Essential test in second, third, and fourth visits"
+    },
+    {
+     "name": "USG (Level II between 18-20 weeks)",
+     "purpose": "Desirable test for gross congenital malformations"
+    },
+    {
+     "name": "Quadruple test",
+     "purpose": "Optional test as per availability"
+    },
+    {
+     "name": "USG for fetal growth and liquor",
+     "purpose": "Optional USG in later visits"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "folic acid",
+     "dose": "",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "First visit / first trimester routine prophylaxis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "tetanus-diphtheria",
+     "dose": "Single booster dose if received the first dose within last 3 years",
+     "route": "IM",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "First visit vaccination",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "iron",
+     "dose": "one (if Hb >11g%) or twice (if Hb <11g%) daily",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Second trimester onwards with water or lemon juice",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "calcium carbonate",
+     "dose": "500 mg",
+     "route": "oral",
+     "frequency": "with meals",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "Calcium carbonate and IFA not to be given together"
+    },
+    {
+     "drug": "vitamin D",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Given combined with calcium carbonate",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "albendazole",
+     "dose": "400mg",
+     "route": "oral",
+     "frequency": "Single dose",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Second trimester routine deworming",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "tetanus-diphtheria",
+     "dose": "second dose at least four weeks after first dose",
+     "route": "IM",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Vaccination schedule",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "iron sucrose",
+     "dose": "not > 200mg at one time & not > 3 times a week",
+     "route": "parenteral",
+     "frequency": "not > 3 times a week",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "If non compliant or Hb < 9g%",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Fill up Mother and Child protection card or ANC card, make entry on RCH portal and generate RCH number",
+    "Give filled Mother and Child protection card and safe motherhood booklet to woman",
+    "Ensure compliance for investigations and treatment",
+    "Discuss birth preparedness",
+    "Counselling for HIV testing",
+    "Rest, nutrition, balanced diet and exercise",
+    "Institutional delivery",
+    "Early & exclusive breastfeeding for six months",
+    "Post partum contraception"
+   ],
+   "management_steps": [
+    "Ask about age, LMP, calculate EDD, parity and obstetric history, complaints, medical illness, consanguinity, multiple pregnancy, blood transfusion, prior surgical intervention, personal history, and family history during the first visit.",
+    "Examine height, weight, BMI, pallor, jaundice, pedal edema, pulse, BP, RR, temperature, thyroid, breast, respiratory, CVS, and P/A, P/S, P/V examinations.",
+    "Perform UPT if in doubt, fill documentation, give Folic acid and first dose of Td.",
+    "Conduct essential, desirable, and optional investigations as indicated per trimester.",
+    "Provide IFA and calcium carbonate supplementation with proper spacing from each other.",
+    "Deliver high risk pregnancies at district hospital or medical college."
+   ],
+   "red_flags": [
+    "Fever",
+    "Persistent vomiting",
+    "Abnormal vaginal discharge",
+    "Palpitations, easy fatigability and breathlessness at rest and/ or on mild exertion",
+    "Vaginal bleeding",
+    "Decreased or absent fetal movements at > 28 weeks gestation",
+    "Leaking of watery fluid per vaginum (P/V)",
+    "Severe headache/ blurring of vision/ convulsion",
+    "Passing lesser amounts of urine and/ or burning sensation during micturition",
+    "Itching all over the body",
+    "Generalized swelling of the body/ puffiness of the face"
+   ],
+   "referral_criteria": [
+    "All cases presenting with bleeding per vaginum to be referred to CHC or higher centre",
+    "Refer to higher centre if no rise in Hb after 4 weeks of oral tablets",
+    "Refer to higher centre if any discrepancy between fundal height and period of gestation or danger signals",
+    "Refer patient with Hb < 7g% to higher centre",
+    "High risk pregnancy to be delivered at district hospital/medical college"
+   ],
+   "complications": [
+    "PPH",
+    "Antepartum Haemorrhage (APH)",
+    "Gestational Diabetes Mellitus (GDM)"
+   ],
+   "follow_up": [
+    "Timing and place of next ANC visit based on presence or absence of risk factor",
+    "Second visit in second trimester",
+    "Third visit between 28 - 34 weeks",
+    "Fourth visit between 36 - 40 weeks"
+   ],
+   "prevention": [
+    "Birth preparedness must include identification of facility for delivery, support persons, birth companion, means of transport in emergency, and blood donors"
+   ],
+   "dos_and_donts": [
+    "Calcium Carbonate and IFA not to be given together"
+   ]
+  }
+ ]
+}

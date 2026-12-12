@@ -1,0 +1,132 @@
+{
+ "page_id": "df1f82928d98d4a2",
+ "doc_title": "Open Fractures",
+ "specialty": "Orthopaedics",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645314_9_open_fracture.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Open fractures",
+   "icd10": "S82.891B",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "A fracture is considered open when there is communication between the fracture and/or the fracture hematoma and the external environment",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "X-ray",
+     "purpose": "To assess underlying fracture"
+    },
+    {
+     "name": "CT angiogram/doppler study",
+     "purpose": "May be required for III C injuries"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "cefuroxime",
+     "dose": "1.5 gm",
+     "route": "",
+     "frequency": "3 doses 8 hours apart",
+     "duration": "3 days after wound closure",
+     "line_of_therapy": "",
+     "indication": "Early administration of antibiotics for infection reduction",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "gentamycin",
+     "dose": "5 mg/kg",
+     "route": "",
+     "frequency": "every 24 hours",
+     "duration": "3 days after wound closure",
+     "line_of_therapy": "",
+     "indication": "Type III injuries",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "metronidazole",
+     "dose": "500 mg",
+     "route": "IV",
+     "frequency": "every 8 hours",
+     "duration": "3 days after wound closure",
+     "line_of_therapy": "",
+     "indication": "Potential soil contamination",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "diclofenac",
+     "dose": "",
+     "route": "IV/IM",
+     "frequency": "single dose",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Analgesic at primary centre",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "aspirin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Consider in case of prolonged immobilisation",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Apply local pressure if obvious bleed",
+    "Pack the wound if bleeding does not stop",
+    "Remove gross contamination with gentle saline wash",
+    "Cover with saline gauze",
+    "Reduction, realignment, splintage",
+    "Debride all devitalized structures - skin, muscle, bones",
+    "Irrigation with low to medium pressure normal saline following the Rule of 3 (Type 1 - 3L; Type 2 - 6L; Type 3 - 9L)",
+    "Send cultures",
+    "Fracture stabilization with fresh instruments once debridement is complete",
+    "Early internal fixation with definitive skin cover for Grade I to IIIA",
+    "Provisional stabilization of fracture with wound management when definitive skin cover is not possible for Grade IIIA and IIIB",
+    "Primary closure of Type I, Type II and a few selected Type IIIA fracture avoiding tension at closure site",
+    "Coverage of III A and III B after proper debridement and cleaning",
+    "Definitve soft tissue closure or coverage aimed within 72 hours of injury",
+    "External fixation",
+    "Minimally invasive stabilization",
+    "Patient kept NPO and IV fluid (RL) started",
+    "Immediate fasciotomy if compartment syndrome is suspected"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Obvious bleed",
+    "Pain on passive stretching",
+    "Pallor",
+    "Paraesthesia",
+    "Paralysis",
+    "Pulselessness"
+   ],
+   "referral_criteria": [
+    "Refer to secondary centre for GA Type I to III A",
+    "Refer to tertiary centre for GA Type III B",
+    "Urgent referral to higher centre for immediate fasciotomy if compartment syndrome is suspected"
+   ],
+   "complications": [
+    "Compartment syndrome",
+    "DVT and embolism"
+   ],
+   "follow_up": [
+    "Look for signs of DVT and embolism"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

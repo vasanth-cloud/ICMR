@@ -1,0 +1,148 @@
+{
+ "page_id": "c199913256b569b9",
+ "doc_title": "Septic arthritis",
+ "specialty": "Orthopaedics",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1728474671_septic.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Septic arthritis",
+   "icd10": "M00",
+   "synonyms": [
+    "Pyogenic arthritis"
+   ],
+   "patient_groups": [],
+   "definition": "Bacterial infection of the joint space requiring prompt diagnosis and management.",
+   "symptoms": [
+    "Fever with pain, swelling and inability to move the joint",
+    "Malaise and/ or listlessness, irritability, poor feeding, immobility and joint dysfunction"
+   ],
+   "clinical_signs": [
+    "Swelling, erythema, tenderness, painful limitation of joint motion, painful limp",
+    "Patients may or may not appear acutely ill or toxic (especially malnourished/ immunocompromised patients)"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [
+    "Inflammatory arthritis",
+    "Crystal arthritis",
+    "Haemarthrosis",
+    "Trauma",
+    "Bursitis or cellulitis",
+    "Transient synovitis"
+   ],
+   "diagnostic_criteria": [
+    "Cloudy or purulent synovial fluid",
+    "Synovial fluid white blood cell count >100,000 cells/ mL (neutrophils > 90%) and Gram's staining",
+    "Synovial fluid glucose level 50 mg/ dL less than serum glucose levels"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Hemogram with ESR",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "C-reactive protein (CRP)",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Blood culture",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Joint fluid aspirate for examination (Gram stain, aerobic and anaerobic culture and sensitivity (C&S) testing)",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Plain radiographs of affected joint",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "Ultrasound of affected joint",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "Doppler to rule out DVT",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "Renal and liver function",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "ELISA serology for HIV, HBsAg, HCV",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "Blood sugar (FBS, PPBS/RBS)",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "Synovial fluid for fungal and mycobacterial staining with C&S for suspected cases",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "Synovial fluid for polarising microscopy",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "Synovial fluid examination for synovial sugar and protein levels",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "Serum Procalcitonin",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "CE-MRI (contrast-enhanced magnetic resonance imaging)",
+     "purpose": "Optional investigation"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Primary care management before referral",
+     "patient_group": "",
+     "notes": "Adequate analgesia and immobilisation of the part. First dose IV broad spectrum antibiotic only if access to higher centre will take more than 2-3 hours."
+    }
+   ],
+   "non_drug_management": [
+    "Adequate analgesia",
+    "Immobilisation of the part",
+    "Joint aspiration and lavage",
+    "Surgical decompression: Arthrotomy + thorough saline lavage +/- suction drainage",
+    "Serial aspiration and lavage preferably under ultrasound guidance if surgery is contraindicated",
+    "Debridement"
+   ],
+   "management_steps": [
+    "Detailed medical history to look for primary focus of infection including history of antecedent mild trauma.",
+    "At Primary Care, refer immediately to higher centre after adequate analgesia, immobilisation of the part, and first dose IV broad spectrum antibiotic if access takes more than 2-3 hours.",
+    "At Higher Centre, perform joint aspiration for Gram stain and C&S, radiograph and ultrasound of affected joint.",
+    "Continue IV antibiotics and change according to C&S report, followed by oral antibiotics for four weeks after two weeks of IV therapy.",
+    "Monitor inflammatory markers (CRP, ESR) every 2 days during hospital stay."
+   ],
+   "red_flags": [],
+   "referral_criteria": [
+    "Refer immediately from primary care to higher centre after adequate analgesia and immobilisation."
+   ],
+   "complications": [
+    "DVT",
+    "Osteomyelitis",
+    "Pathological fracture"
+   ],
+   "follow_up": [
+    "Re-evaluate clinically and radiologically",
+    "Monitor inflammatory markers (CRP, ESR levels) every 2 days during hospital stay"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "Keep a high threshold for invasive procedures"
+   ]
+  }
+ ]
+}

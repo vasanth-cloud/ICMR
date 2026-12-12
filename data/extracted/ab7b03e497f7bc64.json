@@ -1,0 +1,83 @@
+{
+ "page_id": "ab7b03e497f7bc64",
+ "doc_title": "Acute Scrotum",
+ "specialty": "Paediatric Surgery",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569369_acute_scrotum_in_children.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Acute scrotum",
+   "icd10": "N50.8",
+   "synonyms": [],
+   "patient_groups": [
+    "Children"
+   ],
+   "definition": "Acute painful swelling of the scrotum or its contents, accompanied by local signs and general symptoms.",
+   "symptoms": [
+    "Sudden onset of pain in testis, lower abdomen or groin",
+    "Nausea and vomiting",
+    "Painful swelling of scrotum"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [
+    "Extravaginal torsion of testis",
+    "Intravaginal torsion of testis",
+    "Testicular appendage torsion",
+    "Epididymitis/Epididymo-orchitis",
+    "Mumps orchitis",
+    "Idiopathic scrotal edema",
+    "Fat necrosis of scrotum",
+    "Henoch Schonlein Purpura",
+    "Testicular Trauma"
+   ],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Doppler study of scrotum",
+     "purpose": "For equivocal cases of testicular torsion"
+    },
+    {
+     "name": "Radionuclide testicular scan",
+     "purpose": "For equivocal cases of testicular torsion"
+    },
+    {
+     "name": "USG scrotum and Doppler scrotum",
+     "purpose": "Mandatory for torsion of testicular appendage"
+    },
+    {
+     "name": "Urine analysis",
+     "purpose": "Desirable for torsion of testicular appendage; Mandatory for epididymo-orchitis"
+    },
+    {
+     "name": "Ultrasonography of scrotum",
+     "purpose": "Desirable for epididymo-orchitis; Mandatory for testicular trauma"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [
+    "Immediate scrotal exploration",
+    "Contralateral orchiopexy",
+    "Orchidectomy",
+    "Testicular prosthesis at a later date",
+    "Restricted activity",
+    "Warm compression",
+    "Exploration and excision of necrotic appendage",
+    "Supportive treatment",
+    "Surgery if large hematoma or tunica albuginea rupture on USG"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Keep a high threshold for invasive procedures"
+   ],
+   "referral_criteria": [
+    "Refer if no surgical facility available"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

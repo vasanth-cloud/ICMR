@@ -1,0 +1,161 @@
+{
+ "page_id": "f8ad18f0d0a7565b",
+ "doc_title": "Peritoneal Dialysis",
+ "specialty": "Nephrology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807341_peritonealdialysis-new1.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Peritoneal Dialysis",
+   "icd10": "QB94.2",
+   "synonyms": [
+    "PD"
+   ],
+   "patient_groups": [
+    "Kidney failure needing maintenance KRT",
+    "AKI",
+    "CKD"
+   ],
+   "definition": "A home-based kidney replacement therapy cleaning blood and clearing the way for a better life.",
+   "symptoms": [
+    "Abdominal pain",
+    "Fever",
+    "Uraemia",
+    "Fluid overload"
+   ],
+   "clinical_signs": [
+    "Cloudy effluent",
+    "Exit redness",
+    "Discharge",
+    "Swelling",
+    "Poor ultrafiltration"
+   ],
+   "risk_factors": [
+    "Abdominal wall defect",
+    "Large hernia",
+    "Ostomy",
+    "Active abdominal sepsis or inflammation",
+    "Severely distorted anatomy",
+    "Many adhesions",
+    "No home support & cannot self-perform"
+   ],
+   "differential_diagnoses": [
+    "Haemodialysis",
+    "Tuberculous peritonitis",
+    "Fungal peritonitis"
+   ],
+   "diagnostic_criteria": [
+    "Cloudy effluent and/or abdominal pain ± fever",
+    "Poor UF plus new/worsening pleural effusion diagnosed by pleural tap showing very high glucose"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Chest X-ray",
+     "purpose": "Before insertion"
+    },
+    {
+     "name": "Cell count + culture",
+     "purpose": "Send effluent if lab available"
+    },
+    {
+     "name": "Pleural tap",
+     "purpose": "Diagnose poor UF with pleural effusion using diluted samples"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "vancomycin",
+     "dose": "1 g",
+     "route": "IV",
+     "frequency": "single dose",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Prophylactic antibiotic just before/during insertion",
+     "patient_group": "",
+     "notes": "At insertion-infection control"
+    },
+    {
+     "drug": "ciprofloxacin",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Discharge / redness at exit site",
+     "patient_group": "",
+     "notes": "Not settling or tunnel involved -> refer"
+    }
+   ],
+   "non_drug_management": [
+    "Assess PD suitability: abdomen, home support, comorbidities",
+    "Refer to a centre with an established PD programme for catheter insertion & training",
+    "Counsel patient & family; take informed consent",
+    "Treat constipation; empty bladder; mark exit site",
+    "Percutaneous (Nephrologist) in naïve abdomen or surgical method (preferred if prior surgery/adhesions/reinsertion)",
+    "Strict aseptic technique throughout",
+    "Hand hygiene before handling the catheter; clean, dry exit-site care",
+    "Do procedures on an empty abdomen (drain PD fluid first)",
+    "Prophylactic antibiotics before invasive procedures that breach mucosa (dental, endoscopy)",
+    "Rest the catheter 2-4 weeks for peri-catheter leak",
+    "Wait ~2 weeks for exit-site & insertion to heal, then start",
+    "Early-start PD - low volumes, supine; nephrology-led",
+    "Start PD prescription - begin with the lowest dextrose concentration",
+    "Serial clinical + biochemical review. Track weight, urine output, symptoms",
+    "In/out test for poor flow - in 10-20 min, out 20-30 min",
+    "Catheter re-insertion after removal for infection after treatment + 4-week wait",
+    "Catheter re-insertion after removal for mechanical reason can be in the same sitting"
+   ],
+   "management_steps": [
+    "Assess PD suitability and check for contraindications.",
+    "Perform pre-procedure preparation including treating constipation, emptying bladder, marking exit site, and administering prophylactic IV antibiotic.",
+    "Insert PD catheter using percutaneous or surgical method.",
+    "Wait approximately 2 weeks for exit-site and insertion to heal before starting, or use early-start PD with low volumes if urgent.",
+    "Start PD prescription beginning with the lowest dextrose concentration and conduct serial clinical and biochemical reviews.",
+    "Monitor daily weight, ultrafiltration, urine output, blood pressure, swelling, and effluent appearance."
+   ],
+   "red_flags": [
+    "Peritonitis not responding by ~5 days",
+    "Peritonitis with exit-site / tunnel infection together",
+    "Tunnel infection",
+    "Recurrent / relapsing peritonitis, or culture-negative & not improving",
+    "Cloudy effluent and/or abdominal pain ± fever",
+    "Redness/swelling/tenderness over tunnel",
+    "Poor UF + new/worsening pleural effusion"
+   ],
+   "referral_criteria": [
+    "Refer to a centre with an established PD programme for catheter insertion & training",
+    "Refer nephrologist for prescription change due to poor ultrafiltration / uraemia",
+    "Refer for mechanical problem or pleuro-peritoneal shunt; decision to switch to HD",
+    "Treat catheter removal as an EMERGENCY when peritonitis not responding by ~5 days or with exit-site/tunnel infection",
+    "Refer if tunnel infection, catheter malposition, or omental wrap"
+   ],
+   "complications": [
+    "Peritonitis",
+    "Exit-site infection",
+    "Tunnel infection",
+    "Poor inflow/outflow",
+    "Pleuro-peritoneal shunting",
+    "Catheter malposition/omental wrap",
+    "Peri-catheter leak",
+    "Ultrafiltration failure"
+   ],
+   "follow_up": [
+    "Patient/caregiver records daily body weight, ultrafiltration, urine output, blood pressure & swelling, and effluent appearance",
+    "Bring home monitoring sheet to every visit",
+    "Optimising may take up to 4 weeks"
+   ],
+   "prevention": [
+    "Hand hygiene before every exchange",
+    "Clean exchange technique",
+    "Daily exit-site care & dressing"
+   ],
+   "dos_and_donts": [
+    "Do procedures on an empty abdomen (drain PD fluid first)",
+    "Do keep the monitoring sheet",
+    "Do spot warning signs: cloudy bag, pain, fever, exit redness",
+    "Do store fluids and know whom to call"
+   ]
+  }
+ ]
+}

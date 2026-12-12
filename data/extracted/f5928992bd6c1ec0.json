@@ -1,0 +1,164 @@
+{
+ "page_id": "f5928992bd6c1ec0",
+ "doc_title": "Neonatal Hypoglycemia",
+ "specialty": "Neonatology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568620_neonatal_hypoglycemia.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Neonatal Hypoglycemia",
+   "icd10": "P70.4",
+   "synonyms": [],
+   "patient_groups": [
+    "Preterm infants (< 37 weeks gestational age)",
+    "Low birth weight Infants (< 2500 g)",
+    "Small for gestation age (SGA): birth weight < 10th percentile",
+    "Large for gestation age (LGA): birth weight > 90th percentile",
+    "Infant of diabetic mother (IDM)",
+    "Sick infants (eg: sepsis, asphyxia, respiratory distress, shock, polycythemia, seizure)",
+    "Post exchange blood transfusion",
+    "Infants on intravenous fluids and parenteral nutrition"
+   ],
+   "definition": "",
+   "symptoms": [
+    "Stupor, lethargy, limpness",
+    "Jitteriness, tremors, convulsions",
+    "Episodes of cyanosis, apnea or tachypnea",
+    "Weak and high-pitched cry",
+    "Difficulty in feeding"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Blood glucose < 45 mg/dL"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Glucose reagent strips with glucometer",
+     "purpose": "Initial blood glucose monitoring"
+    },
+    {
+     "name": "Blood sample for laboratory glucose estimation",
+     "purpose": "Confirmation of low value (< 45 mg/dL) sent in fluoride or oxalate vial"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "dextrose",
+     "dose": "2 mL/kg",
+     "route": "IV",
+     "frequency": "single bolus",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Symptomatic or BG < 20 mg/dL",
+     "patient_group": "",
+     "notes": "10% dextrose bolus"
+    },
+    {
+     "drug": "dextrose",
+     "dose": "6 mg/kg/min",
+     "route": "IV",
+     "frequency": "continuous infusion",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Symptomatic or BG < 20 mg/dL as starting glucose infusion rate (GIR)",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Hydrocortisone",
+     "dose": "5 mg/kg/day",
+     "route": "IV",
+     "frequency": "two divided doses",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Refractory hypoglycemia",
+     "patient_group": "",
+     "notes": "Drugs for refractory hypoglycemia"
+    },
+    {
+     "drug": "Diazoxide",
+     "dose": "10-25 mg/kg/day",
+     "route": "PO",
+     "frequency": "three divided doses",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Refractory hypoglycemia",
+     "patient_group": "",
+     "notes": "Drugs for refractory hypoglycemia"
+    },
+    {
+     "drug": "Glucagon",
+     "dose": "300 Γ̄g/kg",
+     "route": "SC or IM",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Refractory hypoglycemia",
+     "patient_group": "",
+     "notes": "Drugs for refractory hypoglycemia"
+    },
+    {
+     "drug": "Octreotide",
+     "dose": "2-10 Γ̄g/kg/day",
+     "route": "SC",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Refractory hypoglycemia",
+     "patient_group": "",
+     "notes": "Drugs for refractory hypoglycemia"
+    }
+   ],
+   "non_drug_management": [
+    "Immediate supervised feeding",
+    "Breastfeeding or a measured volume of expressed breast milk (formula milk if EBM not available) by paladai or gavage",
+    "Support mother for early initiation and regular breastfeeding",
+    "Maintain normothermia"
+   ],
+   "management_steps": [
+    "Screen at-risk infants at 2, 6, 12, 24, 48, 72 hours of life and infants on IV fluids every 6-8 hours.",
+    "Monitor blood glucose using glucose reagent strips along with a glucometer.",
+    "If blood glucose is < 45 mg/dL, look for symptoms and signs.",
+    "For asymptomatic infants with BG < 45 mg/dL, provide immediate supervised feeding and re-check BG after 1 hour.",
+    "For symptomatic infants or BG < 20 mg/dL, give IV bolus of 2 mL/kg 10% dextrose and start IV infusion at GIR of 6 mg/kg/min.",
+    "Re-check BG every 30 mins till 2 values >= 45 mg/dL, then every 6 hours.",
+    "If GIR requirement is high (>12 mg/kg/min for 24 hours) or persistent (> 7 days), consider drugs for refractory hypoglycemia and refer to higher centre."
+   ],
+   "red_flags": [
+    "Stupor, lethargy, limpness",
+    "Jitteriness, tremors, convulsions",
+    "Episodes of cyanosis, apnea or tachypnea",
+    "Weak and high-pitched cry",
+    "Difficulty in feeding"
+   ],
+   "referral_criteria": [
+    "Refractory hypoglycemia with high (>12 mg/kg/min for 24 hours) or persistent (> 7 days) GIR requirement"
+   ],
+   "complications": [
+    "Permanent brain damage"
+   ],
+   "follow_up": [
+    "Re-check BG after 1 hour following feeding",
+    "Continue feeds and continue BG monitoring every 6 hourly for 24 hours if BG >= 45 mg/dL",
+    "Re-check BG every 30 mins till 2 values >= 45 mg/dL and then every 6 hrs after starting IV infusion"
+   ],
+   "prevention": [
+    "Support mother for early initiation and regular breastfeeding",
+    "Maintain normothermia",
+    "Do not feed 5%, 10% or 25% dextrose as a substitute for breast milk"
+   ],
+   "dos_and_donts": [
+    "Do not monitor blood glucose routinely in term healthy AGA infants",
+    "Do not delay treatment",
+    "Avoid > 12.5-15% dextrose infusion through a peripheral vein",
+    "Use a syringe/ infusion pump to deliver glucose",
+    "Avoid frequent dextrose boluses",
+    "Always search for an underlying cause - polycythemia, sepsis, meningitis, hypothermia, IUGR",
+    "Do not give antibiotics unless sepsis is suspected"
+   ]
+  }
+ ]
+}

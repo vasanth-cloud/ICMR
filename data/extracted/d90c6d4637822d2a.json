@@ -1,0 +1,262 @@
+{
+ "page_id": "d90c6d4637822d2a",
+ "doc_title": "1793170680_1725444938_stw_manual_v1_stw_i",
+ "specialty": "STWs Volume I",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1793170680_1725444938_stw_manual_v1_stw_i.pdf",
+ "page_no": 48,
+ "conditions": [
+  {
+   "name": "Acute diarrhea",
+   "icd10": "R19.7",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Diarrhea is >3 loose or watery stools/ day, acute diarrhea <14 days, persistent diarrhea >14 days, dysentery - blood in stools",
+   "symptoms": [
+    "Passing many watery stools",
+    "Repeated vomitings",
+    "Very thirsty",
+    "Eating or drinking poorly",
+    "Develops fever",
+    "Blood in stools"
+   ],
+   "clinical_signs": [
+    "Sunken eyes",
+    "Lestorgy or unconscious",
+    "Restless or irritable",
+    "Drinks eagerly or thirsty",
+    "Skin pinch goes back very slowly",
+    "Skin pinch goes back slowly"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Electrolytes",
+     "purpose": "Some dehydration (preferable) / Severe dehydration (essential)"
+    },
+    {
+     "name": "CBC",
+     "purpose": "Severe dehydration (essential)"
+    },
+    {
+     "name": "Renal Function Tests",
+     "purpose": "Severe dehydration (preferable)"
+    },
+    {
+     "name": "VBG",
+     "purpose": "Severe dehydration (preferable)"
+    },
+    {
+     "name": "Stool for hanging drop and stool culture",
+     "purpose": "Suspected cholera cases (preferable)"
+    },
+    {
+     "name": "Stool culture and stool routine for trophozoites of Ameoba",
+     "purpose": "Dysentery with no response to antibiotic in 2 days (preferable)"
+    },
+    {
+     "name": "Stool routine microscopy",
+     "purpose": "Persistent diarrhea (preferable)"
+    },
+    {
+     "name": "Urine routine microscopy",
+     "purpose": "Persistent diarrhea (preferable)"
+    },
+    {
+     "name": "Urine culture",
+     "purpose": "Persistent diarrhea (preferable)"
+    },
+    {
+     "name": "Sepsis screen",
+     "purpose": "Persistent diarrhea (preferable)"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Zinc sulfate",
+     "dose": "10 mg/day",
+     "route": "",
+     "frequency": "",
+     "duration": "2 weeks",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "2-6 months",
+     "notes": "Zinc supplement (Zinc sulphate/ carbonate / acetate)"
+    },
+    {
+     "drug": "Zinc sulfate",
+     "dose": "20 mg/day",
+     "route": "",
+     "frequency": "",
+     "duration": "2 weeks",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": ">6 months",
+     "notes": "Zinc supplement (Zinc sulphate/ carbonate / acetate)"
+    },
+    {
+     "drug": "Ciprofloxacin",
+     "dose": "15 mg/kg",
+     "route": "",
+     "frequency": "twice a day",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Dysentery",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Cefixime",
+     "dose": "10 mg/kg/d",
+     "route": "",
+     "frequency": "2 div doses",
+     "duration": "3-5 days",
+     "line_of_therapy": "",
+     "indication": "Dysentery with no improvement on Ciprofloxacin after 2 days",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Metronidazole",
+     "dose": "10 mg/kg/dose",
+     "route": "",
+     "frequency": "8 hourly",
+     "duration": "7 days (10 days in severe cases)",
+     "line_of_therapy": "",
+     "indication": "Dysentery if stool routine positive for Amoebiasis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Ringer lactate solution",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Severe dehydration",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Normal saline",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Severe dehydration",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Doxycycline",
+     "dose": "300 mg",
+     "route": "",
+     "frequency": "single dose",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Severe dehydration if prevalence of cholera",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Tetracycline",
+     "dose": "12.5 mg/kg",
+     "route": "",
+     "frequency": "4 times a day",
+     "duration": "3 days",
+     "line_of_therapy": "",
+     "indication": "Severe dehydration if prevalence of cholera",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Erythromycin",
+     "dose": "12.5 mg/kg",
+     "route": "",
+     "frequency": "4 times a day",
+     "duration": "3 days",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "young children",
+     "notes": "Severe dehydration if prevalence of cholera"
+    },
+    {
+     "drug": "Ondansetron",
+     "dose": "0.15 mg/kg/dose",
+     "route": "IV/oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Associated vomitings in severe dehydration",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Metronidazole",
+     "dose": "5 mg/kg/dose",
+     "route": "",
+     "frequency": "8 hrly",
+     "duration": "5-7 days",
+     "line_of_therapy": "",
+     "indication": "Persistent diarrhea if stool suggestive of cyst/ Trophozoite of Giardia",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Give extra fluids as much as child will take until diarrhea stops",
+    "Use WHO ORS after each loose stool",
+    "Homemade fluids: salted rice water, salted yogurt drink, vegetable or chicken soup with salt and clean water, unsweetened fresh fruit juice and coconut water",
+    "Continue more frequent breast feeding than usual for infants on breast feed",
+    "Continue usual milk feed/formula at least once in 3 hours for those not on breast feed",
+    "Give age appropriate foods to >6 months old based on pre illness feeding pattern",
+    "Manage some dehydration in clinic/daycare facility with recommended amount of ORS (75ml /kg) over 4 hour period",
+    "Start IV fluid immediately for severe dehydration",
+    "Supplement vitamins / minerals"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Passing many watery stools",
+    "Repeated vomitings",
+    "Very thirsty",
+    "Eating or drinking poorly",
+    "Develops fever",
+    "Blood in stools"
+   ],
+   "referral_criteria": [
+    "Severe malnutrition or HIV",
+    "Severe dehydration",
+    "Hypernatremic (Na >145mmol/L) or hyponatremic dehydration (Na <135 mmol/L)",
+    "Dysentery with age <1 yr, measles in past 6 weeks, dehydration, or sick",
+    "Dysentery with no improvement on antibiotics",
+    "Persistent diarrhea with dehydration",
+    "Persistent diarrhea with serious systemic infection such as pneumonia, sepsis, infants <4 months of age, or when there is no improvement with treatment over 5 days"
+   ],
+   "complications": [],
+   "follow_up": [
+    "Follow up in 5 days if no improvement",
+    "Reassess every 15-30 minutes till a strong radial pulse is present in severe dehydration and then every hour",
+    "Observe for 6 hours after the child has been fully rehydrated"
+   ],
+   "prevention": [
+    "Hygiene practices",
+    "Hand washing",
+    "Proper disposal of excreta",
+    "Safe drinking water",
+    "Appropriate feeding practices",
+    "Vaccination as per IAP guidelines"
+   ],
+   "dos_and_donts": [
+    "Do give extra fluids",
+    "Do give frequent small sips with spoon or cup",
+    "Do wait 10 minutes then continue slowly if child vomits",
+    "Do use unsuitable fluids avoidance: carbonated beverages, commercial fruit juice, sweetened tea & coffee, other medicinal teas & infusions",
+    "Keep a high threshold for invasive procedures"
+   ]
+  }
+ ]
+}

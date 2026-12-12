@@ -1,0 +1,113 @@
+{
+ "page_id": "5ac70c99e864386f",
+ "doc_title": "Supracondylar fracture of Humerus in Children",
+ "specialty": "Orthopaedics",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1728474669_supracondylar_fracture.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Supracondylar fracture of humerus in children",
+   "icd10": "S42.413A",
+   "synonyms": [],
+   "patient_groups": [
+    "Children aged 5-7 years"
+   ],
+   "definition": "Fracture is just above the epicondyles of humerus (upper limb).",
+   "symptoms": [
+    "Pain, swelling and loss of movement at elbow",
+    "Fall on outstretched arm"
+   ],
+   "clinical_signs": [
+    "Swelling",
+    "Deformity",
+    "Ecchymosis",
+    "Limited active and passive elbow motion",
+    "Warm and pink (well perfused)",
+    "Cold and pale (poorly perfused)"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "TYPE I: Undisplaced fracture",
+    "TYPE II: Displaced fracture with variable angulation, posterior cortical continuity of humerus preserved",
+    "TYPE III: Completely displaced fractures with cortical discontinuity. Soft tissue gap variable"
+   ],
+   "severity_classification": [
+    "Type I: Undisplaced fracture",
+    "Type II: Displaced fracture with variable angulation, posterior cortical continuity of humerus preserved",
+    "Type III: Completely displaced fractures with cortical discontinuity"
+   ],
+   "investigations": [
+    {
+     "name": "Radiographs: AP and lateral x-ray elbow",
+     "purpose": "Essential; comparative x-ray of contralateral elbow should be done if suspicion is strong and x-ray of injured elbow appears normal"
+    },
+    {
+     "name": "Immediate arterial doppler/ CT angiography",
+     "purpose": "Desirable; in case of suspected vascular injury"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Tetanus toxoid",
+     "dose": "",
+     "route": "Inj",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Management of open fractures",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Broad spectrum antibiotics",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "First dose antibiotic after test dose in open fractures",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Pain management",
+    "Liberal saline wash",
+    "Removal of visible dirt and debris",
+    "Sterile dressing and splintage",
+    "Splintage using triangular sling/ lateral elbow sling/ well padded moulded cramer wire splint in the position of deformity",
+    "Immobilise: Above elbow well padded cast with 90 degree elbow flexion for three weeks",
+    "Closed reduction under anaesthesia with radiological control",
+    "Open reduction and pinning",
+    "Closed reduction and percutanous pinning (CRPP)",
+    "Urgent fasciotomy"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Pain on passive stretching",
+    "Pallor",
+    "Paresthesia",
+    "Pulselessness",
+    "Paralysis"
+   ],
+   "referral_criteria": [
+    "Refer to higher center for open fractures",
+    "Refer to higher centre for closed fractures if indicated",
+    "In case of suspected/ proved distal neurovascular injury refer to tertiary centre"
+   ],
+   "complications": [
+    "Compartment syndrome (Volkmann's ischaemia)",
+    "Vascular injury",
+    "Nerve injury"
+   ],
+   "follow_up": [
+    "X-ray at 1 week to assess for displacement in Type I fractures",
+    "Observe the patient for distal neuro-vascular deficits and swelling for at least 24 hours",
+    "Follow-up Xray should be done at 5 days for any displacement in Type II fractures"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

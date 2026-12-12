@@ -1,0 +1,113 @@
+{
+ "page_id": "530b158bd48a28f2",
+ "doc_title": "Ventral Hernia",
+ "specialty": "General Surgery",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567741_ventral_hernia.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Incisional/Ventral Hernia",
+   "icd10": "K43.9",
+   "synonyms": [
+    "Incisional hernia",
+    "Ventral hernia",
+    "Primary ventral hernia",
+    "Epigastric hernia",
+    "Umbilical hernia",
+    "Paraumbilical hernia"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Swelling on anterior abdominal wall",
+    "Cough impulse",
+    "Reduces on lying down",
+    "Severe local pain or generalized colicky pain",
+    "Fever"
+   ],
+   "clinical_signs": [
+    "Cough impulse +",
+    "Local redness and severe pain with fever",
+    "Colicky abdominal pain and irreducible hernia"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Defect size < 2 cm",
+    "Defect size 2-4 cm",
+    "Defect size 4-8 cm",
+    "Defect size > 8 cm",
+    "Defect size > 6 cms",
+    "Loss of domain"
+   ],
+   "severity_classification": [
+    "Obstruction",
+    "Incarceration",
+    "Strangulation"
+   ],
+   "investigations": [
+    {
+     "name": "USG/ CT scan",
+     "purpose": "to determine accurate number and size of defects"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Botox",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "adjunct in case of loss of domain",
+     "patient_group": "",
+     "notes": "Can be used as an adjunct in case of loss of domain"
+    }
+   ],
+   "non_drug_management": [
+    "Mesh hernioplasty",
+    "Primary anatomical closure",
+    "IPOM (Open Intraperitoneal onlay mesh)",
+    "Open sublay repair",
+    "Onlay repair",
+    "IPOM plus",
+    "Component separation (anterior or posterior)",
+    "Laparoscopic hernia repair",
+    "'Sugarbaker' technique for permanent stoma"
+   ],
+   "management_steps": [
+    "In general, ventral hernias should be repaired, as untreated hernias are at risk of life threatening complications.",
+    "Small midline primary hernias less than 2cm diameter may be closed primarily (anatomical repair). Larger hernias and all incisional hernias should undergo mesh reinforcement.",
+    "Immediate surgery for relief of obstruction in case of intestinal obstruction.",
+    "Immediate surgery is needed for strangulation, and the hernia repair should be deferred for a later date."
+   ],
+   "red_flags": [
+    "Large hernias (>8-10cm), requiring component separation",
+    "Parastomal hernias",
+    "Comorbidities",
+    "Loss of domain",
+    "Non availability of mesh, for hernias >2cm in size - to be checked",
+    "Severe local pain or generalized colicky pain"
+   ],
+   "referral_criteria": [
+    "Refer to higher centre if defect size > 6 cms as it might need component separation",
+    "Refer to higher centre for uncommon sites, eg subxiphoid, suprapubic, large lateral hernias",
+    "Refer to higher centre for loss of domain"
+   ],
+   "complications": [
+    "Seroma",
+    "Infection, including mesh infection",
+    "Skin necrosis",
+    "Recurrence",
+    "Obstruction",
+    "Incarceration",
+    "Strangulation"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Keep a high threshold for invasive procedures"
+   ]
+  }
+ ]
+}

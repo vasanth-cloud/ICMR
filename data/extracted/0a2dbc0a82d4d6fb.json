@@ -1,0 +1,189 @@
+{
+ "page_id": "0a2dbc0a82d4d6fb",
+ "doc_title": "1733131854_icmr_stw_ptb_eptb",
+ "specialty": "STWs Volume II",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1733131854_icmr_stw_ptb_eptb.pdf",
+ "page_no": 11,
+ "conditions": [
+  {
+   "name": "Paediatric Osteoarticular Tuberculosis",
+   "icd10": "18.0",
+   "synonyms": [],
+   "patient_groups": [
+    "children"
+   ],
+   "definition": "Tuberculosis affecting the bones and joints in children.",
+   "symptoms": [
+    "Insidious onset back pain for >6 weeks",
+    "Localized or referred root pain",
+    "Fever",
+    "Anorexia",
+    "Weight loss",
+    "Insidious onset joint pain and swelling"
+   ],
+   "clinical_signs": [
+    "Paraparesis",
+    "Cauda equina syndrome",
+    "Paraspinal muscle wasting",
+    "Severe pain",
+    "Local tenderness",
+    "Deformity",
+    "Swelling of short tubular bones of hands and feet",
+    "Monoarticular arthritis"
+   ],
+   "risk_factors": [
+    "Contact history with TB case",
+    "Immunocompromised",
+    "HIV"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "X-ray Spine",
+     "purpose": "To evaluate end plate erosions, joint space narrowing/collapse, reduced vertebral height, and paravertebral soft tissue shadow"
+    },
+    {
+     "name": "MRI Spine",
+     "purpose": "To evaluate marrow edema, destruction of intervertebral disc and adjacent vertebral bodies, and abscesses"
+    },
+    {
+     "name": "CT Spine",
+     "purpose": "Alternative if MRI is not feasible"
+    },
+    {
+     "name": "Sputum/GA for NAAT, MGIT/LJ",
+     "purpose": "Microbiological confirmation if CXR is abnormal"
+    },
+    {
+     "name": "FNAC",
+     "purpose": "If peripheral lymph nodes are enlarged, for cytology, NAAT, and MGIT/LJ"
+    },
+    {
+     "name": "Image guided (USG/CT) aspiration of abscess",
+     "purpose": "For NAAT and MGIT/LJ"
+    },
+    {
+     "name": "Plain X-ray of involved parts (Dactylitis)",
+     "purpose": "To assess diaphyseal expansile lesion"
+    },
+    {
+     "name": "Plain X-ray (Arthritis)",
+     "purpose": "To assess Phemister's triad including peri-articular osteoporosis, peripherally located osseous erosion, and gradual joint space narrowing"
+    },
+    {
+     "name": "USG/MRI of joint",
+     "purpose": "To assess joint effusion and synovitis"
+    },
+    {
+     "name": "Chest X-ray",
+     "purpose": "To check for pulmonary involvement"
+    },
+    {
+     "name": "ESR",
+     "purpose": "General investigation"
+    },
+    {
+     "name": "Blood sugar",
+     "purpose": "General investigation"
+    },
+    {
+     "name": "HIV",
+     "purpose": "Screening"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "isoniazid",
+     "dose": "",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Intensive and continuation phase treatment for osteoarticular TB",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "rifampicin",
+     "dose": "",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Intensive and continuation phase treatment for osteoarticular TB",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "pyrazinamide",
+     "dose": "",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Intensive phase treatment for osteoarticular TB",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ethambutol",
+     "dose": "",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Intensive and continuation phase treatment for osteoarticular TB",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "pyridoxine",
+     "dose": "10 mg/day",
+     "route": "oral",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Adjunct treatment with anti-tubercular therapy",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [
+    "Start treatment for microbiologically or lab confirmed TB and probable TB.",
+    "Administer regimen consisting of 2HRZE and 10HRE with Pyridoxine 10 mg/day.",
+    "Follow up every month during treatment and subsequently every 3 months.",
+    "Monitor symptomatic improvement, weight gain, and side effects of medicines on each visit."
+   ],
+   "red_flags": [
+    "Progressive neurological deficit",
+    "Paraplegia of recent onset or severe paraplegia",
+    "Persistent pain with spinal instability",
+    "Severe kyphotic deformity at presentation"
+   ],
+   "referral_criteria": [
+    "Suspected osteoarticular disease if essential investigations are not available",
+    "Diagnosis not established by investigations",
+    "Surgery needed due to compressive myelopathy or motor deficits",
+    "No improvement with appropriate treatment",
+    "Drug resistant TB diagnosed or high suspicion"
+   ],
+   "complications": [
+    "Paraparesis",
+    "Cauda equina syndrome",
+    "Paraspinal muscle wasting",
+    "Spinal deformity"
+   ],
+   "follow_up": [
+    "Follow up every month during treatment and subsequently every 3 months.",
+    "Pott's spine follow-up with X-ray or MRI.",
+    "Tubercular dactylitis or arthritis follow-up with plain X-ray.",
+    "Imaging of affected parts at the end of treatment or early if worsening."
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

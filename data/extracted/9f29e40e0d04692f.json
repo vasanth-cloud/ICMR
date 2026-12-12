@@ -1,0 +1,106 @@
+{
+ "page_id": "9f29e40e0d04692f",
+ "doc_title": "1733131852_stw_vol_4_2024",
+ "specialty": "STWs Volume IV",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1733131852_stw_vol_4_2024.pdf",
+ "page_no": 18,
+ "conditions": [
+  {
+   "name": "Primary liver tumors",
+   "icd10": "C22.8",
+   "synonyms": [
+    "Hepatocellular carcinoma",
+    "Intrahepatic cholangiocarcinoma",
+    "combined hepatocellular cholangiocarcinoma"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Hepatitis B (33%)",
+    "Alcoholic liver disease (30%)",
+    "Hepatitis C (21%)",
+    "NASH",
+    "Other causes of cirrhosis"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Liver function tests",
+     "purpose": "Essential lab investigation"
+    },
+    {
+     "name": "Kidney function tests",
+     "purpose": "Essential lab investigation"
+    },
+    {
+     "name": "CBC",
+     "purpose": "Essential lab investigation"
+    },
+    {
+     "name": "PT/INR",
+     "purpose": "Essential lab investigation"
+    },
+    {
+     "name": "Alpha feto-protein (AFP)",
+     "purpose": "Essential lab investigation"
+    },
+    {
+     "name": "Recent contrast enhanced multiphasic CT/MRI",
+     "purpose": "Essential imaging"
+    },
+    {
+     "name": "PIVKA II",
+     "purpose": "Desirable lab/imaging"
+    },
+    {
+     "name": "FDG PET CECT",
+     "purpose": "Optional imaging"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "paracetamol",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Post embolization syndrome pain management",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Chemical ablation (Ethanol, Acetic acid)",
+    "Thermal ablation (Radiofrequency Ablation, Microwave ablation, Cryoablation)",
+    "Irreversible electroporation",
+    "Transarterial chemoembolization (TACE)",
+    "Transarterial radioembolization (TARE)",
+    "Stereotactic body radiation therapy (SBRT)",
+    "Liver transplantation"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "New onset of ascites, jaundice and/or variceal haemorrhage in patients with underlying cirrhosis",
+    "Tumor rupture presenting as hemoperitoneum/ascites/hemodynamic shock",
+    "Severe/excruciating pain post procedure"
+   ],
+   "referral_criteria": [],
+   "complications": [
+    "Arterial injury/dissection",
+    "Tumor rupture",
+    "Post embolization syndrome",
+    "Post TACE Liver failure",
+    "Perihepatic hematoma/fluid/ascites",
+    "Visceral/diaphragmatic/lung/GB injury"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

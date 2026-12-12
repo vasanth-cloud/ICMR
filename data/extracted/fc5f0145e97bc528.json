@@ -1,0 +1,86 @@
+{
+ "page_id": "fc5f0145e97bc528",
+ "doc_title": "1793170680_1725444938_stw_manual_v1_stw_i",
+ "specialty": "STWs Volume I",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1793170680_1725444938_stw_manual_v1_stw_i.pdf",
+ "page_no": 61,
+ "conditions": [
+  {
+   "name": "Psychosis",
+   "icd10": "F20-29",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Presence of delusions",
+    "Hallucinations",
+    "Disorganized behaviour",
+    "Social and occupational dysfunction"
+   ],
+   "clinical_signs": [
+    "poor self-care",
+    "talking, smiling or laughing to self"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "risperidone",
+     "dose": "2 mg HS x 1 week f/b 3 - 4 mg HS",
+     "route": "",
+     "frequency": "HS",
+     "duration": "1 week then maintenance",
+     "line_of_therapy": "first-line",
+     "indication": "Initiate treatment for psychosis",
+     "patient_group": "",
+     "notes": "Adjust dose range: 2 - 8 mg/day"
+    },
+    {
+     "drug": "trihexyphenidyl",
+     "dose": "2 mg",
+     "route": "oral",
+     "frequency": "morning",
+     "duration": "",
+     "line_of_therapy": "adjunct",
+     "indication": "Initiate treatment alongside risperidone",
+     "patient_group": "",
+     "notes": "Range: 2 - 6 mg/day"
+    }
+   ],
+   "non_drug_management": [
+    "Psychoeducation",
+    "Family therapy",
+    "Cognitive remediation",
+    "Cognitive behavior therapy",
+    "Social skills training",
+    "Vocational rehabilitation and supported education",
+    "Day care with interventions",
+    "Interventions for substance-use",
+    "Pregnancy - puerperium services"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Immediate threat to self/ others",
+    "Substantial risk of harm to self or others and catatonic symptoms",
+    "Serious suicidal risk",
+    "Refusal of food / fluids",
+    "Severe aggression / violence"
+   ],
+   "referral_criteria": [
+    "Diagnostic confusion / suspicion of organic condition",
+    "Substantial risk of harm to self or others and catatonic symptoms",
+    "Comorbid substance use, depression/anxiety, intellectual disability",
+    "Poor symptom-control or functioning despite regular treatment or poor treatment adherence",
+    "Significant adverse effects: weight-gain, metabolic adverse effects, tardive dyskinesia",
+    "Questions regarding marriage, pregnancy, sexual dysfunction"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

@@ -1,0 +1,309 @@
+{
+ "page_id": "0b4667f3641c5da2",
+ "doc_title": "1793170680_1725444938_stw_manual_v1_stw_i",
+ "specialty": "STWs Volume I",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1793170680_1725444938_stw_manual_v1_stw_i.pdf",
+ "page_no": 53,
+ "conditions": [
+  {
+   "name": "Severe pneumonia in children",
+   "icd10": "J18.9",
+   "synonyms": [],
+   "patient_groups": [
+    "children",
+    "children 2-59 months",
+    "children >5 years"
+   ],
+   "definition": "Child age 2-59 months with cough and/or difficult breathing.",
+   "symptoms": [
+    "Cough",
+    "cold",
+    "difficulty in breathing",
+    "fast breathing",
+    "chest indrawing",
+    "sudden onset choking and breathlessness"
+   ],
+   "clinical_signs": [
+    "Not able to drink",
+    "persistent vomiting",
+    "convulsions",
+    "lethargic or unconscious",
+    "stridor in a calm child",
+    "severe malnutrition",
+    "irregular or gasping respiration",
+    "cold extremities",
+    "altered sensorium",
+    "cyanosis",
+    "clubbing",
+    "grunting",
+    "wheezing"
+   ],
+   "risk_factors": [
+    "Similar illness in past",
+    "influenza like illness in family over past 2 weeks",
+    "asthma/allergy in family"
+   ],
+   "differential_diagnoses": [
+    "Foreign body aspiration",
+    "Asthma",
+    "Influenza",
+    "H1N1 infection",
+    "Acute bronchiolitis"
+   ],
+   "diagnostic_criteria": [
+    "Fast breathing (2-12 months >50; 1-5 years >40; >5 years >20) and/or chest indrawing",
+    "Fast breathing and/or chest indrawing with any general danger signs"
+   ],
+   "severity_classification": [
+    "No pneumonia: cough and cold, no breathing difficulty",
+    "Pneumonia: fast breathing and/or chest indrawing, oxygen saturation >92%",
+    "Severe pneumonia: fast breathing and/or chest indrawing with any general danger signs"
+   ],
+   "investigations": [
+    {
+     "name": "Hemogram",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Random blood sugar",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "CRP",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Chest X-ray",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Blood culture",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "Pleural tap",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "Serum electrolytes",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "Renal and liver function tests",
+     "purpose": "Desirable investigation"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "amoxicillin",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Pneumonia / ambulatory treatment",
+     "patient_group": "children",
+     "notes": ""
+    },
+    {
+     "drug": "ampicillin",
+     "dose": "100-200 mg/kg",
+     "route": "",
+     "frequency": "four divided doses",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Severe pneumonia for children 2-59 months",
+     "patient_group": "children 2-59 months",
+     "notes": ""
+    },
+    {
+     "drug": "gentamicin",
+     "dose": "5-7.5 mg/kg",
+     "route": "",
+     "frequency": "single dose daily",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Severe pneumonia for children 2-59 months",
+     "patient_group": "children 2-59 months",
+     "notes": ""
+    },
+    {
+     "drug": "ampicillin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Severe pneumonia for children >5 years",
+     "patient_group": "children >5 years",
+     "notes": ""
+    },
+    {
+     "drug": "amoxicillin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Severe pneumonia for children >5 years",
+     "patient_group": "children >5 years",
+     "notes": ""
+    },
+    {
+     "drug": "azithromycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "adjunct",
+     "indication": "If atypical pneumonia is suspected in children >5 years",
+     "patient_group": "children >5 years",
+     "notes": ""
+    },
+    {
+     "drug": "erythromycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "adjunct",
+     "indication": "If atypical pneumonia is suspected in children >5 years",
+     "patient_group": "children >5 years",
+     "notes": ""
+    },
+    {
+     "drug": "cloxacillin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "adjunct",
+     "indication": "If suspected Staphylococcal pneumonia in any age",
+     "patient_group": "",
+     "notes": "Pneumatocele on CXR, post measles, infected scabies or pyoderma"
+    },
+    {
+     "drug": "amoxiclavulanic acid",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "adjunct",
+     "indication": "If suspected Staphylococcal pneumonia in any age",
+     "patient_group": "",
+     "notes": "Pneumatocele on CXR, post measles, infected scabies or pyoderma"
+    },
+    {
+     "drug": "paracetamol",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Supportive care for fever",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "amoxicillin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "total of 5-7 days duration",
+     "line_of_therapy": "",
+     "indication": "Switch to oral when child is afebrile, RR returned to normal, no chest indrawing and accepting orally",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cloxacillin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "2 weeks",
+     "line_of_therapy": "",
+     "indication": "Oral continuation if previously on cloxacillin",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "amoxiclavulanic acid",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "2 weeks",
+     "line_of_therapy": "",
+     "indication": "Oral continuation if previously on amoxyclav",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "oseltamivir",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "When to suspect H1N1 infection",
+     "patient_group": "",
+     "notes": "As per national guideline"
+    }
+   ],
+   "non_drug_management": [
+    "Home care advice",
+    "Oxygen inhalation by mask (1-2 L/min) or hood (4-6 L/minute) to maintain oxygen saturation > 95%",
+    "IV fluids",
+    "Bronchodilators (inhaled) as needed",
+    "Start feeding as soon as possible when child shows improvement",
+    "Diagnostic aspiration for pleural effusion",
+    "Drainage with ICD for empyema",
+    "Intercostal drainage for pneumothorax",
+    "Ventilation for respiratory failure"
+   ],
+   "management_steps": [
+    "Check for history of cough, cold, with or without fever, difficulty in breathing of less than 2 weeks duration.",
+    "Examine for general danger signs, vital signs, nutritional status, and auscultate chest.",
+    "Classify pneumonia severity based on fast breathing, chest indrawing, and danger signs.",
+    "Admit or refer severe cases to a facility with appropriate ventilation, ICU, and round the clock monitoring.",
+    "Give first dose of antibiotics, arrange transport, and inform referral centre if referring.",
+    "Switch to oral medications when child is afebrile, RR has returned to below age specific cutoffs, no chest indrawing, and accepting orally for 24 to 48 hours."
+   ],
+   "red_flags": [
+    "Not able to drink",
+    "persistent vomiting",
+    "convulsions",
+    "lethargic or unconscious",
+    "stridor in a calm child",
+    "severe malnutrition",
+    "irregular or gasping respiration",
+    "cold extremities",
+    "altered sensorium",
+    "cyanosis"
+   ],
+   "referral_criteria": [
+    "Red flag signs positive",
+    "Facilities for treatment or complications are not available",
+    "Suspecting chronic respiratory problems"
+   ],
+   "complications": [
+    "Non responders",
+    "Pleural effusion",
+    "Empyema",
+    "Lung abscess",
+    "Pneumothorax",
+    "Respiratory failure",
+    "Infection in other sites"
+   ],
+   "follow_up": [
+    "Ambulatory treatment with oral amoxicillin and follow up",
+    "Discharge when child is switched to oral medications, accepting oral for 24 to 48 hours"
+   ],
+   "prevention": [
+    "Age appropriate vaccination included in national schedule, Pneumococcus, and Influenza"
+   ],
+   "dos_and_donts": [
+    "Keep a high threshold for invasive procedures"
+   ]
+  }
+ ]
+}

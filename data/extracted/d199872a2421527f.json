@@ -1,0 +1,297 @@
+{
+ "page_id": "d199872a2421527f",
+ "doc_title": "2022- Guidance on Diagnosis & Management of Carbapenem Resistant Gram-negative Infections",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Diagnosis_and_management_of_CROs.pdf",
+ "page_no": 17,
+ "conditions": [
+  {
+   "name": "KPC-producing Carbapenem-Resistant Enterobacterales Infection",
+   "icd10": "",
+   "synonyms": [
+    "KPC infection",
+    "KPC-producing Enterobacterales infection"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "In-vitro susceptibility testing",
+     "purpose": "Recommended prior to use of ceftazidime-avibactam alone"
+    },
+    {
+     "name": "Synergy test",
+     "purpose": "Demonstrate zone of inhibition prior to using ceftazidime-avibactam plus aztreonam combination"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "ceftazidime",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "KPC-producing Enterobacterales infection",
+     "patient_group": "",
+     "notes": "Administered as prolonged infusion in combination with avibactam. In-vitro susceptibility testing recommended prior to use."
+    },
+    {
+     "drug": "avibactam",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "KPC-producing Enterobacterales infection",
+     "patient_group": "",
+     "notes": "Administered as prolonged infusion in combination with ceftazidime. In-vitro susceptibility testing recommended prior to use."
+    },
+    {
+     "drug": "aztreonam",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "adjunct",
+     "indication": "Used in combination with ceftazidime-avibactam",
+     "patient_group": "",
+     "notes": "Prolonged infusion over 3 hours yields best result. Perform synergy test demonstrating zone of inhibition. Not well studied in pediatric situations, deranged creatinine clearance, and CNS infections."
+    },
+    {
+     "drug": "polymyxin B",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "KPC infection",
+     "patient_group": "",
+     "notes": "Do not use polymyxin B for UTI. Used in combination with another agent to which organism demonstrated susceptible MIC."
+    },
+    {
+     "drug": "colistin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "KPC infection, including UTI",
+     "patient_group": "",
+     "notes": "Used in combination with another agent to which organism demonstrated susceptible MIC."
+    },
+    {
+     "drug": "tigecycline",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Approved for intra-abdominal infection and skin-soft tissue infection; or as combination partner",
+     "patient_group": "",
+     "notes": "Do NOT use for bloodstream infection or pneumonia as a standalone agent."
+    },
+    {
+     "drug": "fosfomycin",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Combination partner if organism demonstrates susceptible MIC",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "carbapenems",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "High dose carbapenems if MIC < 16",
+     "patient_group": "",
+     "notes": "Used as part of combination therapy when MIC < 16."
+    },
+    {
+     "drug": "aminoglycosides",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Uncomplicated infections like UTI, or any other infection for which source reduction has been done",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [
+    "Consultation with an Infectious Disease Physician or a physician having experience in treating such infection is advised when using ceftazidime-avibactam + aztreonam combination."
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "DO NOT use polymyxin B for UTI.",
+    "DO NOT use tigecycline for bloodstream infection or pneumonia as a standalone agent.",
+    "DO perform a synergy test and demonstrate zone of inhibition prior to using ceftazidime-avibactam + aztreonam.",
+    "DO perform in-vitro susceptibility testing prior to using ceftazidime-avibactam alone."
+   ]
+  },
+  {
+   "name": "Carbapenem Resistant Acinetobacter baumannii Infection",
+   "icd10": "",
+   "synonyms": [
+    "CRAB infection",
+    "Carbapenem Resistant Acinetobacter baumannii (CRAB)"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Antimicrobial susceptibility testing",
+     "purpose": "To determine susceptibility for ampicillin-sulbactam, trimethoprim-sulfamethoxazole, and aminoglycosides"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "sulbactam",
+     "dose": "6-9 g/day",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "CRAB infection",
+     "patient_group": "",
+     "notes": "High dose sulbactam on its own, or as ampicillin-sulbactam (if susceptible), or cefoperazone-sulbactam (1g/1g)."
+    },
+    {
+     "drug": "ampicillin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "CRAB infection (if susceptible)",
+     "patient_group": "",
+     "notes": "Given in combination with sulbactam."
+    },
+    {
+     "drug": "cefoperazone",
+     "dose": "1g/1g",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "CRAB infection",
+     "patient_group": "",
+     "notes": "Given in combination with sulbactam as cefoperazone-sulbactam (1g/1g)."
+    },
+    {
+     "drug": "colistin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "CRAB infection, preferred polymyxin for UTI",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "polymyxin B",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "CRAB infection excluding UTI",
+     "patient_group": "",
+     "notes": "Do not use for UTI; use colistin instead."
+    },
+    {
+     "drug": "minocycline",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "CRAB infection",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "tigecycline",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "CRAB infection excluding UTI",
+     "patient_group": "",
+     "notes": "Do not use for UTI."
+    },
+    {
+     "drug": "trimethoprim",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "CRAB infection (if susceptible)",
+     "patient_group": "",
+     "notes": "Given as trimethoprim-sulfamethoxazole combination."
+    },
+    {
+     "drug": "sulfamethoxazole",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "CRAB infection (if susceptible)",
+     "patient_group": "",
+     "notes": "Given as trimethoprim-sulfamethoxazole combination."
+    },
+    {
+     "drug": "aminoglycosides",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "CRAB infection (if susceptible)",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "DO use colistin instead of polymyxin B for UTI in CRAB infections.",
+    "DO NOT use tigecycline for UTI in CRAB infections."
+   ]
+  }
+ ],
+ "model": "gemini-3.6-flash"
+}

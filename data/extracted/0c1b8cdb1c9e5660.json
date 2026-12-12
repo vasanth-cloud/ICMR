@@ -1,0 +1,130 @@
+{
+ "page_id": "0c1b8cdb1c9e5660",
+ "doc_title": "Female Infertility",
+ "specialty": "Infertility",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568410_female_infertility.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Female Infertility",
+   "icd10": "N97",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Infertility is a disease of the male or female reproductive system defined by the failure to achieve a pregnancy after 12 months or more of regular unprotected sexual intercourse in women < 35 years of age or within 6 months in women > 35 years of age",
+   "symptoms": [
+    "Dysmenorrhea",
+    "Amenorrhea episodes",
+    "HMB/IMB",
+    "Dyspareunia",
+    "Postcoital bleeding"
+   ],
+   "clinical_signs": [
+    "Height",
+    "Weight",
+    "BMI",
+    "Waist circumference",
+    "Blood pressure",
+    "Fat & Hair distribution",
+    "Acne",
+    "Acanthosis nigricans",
+    "Thyroid examination",
+    "Breast examination",
+    "Abdominal mass & tenderness",
+    "Type and site of scars",
+    "Assess state of hymen, clitoris and labia",
+    "Look for vaginal infection, septum, endometriotic deposits",
+    "Check for cervical polyps",
+    "Accessibility of cervix for insemination",
+    "Uterine size, position, mobility and tenderness",
+    "Adnexal fornices tenderness",
+    "Cervical smear"
+   ],
+   "risk_factors": [
+    "Women > 35 years",
+    "Women > 40 years",
+    "Oligomenorrhea or amenorrhea",
+    "Known or suspected uterine, tubal, or peritoneal disease",
+    "History of tubal/ovarian surgery",
+    "History of chemotherapy/radiotherapy",
+    "Any female with endometriosis",
+    "Known or suspected male infertility",
+    "History of smoking, alcohol intake, substance abuse",
+    "Vigorous exercise/eating disorder",
+    "Exposure to chemicals or high temperature"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Baseline ultrasound (Transvaginal ultrasound)",
+     "purpose": "To assess Uterus, Adnexa, Ovary, and POD"
+    },
+    {
+     "name": "Hysterosalpingography (HSG)",
+     "purpose": "Test for tubal patency"
+    },
+    {
+     "name": "Endometrial aspiration for AFB/PCR",
+     "purpose": "To rule out tuberculosis"
+    },
+    {
+     "name": "Serum AMH",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "Viral markers: HIV, HBsAg, HCV",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "VDRL",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "Rubella IgM/IgG",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "Day 2/3 FSH, LH",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "Serum TSH, Prolactin",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "Laparoscopy with chromo-pertubation",
+     "purpose": "Confirmatory test for tubal status"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [
+    "Prior counselling, consent, discussion regarding future fertility treatment plan and cost",
+    "Hysteroscopic management like Polypectomy, Septum resection, Adhesiolysis",
+    "Laparoscopic/open surgery like Myomectomy if distorting the cavity, Adeno-myomectomy",
+    "Salpingectomy/Clipping",
+    "Surrogacy"
+   ],
+   "management_steps": [
+    "Evaluate female infertility based on tubal status, ovulatory status, and uterine factor.",
+    "Perform baseline transvaginal ultrasound and HSG.",
+    "Provide individualized treatment based on the factor of infertility.",
+    "Use ovulation induction (OVI) or ovarian stimulation (OS) with or without intrauterine insemination (IUI) for 3-6 cycles where indicated.",
+    "Proceed to IVF/ICSI if initial cycles fail or for specific indications like bilateral tubal block or poor ovarian reserve."
+   ],
+   "red_flags": [
+    "Women > 35 years requiring expedited evaluation",
+    "Women > 40 years requiring immediate evaluation",
+    "Bilateral tubes blocked",
+    "Hydrosalpinx present"
+   ],
+   "referral_criteria": [
+    "Refer to STW for the management of male infertility (ICD-10-N46.9)"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

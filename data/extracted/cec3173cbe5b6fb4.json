@@ -1,0 +1,433 @@
+{
+ "page_id": "cec3173cbe5b6fb4",
+ "doc_title": "Otorrhoea",
+ "specialty": "ENT",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952350_ent_otorrhoea.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Otorrhoea",
+   "icd10": "H92.10",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Pure tone audiometry",
+     "purpose": "Hearing evaluation"
+    },
+    {
+     "name": "Routine hemogram including blood sugar (fasting and postprandial)",
+     "purpose": "Systemic evaluation and checking co-morbidities"
+    },
+    {
+     "name": "CT/ MRI",
+     "purpose": "In suspected complications (refer to red flags)"
+    },
+    {
+     "name": "Soft tissue x ray nasopharynx",
+     "purpose": "To examine adenoid enlargement in children"
+    },
+    {
+     "name": "Culture & sensitivity of aural discharge",
+     "purpose": "To guide antibiotic regime in recurrent/ complicated cases"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [
+    "Periaural abscess or cellulitis",
+    "High grade fever, dizziness and toxic appearance",
+    "Severe headache with neck stiffness/ vomiting / altered sensorium",
+    "Facial palsy/ Neurological defecits",
+    "Diabetic with severe deep seated ear pain / neural defecits (Skull base osteomyelitis)",
+    "Physical trauma with bloody/ watery discharge (suspected CSF leak)",
+    "Suspected tuberculosis/ neoplasm"
+   ],
+   "referral_criteria": [
+    "Refer pus pointing furuncle to DH",
+    "Refer AOM to DH if no resolution",
+    "Inactive CSOM: Referral to DH for surgery",
+    "Active CSOM: referral to DH for surgery",
+    "In case of suspicion of complications start intravenous Amoxycillin clavulanic acid combination and refer to DH"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [
+    "To ensure adequate immunization (measles/ H.Influenza/ Pneumococcus) in recurrent AOM",
+    "To adopt correct posture during breastfeeding while avoiding bottle feeding",
+    "Patient education to refrain from indigenous (oil/ hot water/ acid etc) ear treatments",
+    "Patient to be educated for proper technique of ear mopping, contralateral lie (10 min) following instillation of drops & avoiding water entry e.g ear-plugs during bathing"
+   ],
+   "dos_and_donts": [
+    "Patient to be educated for proper technique of ear mopping, contralateral lie (10 min) following instillation of drops & avoiding water entry e.g ear-plugs during bathing",
+    "Patient education to refrain from indigenous (oil/ hot water/ acid etc) ear treatments"
+   ]
+  },
+  {
+   "name": "Acute otitis externa",
+   "icd10": "",
+   "synonyms": [
+    "Furunculosis"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Serous/purulent discharge with significant tenderness of external ear amidst edema"
+   ],
+   "clinical_signs": [
+    "Localized-pus: furunculosis or generalized: Acute otitis externa denoting Staph/ Pseudomonas infection"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "ciprofloxacin",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "7-10 days (2 weeks maximum)",
+     "line_of_therapy": "first-line",
+     "indication": "Acute otitis externa",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "amoxicillin/clavulanate potassium",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "7-10 days (2 weeks maximum)",
+     "line_of_therapy": "first-line",
+     "indication": "Acute otitis externa",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Analgesics",
+    "Ichthammol glycerine (1:9) packing of EAC in moderate to severe edema"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Otomycosis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Thick discharge with itching usually in hot/ humid climate"
+   ],
+   "clinical_signs": [
+    "Candida- white spores; Aspergillus- black spores"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "clotrimazole",
+     "dose": "",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Otomycosis",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Cleaning"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Eczematous otitis externa",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Scanty serous discharge & itching with desquamated debris in ear canal"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "ciprofloxacin",
+     "dose": "",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Eczematous otitis externa",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Acute otitis media",
+   "icd10": "",
+   "synonyms": [
+    "AOM",
+    "Resolving AOM"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "URI with severe ear pain (manifested in children as inconsolable crying and ear tugging), relieved with episode of mucopurulent blood stained otorrhoea"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "amoxicillin",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "10 days",
+     "line_of_therapy": "first-line",
+     "indication": "AOM / Resolving AOM",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "erythromycin",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "10 days",
+     "line_of_therapy": "first-line",
+     "indication": "AOM / Resolving AOM",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "clarithromycin",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "10 days",
+     "line_of_therapy": "first-line",
+     "indication": "AOM / Resolving AOM",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "amoxicillin/clavulanate potassium",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "10 days",
+     "line_of_therapy": "second-line",
+     "indication": "With no response in 3 days",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Chronic suppurative otitis media",
+   "icd10": "",
+   "synonyms": [
+    "CSOM",
+    "Inactive CSOM",
+    "Active CSOM"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [
+    "Mucopurulent discharge > 12 weeks",
+    "Active : otorrhoea in last 12 weeks",
+    "Inactive : no otorrhoea in last 12 weeks",
+    "Safe type : central perforation and total perforation",
+    "Unsafe type : cholesteatoma and granulation"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "ciprofloxacin",
+     "dose": "",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Active CSOM",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Dry mopping",
+    "Referral to DH for surgery"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Traumatic perforation",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [
+    "Bloody otorrhoea following Trauma"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [
+    "Topical antibiotics for otorrhoea if any and maintain ear dry till healing complete"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Tubercular otitis media",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [
+    "Recurrent painless profuse mucopurulent discharge with pale granulations/ multiple perforations unresponsive to antibiotics"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Needs biopsy confirmation"
+   ],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Neoplasia",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [
+    "Acute onset bloody discharge with neural deficits/ neck nodes"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "CSF Otorrhoea",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [
+    "Watery otorrhoea (may be associated with trauma)"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

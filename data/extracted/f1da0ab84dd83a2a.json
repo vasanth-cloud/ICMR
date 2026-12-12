@@ -1,0 +1,61 @@
+{
+ "page_id": "f1da0ab84dd83a2a",
+ "doc_title": "2022- Guidance on Diagnosis & Management of Carbapenem Resistant Gram-negative Infections",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Diagnosis_and_management_of_CROs.pdf",
+ "page_no": 13,
+ "conditions": [
+  {
+   "name": "Carbapenem-resistant Gram-negative infections",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "A zone diameter of 21 mm is considered susceptible based on aztreonam interpretive criteria"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Gradient strip-based synergy testing (strip stacking method)",
+     "purpose": "Susceptibility testing of combination ceftazidime-avibactam with aztreonam"
+    },
+    {
+     "name": "Gradient strip-based synergy testing (strip cross method)",
+     "purpose": "Susceptibility testing of combination ceftazidime-avibactam with aztreonam"
+    },
+    {
+     "name": "Modified E-test / disc diffusion method",
+     "purpose": "Alternative approach for susceptibility testing when aztreonam E-test is unavailable"
+    },
+    {
+     "name": "Reference broth microdilution method",
+     "purpose": "Validation to assess the reliability of modified E-test / disc diffusion method for routine diagnosis"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "For strip stacking method: Place aztreonam strip on culture-inoculated agar surface and allow to diffuse for 10 minutes.",
+    "After 10 minutes, remove the aztreonam strip and at the same location, place ceftazidime/avibactam strip.",
+    "Place the aztreonam strip over the ceftazidime-avibactam strip to determine susceptibility.",
+    "For strip cross method: Place ceftazidime-avibactam strip over aztreonam strip at the intermediate aztreonam breakpoint value.",
+    "Measure the zone diameter for aztreonam alone as well as for ceftazidime-avibactam with aztreonam.",
+    "Compare the measured zone diameter to the aztreonam interpretive criteria, where a zone diameter of 21 mm is considered susceptible."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Validate modified E-test / disc diffusion methods using reference broth microdilution before routine diagnostic use"
+   ]
+  }
+ ],
+ "model": "gemini-3.8-flash"
+}

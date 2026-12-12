@@ -1,0 +1,81 @@
+{
+ "page_id": "5cb24ca8cc6995b8",
+ "doc_title": "ICMR Guideline on Diagnosis and Management of Celiac Disease",
+ "specialty": "Celiac Disease",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR - Diagnosis and Managmemnt.pdf",
+ "page_no": 19,
+ "conditions": [
+  {
+   "name": "Celiac Disease",
+   "icd10": "",
+   "synonyms": [
+    "CED"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Diarrhoea"
+   ],
+   "clinical_signs": [
+    "Anemia",
+    "Stunting",
+    "Nutritional deficiency",
+    "Infertility"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [
+    "Marsh Grade 0 or 1 lesion",
+    "Marsh Grade 2 or 3 lesion"
+   ],
+   "investigations": [
+    {
+     "name": "IgA anti-tTG (tissue transglutaminase antibody)",
+     "purpose": "Initial serological screening test in suspected patients"
+    },
+    {
+     "name": "IgG anti-tTG test",
+     "purpose": "Evaluation when IgA anti-tTG is negative"
+    },
+    {
+     "name": "HLA DQB2/DQB8 test",
+     "purpose": "Evaluation when IgA anti-tTG is negative, or as part of workup when endoscopy is not possible or desirable"
+    },
+    {
+     "name": "Upper GI endoscopy and duodenal biopsies",
+     "purpose": "Biopsies taken from the I and II/III part of the duodenum in IgA anti-tTG positive patients to grade mucosal lesions (Marsh grade)"
+    },
+    {
+     "name": "IgA anti-EMA (endomysial antibody)",
+     "purpose": "Second serological test when endoscopy is not possible or desirable"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [
+    "Gluten-free diet (GFD)"
+   ],
+   "management_steps": [
+    "Screen patients presenting with diarrhoea, anemia, stunting, nutritional deficiency, infertility, or other manifestations with IgA anti-tTG.",
+    "If IgA anti-tTG is negative, perform IgG anti-tTG test and HLA DQB2/DQB8 test; if indicated, proceed to upper GI endoscopy.",
+    "If IgA anti-tTG is positive, perform upper GI endoscopy and duodenal biopsies from the I and II/III parts of the duodenum.",
+    "If upper GI endoscopy demonstrates Marsh Grade 0 or 1 lesion, follow up to observe if the patient develops celiac disease later.",
+    "If upper GI endoscopy demonstrates Marsh Grade 2 or 3 lesion, diagnose celiac disease, initiate treatment with a gluten-free diet (GFD), and follow up.",
+    "If endoscopy is not possible or desirable, perform a second serological test (IgA anti-EMA or IgA anti-tTG) along with HLA DQB2/DQB8 testing.",
+    "If non-endoscopic workup (second serological test and HLA test) is positive, treat as celiac disease with GFD and follow up.",
+    "Assess response to GFD: if the patient responds, the diagnosis is confirmed; if there is no response, reassess diagnosis and dietary compliance."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [
+    "Follow up patients with Marsh Grade 0 or 1 lesion to evaluate if they develop celiac disease later.",
+    "Assess clinical response after starting GFD: clinical response confirms the diagnosis.",
+    "In patients who show no response to GFD, reassess the diagnosis and assess compliance with the diet."
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.8-flash"
+}

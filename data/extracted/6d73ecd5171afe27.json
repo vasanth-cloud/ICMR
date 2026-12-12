@@ -1,0 +1,70 @@
+{
+ "page_id": "6d73ecd5171afe27",
+ "doc_title": "2022- Guidance on Diagnosis & Management of Carbapenem Resistant Gram-negative Infections",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Diagnosis_and_management_of_CROs.pdf",
+ "page_no": 12,
+ "conditions": [
+  {
+   "name": "MBL-producing Enterobacterales infection",
+   "icd10": "",
+   "synonyms": [
+    "MBL-Enterobacterales infection",
+    "Carbapenem-resistant Enterobacterales infection"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "CLSI aztreonam susceptible breakpoint for Enterobacterales: disc diffusion >= 21 mm, MIC <= 4 mg/L",
+    "CLSI aztreonam intermediate breakpoint for Enterobacterales: disc diffusion 18-20 mm, MIC 8 mg/L",
+    "CLSI aztreonam resistant breakpoint for Enterobacterales: disc diffusion <= 17 mm, MIC >= 16 mg/L"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Gradient strip stacking method",
+     "purpose": "Determining aztreonam susceptibility of MBL-Enterobacterales"
+    },
+    {
+     "name": "Gradient strip crossing method",
+     "purpose": "Determining aztreonam susceptibility of MBL-Enterobacterales"
+    },
+    {
+     "name": "Modified E-test / disc diffusion method for ceftazidime-avibactam and aztreonam",
+     "purpose": "Susceptibility testing for ceftazidime-avibactam and aztreonam against MBL-Enterobacterales"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "aztreonam",
+     "dose": "1g",
+     "route": "",
+     "frequency": "q8h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Dosage regimen upon which CLSI interpretative breakpoints for Enterobacterales are based",
+     "patient_group": "",
+     "notes": "Breakpoints are based on dosage regimen of 1g q8h; treatable threshold is 4 mg/L for Enterobacterales"
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [
+    "Perform gradient strip stacking method by placing an aztreonam gradient strip on culture-inoculated agar, allowing it to diffuse for 10 minutes, removing it, placing a ceftazidime/avibactam strip in the same location, and placing an aztreonam strip over the ceftazidime/avibactam strip before reading MIC values after 16 to 18 hours of incubation.",
+    "Perform gradient strip crossing method by placing an aztreonam strip over agar surface and placing a ceftazidime/avibactam strip perpendicularly across it at an intermediate aztreonam susceptibility breakpoint of 8 mg/L for Enterobacterales.",
+    "Alternatively, place the aztreonam E-test strip closer to the ceftazidime-avibactam E-test strip and interpret aztreonam MIC after incubation using CLSI criteria.",
+    "Perform modified E-test / disc diffusion method by positioning a ceftazidime-avibactam E-test (containing avibactam 4 ug/ml) on inoculated culture agar, placing a 30 ug aztreonam disc 15 mm from the centre of the E-test strip at the ceftazidime-avibactam susceptibility breakpoint of 8 ug/ml for Enterobacterales, and measuring the zone of inhibition on both sides after incubation."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.6-flash"
+}

@@ -1,0 +1,104 @@
+{
+ "page_id": "c9ce18fe3be780ec",
+ "doc_title": "1733131852_stw_vol_4_2024",
+ "specialty": "STWs Volume IV",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1733131852_stw_vol_4_2024.pdf",
+ "page_no": 41,
+ "conditions": [
+  {
+   "name": "Acute rheumatic fever",
+   "icd10": "I01.9",
+   "synonyms": [],
+   "patient_groups": [
+    "School going children (5-15 years age)"
+   ],
+   "definition": "Rheumatic fever (RF) is an acute, nonsuppurative inflammatory disease complicating untreated or partially treated Group A Streptococcus (GAS) pharyngitis",
+   "symptoms": [
+    "Dyspnoea"
+   ],
+   "clinical_signs": [
+    "Tachycardia",
+    "Heart Failure",
+    "Murmur on auscultation",
+    "Multiple joints arthritis",
+    "Migratory arthritis - lasts <1 week in a joint",
+    "Large joints - ankles, knees & wrist arthritis",
+    "Exquisite tenderness with redness & swelling in joints",
+    "Quasipurposive, involuntary movements with emotional lability",
+    "Chorea best seen in hands, arms, tongue and face",
+    "Chorea affects fine motor movement like handwriting",
+    "Transient pink macule with fading centre (Erythema marginatum)",
+    "Erythema marginatum mostly located on the trunk and limbs",
+    "Painless, pea-sized, hard nodules on extensor surfaces of limbs, skull and back"
+   ],
+   "risk_factors": [
+    "Overcrowding",
+    "Poor orodental & personal hygiene",
+    "Limited access to healthcare",
+    "School going children (5-15 years age)",
+    "Group A Streptococcal pharyngitis",
+    "Repeated group A Streptococcus infections"
+   ],
+   "differential_diagnoses": [
+    "Pediatric autoimmune neuropsychiatric disorders (PANDAS)",
+    "Post streptococcal reactive arthritis (PSRA)",
+    "Juvenile rheumatoid arthritis",
+    "Infective endocarditis"
+   ],
+   "diagnostic_criteria": [
+    "Initial ARF: 2 major or 1 major plus 2 minor Criteria",
+    "Recurrent ARF: 2 major or 1 major and 2 minor or 3 minor Criteria",
+    "Recurrent ARF in RHD: 2 minor (No major criteria needed)",
+    "Essential criteria: Throat culture or antigen positive for streptococcal sore throat OR elevated ASO titers (>320 U)"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "TLC, DLC",
+     "purpose": "Essential laboratory investigation"
+    },
+    {
+     "name": "ESR, CRP",
+     "purpose": "Essential laboratory investigation"
+    },
+    {
+     "name": "ECG (12 lead)",
+     "purpose": "Essential laboratory investigation"
+    },
+    {
+     "name": "Chest X ray",
+     "purpose": "Essential laboratory investigation"
+    },
+    {
+     "name": "Anti-streptolysin O",
+     "purpose": "Essential laboratory investigation"
+    },
+    {
+     "name": "Echocardiogram",
+     "purpose": "Essential laboratory investigation"
+    },
+    {
+     "name": "Throat swab antigen",
+     "purpose": "Optional laboratory investigation"
+    },
+    {
+     "name": "Throat swab culture",
+     "purpose": "Optional laboratory investigation"
+    },
+    {
+     "name": "Anti DNAse-B",
+     "purpose": "Optional laboratory investigation"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

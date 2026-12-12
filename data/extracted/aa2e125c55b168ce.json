@@ -1,0 +1,113 @@
+{
+ "page_id": "aa2e125c55b168ce",
+ "doc_title": "Epistaxis",
+ "specialty": "ENT",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952351_ent_epistaxis.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Epistaxis",
+   "icd10": "R04.0",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [
+    "Little's area bleeder/clot/congestion",
+    "Sharp septal spur",
+    "Congested nasal mucosa as in URTI"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [
+    "Juvenile Nasopharyngeal Angiofibroma"
+   ],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Hemoglobin level",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Coagulation profile",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Complete blood count",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "CT scan with contrast",
+     "purpose": "In cases with no obvious cause or suspected benign or malignant lesion"
+    },
+    {
+     "name": "Digital Subtraction Angiography",
+     "purpose": "Aneurysmal bleeding specially following trauma to be ruled out"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "xylocaine",
+     "dose": "4%",
+     "route": "topical",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "cotton pledgets soaked for bidigital compression of nose",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "labetalol",
+     "dose": "",
+     "route": "",
+     "frequency": "short term",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "uncontrolled hypertension",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Ensure patent airway/ avoid aspiration by head down/lateral positioning",
+    "Restore hemodynamic stability by intravenous fluid replacement/ transfusion",
+    "Bidigital compression of nose for 10 minutes in Trotter's position",
+    "Chemical/electrocauterization of bleeder in Little's area",
+    "Tamponade of bleeders by anterior nasal packing/ epistaxis balloon",
+    "Posterior nasal packing if bleeding is not controlled with above measures",
+    "Antibiotic prophylaxis and hospitalization is recommended after nasal packing",
+    "H2blockers/ PPI to be given in case of blood aspiration to avoid gastritis",
+    "Arterial ligation (sphenopalatine / anterior ethmoidal artery) for persisting bleeding despite nasal packing",
+    "Selective embolization is an alternative to surgery",
+    "Address identified etiology, if any",
+    "Continued nasal lubrication for 2 weeks with liquid paraffin"
+   ],
+   "management_steps": [
+    "Ensure patent airway/ avoid aspiration by head down/lateral positioning",
+    "Restore hemodynamic stability by intravenous fluid replacement/ transfusion",
+    "Control bleeding/bleeder by compression, cauterization, or medications",
+    "Tamponade of bleeders by anterior nasal packing or epistaxis balloon",
+    "Perform posterior nasal packing if bleeding is not controlled",
+    "Administer antibiotic prophylaxis and hospitalize after nasal packing"
+   ],
+   "red_flags": [
+    "Features suggestive of neoplasia such as unilateral bleeding, nasal obstruction, visual/orbital symptoms, obvious mass lesion",
+    "Recurrent profuse bleeding",
+    "Persistent bleeding despite nasal packing",
+    "Altered blood counts/ coagulation profile"
+   ],
+   "referral_criteria": [
+    "Recurrent profuse bleeding to be managed by appropriate treatment at tertiary level"
+   ],
+   "complications": [],
+   "follow_up": [
+    "Continued nasal lubrication for 2 weeks with liquid paraffin",
+    "Repeat anterior rhinoscopy/ endoscopy to know/confirm the cause of bleeding",
+    "Oral hematinics to be considered if needed"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

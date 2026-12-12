@@ -1,0 +1,415 @@
+{
+ "page_id": "22d3600c18f6e218",
+ "doc_title": "Respiratory failure",
+ "specialty": "Pulmonology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952328_pulmonology_respiratory_failure.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Respiratory failure",
+   "icd10": "J96.0",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Cough",
+    "Shortness of breath",
+    "Wheezing",
+    "Chest tightness"
+   ],
+   "clinical_signs": [
+    "Tachycardia",
+    "Restlessness",
+    "Anxiety",
+    "Confusion",
+    "Seizure",
+    "Cyanosis",
+    "Asterexis",
+    "Arrhythmia"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "HYPOXIA (SPO2 <90%)"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "ABG",
+     "purpose": "Look for underlying causes"
+    },
+    {
+     "name": "CRP",
+     "purpose": "Look for underlying causes"
+    },
+    {
+     "name": "FBC",
+     "purpose": "Look for underlying causes"
+    },
+    {
+     "name": "U&E",
+     "purpose": "Look for underlying causes"
+    },
+    {
+     "name": "Chest Xray",
+     "purpose": "Investigations"
+    },
+    {
+     "name": "Sputum culture",
+     "purpose": "Investigations if febrile"
+    },
+    {
+     "name": "Blood culture",
+     "purpose": "Investigations if febrile"
+    },
+    {
+     "name": "Spirometry",
+     "purpose": "COPD, Neuromuscular disease"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "furosemide",
+     "dose": "40 mg",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Heart failure",
+     "patient_group": "",
+     "notes": "SOS"
+    },
+    {
+     "drug": "torsemide",
+     "dose": "20 mg",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Heart failure",
+     "patient_group": "",
+     "notes": "SOS"
+    },
+    {
+     "drug": "salbutamol",
+     "dose": "",
+     "route": "inhaled",
+     "frequency": "q20 min X 1 hr then prn",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Acute Severe Asthma",
+     "patient_group": "",
+     "notes": "SABA ± SAMA (Salbutamol ± Ipratropium neb)"
+    },
+    {
+     "drug": "ipratropium",
+     "dose": "",
+     "route": "inhaled",
+     "frequency": "q20 min X 1 hr then prn",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Acute Severe Asthma",
+     "patient_group": "",
+     "notes": "SABA ± SAMA (Salbutamol ± Ipratropium neb)"
+    },
+    {
+     "drug": "salbutamol",
+     "dose": "",
+     "route": "inhaled",
+     "frequency": "hourly",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "AE COPD",
+     "patient_group": "",
+     "notes": "SABA + SAMA"
+    },
+    {
+     "drug": "ipratropium",
+     "dose": "",
+     "route": "inhaled",
+     "frequency": "4 hourly",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "AE COPD",
+     "patient_group": "",
+     "notes": "SABA + SAMA"
+    },
+    {
+     "drug": "methylprednisolone",
+     "dose": "40 to 60 mg",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Acute Severe Asthma",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "prednisolone",
+     "dose": "60 mg",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Acute Severe Asthma",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "methylprednisolone",
+     "dose": "60 to 125 mg",
+     "route": "IV",
+     "frequency": "q6-12 hourly",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "AE COPD",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "methylprednisolone",
+     "dose": "0.5 mg/kg",
+     "route": "IV",
+     "frequency": "q12h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Severe CAP (fiO2 > 0.5 AND pH <7.3 OR lactate >4 mmolL-1 OR CRP > 150 mgL-1)",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "amoxycillin",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Mild/Mod cases Pneumonia LRTI",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "amoxycillin",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Mild/Mod cases Pneumonia LRTI",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ceftriaxone",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Mild/Mod cases Pneumonia LRTI",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "amoxycillin",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Severe Cases Pneumonia LRTI",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ceftriaxone",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Severe Cases Pneumonia LRTI",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "azithromycin",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Atypical pneumonia",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "azithromycin",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Atypical pneumonia",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "doxycycline",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Atypical pneumonia",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "doxycycline",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Atypical pneumonia",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ceftriaxone",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "No risk factor Pseudomonas Pneumonia LRTI",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "levofloxacin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "No risk factor Pseudomonas Pneumonia LRTI",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "moxifloxacin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "No risk factor Pseudomonas Pneumonia LRTI",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "levofloxacin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Pseudomonas risk factor Pneumonia LRTI",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "piperacillin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Pseudomonas risk factor Pneumonia LRTI",
+     "patient_group": "",
+     "notes": "piperacillin tazobactam"
+    },
+    {
+     "drug": "ceftazidime",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Pseudomonas risk factor Pneumonia LRTI",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cefepime",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Pseudomonas risk factor Pneumonia LRTI",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "oseltamivir",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Influenza suspect Pneumonia LRTI",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "unfractionated heparin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Pulmonary embolism if high suspicion with low risk of bleeding if thrombolysis anticipated",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "low molecular weight heparin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Pulmonary embolism if high suspicion with low risk of bleeding",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Start oxygen therapy at SpO2 < 90%",
+    "Monitor SpO2 during oxygen therapy to titrate flow rate: target SpO2 < 96%",
+    "Oxygen delivery usign Nasal cannulae/ Simple face mask/ Venturi mask/ Non re-breathing mask",
+    "For patients with AECOPD, keep lower target SpO2 = 88-92%",
+    "Stabilize CAB"
+   ],
+   "management_steps": [
+    "Start oxygen therapy at SpO2 < 90%.",
+    "Monitor SpO2 during oxygen therapy to titrate flow rate: target SpO2 < 96%.",
+    "Stabilize CAB, transfer to higher center in case of no relief, need for mechanical ventilation, or life threatening features."
+   ],
+   "red_flags": [],
+   "referral_criteria": [
+    "No relief OR Need for mechanical ventilation OR life threatening features: Stabilize CAB, transfer to higher center"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "KEEP A HIGH THRESHOLD FOR INVASIVE PROCEDURES"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,189 @@
+{
+ "page_id": "d399219b1c763054",
+ "doc_title": "1793170680_1725444938_stw_manual_v1_stw_i",
+ "specialty": "STWs Volume I",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1793170680_1725444938_stw_manual_v1_stw_i.pdf",
+ "page_no": 18,
+ "conditions": [
+  {
+   "name": "Acute rhinosinusitis",
+   "icd10": "J01.90",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Persistence of nasal blockage/ nasal discharge and facial pain/ hyposmia beyond 7 days (maximum upto 3 months).",
+   "symptoms": [
+    "Nasal blockage",
+    "Nasal discharge",
+    "Facial pain",
+    "Hyposmia",
+    "Acute febrile illness or cough in children"
+   ],
+   "clinical_signs": [
+    "Anterior rhinoscopy: Discharge, bleeding, crusting, polyposis",
+    "Oral examination: Dental caries, post nasal drip, palatal discolouration",
+    "Facial hyposthesia",
+    "Facial skin/palatal/turbinate discoloration",
+    "Proptosis",
+    "Diplopia",
+    "Reduced or loss of vision"
+   ],
+   "risk_factors": [
+    "Allergy",
+    "Upper alveolar dental caries",
+    "DNS",
+    "LPR",
+    "Smoking"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Persistence of nasal blockage/ nasal discharge and facial pain/ hyposmia beyond 7 days (maximum upto 3 months)"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Anterior rhinoscopy",
+     "purpose": "Preliminary clinical examination"
+    },
+    {
+     "name": "Oral examination",
+     "purpose": "Preliminary clinical examination"
+    },
+    {
+     "name": "Nasal endoscopy",
+     "purpose": "Desirable clinical examination"
+    },
+    {
+     "name": "Endoscopy",
+     "purpose": "Guided nasal swabs/ KOH smear in non-resolving/worsening cases"
+    },
+    {
+     "name": "CT PNS",
+     "purpose": "For suspected complications / non-resolving cases on antibiotics for 14 days"
+    },
+    {
+     "name": "Screen for Diabetes / Immunodeficiency",
+     "purpose": "Non-resolving/worsening cases despite antibiotic therapy"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "amoxicillin",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "7-10 days",
+     "line_of_therapy": "first-line",
+     "indication": "PHC / primary level management",
+     "patient_group": "adults and children",
+     "notes": ""
+    },
+    {
+     "drug": "co-amoxiclav",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "7-10 days",
+     "line_of_therapy": "first-line",
+     "indication": "PHC / primary level management",
+     "patient_group": "adults and children",
+     "notes": ""
+    },
+    {
+     "drug": "levofloxacin",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "For patients intolerant/ sensitive to penicillins",
+     "patient_group": "adults and children",
+     "notes": ""
+    },
+    {
+     "drug": "azithromycin",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "For patients intolerant/ sensitive to penicillins",
+     "patient_group": "adults and children",
+     "notes": ""
+    },
+    {
+     "drug": "budesonide",
+     "dose": "once/twice a day",
+     "route": "nasal spray",
+     "frequency": "",
+     "duration": "2 weeks",
+     "line_of_therapy": "",
+     "indication": "Provides earlier symptomatic relief",
+     "patient_group": "",
+     "notes": "Topical nasal spray"
+    },
+    {
+     "drug": "mometasone",
+     "dose": "once/twice a day",
+     "route": "nasal spray",
+     "frequency": "",
+     "duration": "2 weeks",
+     "line_of_therapy": "",
+     "indication": "Provides earlier symptomatic relief",
+     "patient_group": "",
+     "notes": "Topical nasal spray"
+    },
+    {
+     "drug": "oxymetazoline",
+     "dose": "",
+     "route": "topical",
+     "frequency": "3-5 days",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Relieves symptoms as decongestant",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "pseudoephedrine",
+     "dose": "",
+     "route": "oral",
+     "frequency": "3-5 days",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Relieves symptoms as decongestant",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Normal saline nasal washes help in clearing secretions and improved effect of topical medications",
+    "Adequate hydration and steam inhalation",
+    "Antihistaminics for patients with co-existing allergy",
+    "Surgical interventions to manage underlying anatomical conditions causing recurrent acute sinusitis like DNS/ adenoid hypertrophy/ anatomical variations seen on CT",
+    "Debridement for invasive fungal sinusitis"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Known diabetic/ immunocompromised",
+    "Orbital involvement (Periorbital edema/ erythema, displaced globe, ophthalmoplegia, visual disturbance)",
+    "Meningitis/ altered sensorium",
+    "Frontal fullness",
+    "Non-resolution with oral antibiotics for ten days",
+    "Pointers of invasive fungal sinusitis (Facial hypoesthesia, facial skin/palatal/turbinate discoloration)"
+   ],
+   "referral_criteria": [
+    "Ophthalmology referral for suspected intraorbital complications",
+    "Dental referral for suspected dental origin infection",
+    "Cases of acute invasive fungal sinusitis/complicated acute bacterial sinusitis and patients with immunocompromised status may be referred to tertiary level for management"
+   ],
+   "complications": [
+    "Orbital/ intracranial complications"
+   ],
+   "follow_up": [],
+   "prevention": [
+    "Control underlying immunocompromising co-morbidity"
+   ],
+   "dos_and_donts": []
+  }
+ ]
+}

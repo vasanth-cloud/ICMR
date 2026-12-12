@@ -1,0 +1,76 @@
+{
+ "page_id": "cfdedf5fdf94a713",
+ "doc_title": "Paediatric Abdominal Tuberculosis",
+ "specialty": "Paediatric Tuberculosis",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964684_1_paediatric_abdominal_tb.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Paediatric Abdominal Tuberculosis",
+   "icd10": "A18.31",
+   "synonyms": [],
+   "patient_groups": [
+    "Paediatric"
+   ],
+   "definition": "",
+   "symptoms": [
+    "Pain abdomen",
+    "Fever",
+    "Abdominal pain, distension",
+    "Weight loss",
+    "Recurrent intestinal colic",
+    "Altered bowel habits",
+    "Chronic diarrhoea",
+    "Partial/complete intestinal obstruction",
+    "Anorexia",
+    "Lower gastrointestinal bleeding",
+    "Jaundice",
+    "Recurrent/chronic abdominal pain in presence of red flag signs",
+    "Abdominal distension/mass",
+    "Unexplained weight loss or no weight gain in last 3 months despite adequate nutrition"
+   ],
+   "clinical_signs": [
+    "Palpable abdominal lump",
+    "Hepatomegaly",
+    "Splenomegaly",
+    "Hepatic abscess",
+    "Abnormal LFTs",
+    "Peripheral LAP",
+    "Ascites",
+    "Doughy feel of abdomen",
+    "Visible peristalsis or a moving mass -\"gola\" formation due to partially obstructed dilated bowel loop"
+   ],
+   "risk_factors": [
+    "History of contact with TB patient may also be present"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [
+    "Pain abdomen waking child from sleep",
+    "Chronic, severe, or nocturnal diarrhea",
+    "Presence of constitutional symptoms like fever, anorexia, weight loss, etc.",
+    "Localized distension or mass"
+   ],
+   "referral_criteria": [
+    "Diagnosis is uncertain & additional investigations are required",
+    "Acute intestinal obstruction or bowel perforation",
+    "DR TB",
+    "No response to appropriate treatment",
+    "Oral drug (ATT) intolerance/cannot be given"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "DO NOT start Empirical ATT with isolated: Recurrent/Chronic abdominal pain without red flag signs",
+    "DO NOT start Empirical ATT with isolated: Chronic diarrhoea without proper evaluation",
+    "DO NOT start Empirical ATT with isolated: Failure to gain weight"
+   ]
+  }
+ ]
+}

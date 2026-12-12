@@ -1,0 +1,260 @@
+{
+ "page_id": "8fb8226489f39e0c",
+ "doc_title": "Acute Rheumatic Fever",
+ "specialty": "Pediatric Cardiology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651147_1_acute_rheumatic_fever.pdf",
+ "page_no": 2,
+ "conditions": [
+  {
+   "name": "Acute Rheumatic Fever",
+   "icd10": "",
+   "synonyms": [
+    "ARF"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Polyarthritis",
+    "Monoarthritis",
+    "Chorea"
+   ],
+   "clinical_signs": [
+    "Carditis"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [
+    "Moderate/Severe carditis",
+    "Mild carditis",
+    "Subclinical/Mild carditis"
+   ],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "benzathine penicillin",
+     "dose": "6,00,000U",
+     "route": "Intramuscular",
+     "frequency": "",
+     "duration": "Once",
+     "line_of_therapy": "",
+     "indication": "Primary prophylaxis <=27kg",
+     "patient_group": "Patients <=27kg",
+     "notes": ""
+    },
+    {
+     "drug": "benzathine penicillin",
+     "dose": "12,00,000U",
+     "route": "Intramuscular",
+     "frequency": "",
+     "duration": "Once",
+     "line_of_therapy": "",
+     "indication": "Primary prophylaxis >27kg",
+     "patient_group": "Patients >27kg",
+     "notes": ""
+    },
+    {
+     "drug": "phenoxymethyl penicillin",
+     "dose": "250mg/dose",
+     "route": "Oral",
+     "frequency": "",
+     "duration": "10 days",
+     "line_of_therapy": "",
+     "indication": "Primary prophylaxis <=27kg",
+     "patient_group": "Patients <=27kg",
+     "notes": ""
+    },
+    {
+     "drug": "phenoxymethyl penicillin",
+     "dose": "500mg/dose",
+     "route": "Oral",
+     "frequency": "",
+     "duration": "10 days",
+     "line_of_therapy": "",
+     "indication": "Primary prophylaxis <27kg",
+     "patient_group": "Patients <27kg",
+     "notes": ""
+    },
+    {
+     "drug": "amoxicillin",
+     "dose": "25-50mg/kg/day",
+     "route": "Oral",
+     "frequency": "divided into 3 doses",
+     "duration": "10 days",
+     "line_of_therapy": "",
+     "indication": "Primary prophylaxis for individuals allergic to penicillin",
+     "patient_group": "",
+     "notes": "maximum 1g/day"
+    },
+    {
+     "drug": "erythromycin",
+     "dose": "20-40mg/kg/day",
+     "route": "Oral",
+     "frequency": "divided into 2-4 doses",
+     "duration": "10 days",
+     "line_of_therapy": "",
+     "indication": "Primary prophylaxis for individuals allergic to penicillin",
+     "patient_group": "",
+     "notes": "maximum 1g/day"
+    },
+    {
+     "drug": "prednisolone",
+     "dose": "2mg/kg/day",
+     "route": "",
+     "frequency": "once daily",
+     "duration": "8-12 WKS",
+     "line_of_therapy": "",
+     "indication": "Moderate/Severe carditis",
+     "patient_group": "",
+     "notes": "Aspirin while tapering Prednisolone"
+    },
+    {
+     "drug": "aspirin",
+     "dose": "75-100mg/day",
+     "route": "",
+     "frequency": "divided into 4 doses",
+     "duration": "2-4 WKS",
+     "line_of_therapy": "",
+     "indication": "Mild carditis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "aspirin",
+     "dose": "75-100mg/day",
+     "route": "",
+     "frequency": "divided into 4 doses",
+     "duration": "2-4 WKS",
+     "line_of_therapy": "",
+     "indication": "Polyarthritis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "naproxen",
+     "dose": "10-20mg/kg/day",
+     "route": "",
+     "frequency": "",
+     "duration": "2-4 WKS",
+     "line_of_therapy": "",
+     "indication": "Polyarthritis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "carbamazepine",
+     "dose": "4-10mg/kg/day",
+     "route": "",
+     "frequency": "",
+     "duration": "Variable depending upon the need of the patient",
+     "line_of_therapy": "",
+     "indication": "Chorea",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "valproic acid",
+     "dose": "20-30mg/kg/day",
+     "route": "",
+     "frequency": "",
+     "duration": "Variable depending upon the need of the patient",
+     "line_of_therapy": "",
+     "indication": "Chorea",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "haloperidol",
+     "dose": "2-6mg/day",
+     "route": "",
+     "frequency": "",
+     "duration": "Variable depending upon the need of the patient",
+     "line_of_therapy": "",
+     "indication": "Chorea",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "benzathine penicillin",
+     "dose": "6,00,000U",
+     "route": "Intramuscular",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Secondary prophylaxis <=27kg",
+     "patient_group": "Patients <=27kg",
+     "notes": ""
+    },
+    {
+     "drug": "benzathine penicillin",
+     "dose": "12,00,000U",
+     "route": "Intramuscular",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Secondary prophylaxis >27kg",
+     "patient_group": "Patients >27kg",
+     "notes": ""
+    },
+    {
+     "drug": "phenoxymethyl penicillin",
+     "dose": "250mg",
+     "route": "Oral",
+     "frequency": "twice daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Secondary prophylaxis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "erythromycin",
+     "dose": "250mg",
+     "route": "Oral",
+     "frequency": "twice daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Secondary prophylaxis for individuals allergic to penicillin",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Bed rest",
+    "Diuretics",
+    "Digoxin vasodilators"
+   ],
+   "management_steps": [
+    "Confirm diagnosis of Acute Rheumatic Fever.",
+    "Provide primary prophylaxis to eradicate streptococcus.",
+    "Monitor for carditis in all patients with primary manifestations.",
+    "Start NSAIDs or Salicylates for polyarthritis or monoarthritis.",
+    "Use salicylates for 4-6 weeks for subclinical/mild carditis, then taper doses.",
+    "Use prednisolone for 8-12 weeks for moderate/severe carditis with heart failure.",
+    "Use sedatives and haloperidol for chorea.",
+    "Monitor for activity rebound.",
+    "Refer to ARF/RHD expert if no response to treatment."
+   ],
+   "red_flags": [],
+   "referral_criteria": [
+    "Refer to ARF/RHD expert if no response to treatment."
+   ],
+   "complications": [
+    "Heart failure",
+    "Rheumatic Heart Disease"
+   ],
+   "follow_up": [
+    "Patients without carditis: 5 years after the last ARF episode or until 21 years age (whichever is longer)",
+    "Patients with carditis but no RHD: 10 years after the last acute episode or until 25 years age (whichever is longer)",
+    "Patients with RHD who have undergone valve surgery: At least until 40 years age (preferably lifelong)"
+   ],
+   "prevention": [
+    "Primary prophylaxis to eradicate streptococcus",
+    "Secondary prophylaxis"
+   ],
+   "dos_and_donts": [
+    "Injectable penicillin is safe; allergy is uncommon."
+   ]
+  }
+ ]
+}

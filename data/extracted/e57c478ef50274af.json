@@ -1,0 +1,85 @@
+{
+ "page_id": "e57c478ef50274af",
+ "doc_title": "Pediatric Cardiology (All)",
+ "specialty": "Pediatric Cardiology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651145_7_pediatric_cardiology_all.pdf",
+ "page_no": 8,
+ "conditions": [
+  {
+   "name": "Tachyarrhythmia",
+   "icd10": "P29.11",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Palpitations/chest discomfort",
+    "Parents may report increased precordial activity or observe neck pulsations",
+    "Unexplained lethargy",
+    "Syncope/presyncope"
+   ],
+   "clinical_signs": [
+    "Tachycardia out of proportion to clinical condition",
+    "Irregular heart rate",
+    "Unexplained heart failure",
+    "Fixed rates often >220 -age for tachyarrhythmia",
+    "Heart rates <220 -age for sinus tachycardia"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "12 lead ECG",
+     "purpose": "Precise diagnosis and treatment"
+    },
+    {
+     "name": "Limb leads ECG",
+     "purpose": "If child does not cooperate"
+    },
+    {
+     "name": "Video recording of the monitor",
+     "purpose": "If ECG machine is unavailable"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "adenosine",
+     "dose": "100-200 mcg/kg",
+     "route": "IV",
+     "frequency": "rapid push",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Regular tachycardia",
+     "patient_group": "",
+     "notes": "Max 0.3mg/kg; followed immediately by 5-10 ml saline bolus"
+    }
+   ],
+   "non_drug_management": [
+    "Reliable IV access, proximal sites preferred",
+    "Synchronized cardioversion 1 J/kg for stable narrow QRS tachycardia",
+    "Defibrillation 2 J/kg for unstable irregular wide QRS tachycardia",
+    "0.5-2 J/kg synchronized for suspected SVT/VT",
+    "2-4 J/kg for VF"
+   ],
+   "management_steps": [
+    "ALWAYS TRY IDENTIFY AND DOCUMENT THE ARRHYTHMIA PRIOR TO TREATMENT.",
+    "Obtain 12 lead ECG or limb leads alone if child does not cooperate.",
+    "Assess hemodynamic stability to guide management.",
+    "Administer adenosine rapid IV push followed immediately by saline bolus if indicated.",
+    "Always record Electrocardiogram during and after adenosine administration."
+   ],
+   "red_flags": [
+    "Hemodynamic instability",
+    "Distressed",
+    "In shock",
+    "Poor perfusion or pulse not felt"
+   ],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

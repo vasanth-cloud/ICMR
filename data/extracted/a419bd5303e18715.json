@@ -1,0 +1,63 @@
+{
+ "page_id": "a419bd5303e18715",
+ "doc_title": "Microbiological Workup for Adult Extrapulmonary TB",
+ "specialty": "Investigations Treatment",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964685_1_microbiological_18032022.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Extrapulmonary Tuberculosis",
+   "icd10": "",
+   "synonyms": [
+    "EPTB"
+   ],
+   "patient_groups": [
+    "Adults"
+   ],
+   "definition": "Microbiological work-up and sample collection guidelines for adult extrapulmonary tuberculosis.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "AFB Smear Microscopy",
+     "purpose": "Microbiological test for TB (except in GI TB)"
+    },
+    {
+     "name": "NAAT",
+     "purpose": "Molecular diagnostic test for TB"
+    },
+    {
+     "name": "Culture",
+     "purpose": "Using MGIT, or LJ medium if MGIT is not available"
+    },
+    {
+     "name": "Drug susceptibility testing",
+     "purpose": "Performed if culture is positive"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [
+    "Collect samples for microbiological work-up in sterile containers before treatment is started",
+    "Send specimens in sterile saline and NOT in formalin",
+    "Maintain transportation temperature at 2-8 C",
+    "Maximum time for transportation in cold chain should be 5 days from time of collection"
+   ],
+   "management_steps": [
+    "Collect samples in sterile containers before treatment is started and mention date and time of collection.",
+    "Ensure all specimens are labelled with a unique patient identifier and collection date.",
+    "Store or transport samples at 2-8 C immediately if possible.",
+    "Perform AFB smear microscopy, NAAT, and culture using MGIT or LJ medium."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

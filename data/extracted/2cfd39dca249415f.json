@@ -1,0 +1,394 @@
+{
+ "page_id": "2cfd39dca249415f",
+ "doc_title": "Acute Encephalitis Syndrome(AES)",
+ "specialty": "Paediatrics",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725959608_paediatrics_acute_encephalitis_syndrome.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Acute Encephalitis Syndrome",
+   "icd10": "G04",
+   "synonyms": [],
+   "patient_groups": [
+    "children"
+   ],
+   "definition": "Acute onset of fever (<= 5-7 days) with altered sensorium and/or new onset of seizures (excluding simple febrile seizures).",
+   "symptoms": [
+    "Fever",
+    "Headache",
+    "Vomiting",
+    "Lethargy",
+    "Unconsciousness",
+    "Seizures",
+    "Abnormal posturing",
+    "Paucity of limb movements"
+   ],
+   "clinical_signs": [
+    "Temperature abnormalities",
+    "Pulse rate abnormalities",
+    "Respiratory rate abnormalities",
+    "Blood pressure abnormalities",
+    "Pallor",
+    "Petechiae",
+    "Rash",
+    "Icterus",
+    "Altered level of consciousness by Glasgow Coma Scale (GCS)",
+    "Abnormal posturing- decerebrate, decorticate",
+    "Active seizures",
+    "Cranial nerve abnormalities including pupil size and reaction, doll's eye movements, squint, facial deviation",
+    "Focal neurological deficits",
+    "Meningeal signs"
+   ],
+   "risk_factors": [
+    "Rural or urban residence",
+    "Endemic for cerebral malaria",
+    "Epidemic of AES in neighborhood",
+    "Animal contact",
+    "Insect bite",
+    "Dog bite",
+    "Drug or toxin exposure",
+    "Recent travel",
+    "Trauma",
+    "Recent seizures",
+    "Recent immunizations",
+    "Recurrent episodes of encephalopathy",
+    "Past or concurrent systemic illness",
+    "Pre-morbid developmental or neurological status"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Acute onset of fever <= 5-7 days with altered sensorium and/or new onset of seizures"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "CBC",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "LFT",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "KFT",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Blood sugar",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "CECT Brain",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "CSF examination",
+     "purpose": "Cytology, biochemistry, culture, AFB staining, Gene Xpert"
+    },
+    {
+     "name": "Peripheral smear for malarial parasite",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Rapid Malarial Antigen Test",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "MRI Brain",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "CSF PCR for Herpes simplex encephalitis",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "JE serology",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "EEG",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "Dengue serology and NS1 testing",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "HIV testing",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "CSF Neurovirology panel",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "Anti-NMDA receptor antibody testing",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "PCR viral testing of other samples",
+     "purpose": "Optional investigation for throat swab, nasopharyngeal aspirates, stool etc"
+    },
+    {
+     "name": "Blood Tandem Mass Spectrometry and urine gas chromatography",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "Antinuclear antibodies",
+     "purpose": "Optional investigation"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Lorazepam",
+     "dose": "0.1 mg/kg",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Treatment of seizures",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Midazolam",
+     "dose": "0.2 mg/kg",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Treatment of seizures",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Diazepam",
+     "dose": "0.3 mg/kg",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Treatment of seizures",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Midazolam",
+     "dose": "0.2 mg/kg",
+     "route": "IM",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Treatment of seizures if no IV access",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Phenytoin",
+     "dose": "20 mg/kg",
+     "route": "IV",
+     "frequency": "in Normal saline 1 mg/kg/min",
+     "duration": "",
+     "line_of_therapy": "second-line",
+     "indication": "Treatment of seizures",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Midazolam",
+     "dose": "1-18 microgram/kg/min",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "rescue",
+     "indication": "Refractory status seizures in PICU",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Sodium valproate",
+     "dose": "20 mg/kg",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Refractory status seizures if ICU facilities not available",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Levetiracetam",
+     "dose": "20-40 mg/kg",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Refractory status seizures if ICU facilities not available",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Phenobarbitone",
+     "dose": "20 mg/kg",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Refractory status seizures if ICU facilities not available",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Mannitol",
+     "dose": "0.25 g/kg",
+     "route": "",
+     "frequency": "Initial bolus, then 0.25 g/kg q 6 h as per requirement, up to 48 hours",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Management of raised intracranial pressure",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Sodium chloride",
+     "dose": "0.1-1 mL/kg/hr",
+     "route": "IV",
+     "frequency": "infusion",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Management of raised intracranial pressure in the presence of hypotension, hypovolemia, and renal failure (hypertonic 3% saline)",
+     "patient_group": "",
+     "notes": "Serum sodium to be targeted to 145-155 meq/L"
+    },
+    {
+     "drug": "Lignocaine",
+     "dose": "",
+     "route": "inhaled",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Administer nebulized prior to endotracheal tube suctioning",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Ceftriaxone",
+     "dose": "100 mg/kg/day",
+     "route": "",
+     "frequency": "in 2 divided doses X 10-14 days",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Empirical treatment",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Acyclovir",
+     "dose": "500 mg/m2 8 hourly (min 21 days)",
+     "route": "",
+     "frequency": "8 hourly",
+     "duration": "min 21 days",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "3 mo to 12 y",
+     "notes": "Use in all suspected sporadic viral encephalitis"
+    },
+    {
+     "drug": "Acyclovir",
+     "dose": "10 mg/Kg",
+     "route": "",
+     "frequency": "8 hourly",
+     "duration": "14-21 days in confirmed cases",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": ">12 y",
+     "notes": "Use in all suspected sporadic viral encephalitis"
+    },
+    {
+     "drug": "Artesunate",
+     "dose": "3 mg/kg",
+     "route": "IV/IM",
+     "frequency": "at 0, 12 and 24 hours, followed by once daily parental/oral X 3-7 days",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "child <20 kg",
+     "notes": "Stop if peripheral smear and RDT are negative"
+    },
+    {
+     "drug": "Artesunate",
+     "dose": "2.4 mg/kg",
+     "route": "IV/IM",
+     "frequency": "at 0, 12 and 24 hours, followed by once daily parental/oral X 3-7 days",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "child > 20 kg",
+     "notes": "Stop if peripheral smear and RDT are negative"
+    },
+    {
+     "drug": "Methylprednisolone",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Pulse steroids to be given in children with suspected acute disseminated encephalomyelitis or autoimmune encephalitis",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Rapid assessment and stabilization",
+    "Establish and maintain airway: Intubate if GCS<8, impaired airway reflexes, abnormal respiratory pattern, signs of raised intracranial pressure, SpO2 <92% despite high flow oxygen and fluid refractory shock",
+    "Ventilation and oxygenation",
+    "Circulation: Establish IV access, take samples, fluid bolus if in circulatory failure (20 mL/kg NS), inotropes if required",
+    "Temperature control: treat fever and hypothermia",
+    "Hyperventilate patients with signs of impending herniation to a target PaCO2 of 30-35 mmHg",
+    "Adequate sedation and analgesia",
+    "Avoid noxious stimuli",
+    "Mild head-end elevation 15-30 degrees for raised intracranial pressure",
+    "Physiotherapy and posture change",
+    "Prevent bed sores and exposure keratitis",
+    "Early feeding and nutrition"
+   ],
+   "management_steps": [
+    "Step I: Rapid assessment and stabilization including airway, ventilation, circulation, temperature and seizure management.",
+    "Step II: History, Examination and Investigations.",
+    "Step III: Empirical Treatment started if CSF cannot be done or report will take time and patient is sick.",
+    "Step IV: Supportive care and treatment including euglycemia, hydration, fever control, raised ICP management, seizure treatment, and steroids.",
+    "Step V: Prevention and treatment of complications and rehabilitation."
+   ],
+   "red_flags": [
+    "Fundus papilledema",
+    "Platelet count < 50,000",
+    "Focal neurological deficits",
+    "Asymmetric/unreactive pupils",
+    "Decerebrate/decorticate posturing",
+    "Glasgow Coma Scale < 8",
+    "Abnormal breathing pattern",
+    "Shock not responding to fluid bolus",
+    "Seizures persisting despite benzodiazepine and phenytoin"
+   ],
+   "referral_criteria": [
+    "All patients need to be admitted.",
+    "Child should be referred to tertiary care facility with PICU and facilities for mechanical ventilation if Glasgow Coma Scale < 8, abnormal breathing pattern, shock not responding to fluid bolus, decerebrate or decorticate posturing, or seizures persisting despite benzodiazepine and phenytoin."
+   ],
+   "complications": [
+    "Aspiration pneumonia",
+    "Nosocomial infections",
+    "Coagulation disturbances"
+   ],
+   "follow_up": [
+    "Discharge criteria: Hemodynamically stable, improvement in consciousness, afebrile, has started eating and drinking orally, seizures have subsided, parents have been explained supportive care and physiotherapy to be continued at home."
+   ],
+   "prevention": [
+    "Physiotherapy, posture change, prevent bed sores and exposure keratitis"
+   ],
+   "dos_and_donts": [
+    "Keep a high threshold for invasive procedures",
+    "Lumbar puncture is contra-indicated or neuroimaging must be obtained before lumbar puncture if papilledema, platelet count < 50,000, focal neurological deficits, asymmetric/unreactive pupils, or decerebrate/decorticate posturing are present"
+   ]
+  }
+ ]
+}

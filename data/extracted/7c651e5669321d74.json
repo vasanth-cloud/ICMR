@@ -1,0 +1,130 @@
+{
+ "page_id": "7c651e5669321d74",
+ "doc_title": "Suspected Brain Tumor",
+ "specialty": "Neurosurgery",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645069_1_brain_tumors.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Suspected Brain Tumor",
+   "icd10": "C71, D33",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Recent onset headache, with or without vomiting",
+    "Seizures",
+    "Focal deficit like monoparesis, hemiparesis",
+    "Gradual vision loss (unilateral/ bilateral)",
+    "Cranial nerve deficits (eg. hearing loss)",
+    "Increasing head-size (children with open fontanalle)"
+   ],
+   "clinical_signs": [
+    "Adult onset seizures",
+    "Progressive symptoms",
+    "Focal neurological deficits",
+    "Severe headache",
+    "Recurrent vomitings",
+    "Blurring of vision",
+    "Drowsy or altered sensorium",
+    "Recurrent seizures",
+    "Pupillary asymmetry - Anisocoria",
+    "Abnormal posturing",
+    "Respiratory distress, abnormal breathing patterns",
+    "Bradycardia and hypertension"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Metabolic workup (including Serum sodium, Blood sugar)",
+     "purpose": "At PHC level for patients with seizures, headache, vomiting, or focal deficits"
+    },
+    {
+     "name": "CT Scan",
+     "purpose": "Refer to higher centre for CT Scan"
+    },
+    {
+     "name": "MRI Scan",
+     "purpose": "At centre with MRI scan facility & neurosurgery"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "dexamethasone",
+     "dose": "4mg",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "If red flag signs present",
+     "patient_group": "",
+     "notes": "Give Inj Dexa 4mg IV"
+    },
+    {
+     "drug": "antiepileptic",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "If red flag signs present",
+     "patient_group": "",
+     "notes": "Loading dose of antiepileptic to prevent seizure"
+    },
+    {
+     "drug": "mannitol",
+     "dose": "200ml (to adult patients or as per weight to children) 20%",
+     "route": "IV",
+     "frequency": "over 30 minutes",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "If red flag signs present",
+     "patient_group": "",
+     "notes": "only if systolic BP > 90 mmHg"
+    },
+    {
+     "drug": "phenytoin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "If seizures are present",
+     "patient_group": "",
+     "notes": "Phenytoinization"
+    }
+   ],
+   "non_drug_management": [
+    "Airway protection (If patient has altered sensorium)",
+    "Stabilisation of ABC"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Adult onset seizures",
+    "Progressive symptoms",
+    "Focal neurological deficits",
+    "Severe headache",
+    "Recurrent vomitings",
+    "Blurring of vision",
+    "Drowsy or altered sensorium",
+    "Recurrent seizures",
+    "Pupillary asymmetry - Anisocoria",
+    "Abnormal posturing",
+    "Respiratory distress, abnormal breathing patterns",
+    "Bradycardia and hypertension"
+   ],
+   "referral_criteria": [
+    "Refer to higher centre immediately after stabilisation of ABC if red flag signs present",
+    "Refer to higher centre for CT Scan",
+    "Refer to higher centre for further workup (Medical College / Cancer Hospital, with neurosurgery and MRI Scan facility)"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

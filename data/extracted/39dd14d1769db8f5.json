@@ -1,0 +1,141 @@
+{
+ "page_id": "39dd14d1769db8f5",
+ "doc_title": "1733131852_stw_vol_4_2024",
+ "specialty": "STWs Volume IV",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1733131852_stw_vol_4_2024.pdf",
+ "page_no": 45,
+ "conditions": [
+  {
+   "name": "Pediatric Heart Failure",
+   "icd10": "",
+   "synonyms": [
+    "HF"
+   ],
+   "patient_groups": [
+    "Children",
+    "Infants",
+    "Neonates"
+   ],
+   "definition": "Clinical syndrome resulting from structural or functional cardiac disorders that impair the ability of the ventricle to fill or eject blood.",
+   "symptoms": [
+    "Respiratory distress",
+    "Tachycardia"
+   ],
+   "clinical_signs": [
+    "Hypotension",
+    "Peripheral edema",
+    "Lung congestion"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Complete blood count",
+     "purpose": "Identifying Sepsis, Anemia"
+    },
+    {
+     "name": "CRP",
+     "purpose": "Identifying Sepsis"
+    },
+    {
+     "name": "Electrolytes and urea, creatinine",
+     "purpose": "Elevated urea, creatinine may indicate decompensated HF or medication side effects; electrolyte imbalance is common with HF and diuretic use; hypocalcemia can cause ventricular dysfunction"
+    },
+    {
+     "name": "Liver function test",
+     "purpose": "Elevated bilirubin, liver enzymes and prolonged prothrombin time points towards congestive hepatopathy; hypoalbuminemia points to chronic HF and poor nutrition"
+    },
+    {
+     "name": "Arterial blood gas with lactate",
+     "purpose": "Lactic acidosis as a marker of tissue perfusion and helps monitor response to treatment"
+    },
+    {
+     "name": "Thyroid function test",
+     "purpose": "Thyroid hormone imbalance could be a primary cause or lead to worsening of symptoms"
+    },
+    {
+     "name": "Brain Natriuretic Peptide",
+     "purpose": "Helps differentiate HF from respiratory disease and useful in monitoring response to therapy"
+    },
+    {
+     "name": "Cardiac enzymes",
+     "purpose": "In suspected cases of myocarditis"
+    },
+    {
+     "name": "Viral Panel",
+     "purpose": "In suspected cases of myocarditis"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "adrenaline",
+     "dose": "0.1",
+     "route": "",
+     "frequency": "sustained periods",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "Preferably adrenaline < 0.1; avoid using very high doses for sustained periods"
+    },
+    {
+     "drug": "dopamine",
+     "dose": "15 mcg/g/min",
+     "route": "",
+     "frequency": "sustained periods",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "Avoid using very high doses for sustained periods"
+    },
+    {
+     "drug": "dobutamine",
+     "dose": "15 mcg/g/min",
+     "route": "",
+     "frequency": "sustained periods",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "Avoid using very high doses for sustained periods"
+    }
+   ],
+   "non_drug_management": [
+    "Fluid restriction in acute HF with lung congestion, peripheral edema despite diuretics and in presence of hyponatremia",
+    "Rest and restriction of activity",
+    "Activity as tolerated for older children with chronic compensated HF",
+    "Correction of Anaemia with hematinics or blood transfusion for severe anemia (Hb < 7gm/dl)",
+    "NG feeds for infants in acute severe HF",
+    "Calorie intake of 120-150kcal/kg with fluid intake of 100 ml/kg/day for infants by thickening of feeds or adding coconut oil/medium chain triglyceride",
+    "Increase protein content of diet while optimizing fat and carbohydrate intake in older children",
+    "Supplement Ca and Vit D3",
+    "Supplementary oxygen when there is respiratory distress, used with caution in L-R shunts and avoided in neonates with duct dependent lesions",
+    "Admit in ward for intermediate-risk patients",
+    "Admit in ICU for high-risk patients with I/V loop diuretic, inotrope/vasodilator, and possible non-invasive PPV"
+   ],
+   "management_steps": [
+    "Correct the underlying cause",
+    "Reduce associated morbidity and mortality",
+    "Improve functional status and quality of life",
+    "Assess for hypotension, tachycardia, and respiratory distress to categorize risk as low, intermediate, or high"
+   ],
+   "red_flags": [
+    "Hypotension",
+    "Tachycardia",
+    "Respiratory Distress"
+   ],
+   "referral_criteria": [
+    "Pediatric heart failure is best managed in consultation with a pediatric cardiologist"
+   ],
+   "complications": [],
+   "follow_up": [
+    "Wean off in 2-3 days if adequate tissue perfusion is achieved"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

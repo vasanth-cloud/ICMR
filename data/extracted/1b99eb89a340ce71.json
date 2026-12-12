@@ -1,0 +1,82 @@
+{
+ "page_id": "1b99eb89a340ce71",
+ "doc_title": "Neonatal Triage",
+ "specialty": "Neonatology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568620_neonatal_emergency_triage.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Neonatal emergency triage, assessment and management",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [
+    "Neonates",
+    "Sick or at-risk neonates"
+   ],
+   "definition": "Standard treatment workflow for the triage, assessment, and rapid management of sick or at-risk neonates presenting to a health facility.",
+   "symptoms": [
+    "Apnea or gasping",
+    "Respiratory distress",
+    "Central cyanosis",
+    "Coma",
+    "Convulsions",
+    "Diarrhoea",
+    "Abdominal distension",
+    "Irritable/Restless",
+    "Refusal to feed",
+    "Bleeding",
+    "Severe pallor"
+   ],
+   "clinical_signs": [
+    "Severe retractions",
+    "Grunt",
+    "RR > 70",
+    "RR > 60",
+    "Oxygen saturation < 91%",
+    "Cold peripheries",
+    "Mottled/grey skin",
+    "CFT > 3 sec",
+    "Weak & fast pulse",
+    "Low BP",
+    "HR > 200/min",
+    "Severe dehydration",
+    "Severe hypothermia (< 32oC)",
+    "Weight < 1800 g or > 3.8 kg",
+    "Severe jaundice (onset < 24 h / palm or sole staining / duration > 2 weeks)",
+    "Major malformation",
+    "Moderate (32-35.9oC) or mild (36-36.4oC) hypothermia"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [
+    "Apnea or gasping",
+    "Severe respiratory distress",
+    "Central cyanosis/oxygen saturation < 91%",
+    "Shock",
+    "HR > 200/min",
+    "Coma or convulsions",
+    "Severe dehydration",
+    "Severe Hypothermia (< 32oC)"
+   ],
+   "referral_criteria": [
+    "Escalate to specific management workflows or refer as per specific STWs (Feeds & Fluids, Sepsis, Thermal care, Hypoglycemia, Jaundice, Seizures)"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [
+    "Keep a high threshold for invasive identification and prompt treatment of emergency and priority signs"
+   ],
+   "dos_and_donts": [
+    "Place under radiant warmer",
+    "Attach temperature probe and pulse oximeter",
+    "Assess for emergency signs using TABCD"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "page_id": "58a5f3685e56b346",
+ "doc_title": "Interventional Radiology (All)",
+ "specialty": "Interventional Radiology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726644010_8_interventional_radiology_all.pdf",
+ "page_no": 2,
+ "conditions": [
+  {
+   "name": "Haemoptysis",
+   "icd10": "R04.2",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Haemoptysis refers to the expectoration of blood, originating from the lower respiratory tract",
+   "symptoms": [
+    "Expectoration of blood originating from the lower respiratory tract"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Tubercular Pneumonia",
+    "Lung abscess",
+    "Mycetoma (fungus ball)",
+    "Bronchiectasis",
+    "Neoplasm",
+    "Arteriovenous malformation",
+    "Pulmonary embolism",
+    "Pulmonary artery aneurysm/rupture",
+    "Mitral Stenosis",
+    "Pulmonary Edema",
+    "CHD with MAPCAS",
+    "Systemic coagulopathy or thrombolytic agents"
+   ],
+   "differential_diagnoses": [
+    "Upper Respiratory tract bleeding",
+    "Pseudohaemoptysis",
+    "GIT bleeding"
+   ],
+   "diagnostic_criteria": [],
+   "severity_classification": [
+    "LTH - Life-threatening haemoptysis: > 100 ml in 24 hr, or causes respiratory failure (SpO2 < 60%) necessitating intubation and mechanical ventilation, or causes haemodynamic instability",
+    "Non-LTH: Non-life-threatening haemoptysis"
+   ],
+   "investigations": [
+    {
+     "name": "Chest X-ray",
+     "purpose": "Initial imaging for non-LTH or LTH evaluation"
+    },
+    {
+     "name": "BG,CM",
+     "purpose": "Laboratory investigation"
+    },
+    {
+     "name": "CBC",
+     "purpose": "Laboratory investigation"
+    },
+    {
+     "name": "PT-INR",
+     "purpose": "Laboratory investigation"
+    },
+    {
+     "name": "viral markers",
+     "purpose": "Laboratory investigation"
+    },
+    {
+     "name": "KFT",
+     "purpose": "Laboratory investigation"
+    },
+    {
+     "name": "CTA AORTA +/- CTPA",
+     "purpose": "Vascular and pulmonary parenchymal evaluation"
+    },
+    {
+     "name": "ECG",
+     "purpose": "Cardiac evaluation"
+    },
+    {
+     "name": "ECHO",
+     "purpose": "Cardiac evaluation"
+    },
+    {
+     "name": "HRCT/CTA/CECT",
+     "purpose": "Further evaluation of parenchymal disease or mass lesion"
+    },
+    {
+     "name": "Sputum C/S",
+     "purpose": "For infiltrates"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "tranexamic acid",
+     "dose": "1gm f/b 0.5 gm",
+     "route": "nebulized",
+     "frequency": "Q8H",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Life-threatening haemoptysis management",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Resuscitation addressing Airway, Breathing, Circulation",
+    "Bad lung down (dependent position-decubitus)",
+    "Correct coagulopathy and reverse anticoagulation",
+    "Bronchoscopy for lateralization of bleeding, clot extraction, and balloon tamponade",
+    "Bronchial artery embolization (BAE) by PVA, Embospheres, Glue",
+    "PA/PAVM embolization",
+    "DSA/CT guided glue embolization for peripheral PA aneurysm",
+    "PAVM Coil/Plug Embo of feeders",
+    "MAPCAS embolization",
+    "Surgery including Lobectomy, Pneumonectomy, Cavernostomy, Resection and cavernostomy"
+   ],
+   "management_steps": [
+    "Rule out other sources of bleeding such as upper respiratory tract or gastrointestinal tract.",
+    "Perform history and clinical examination to classify into LTH or Non-LTH.",
+    "For LTH, perform resuscitation and refer to nearest centre having facility of ICU, CT Scan, IR services.",
+    "Consider intubation in case of ineffective cough, worsening hypoxemia, or presence of red flag sign.",
+    "Perform CTA Aorta +/- CTPA to guide specific interventional radiology or surgical management."
+   ],
+   "red_flags": [
+    "PR > 120/min",
+    "Systolic BP < 100 Mm Hg",
+    "Tachypnoea",
+    "SpO2 < 90%",
+    "Deterioration of sensorium"
+   ],
+   "referral_criteria": [
+    "Refer to nearest centre having facility of ICU, CT Scan, IR services for LTH"
+   ],
+   "complications": [
+    "Asphyxiation",
+    "Respiratory failure",
+    "Haemodynamic instability"
+   ],
+   "follow_up": [
+    "Repeat CXR at 8 weeks for non-resolution of infiltrates"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

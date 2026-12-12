@@ -1,0 +1,231 @@
+{
+ "page_id": "2b8995569331e7e6",
+ "doc_title": "Diarrhea",
+ "specialty": "Paediatrics",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_diarrhea.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Acute Diarrhea",
+   "icd10": "R19.7",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Greater than 3 loose or watery stools per day lasting less than 14 days",
+   "symptoms": [
+    "Loose or watery stools",
+    "Vomiting",
+    "Fever",
+    "Cough",
+    "Blood in stool"
+   ],
+   "clinical_signs": [
+    "Sunken eyes",
+    "Restless",
+    "Irritable",
+    "Lethargy",
+    "Unconscious",
+    "Drinks eagerly",
+    "Not able to drink",
+    "Drinking poorly"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "electrolytes",
+     "purpose": "Some dehydration and severe dehydration"
+    },
+    {
+     "name": "CBC",
+     "purpose": "Severe dehydration"
+    },
+    {
+     "name": "Renal Function Tests",
+     "purpose": "Severe dehydration"
+    },
+    {
+     "name": "VBG",
+     "purpose": "Severe dehydration"
+    },
+    {
+     "name": "stool for hanging drop",
+     "purpose": "In suspected cholera cases"
+    },
+    {
+     "name": "stool culture",
+     "purpose": "In suspected cholera cases and dysentery with no response to antibiotic in 2 days"
+    },
+    {
+     "name": "stool routine for trophozoites of Amoeba",
+     "purpose": "Dysentery with no response to antibiotic in 2 days"
+    },
+    {
+     "name": "stool routine microscopy",
+     "purpose": "Persistent diarrhea"
+    },
+    {
+     "name": "urine routine microscopy",
+     "purpose": "Persistent diarrhea"
+    },
+    {
+     "name": "urine culture",
+     "purpose": "Persistent diarrhea"
+    },
+    {
+     "name": "sepsis screen",
+     "purpose": "Persistent diarrhea"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Zinc sulphate",
+     "dose": "10 mg/day",
+     "route": "",
+     "frequency": "",
+     "duration": "2 weeks",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "2-6 months",
+     "notes": "Zinc supplement"
+    },
+    {
+     "drug": "Zinc sulphate",
+     "dose": "20 mg/day",
+     "route": "",
+     "frequency": "",
+     "duration": "2 weeks",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": ">6 months",
+     "notes": "Zinc supplement"
+    },
+    {
+     "drug": "Ciprofloxacin",
+     "dose": "15 mg/kg",
+     "route": "",
+     "frequency": "twice a day",
+     "duration": "3 days",
+     "line_of_therapy": "",
+     "indication": "Dysentery",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Cefixime",
+     "dose": "10 mg/kg/d",
+     "route": "",
+     "frequency": "2 div doses",
+     "duration": "3 - 5 days",
+     "line_of_therapy": "",
+     "indication": "Dysentery with no improvement on ciprofloxacin",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Metronidazole",
+     "dose": "10 mg/kg/dose",
+     "route": "",
+     "frequency": "8 hourly",
+     "duration": "7 days",
+     "line_of_therapy": "",
+     "indication": "Dysentery if stool routine positive for Ameobiasis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Doxycycline",
+     "dose": "300 mg",
+     "route": "",
+     "frequency": "",
+     "duration": "single dose",
+     "line_of_therapy": "",
+     "indication": "If prevalence of cholera",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Tetracycline",
+     "dose": "12.5 mg/kg",
+     "route": "",
+     "frequency": "4 times a day",
+     "duration": "3 days",
+     "line_of_therapy": "",
+     "indication": "If prevalence of cholera",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Erythromycin",
+     "dose": "12.5 mg/kg",
+     "route": "",
+     "frequency": "4 times a day",
+     "duration": "3 days",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "young children",
+     "notes": "If prevalence of cholera"
+    },
+    {
+     "drug": "Ondansetron",
+     "dose": "0.15 mg/kg/dose",
+     "route": "IV/oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Associated vomitings in severe dehydration",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Metronidazole",
+     "dose": "5 mg/kg/dose",
+     "route": "",
+     "frequency": "8 hourly",
+     "duration": "5 - 7 days",
+     "line_of_therapy": "",
+     "indication": "Persistent diarrhea if stool suggestive of cyst/ Trophozoite of Giardia",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Give extra fluids until diarrhea stops",
+    "Use WHO ORS after each loose stool",
+    "Homemade fluids such as salted rice water, salted yogurt drink, vegetable or chicken soup with salt and clean water, unsweetened fresh fruit juice and coconut water",
+    "Continue more frequent breast feeding than usual for breastfed infants",
+    "Continue usual milk feed/formula at least once in 3 hours for non-breastfed infants",
+    "Give age appropriate foods to >6 months old based on pre-illness feeding pattern",
+    "Manage some dehydration in clinic/daycare facility with recommended amount of ORS (75ml/kg) over 4 hour period",
+    "Start IV fluid immediately in severe dehydration using Ringer lactate solution or Normal saline",
+    "Nutritional management for persistent diarrhea with small frequent meals at least 6 times a day"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Passing many watery stools",
+    "Repeated vomitings",
+    "Very thirsty",
+    "Eating or drinking poorly",
+    "Develops fever",
+    "Blood in stools"
+   ],
+   "referral_criteria": [
+    "Severe malnutrition or HIV",
+    "Severe dehydration",
+    "Hypernatremic (Na >145 mmol/L) or hyponatremic dehydration (Na <135 mmol/L)",
+    "Dysentery with age <1 yr, measles in past 6 weeks, dehydration, or sick",
+    "Dysentery with no improvement on antibiotics",
+    "Persistent diarrhea with dehydration",
+    "Persistent diarrhea with serious systemic infection such as pneumonia, sepsis, infants <4 months of age, or when there is no improvement with treatment over 5 days"
+   ],
+   "complications": [],
+   "follow_up": [
+    "Follow up in 5 days if no improvement",
+    "Reassess after 2 days for dysentery"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

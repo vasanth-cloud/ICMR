@@ -1,0 +1,191 @@
+{
+ "page_id": "a1c420bfc5e778b0",
+ "doc_title": "Child and Adolescent Behavioral Disorders",
+ "specialty": "Psychiatry",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952332_psychiatry_child_behavioral_disorder.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Child and Adolescent Behavioral Disorders",
+   "icd10": "F90-98",
+   "synonyms": [
+    "Childhood Behavioral Disorders"
+   ],
+   "patient_groups": [
+    "Children",
+    "Adolescents"
+   ],
+   "definition": "Behavioral disorders encompassing Oppositional Defiant Disorder (ODD), Conduct Disorder (CD), and Attention Deficit Hyperactivity Disorder (ADHD) characterized by poor or erratic school performance and behavioral complaints.",
+   "symptoms": [
+    "Doesn't obey or listen",
+    "Back-answers",
+    "Rude behaviors",
+    "Demanding, stubborn, throws tantrums when demands are not met",
+    "Aggressive - angry, abusive, fights, hits or hurts people, bullies other children, damages articles",
+    "Stealing, lying, threatening or misbehaving with people",
+    "Truant (keeps away from school without parents' knowledge)",
+    "Runs away from home",
+    "Bad company",
+    "Cruelty to animals",
+    "Restless, always on the move / running, can't sit in a place, talkative",
+    "Can't focus attention on a task, poor concentration, gets easily distracted, disorganized, does not complete school work",
+    "Too mischievous, can't be left alone, troubles people or damages things, or gets injured",
+    "Impatient, always in a hurry, can't wait for his turn, does not care for danger, acts without thinking"
+   ],
+   "clinical_signs": [
+    "Features of ADHD (restless, fidgety, easily distracted, attention keeps shifting)"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [
+    "Bipolar affective disorder",
+    "Hypomanic or manic episode"
+   ],
+   "diagnostic_criteria": [
+    "Symptoms are present and persistent over several months",
+    "Attempt further classification into ADHD, ODD and CD"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Clinical evaluation using Rutter's multi-axial system",
+     "purpose": "Review and reassess diagnosis at secondary care level"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "risperidone",
+     "dose": "0.25 mg",
+     "route": "oral",
+     "frequency": "single daily morning dose",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Severe and persistant aggression",
+     "patient_group": "",
+     "notes": "Starting dose-0.25 mg, single daily morning dose after breakfast. Based on response, increase by 0.25 mg weekly up to 1 mg single daily dose. Not to exceed 1 mg/day. Monitor adverse effects: weight gain, extra-pyramidal symptoms (EPS)"
+    },
+    {
+     "drug": "trihexyphenidyl",
+     "dose": "1 mg",
+     "route": "oral",
+     "frequency": "OD morning",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Extra-pyramidal symptoms (EPS) due to risperidone",
+     "patient_group": "",
+     "notes": "Add if EPS occur"
+    },
+    {
+     "drug": "clonidine",
+     "dose": "25 Ε̇g",
+     "route": "oral",
+     "frequency": "single daily dose",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Severe hyperactivity and impulsivity",
+     "patient_group": "",
+     "notes": "Starting dose-25 Ε̇g single daily dose before sleep, increase by 25 Ε̇g weekly up to 100 Ε̇g per day in 2-3 divided doses. Monitor BP and drowsiness. Advise against sudden discontinuation"
+    },
+    {
+     "drug": "methylphenidate",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Moderate / severe ADHD under expert supervision",
+     "patient_group": "",
+     "notes": "Trial of Methylphenidate in moderate / severe ADHD under expert supervision at secondary care"
+    },
+    {
+     "drug": "risperidone",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Older children / adolescents with severe aggression / impulsivity at secondary care",
+     "patient_group": "",
+     "notes": "Pharmacological management of older children / adolescents with severe aggression / impulsivity with Risperidone and/or Lithium"
+    },
+    {
+     "drug": "lithium",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Older children / adolescents with severe aggression / impulsivity at secondary care",
+     "patient_group": "",
+     "notes": "Pharmacological management of older children / adolescents with severe aggression / impulsivity with Risperidone and/or Lithium"
+    },
+    {
+     "drug": "atomoxetine",
+     "dose": "10 mg",
+     "route": "oral",
+     "frequency": "single daily morning dose",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Failed trial of Clonidine/ Moderate ADHD",
+     "patient_group": "",
+     "notes": "Starting dose-10 mg single daily morning dose after breakfast. Increase up to 1mg/ kg/day under close supervision. Monitor adverse effects and response"
+    }
+   ],
+   "non_drug_management": [
+    "Psychoeducation for parents",
+    "Parent management training",
+    "Anger management",
+    "Stop-think-act or halt and proceed technique for children with ADHD",
+    "Feedback to school regarding child's condition",
+    "Extra coaching for learning problems",
+    "Analyse the problem behaviors and understand patterns",
+    "Engage with child in mutually enjoyable, pleasurable activities",
+    "Set clear do's and don'ts and use star-charting (contingency management) and rewards",
+    "Develop clear daily routines and supervise activities in children with ADHD",
+    "Limit screen time/ monitor use of electronic devices",
+    "Systematic parent management training / behavioral management and individual therapy",
+    "Family therapy for dysfunctional / discordant families"
+   ],
+   "management_steps": [
+    "Conduct comprehensive assessment with history from multiple sources including parent interview, family situation, schooling, and child interview.",
+    "Provide psychoeducation explaining the child's behaviors are not intentional and have multifactorial causes.",
+    "Work with family using parent management training and anger management strategies.",
+    "Work with the child using anger management and stop-think-act techniques.",
+    "Work with the school to provide extra attention, help, and support.",
+    "Initiate pharmacological interventions for severe symptoms such as aggression, hyperactivity, or impulsivity, avoiding medication before 5 years of age.",
+    "Refer for secondary or tertiary care if there is severe, complicated presentation, lack of response to treatment, severe aggression, highly dysfunctional family, or alcohol and substance abuse."
+   ],
+   "red_flags": [
+    "Abrupt onset",
+    "Recent onset (few weeks to few months)",
+    "Sudden increase in severity"
+   ],
+   "referral_criteria": [
+    "Severe, complicated presentation",
+    "Lack of response to treatment",
+    "Severe aggression",
+    "Highly dysfunctional family",
+    "Alcohol and substance abuse",
+    "Response negative after 4 weeks trial of risperidone"
+   ],
+   "complications": [
+    "Weight gain",
+    "Extra-pyramidal symptoms (EPS)"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Consistency in enforcing rules",
+    "Catch the child being good and praise",
+    "Ignore negative behaviours",
+    "Child can be put in a boring place till he/she becomes quiet for a few minutes (time-out)",
+    "Encourage age appropriate responsibilities",
+    "Bribe",
+    "False promises and threats",
+    "Harsh punishments",
+    "Excessive criticism and blaming especially in front of others",
+    "Unfair comparison",
+    "Yielding to unreasonable demands"
+   ]
+  }
+ ]
+}

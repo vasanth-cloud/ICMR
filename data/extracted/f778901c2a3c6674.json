@@ -1,0 +1,118 @@
+{
+ "page_id": "f778901c2a3c6674",
+ "doc_title": "Glomerular Diseases",
+ "specialty": "Nephrology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807344_glomerulardiseases-updated.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Nephrotic Syndrome",
+   "icd10": "N005.9",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Inflammatory or other disorders of the kidney filtering units causing proteinuria, hypoalbuminemia, hyperlipidemia, and edema.",
+   "symptoms": [
+    "Edema",
+    "Frothy urine"
+   ],
+   "clinical_signs": [
+    "Hypoalbuminemia",
+    "Hyperlipidemia",
+    "Proteinuria (Nephrotic Range)"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Adults: >3.5 g/1.73 m2/day or spot urine PCR >3 g/g",
+    "Children: > 1000 mg/m2 per day or spot urine PCR >2 g/g"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Urine Microscopy",
+     "purpose": "Evaluate urine findings"
+    },
+    {
+     "name": "Proteinuria quantification",
+     "purpose": "Assess protein loss"
+    },
+    {
+     "name": "Serum albumin",
+     "purpose": "Check albumin levels"
+    },
+    {
+     "name": "Lipid profile",
+     "purpose": "Check lipid levels"
+    },
+    {
+     "name": "ANA, anti-dsDNA, C3, C4",
+     "purpose": "Immunological evaluation"
+    },
+    {
+     "name": "Anti-PLA2R",
+     "purpose": "Etiology evaluation"
+    },
+    {
+     "name": "Hepatitis B/C, HIV",
+     "purpose": "Screening for infections"
+    },
+    {
+     "name": "Myeloma profile (SPEP, serum free light chain assay)",
+     "purpose": "Rule out myeloma"
+    },
+    {
+     "name": "Blood Sugar F/PP",
+     "purpose": "Check glycemic status"
+    },
+    {
+     "name": "Kidney Biopsy",
+     "purpose": "As per indication"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "prednisolone",
+     "dose": "2 mg/kg/day (max 60 mg) x 6 weeks -> 1.5 mg/kg (max 40 mg) on alternate days x 6 weeks",
+     "route": "oral",
+     "frequency": "daily then alternate days",
+     "duration": "12 weeks",
+     "line_of_therapy": "first-line",
+     "indication": "Children with Nephrotic Syndrome",
+     "patient_group": "children",
+     "notes": "Steroid Protocol: To be done by specialised team"
+    }
+   ],
+   "non_drug_management": [
+    "Salt restriction",
+    "Loop diuretics for edema (monitor Na+/K+; consider loop + thiazide for resistant edema; aim for 0.5-1 kg/day weight loss in adults)",
+    "ACEi/ARB for proteinuria reduction",
+    "Statins for dyslipidemia",
+    "Thromboprophylaxis if albumin <2.5 g/dL"
+   ],
+   "management_steps": [
+    "Screen for TB before steroid initiation (Mantoux, CXR) in children.",
+    "Avoid live vaccines during and 3 months after steroids in children."
+   ],
+   "red_flags": [
+    "Suspected peritonitis in nephrotic syndrome"
+   ],
+   "referral_criteria": [
+    "Refer to nephrologist if unresponsive or atypical",
+    "Immediate - Same Day referral for red flag signs"
+   ],
+   "complications": [
+    "Malnutrition",
+    "Hypovolemia",
+    "AKI",
+    "Thromboembolism",
+    "Infections"
+   ],
+   "follow_up": [
+    "Regular growth and BP monitoring in children",
+    "Look for proteinuria during intercurrent illness"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

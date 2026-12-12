@@ -1,0 +1,268 @@
+{
+ "page_id": "82c89187edd5d65c",
+ "doc_title": "Liver failure",
+ "specialty": "Gastroenterology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567562_liver_failure.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Liver failure",
+   "icd10": "K72.90",
+   "synonyms": [
+    "Acute Liver Failure",
+    "Acute on Chronic Liver Failure"
+   ],
+   "patient_groups": [
+    "Adults",
+    "Children"
+   ],
+   "definition": "Liver failure encompassing acute liver failure (ALF) and acute-on-chronic liver failure (ACLF).",
+   "symptoms": [
+    "Jaundice < 4 weeks",
+    "Encephalopathy",
+    "Fever is a predominant symptom",
+    "Rash",
+    "Renal dysfunction"
+   ],
+   "clinical_signs": [
+    "Coagulopathy [INR >=1.5]",
+    "Ascites",
+    "Splenomegaly",
+    "Anemia",
+    "Thrombocytopenia",
+    "Subconjunctival haemorrhage"
+   ],
+   "risk_factors": [
+    "Viral hepatitis",
+    "Drug induced hepatitis (e.g. ATT)",
+    "Acute Fatty Liver of Pregnancy /HELLP syndrome",
+    "Poisoning",
+    "Malaria",
+    "Leptospirosis",
+    "Typhoid",
+    "Rickettsial disease",
+    "Alcohol",
+    "Hepatitis B or C",
+    "Non-alcoholic fatty liver disease",
+    "Autoimmune liver disease",
+    "Wilson's disease"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Acute liver injury without underlying liver disease, jaundice < 4 weeks, encephalopathy, coagulopathy [INR >=1.5], no evidence of prior chronic liver disease for ALF",
+    "Underlying liver disease, acute precipitating event, jaundice (Bilirubin >= 5mg/dL) and coagulopathy (INR >= 1.5), ascites/ hepatic encephalopathy within 4 weeks of onset of jaundice; other organ failure for ACLF"
+   ],
+   "severity_classification": [
+    "Grade 3-4 coma / encephalopathy",
+    "Additional organ failure indicates severe disease in ACLF"
+   ],
+   "investigations": [
+    {
+     "name": "Hemoglobin, Leucocyte count (Total and Differential), Platelet count, Prothrombin time- INR",
+     "purpose": "Essential baseline laboratory investigation"
+    },
+    {
+     "name": "Blood Sugar",
+     "purpose": "Essential baseline laboratory investigation"
+    },
+    {
+     "name": "Liver function test, Blood Urea, Serum Creatinine, Sodium/Potassium",
+     "purpose": "Essential baseline laboratory investigation"
+    },
+    {
+     "name": "Ascitic fluid analysis & culture",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Ultrasound abdomen",
+     "purpose": "Essential imaging"
+    },
+    {
+     "name": "Arterial blood gas and pH",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "Blood NH3 levels",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "UGIE in ACLF",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "Serology: HBsAg, IgG Anti HBC, IgM anti-HAV, IgM anti HEV and anti HCV antibodies",
+     "purpose": "Primary liver disease diagnostic investigation"
+    },
+    {
+     "name": "Work up for Malaria/ Typhoid/ Leptospira/Rickettsial infection",
+     "purpose": "Systemic infection diagnostic investigation in acute febrile illness"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Pantoprazole",
+     "dose": "40 mg",
+     "route": "IV",
+     "frequency": "once a day",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Stress ulcer prophylaxis",
+     "patient_group": "",
+     "notes": "Primary treatment"
+    },
+    {
+     "drug": "mannitol",
+     "dose": "20%, 100ml",
+     "route": "IV",
+     "frequency": "SOS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Cerebral edema/grade 3-4 coma provided there is no renal failure in ALF",
+     "patient_group": "",
+     "notes": "Primary treatment"
+    },
+    {
+     "drug": "N-Acetylcysteine",
+     "dose": "150mg/kg",
+     "route": "IV",
+     "frequency": "over 1 hour",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Drug induced ALF (Loading: 150 mg/kg over 1 hour, 50 mg/kg over 4 hours; Maintenance: 100 mg/kg over 16 hours every day)",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Tenofovir",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "If hepatitis B",
+     "patient_group": "",
+     "notes": "Management at higher centre"
+    },
+    {
+     "drug": "Entecavir",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "If hepatitis B",
+     "patient_group": "",
+     "notes": "Management at higher centre"
+    },
+    {
+     "drug": "Noradrenaline",
+     "dose": "",
+     "route": "IV",
+     "frequency": "infusion",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Hypotension if no response to fluid resuscitation",
+     "patient_group": "",
+     "notes": "Treatment at higher centre"
+    },
+    {
+     "drug": "Terlipressin",
+     "dose": "1mg",
+     "route": "IV",
+     "frequency": "6 hourly",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "In ACLF for suspected hepatorenal syndrome and not acute tubular necrosis",
+     "patient_group": "",
+     "notes": "Plus 20-40g albumin (20%) over 6-12 hours for volume expansion"
+    },
+    {
+     "drug": "albumin",
+     "dose": "20-40g",
+     "route": "IV",
+     "frequency": "",
+     "duration": "6-12 hours",
+     "line_of_therapy": "",
+     "indication": "For volume expansion in suspected hepatorenal syndrome and to prevent hepatorenal syndrome",
+     "patient_group": "",
+     "notes": "Used with terlipressin or in sepsis"
+    },
+    {
+     "drug": "Ceftriaxone",
+     "dose": "1g",
+     "route": "IV",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "For SBP",
+     "patient_group": "",
+     "notes": "May be tried"
+    },
+    {
+     "drug": "Lactulose",
+     "dose": "20-30ml",
+     "route": "oral",
+     "frequency": "6 hourly",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "For ACLF encephalopathy",
+     "patient_group": "",
+     "notes": "Syrup, titrate dose to produce 3-4 stools/day"
+    },
+    {
+     "drug": "Rifaximin",
+     "dose": "400mg",
+     "route": "oral",
+     "frequency": "TDS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "For ACLF encephalopathy",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Normal saline/Ringer’s lactate I.V. fluids (Add 50% dextrose if blood sugar low)",
+    "O2 supplementation if required",
+    "Secure airway by tracheal intubation if grade 3-4 coma",
+    "Fluid resuscitation 20ml/kg over 2 hours for hypotension",
+    "Maintenance fluid guided by hydration status and urine output",
+    "O2 inhalation for respiratory failure",
+    "Nebulization if bronchoconstriction",
+    "May require ventilation",
+    "Maintain fluid and electrolyte balance in acute renal failure",
+    "Prompt delivery for Acute Fatty Liver of Pregnancy/HELLP",
+    "May require dialysis",
+    "Usual care for comatosed patient",
+    "Admission in intensive care"
+   ],
+   "management_steps": [
+    "Provide primary treatment and stabilization including IV fluids, O2, airway security if grade 3-4 coma, and specific antidotes/drugs.",
+    "Transfer to higher centre for intensive care admission and supportive treatment.",
+    "Manage organ failures (hypotension, respiratory failure, acute renal failure, sepsis, encephalopathy) at higher centre."
+   ],
+   "red_flags": [
+    "No improvement or worsening despite therapy"
+   ],
+   "referral_criteria": [
+    "Urgent referral to a higher centre after initial stabilization of patient or if no improvement or worsening despite therapy"
+   ],
+   "complications": [
+    "Cerebral edema",
+    "Hypotension",
+    "Respiratory failure",
+    "Acute renal failure",
+    "Sepsis",
+    "Hepatorenal syndrome"
+   ],
+   "follow_up": [
+    "Re-investigate to diagnose acute and chronic liver injury"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "No role of prophylactic Fresh Frozen Plasma(FFP) for coagulopathy",
+    "Stop diuretics, No NSAIDs in acute renal failure"
+   ]
+  }
+ ]
+}

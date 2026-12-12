@@ -1,0 +1,99 @@
+{
+ "page_id": "da5e39094db02b48",
+ "doc_title": "Interventional Radiology (All)",
+ "specialty": "Interventional Radiology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726644010_8_interventional_radiology_all.pdf",
+ "page_no": 3,
+ "conditions": [
+  {
+   "name": "Hemoptysis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Recruitment of non-bronchial systemic collaterals",
+    "Diabetes",
+    "Presence of an aspergilloma",
+    "Feeding vessels from internal mammary artery",
+    "Multidrug-resistant tuberculosis",
+    "Co-existent pulmonary interstitial lung disease",
+    "Patients with malignant diseases",
+    "Unstable haemodynamics and prolonged coagulation"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Pre op CTA/Flush DTA and B/L SCA Aortogram",
+     "purpose": "Pre-procedure planning"
+    },
+    {
+     "name": "Hb",
+     "purpose": "Follow up"
+    },
+    {
+     "name": "Chest Xray",
+     "purpose": "Follow up"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "NSAIDs",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Pain management after BAE",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Narcotics",
+     "dose": "",
+     "route": "intravenous",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Pain management if required after BAE",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Bronchial artery embolization (BAE)",
+    "Repeat Embolization if recurrence occurs"
+   ],
+   "management_steps": [
+    "Pre op CTA/Flush DTA and B/L SCA Aortogram",
+    "Locate Hypertrophied BAs, search and hook with diagnostic cobra/simmons catheter",
+    "Selective hand-injection angiogram verification of absence of any branches supplying to critical structures",
+    "Advance coaxial microcatheter in target vessel distally and access flow dynamics by angiogram through 2CC luer lock syringe",
+    "Embolization by pulsatile injection through 1 cc syringe under active fluoroscopy",
+    "When resistance/reflux develops, new manual contrast angiogram to be done after flushing residual embolic materials",
+    "Locate other BAs and NBSAs and embolise all pathological arteries"
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [
+    "Post embolization syndrome",
+    "Spinal cord Infarction",
+    "Bronchial infarction",
+    "Stroke"
+   ],
+   "follow_up": [
+    "After 1 week; 1, 3, 6, and 12months post-BAE and yearly thereafter",
+    "Hb",
+    "Chest Xray"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "Careful to exclude branches supplying the heart, spinal cord or brain arising from bronchial, intercostal or other non-bronchial vessels"
+   ]
+  }
+ ]
+}

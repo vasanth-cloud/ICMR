@@ -1,0 +1,208 @@
+{
+ "page_id": "c6d18e72607fe82d",
+ "doc_title": "Glaucoma",
+ "specialty": "Ophthalmology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569102_glaucoma.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Glaucoma",
+   "icd10": "H40.9",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Unilateral intermittent headache",
+    "Blurring of vision",
+    "Eye pain",
+    "Coloured haloes"
+   ],
+   "clinical_signs": [
+    "Abnormalities of optic nerve head(Cup to disc ratio > 0.7; asymmetry > 0.2)",
+    "IOP > 20mmHg",
+    "Visual field defects",
+    "Shallow anterior chamber",
+    "Iris changes (Iris atrophy and sphincter pupil atrophy)"
+   ],
+   "risk_factors": [
+    "Family history of Glaucoma",
+    "Age >= 40 years",
+    "Systemic Hypertension",
+    "Cardiovascular diseases",
+    "Transient ischemic attacks",
+    "DM",
+    "Systemic and ocular medications used",
+    "OTC medication especially steroid for allergy",
+    "Ocular trauma"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Cupping > 0.7",
+    "Asymmetry > 0.2",
+    "Notch",
+    "Shallow AC",
+    "IOP 14-18 mmHg",
+    "IOP > 20 mmHg"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Slit lamp biomicroscopy",
+     "purpose": "Essential examination"
+    },
+    {
+     "name": "AC Depth",
+     "purpose": "Essential examination"
+    },
+    {
+     "name": "Gonioscopy",
+     "purpose": "Essential examination"
+    },
+    {
+     "name": "Pupillary reflex",
+     "purpose": "Essential examination"
+    },
+    {
+     "name": "Estimation of IOP",
+     "purpose": "Essential examination (3 measurements)"
+    },
+    {
+     "name": "Visual field assessment",
+     "purpose": "Essential examination"
+    },
+    {
+     "name": "Diurnal variation",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "Central Corneal thickness",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "UBM",
+     "purpose": "Optional investigation for RNFL thickness"
+    },
+    {
+     "name": "OCT",
+     "purpose": "Optional investigation for RNFL thickness"
+    },
+    {
+     "name": "HRT",
+     "purpose": "Optional investigation for RNFL thickness"
+    },
+    {
+     "name": "GCC",
+     "purpose": "Optional investigation for RNFL thickness"
+    },
+    {
+     "name": "Perimetry",
+     "purpose": "Determine Target IOP"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "acetazolamide",
+     "dose": "250 mg",
+     "route": "",
+     "frequency": "TDS only x3 days",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "IOP > 30mmHg",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "brimonidine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "IOP > 30mmHg review 10 days add if required",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "acetazolamide",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Acute angle closure attack",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "mannitol",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Acute angle closure attack",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "pilocarpine",
+     "dose": "2 percent",
+     "route": "",
+     "frequency": "TDS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Acute angle closure attack if confirmed narrow angle before yag PI",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "antibiotics",
+     "dose": "",
+     "route": "",
+     "frequency": "QID",
+     "duration": "1-3 days",
+     "line_of_therapy": "",
+     "indication": "Pre-op topical broad spectrum for surgery",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Yag PI",
+    "Trabeculectomy",
+    "Tube shunts"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Acute angle closure attack",
+    "IOP > 30",
+    "Loss of pupillary reflex with visual impairment",
+    "Single eyed patient with glaucoma"
+   ],
+   "referral_criteria": [
+    "Referral to Ophthalmologist as soon as possible if IOP > 21, shallow anterior chamber or cup-disc ratio > 0.7",
+    "Trabeculectomy or referral to higher center if target IOP not achievable"
+   ],
+   "complications": [],
+   "follow_up": [
+    "Review 2 weeks / switch to another drug if nonresponder for IOP < 25 mmHg",
+    "Review after every 4 mths if target IOP achieved for IOP < 25 mmHg",
+    "Review 10 days + another drug if required for IOP 25-30 mmHg",
+    "Review after every 3 mths if target IOP achieved for IOP 25-30 mmHg",
+    "Review 10 days add brimonidine if required for IOP > 30 mmHg",
+    "Review after every 3 mths if target IOP achieved for IOP > 30 mmHg",
+    "Follow up is mandatory and will remain, regardless"
+   ],
+   "prevention": [
+    "Everybody >= 40 years age to be screened",
+    "Everybody with a family history of Glaucoma to be screened"
+   ],
+   "dos_and_donts": [
+    "Punctal Occlusion",
+    "Not to squeeze eyes after instillation",
+    "1 drop in conjunctival sac",
+    "Keep a high threshold for invasive procedures"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "page_id": "38ec5ab6f28fb512",
+ "doc_title": "1733131852_stw_vol_4_2024",
+ "specialty": "STWs Volume IV",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1733131852_stw_vol_4_2024.pdf",
+ "page_no": 43,
+ "conditions": [
+  {
+   "name": "Critical Heart Disease in the Newborn",
+   "icd10": "P09.5",
+   "synonyms": [],
+   "patient_groups": [
+    "Newborns"
+   ],
+   "definition": "Congenital heart disease presenting in the neonatal period requiring prompt recognition, screening, and management.",
+   "symptoms": [
+    "Decreased activity and poor feeding",
+    "Bluish discolouration of fingers and tongue",
+    "Respiratory distress",
+    "Cyanosis"
+   ],
+   "clinical_signs": [
+    "Tachypnoea",
+    "Chest indrawing",
+    "Grunting",
+    "Use of accessory muscles",
+    "Respiratory rate more than 60 per minute",
+    "Tachycardia or bradycardia",
+    "Peripheries cold and clammy",
+    "CRT > 3 seconds",
+    "Core-peripheral temperature difference more than 2 degrees",
+    "Tender hepatomegaly"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Pulse oximetry",
+     "purpose": "Universal screening on right arm and 1 foot around 24 hours of age"
+    },
+    {
+     "name": "Chest X-ray",
+     "purpose": "To identify whiteout lung, ground glass appearance, or pulmonary venous hypertension"
+    },
+    {
+     "name": "Sepsis Screen",
+     "purpose": "To rule out septic shock"
+    },
+    {
+     "name": "Echocardiography",
+     "purpose": "Early paediatric cardiology consultation and definitive diagnosis"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "prostaglandin E1",
+     "dose": "",
+     "route": "intravenous",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Duct dependent pulmonary circulation or duct dependent systemic circulation / shock with feeble femoral pulses",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Intravenous/Intraosseous access and fluid resuscitation 10 ml per kg of isotonic fluid (max 40 ml per kg until perfusion improves or hepatomegaly develops)",
+    "Manage hypothermia",
+    "Manage hypoglycemia",
+    "Manage hypocalcemia",
+    "Appropriate antibiotic administration",
+    "Monitoring to assess response",
+    "Manage shock as per Neonatal shock guidelines",
+    "Iron supplementation"
+   ],
+   "management_steps": [
+    "Perform universal pulse oximetry screening on right arm and 1 foot around 24 hours of age.",
+    "Assess for activity, feeding, cyanosis, respiration, heart rate, perfusion, and heart failure.",
+    "Provide intravenous/intraosseous access and fluid resuscitation for shock.",
+    "Start prostaglandin E1 and refer urgently when duct-dependent circulation or critical CHD is suspected.",
+    "Refer immediately for pediatric cardiology evaluation if critical CHD is suspected."
+   ],
+   "red_flags": [
+    "Pulse oximetry of 89% or less in either right arm or foot",
+    "Pulse oximetry of 94% or less in either right arm or foot",
+    "Difference of 4% or more between right arm and foot",
+    "Core peripheral temperature difference > 3",
+    "Refractory shock"
+   ],
+   "referral_criteria": [
+    "Fail pulse oximetry screening",
+    "Identifiable that femoral pulses are distinctly feeble compared to upper body",
+    "Right arm to foot SpO2 difference more than 3%",
+    "Refractory shock unlikely to be sepsis",
+    "Suspected obstructed TAPVC",
+    "Suspected critical CHD"
+   ],
+   "complications": [],
+   "follow_up": [
+    "Close SpO2 monitoring through first week of life for decrease in SpO2 on ductal closure",
+    "Late discharge once diagnosis confirmed"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "Do not repeat pulse oximetry screening if initial fail criteria are met",
+    "Warm the baby and re-check if extremities are blue to rule out peripheral cyanosis"
+   ]
+  }
+ ]
+}

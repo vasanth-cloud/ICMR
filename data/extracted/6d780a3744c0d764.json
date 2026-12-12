@@ -1,0 +1,243 @@
+{
+ "page_id": "6d780a3744c0d764",
+ "doc_title": "Urticaria",
+ "specialty": "Dermatology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967365_urticaria_and_angioedema.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Urticaria and Angioedema",
+   "icd10": "L50.9",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Urticaria is the sudden appearance of wheals, angioedema, or both.",
+   "symptoms": [
+    "Itching",
+    "Burning sensation",
+    "Pain associated with angioedema"
+   ],
+   "clinical_signs": [
+    "Sharply circumscribed superficial central swelling of variable size and shape surrounded by reflex erythema",
+    "Wheals resolve within 1-24 hours",
+    "Angioedema is a sudden, pronounced, erythematous or skin-colored swelling of lower dermis and subcutis with frequent involvement of mucous membranes",
+    "Angioedema resolution takes up to 72 hours",
+    "Presence of wheals of various sizes and shapes",
+    "Non-scaly lesions showing intense erythema and a trailing clearing region"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [
+    "Insect / Bedbug bites",
+    "Urticarial vasculitis",
+    "Pre bullous phase of bullous pemphigoid",
+    "Maculopapular drug/ viral rash"
+   ],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Skin biopsy",
+     "purpose": "Indicated if other diagnoses are being suspected"
+    },
+    {
+     "name": "C4 and C1 inhibitor quantitation",
+     "purpose": "To detect C1 inhibitor deficiency in suspected hereditary angioedema"
+    },
+    {
+     "name": "Tests for viral, bacterial or parasitic infections",
+     "purpose": "Guided by history and clinical findings"
+    },
+    {
+     "name": "Thyroid function tests and antithyroid peroxidase (TPO) antibodies",
+     "purpose": "Often ordered, but are of limited utility"
+    },
+    {
+     "name": "Autologous serum skin test (ASST)",
+     "purpose": "Often ordered, but are of limited utility"
+    },
+    {
+     "name": "Skin prick / specific IgE test",
+     "purpose": "Often ordered, but are of limited utility"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Cetirizine",
+     "dose": "10 mg",
+     "route": "oral",
+     "frequency": "once daily",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Mainstay of treatment",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Levocetirizine",
+     "dose": "5 mg",
+     "route": "oral",
+     "frequency": "once daily",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Mainstay of treatment",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Loratadine",
+     "dose": "10 mg",
+     "route": "oral",
+     "frequency": "once daily",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Mainstay of treatment",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Fexofenadine",
+     "dose": "180 mg",
+     "route": "oral",
+     "frequency": "once daily",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Mainstay of treatment",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Chlorphenamine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first generation",
+     "indication": "",
+     "patient_group": "",
+     "notes": "Avoided if possible due to risk of sedation and psychomotor impairment"
+    },
+    {
+     "drug": "Hydroxyzine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first generation",
+     "indication": "",
+     "patient_group": "",
+     "notes": "Avoided if possible due to risk of sedation and psychomotor impairment"
+    },
+    {
+     "drug": "Hydrocortisone",
+     "dose": "",
+     "route": "injectable",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Severe urticaria with respiratory distress",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Pheniramine",
+     "dose": "",
+     "route": "injectable",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Severe urticaria with respiratory distress",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Adrenaline",
+     "dose": "0.2 to 0.5 mg",
+     "route": "intramuscular",
+     "frequency": "every 5 to 15 minutes",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Choking/respiratory distress/shock",
+     "patient_group": "children (0.01 mg/kg; maximum dose: 0.3 mg)",
+     "notes": "1:1000 dilution (1 mg in 1 mL)"
+    },
+    {
+     "drug": "Prednisolone",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Angioedema with respiratory or laryngeal symptom / biphasic response",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Cyclosporine A",
+     "dose": "3-5 mg/Kg",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "third-line",
+     "indication": "Secondary or tertiary care level when symptoms persist after 2-4 further weeks of second-line treatment",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Montelukast",
+     "dose": "10 mg HS",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "third-line",
+     "indication": "Secondary or tertiary care level when symptoms persist after 2-4 further weeks of second-line treatment",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Prednisolone",
+     "dose": "0.3-0.5 mg/kg",
+     "route": "",
+     "frequency": "",
+     "duration": "max 10 days",
+     "line_of_therapy": "third-line",
+     "indication": "Short course for uncontrolled disease or with associated respiratory symptoms",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Omalizumab",
+     "dose": "300 mg",
+     "route": "s/c",
+     "frequency": "every 4 weeks",
+     "duration": "",
+     "line_of_therapy": "third-line",
+     "indication": "Tertiary care level added onto second-line",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Maintain airway in severe urticaria with respiratory distress",
+    "Vital stabilization for angioedema with respiratory or laryngeal symptom"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Respiratory distress",
+    "Choking",
+    "Shock",
+    "Laryngeal symptoms",
+    "Long lasting lesions >24-48 hours with bruising"
+   ],
+   "referral_criteria": [
+    "Patients whose urticaria is difficult to control with antihistamines despite fourfold higher dosage",
+    "Patients with polypharmacy",
+    "Unusual urticaria e.g. long lasting lesions >24-48 hours with bruising",
+    "Associated angioedema that is unresponsive or presents with choking/ dyspnoea",
+    "Investigations not available"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

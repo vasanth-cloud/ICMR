@@ -1,0 +1,242 @@
+{
+ "page_id": "4014b2da905146d3",
+ "doc_title": "Hypertension in Adults",
+ "specialty": "Cardiology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1778941063_hypertensioninadults_final.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Hypertension in Adults",
+   "icd10": "BA00",
+   "synonyms": [],
+   "patient_groups": [
+    "Adults"
+   ],
+   "definition": "Systolic BP >=140 AND/OR Diastolic BP >= 90 mmHg on two different clinic visits.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [
+    "High salt intake",
+    "Sedentary behavior",
+    "Tobacco and alcohol consumption",
+    "Obesity"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Systolic BP >=140 AND/OR Diastolic BP >= 90 mmHg on two different clinic visits",
+    "Population screening BP reading may count as the first reading",
+    "If Systolic BP is >=160 AND/OR Diastolic BP >=100 measurement of one clinic visit is sufficient for diagnosing hypertension"
+   ],
+   "severity_classification": [
+    "Normal: Systolic <120 AND Diastolic <80",
+    "Elevated BP: Systolic 120-139 AND/ OR Diastolic 80-89",
+    "Hypertension Grade 1: Systolic 140-159 AND/ OR Diastolic 90-99",
+    "Hypertension Grade 2: Systolic 160-179 AND/ OR Diastolic 100-109",
+    "Hypertension Grade 3: Systolic >= 180 AND/ OR Diastolic >= 110",
+    "Hypertension Urgency: Systolic BP >=180 AND/OR Diastolic BP >=120 with symptoms of target organ damage"
+   ],
+   "investigations": [
+    {
+     "name": "Fasting plasma glucose or HbA1c",
+     "purpose": "Evaluate for diabetes"
+    },
+    {
+     "name": "Serum creatinine",
+     "purpose": "Annual evaluations"
+    },
+    {
+     "name": "Urine (albumin, sugar, creatinine)",
+     "purpose": "Annual evaluations"
+    },
+    {
+     "name": "Lipid profile",
+     "purpose": "Annual evaluations"
+    },
+    {
+     "name": "Fundoscopy",
+     "purpose": "Annual evaluations"
+    },
+    {
+     "name": "ECG",
+     "purpose": "Additional investigations if required"
+    },
+    {
+     "name": "ECHO",
+     "purpose": "Additional investigations if required"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "Amlodipine",
+     "dose": "2.5-10 mg",
+     "route": "",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "CCB for hypertension",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Enalapril",
+     "dose": "5-40 mg",
+     "route": "",
+     "frequency": "OD or BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "ACE inhibitor for hypertension",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Ramipril",
+     "dose": "2.5-10 mg",
+     "route": "",
+     "frequency": "OD or BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "ACE inhibitor for hypertension",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Losartan",
+     "dose": "50-100 mg",
+     "route": "",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "ARB for hypertension",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Olmesartan",
+     "dose": "20-40 mg",
+     "route": "",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "ARB for hypertension",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Telmisartan",
+     "dose": "40-80 mg",
+     "route": "",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "ARB for hypertension",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Chlorthalidone",
+     "dose": "12.5-25 mg",
+     "route": "",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Diuretic for hypertension",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Hydrochlorothiazide",
+     "dose": "12.5 mg",
+     "route": "",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Diuretic for hypertension",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Carvedilol",
+     "dose": "12.5-50 mg",
+     "route": "",
+     "frequency": "OD or BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Beta-blocker for hypertension",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Labetalol",
+     "dose": "100-400 mg",
+     "route": "",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Beta-blocker for hypertension",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Metoprolol",
+     "dose": "50-100 mg",
+     "route": "",
+     "frequency": "OD or BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Beta-blocker for hypertension",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Nebivolol",
+     "dose": "5 mg",
+     "route": "",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Beta-blocker for hypertension",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Spironolactone",
+     "dose": "25 mg",
+     "route": "",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Aldosterone antagonist for hypertension",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Advise all patients against tobacco and alcohol use",
+    "Limit salt intake to <5g/day",
+    "Use healthy oils, eat more fruits/vegetables, prefer fish/omega-3 foods such as nuts and seeds",
+    "Physical Activity: 30 minutes daily",
+    "Weight Management: Keep BMI <23 kg/m2 and waist circumference: <90 cm (men) and <80 cm (women)"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Visual disturbance, dizziness, confusion, headache",
+    "Chest pain",
+    "Breathlessness (worse lying down/leg swelling)",
+    "Sudden weakness, speech/ swallowing difficulty, vision problem"
+   ],
+   "referral_criteria": [
+    "Stabilise ABC and refer to emergency care at higher center for hypertension urgency with target organ damage"
+   ],
+   "complications": [],
+   "follow_up": [
+    "BP to be measured at every clinical visit",
+    "Follow-up within 1 week for hypertension urgency management"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "DO NOT combine two RAAS blockers as it increases the risk of adverse effects, including acute kidney injury (AKI)",
+    "Do NOT use IV medicines for hypertension urgency without acute target-organ damage"
+   ]
+  }
+ ]
+}

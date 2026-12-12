@@ -1,0 +1,94 @@
+{
+ "page_id": "93aa7a2bd5a6df7b",
+ "doc_title": "1733131852_stw_vol_4_2024",
+ "specialty": "STWs Volume IV",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1733131852_stw_vol_4_2024.pdf",
+ "page_no": 31,
+ "conditions": [
+  {
+   "name": "Fracture distal end radius",
+   "icd10": "S62",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Old age",
+    "Osteoporosis",
+    "Female",
+    "Post menopause"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [
+    "Undisplaced",
+    "Displaced",
+    "Simple fracture",
+    "Open fracture",
+    "Intra-articular distal radius fracture",
+    "Extra-articular distal radius fracture"
+   ],
+   "investigations": [
+    {
+     "name": "Radiographs of wrist AP, lateral and oblique views",
+     "purpose": "Essential"
+    },
+    {
+     "name": "Serum calcium, Serum phosphorous, Serum alkaline phosphates",
+     "purpose": "Desirable in patients with trivial trauma to evaluate osteoporosis"
+    },
+    {
+     "name": "Serum vitamin D levels, Serum Parathyroid Hormone (PTH)",
+     "purpose": "Desirable in patients with trivial trauma to evaluate osteoporosis"
+    },
+    {
+     "name": "BMD all three sites",
+     "purpose": "Desirable in patients with trivial trauma to evaluate osteoporosis"
+    },
+    {
+     "name": "CT scan",
+     "purpose": "Optional for comminuted fractures and for planning surgery"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [
+    "Try initial closed reduction in all displaced radius fractures",
+    "Immobilisation of the limb / part",
+    "Immobilise in POP cast",
+    "Continue Plaster of Paris (POP)",
+    "Closed Reduction and Casting/Splinting with or without medical management of osteoporosis",
+    "ORIF with plating",
+    "ORIF according to fracture pattern",
+    "External fixator (ligamentotaxis)",
+    "Re-reduction/surgery if fracture displaces in follow up",
+    "Exercises should be initiated early (Shoulder, elbow and finger ROM during cast application and wrist ROM after removal of plaster)"
+   ],
+   "management_steps": [
+    "Try initial closed reduction in all displaced radius fractures.",
+    "Keep a high threshold for invasive procedures.",
+    "For primary care simple fracture, refer to higher centre after adequate analgesia and immobilisation of the limb.",
+    "For primary care open fracture, refer to open fracture STW.",
+    "For secondary/tertiary centre simple fracture, provide adequate analgesia and immobilisation of the part.",
+    "For secondary/tertiary centre open fracture, look for Median nerve function, dysfunction/compartment syndrome, check distal radial and ulnar pulses, and rule out compartment syndrome."
+   ],
+   "red_flags": [
+    "Open fractures",
+    "Neurovascular Deficit",
+    "Concomitant trauma requiring immediate admission"
+   ],
+   "referral_criteria": [
+    "Open fractures",
+    "Neurovascular Deficit",
+    "Concomitant trauma requiring immediate admission"
+   ],
+   "complications": [],
+   "follow_up": [
+    "Conservatively treated fractures are managed for 4-6 weeks in cast",
+    "Serial images are necessary at 1 week and 2 weeks follow up to check for fracture displacement, angulation subsidence and fracture healing"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

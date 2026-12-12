@@ -1,0 +1,146 @@
+{
+ "page_id": "437e4b469d18f4b1",
+ "doc_title": "Oral and Lip Cancer",
+ "specialty": "Oncology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568903_lip_and_oral_cancer.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Lip and Oral Cancer",
+   "icd10": "C 06.9",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Tobacco",
+    "Alcohol",
+    "Areca nut",
+    "Sharp tooth",
+    "Ill-fitting dentures"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [
+    "T1 T2, N0 cancer",
+    "T3 T4A, N0 N1 N2",
+    "T4B N3 (Tongue and buccal cancers with skull base/ internal carotid artery involvement"
+   ],
+   "investigations": [
+    {
+     "name": "Clinical examination",
+     "purpose": "Assess pain, nutritional status, & oro-dental hygiene"
+    },
+    {
+     "name": "Examination under anaesthesia (EUA)",
+     "purpose": "Assess pain, nutritional status, & oro-dental hygiene"
+    },
+    {
+     "name": "USG neck",
+     "purpose": "Evaluate head & neck"
+    },
+    {
+     "name": "CT scan head & neck",
+     "purpose": "Evaluate head & neck"
+    },
+    {
+     "name": "Endoscopy of the upper aerodigestive tract",
+     "purpose": "Evaluate for second primary"
+    },
+    {
+     "name": "Biopsy",
+     "purpose": "From primary site"
+    },
+    {
+     "name": "FNAC",
+     "purpose": "From neck node"
+    },
+    {
+     "name": "CBC",
+     "purpose": "General evaluation"
+    },
+    {
+     "name": "LFT",
+     "purpose": "General evaluation"
+    },
+    {
+     "name": "RFT",
+     "purpose": "General evaluation"
+    },
+    {
+     "name": "Blood sugar",
+     "purpose": "General evaluation"
+    },
+    {
+     "name": "Chest X-ray",
+     "purpose": "General evaluation"
+    },
+    {
+     "name": "ECG",
+     "purpose": "General evaluation"
+    },
+    {
+     "name": "Pure tone audiometry (PTA)",
+     "purpose": "Evaluation"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "cisplatin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Concurrent chemotherapy",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "bupropion",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Tobacco cessation",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Initial surgery preferred (wide excision with 1 cm margins & supra-omohyoid neck dissection (Level I - III) with reconstruction",
+    "Radical radiation therapy",
+    "Initial surgery: wide excision with 1 cm margins + comprehensive neck dissection and reconstruction",
+    "Chemoradiation",
+    "Neo-adjuvant CT followed by surgery",
+    "Palliative chemotherapy",
+    "RT",
+    "Immunotherapy",
+    "Best supportive care",
+    "Adjuvant radiation",
+    "Radical radiation",
+    "Tobacco cessation for patient and care givers",
+    "Speech and swallowing assessment",
+    "Nicotine replacement"
+   ],
+   "management_steps": [
+    "Define clinical and radiological staging, goals of treatment",
+    "Set a quit date, tell your family",
+    "Remove tobacco / cigarettes from your home, car, and work"
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [
+    "Follow up: 3 monthly for the first 3 years, 6 monthly for years 4 & 5 and annually thereafter with clinical examination at every visit, evaluation of symptoms as they present and endoscopy of the upper aerodigestive tract annually",
+    "To identify recurrences and second primary cancers"
+   ],
+   "prevention": [
+    "Screening can detect OPMD and invasive cancer early and improve outcome"
+   ],
+   "dos_and_donts": []
+  }
+ ]
+}

@@ -1,0 +1,164 @@
+{
+ "page_id": "4f2d7ce052d2bb1e",
+ "doc_title": "1733131852_stw_vol_4_2024",
+ "specialty": "STWs Volume IV",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1733131852_stw_vol_4_2024.pdf",
+ "page_no": 23,
+ "conditions": [
+  {
+   "name": "Varicose veins",
+   "icd10": "I83.89",
+   "synonyms": [
+    "Chronic venous insufficiency"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Heaviness/tiredness/aching of the legs",
+    "Itching in legs",
+    "Nocturnal cramps in calf",
+    "Swelling around ankle",
+    "Symptoms worsened after prolonged standing",
+    "Skin discoloration near the ankles",
+    "Abnormal dilated veins in leg",
+    "Bleeding from varicosities in leg",
+    "Non healing leg ulcer"
+   ],
+   "clinical_signs": [
+    "C1: Telangiectasias or reticular veins",
+    "C2: Varicose veins",
+    "C3: Edema",
+    "C4a: Pigmentation or eczema",
+    "C4b: Lipodermatosclerosis or atrophie blanche",
+    "C5: Healed venous ulcer",
+    "C6: Active venous ulcer"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "USG color doppler",
+     "purpose": "Essential imaging for diagnosis, evaluation in standing, and defining reflux"
+    },
+    {
+     "name": "CBC",
+     "purpose": "Hematological useful for prior to ablation"
+    },
+    {
+     "name": "PT/INR",
+     "purpose": "Hematological useful for prior to ablation"
+    },
+    {
+     "name": "APTT",
+     "purpose": "Hematological useful for prior to ablation"
+    },
+    {
+     "name": "HBs Ag",
+     "purpose": "Hematological useful for prior to ablation"
+    },
+    {
+     "name": "HIV",
+     "purpose": "Hematological useful for prior to ablation"
+    },
+    {
+     "name": "KFT",
+     "purpose": "Hematological useful for prior to ablation"
+    },
+    {
+     "name": "HCV",
+     "purpose": "Hematological useful for prior to ablation"
+    },
+    {
+     "name": "CTV or MRV",
+     "purpose": "Needed if there is proximal obstruction in common iliac vein"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Medical management/conservative treatment",
+     "patient_group": "",
+     "notes": "Life style modification"
+    },
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Medical management/conservative treatment",
+     "patient_group": "",
+     "notes": "Graded compression stockings"
+    },
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Medical management/conservative treatment",
+     "patient_group": "",
+     "notes": "Limb elevation, Limb massage, calf pumping exercise"
+    },
+    {
+     "drug": "Micronized purified flavonoid fraction",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Medical management/conservative treatment",
+     "patient_group": "",
+     "notes": "MPFF"
+    },
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Wound care",
+     "patient_group": "",
+     "notes": "Unna boots, hydrocolloid dressing, silver coated dressing"
+    }
+   ],
+   "non_drug_management": [
+    "Life style modification",
+    "Graded compression stockings",
+    "Limb elevation",
+    "Limb massage",
+    "Calf pumping exercise",
+    "Wound care",
+    "Percutaneous endovenous Thermal Ablation Therapy (laser/RFA)",
+    "Percutaneous endovenous Non-thermal Ablation Therapy (MOCA/Glue/catheter guided sclerotherapy)",
+    "Percutaneous ablation of Perforators (Laser/RFA)",
+    "Percutaneous Guided Sclerotherapy",
+    "Subfascial Endoscopic Perforator Surgery",
+    "Phlebectomy"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Bleeding from superficial veins",
+    "Venous ulcer",
+    "Recurrent history of superficial vein thrombophlebitis /Cellulitis"
+   ],
+   "referral_criteria": [
+    "Referred to tertiary centre for endovenous ablation treatment"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

@@ -1,0 +1,175 @@
+{
+ "page_id": "fafd6ba42c80490c",
+ "doc_title": "1733131852_stw_vol_4_2024",
+ "specialty": "STWs Volume IV",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1733131852_stw_vol_4_2024.pdf",
+ "page_no": 20,
+ "conditions": [
+  {
+   "name": "Obstructive jaundice",
+   "icd10": "K83.1",
+   "synonyms": [
+    "Biliary obstruction"
+   ],
+   "patient_groups": [],
+   "definition": "Mechanical obstruction of the biliary tree leading to raised serum bilirubin and markedly raised ALP and/or GGT.",
+   "symptoms": [
+    "Jaundice",
+    "Pruritus",
+    "Dark coloured urine & Pale stool",
+    "Pain in right hypochondrium",
+    "Fever",
+    "Chills"
+   ],
+   "clinical_signs": [
+    "Tachycardia & tachypnoea",
+    "Fever",
+    "Rigor",
+    "Pain"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [
+    "Viral hepatitis (A, B, C, E)",
+    "NASH",
+    "Alcohol-related liver disease",
+    "Auto-immune cirrhosis"
+   ],
+   "diagnostic_criteria": [
+    "In presence of jaundice",
+    "Elevated SAP & GGT + relatively normal AST/ALT suggests obstructive etiology",
+    "USG abdomen would mostly differentiate between obstructive and non-obstructive causes"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "LFT",
+     "purpose": "Serum bilirubin - Elevated, AST/ALT - Normal to elevated, ALP/GGT - Markedly elevated"
+    },
+    {
+     "name": "CBC",
+     "purpose": "Hb: Normal to low, TLC: Normal to elevated, PT/INR: Normal to elevated"
+    },
+    {
+     "name": "USG Abdomen",
+     "purpose": "Gall bladder stone/mass, Dilatation of Common bile duct/intrahepatic biliary radicles"
+    },
+    {
+     "name": "MRCP",
+     "purpose": "Ascertain level and cause of obstruction in the biliary tree"
+    },
+    {
+     "name": "CECT Abdomen",
+     "purpose": "Identify the malignancy and extent of disease, decide for definitive vs palliative care"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "fresh frozen plasma",
+     "dose": "10 ml/kg",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Emergent cases with deranged coagulation prior to PTBD procedure",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "vitamin K",
+     "dose": "5-10 mg",
+     "route": "IV",
+     "frequency": "daily",
+     "duration": "3 to 5 days",
+     "line_of_therapy": "",
+     "indication": "Elective cases with deranged coagulation prior to PTBD procedure",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ofloxacin",
+     "dose": "200 mg",
+     "route": "oral",
+     "frequency": "12 hrly",
+     "duration": "3-5 days",
+     "line_of_therapy": "",
+     "indication": "After care following PTBD",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cefixime",
+     "dose": "200 mg",
+     "route": "oral",
+     "frequency": "12 hrly",
+     "duration": "3-5 days",
+     "line_of_therapy": "",
+     "indication": "After care following PTBD",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cefoperazone + sulbactam",
+     "dose": "20-40 mg/kg/day in equal doses over duration of 6-12 hrs",
+     "route": "IV",
+     "frequency": "in equal doses",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Cholangitis and suspected cholangitis before PTBD procedure",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "piperacillin + tazobactam",
+     "dose": "4 gm + 0.5 gm",
+     "route": "IV",
+     "frequency": "every 8 hrs",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "PTBD in cholangitis",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Fluid resuscitation",
+    "ERCP",
+    "PTBD (Percutaneous Transhepatic Biliary Drainage)",
+    "Biliary stenting",
+    "Surgery",
+    "Chemotherapy",
+    "Radiotherapy",
+    "Percutaneous cholecystostomy"
+   ],
+   "management_steps": [
+    "Perform clinical examination, hematological investigations (LFT, CBC, PT/INR), and imaging (USG abdomen).",
+    "If cholangitis is suspected, start fluid resuscitation and IV antibiotics.",
+    "Perform MRCP to confirm diagnosis and look for level of obstruction, and CECT abdomen to decide for definitive vs palliative care.",
+    "Perform biliary drainage (PTBD/ERCP) to make patient fit for surgery or palliative care.",
+    "Proceed with definitive treatment (PTBD followed by surgery) or palliative treatment (PTBD followed by biliary stenting and chemotherapy/radiotherapy) once bilirubin starts reducing."
+   ],
+   "red_flags": [
+    "Cholangitis",
+    "Pain in right hypochondrium",
+    "Fever",
+    "Chills",
+    "Tachycardia & tachypnoea"
+   ],
+   "referral_criteria": [
+    "Urgent referral to higher centre if signs of cholangitis are present (jaundice with fever, rigor, pain)."
+   ],
+   "complications": [
+    "Development of cholangitis post PTBD",
+    "Haemorrhagic output prompting immediate evaluation to rule out vascular injury"
+   ],
+   "follow_up": [
+    "Follow-up with IR in case of non-reducing or rise in bilirubin, sign of cholangitis, or stent block.",
+    "Patients to follow with respective physician (surgeon/medical or radiation oncologist) after successful biliary drainage and normalization of bilirubin."
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "Do not suspect obstructive jaundice if AST/ALT elevation > 1000 IU or ALP/GGT normal/mildly elevated.",
+    "Deranged coagulation must be corrected before PTBD procedure."
+   ]
+  }
+ ]
+}

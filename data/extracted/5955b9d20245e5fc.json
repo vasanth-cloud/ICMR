@@ -1,0 +1,332 @@
+{
+ "page_id": "5955b9d20245e5fc",
+ "doc_title": "Severe Acute Malnutrition(SAM)",
+ "specialty": "Paediatrics",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952337_paediatrics_severe_acute_malnutrition.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Severe Acute Malnutrition with Complications",
+   "icd10": "E43",
+   "synonyms": [
+    "SAM"
+   ],
+   "patient_groups": [
+    "Paediatrics"
+   ],
+   "definition": "Severe acute malnutrition defined by anthropometric criteria with presence of medical complications.",
+   "symptoms": [
+    "Poor appetite",
+    "Not gaining weight",
+    "Lethargic",
+    "Disinterested in surroundings",
+    "Delayed development",
+    "Loose motions",
+    "Jaundice",
+    "Seizures"
+   ],
+   "clinical_signs": [
+    "Loss of subcutaneous fat",
+    "Muscle wasting",
+    "Pallor",
+    "Signs of Vitamin B, K and A deficiencies",
+    "Respiratory distress",
+    "Dehydration",
+    "Hypoglycemia",
+    "Hypothermia",
+    "Edema"
+   ],
+   "risk_factors": [
+    "Faulty feeding",
+    "Not exclusively breastfed for 6 months",
+    "Bottle feeding",
+    "Delayed/Inadequate complementary feeding"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "0-6 months: Consider SAM if MUAC <11.0 cm",
+    "6-59 months: Consider SAM if MUAC <11.5 cm or WHZ <-3 SD or bilateral pitting oedema",
+    ">5 years: Consider SAM if BMI <= 3SD (severe thinness)"
+   ],
+   "severity_classification": [
+    "SAM with good appetite and no medical complication",
+    "SAM with complications/poor appetite/failed home treatment"
+   ],
+   "investigations": [
+    {
+     "name": "Hemogram",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "RBS",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "LFT",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "KFT",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Chest X-Ray",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "RDT-HIV",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "Gastric aspirate for CBNAAT/AFB",
+     "purpose": "Essential investigation"
+    },
+    {
+     "name": "ECG",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "Stool pH",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "Stool microscopic",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "Urine culture",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "Serum electrolytes (Na, K, Cal)",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "Serum B12",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "Serum Folate levels",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "Blood Culture",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "Blood gases",
+     "purpose": "Optional investigation"
+    },
+    {
+     "name": "Ultrasound (inferior vena cava to ascending aorta ratio)",
+     "purpose": "Optional investigation"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "ampicillin",
+     "dose": "50 mg/kg",
+     "route": "iv or im",
+     "frequency": "every 6 hours",
+     "duration": "7-10 days",
+     "line_of_therapy": "first-line",
+     "indication": "Infections empirically in stabilization phase",
+     "patient_group": "children",
+     "notes": ""
+    },
+    {
+     "drug": "gentamicin",
+     "dose": "7.5 mg/kg",
+     "route": "iv or im",
+     "frequency": "OD",
+     "duration": "7-10 days",
+     "line_of_therapy": "first-line",
+     "indication": "Infections empirically in stabilization phase",
+     "patient_group": "children",
+     "notes": ""
+    },
+    {
+     "drug": "ceftriaxone",
+     "dose": "50 mg/kg",
+     "route": "iv or im",
+     "frequency": "OD",
+     "duration": "7-10 days",
+     "line_of_therapy": "second-line",
+     "indication": "If no response within 48 hrs or critically ill",
+     "patient_group": "children",
+     "notes": ""
+    },
+    {
+     "drug": "amoxicillin",
+     "dose": "40-45 mg/kg/dose",
+     "route": "oral",
+     "frequency": "twice a day",
+     "duration": "7 days",
+     "line_of_therapy": "first-line",
+     "indication": "When accepting orally",
+     "patient_group": "children",
+     "notes": ""
+    },
+    {
+     "drug": "metronidazole",
+     "dose": "10-12 mg/kg",
+     "route": "injectable or oral",
+     "frequency": "every 8 hours",
+     "duration": "7-10 days",
+     "line_of_therapy": "adjunct",
+     "indication": "If prolonged diarrhea (>7 days)",
+     "patient_group": "children",
+     "notes": ""
+    },
+    {
+     "drug": "dextrose",
+     "dose": "50 ml of 10%",
+     "route": "oral",
+     "frequency": "once",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Hypoglycemia in conscious patients",
+     "patient_group": "children",
+     "notes": ""
+    },
+    {
+     "drug": "dextrose",
+     "dose": "5 ml/kg of 10%",
+     "route": "IV",
+     "frequency": "once",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Hypoglycemia in unconscious patients",
+     "patient_group": "children",
+     "notes": ""
+    },
+    {
+     "drug": "potassium",
+     "dose": "3-4 mmol/kg/D",
+     "route": "orally",
+     "frequency": "daily",
+     "duration": "2 wks",
+     "line_of_therapy": "first-line",
+     "indication": "Electrolyte imbalance empirically",
+     "patient_group": "children",
+     "notes": ""
+    },
+    {
+     "drug": "magnesium",
+     "dose": "0.4-0.6 mmol/kg/D",
+     "route": "IM",
+     "frequency": "daily on day 1",
+     "duration": "followed by oral for 2 wks",
+     "line_of_therapy": "first-line",
+     "indication": "Electrolyte imbalance empirically",
+     "patient_group": "children",
+     "notes": ""
+    },
+    {
+     "drug": "furosemide",
+     "dose": "1 mg/kg",
+     "route": "iv",
+     "frequency": "at start of transfusion",
+     "duration": "",
+     "line_of_therapy": "adjunct",
+     "indication": "Anemia with blood transfusion",
+     "patient_group": "children",
+     "notes": ""
+    },
+    {
+     "drug": "zinc",
+     "dose": "2 mg/kg/day",
+     "route": "orally",
+     "frequency": "daily",
+     "duration": "2 wks",
+     "line_of_therapy": "first-line",
+     "indication": "Rehabilitation phase",
+     "patient_group": "children",
+     "notes": ""
+    },
+    {
+     "drug": "copper",
+     "dose": "0.3 mg/kg/day",
+     "route": "orally",
+     "frequency": "daily",
+     "duration": "2 wks",
+     "line_of_therapy": "first-line",
+     "indication": "Rehabilitation phase",
+     "patient_group": "children",
+     "notes": ""
+    },
+    {
+     "drug": "iron",
+     "dose": "3 mg/kg/day",
+     "route": "orally",
+     "frequency": "once weight gain has started",
+     "duration": "6 weeks",
+     "line_of_therapy": "first-line",
+     "indication": "Rehabilitation phase",
+     "patient_group": "children",
+     "notes": ""
+    },
+    {
+     "drug": "retinol",
+     "dose": ">12 months- 2 lac iu, 6-12 months- 1 lac iu, <6 months- 0.5 lac iu",
+     "route": "oral",
+     "frequency": "once",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Vitamin A supplementation if food not fortified",
+     "patient_group": "children",
+     "notes": ""
+    },
+    {
+     "drug": "amoxicillin",
+     "dose": "50 mg/kg/dose",
+     "route": "oral",
+     "frequency": "twice a day",
+     "duration": "7-10 days",
+     "line_of_therapy": "first-line",
+     "indication": "Home based treatment for SAM with good appetite and no medical complication",
+     "patient_group": "children",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Monitor vitals, urine frequency, stool/vomitus volumes",
+    "IVF (DNS) 4 ml/kg/hr for 2-3 days with early/concomitant initiation of oral feeds (130 ml/kg/day)",
+    "Whole blood /PRBC transfusion (10 ml/kg over 3 hrs) if Hb <4 gm/dL or Hb 4-6.5 gm/dL with respiratory distress",
+    "F75 at least 5 times/day gradually increasing to give 150-200 kCal/kg/day then switch to F100 for next 5-7days with introduction of home available food for children 6 months and above",
+    "Skin to skin care with mother for hypothermic infants",
+    "Warming under warmer, incandescent lamp or warmer for hypothermia"
+   ],
+   "management_steps": [
+    "Triage patient into home-based treatment or hospitalize based on appetite and complications.",
+    "Stabilize the patient by monitoring vitals, managing hypoglycemia, hypothermia, dehydration, and electrolyte imbalances.",
+    "Treat infections empirically with antibiotics.",
+    "Transition to rehabilitation phase once child meets discharge criteria and accepts home available foods."
+   ],
+   "red_flags": [
+    "Loose motions",
+    "Jaundice",
+    "Seizures",
+    "Pneumonia",
+    "Diarrhea",
+    "Sepsis",
+    "Skin infections",
+    "Severe dehydration",
+    "Untreated tuberculosis",
+    "HIV"
+   ],
+   "referral_criteria": [
+    "Transfer to intensive care facility to manage shock if hypoglycemia or severe dehydration treatments fail",
+    "Hospitalize if SAM has complications, poor appetite, or failed home treatment"
+   ],
+   "complications": [],
+   "follow_up": [
+    "Criteria for discharge from hospital to outpatient care: Clinically well and alert; no or resolving medical complications; no or resolving oedema; satisfactory oral intake taking at least 75% of target calorie intake and 0-6 months old have weight gain of 3-5 gm/kg/day for three days."
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "Keep a high threshold for invasive procedures"
+   ]
+  }
+ ]
+}

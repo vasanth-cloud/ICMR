@@ -1,0 +1,94 @@
+{
+ "page_id": "149c039fe6bc138f",
+ "doc_title": "Neonatal Transport",
+ "specialty": "Neonatology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568619_neonatal_transport.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Neonatal Transport",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [
+    "Neonates",
+    "Newborns"
+   ],
+   "definition": "Standard treatment workflow for the safe transport of sick neonates between healthcare levels.",
+   "symptoms": [],
+   "clinical_signs": [
+    "Apnea or gasping",
+    "Respiratory distress with retractions or grunt, or not maintaining SpO2 with oxygen",
+    "Persistent Hypothermia or Hyperthermia",
+    "Severe jaundice requiring intensive phototherapy",
+    "Vomiting or abdominal distention",
+    "Central cyanosis",
+    "Need of positive pressure ventilation >60 seconds at birth",
+    "Non-passage of stool or urine for more than 24 hours after birth",
+    "Shock (Cold periphery with CFT > 3 seconds, and weak/fast pulse)",
+    "Refusal to feed, less movement, abnormal movements",
+    "Significant bleeding",
+    "Respiratory distress requiring mechanical ventilation",
+    "Unresponsive shock",
+    "Jaundice requiring exchange transfusion, if facility is not available",
+    "Refractory seizures",
+    "Need for surgical intervention",
+    "Birth asphyxia qualifying for therapeutic hypothermia",
+    "Multiorgan failure",
+    "Refractory hypoglycemia",
+    "Acute kidney injury needing dialysis"
+   ],
+   "risk_factors": [
+    "Birth weight <1800 grams and/or gestational age <34 weeks",
+    "Birth weight <1000 grams and/or gestational age < 28 weeks"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Temperature check",
+     "purpose": "Check temperature prior to transport"
+    },
+    {
+     "name": "Blood glucose check",
+     "purpose": "Check blood glucose prior to transport"
+    },
+    {
+     "name": "Monitoring parameters",
+     "purpose": "Monitor Temperature, Heart rate, Respiratory rate, Air entry, SpO2, GI Aspirates, Position of tubes (ET, OG, Catheter, ICD, IV cannula), Ventilator/ Continuous positive airway pressure (CPAP) settings every 30 minutes"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [
+    "Maintain temperature and warmth (incubator / clothing / Kangaroo Mother Care)",
+    "Position, clear the secretion and assess for need of intubation",
+    "Assist with appropriate respiratory support (Oxygen, CPAP, Neonatal ventilation)",
+    "Manage shock by titrating the fluids and inotropes",
+    "Provide appropriate quantity, frequency and modality of feeding during transport (preferably breastfeeding or expressed breastmilk)",
+    "Ensure clear airway, appropriate respiratory support and secure IV access",
+    "Avoid invasive procedures during transport"
+   ],
+   "management_steps": [
+    "Identify and communicate with the referral facility.",
+    "Check availability of the services and bed in the referral facility.",
+    "Explain the condition of the patient, need for transport, expected plan and prognosis to the family.",
+    "Discuss with parents the possible expenses and take informed consent.",
+    "Share contact numbers of both referring and receiving facilities.",
+    "Enclose complete summary, all investigations, and mother's blood sample.",
+    "Identify the transport team with appropriate skilled persons and ensure logistics and vehicle are organized.",
+    "Start treatment for shock before transport if present.",
+    "Time all doses of antibiotics and drugs prior to transport.",
+    "Monitor condition every 30 minutes during transport.",
+    "Assist the transfer of the baby to the SNCU/NICU in the receiving center and stabilize upon arrival."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Avoid invasive procedures during transport"
+   ]
+  }
+ ]
+}

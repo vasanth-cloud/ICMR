@@ -1,0 +1,152 @@
+{
+ "page_id": "a7bd4b18f16bda93",
+ "doc_title": "ICMR Guidelines on diagnosis and management of Rickettsial diseases in India",
+ "specialty": "Ricketesial Diseases",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/DHR-ICMR Guidelines on Ricketesial Diseases.pdf",
+ "page_no": 17,
+ "conditions": [
+  {
+   "name": "Scrub typhus",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [
+    "Adults",
+    "Children",
+    "Pregnant women"
+   ],
+   "definition": "",
+   "symptoms": [
+    "Fever of duration of 5 days or more"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [
+    "Malaria",
+    "Dengue",
+    "Typhoid",
+    "Community acquired pneumonia"
+   ],
+   "diagnostic_criteria": [
+    "Fever cases of duration of 5 days or more where malaria, dengue and typhoid have been ruled out, and scrub typhus is considered likely",
+    "Community acquired pneumonia when scrub typhus is considered likely"
+   ],
+   "severity_classification": [
+    "Uncomplicated cases",
+    "Complicated cases"
+   ],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "doxycycline",
+     "dose": "200 mg/day in two divided doses",
+     "route": "oral",
+     "frequency": "in two divided doses",
+     "duration": "7 days",
+     "line_of_therapy": "",
+     "indication": "Uncomplicated scrub typhus",
+     "patient_group": "adults",
+     "notes": "For individuals above 45 kg. Patients should be advised to swallow capsules with plenty of fluid during meals while sitting or standing."
+    },
+    {
+     "drug": "azithromycin",
+     "dose": "500 mg",
+     "route": "oral",
+     "frequency": "single oral dose",
+     "duration": "5 days",
+     "line_of_therapy": "",
+     "indication": "Uncomplicated scrub typhus (alternative to doxycycline)",
+     "patient_group": "adults",
+     "notes": ""
+    },
+    {
+     "drug": "doxycycline",
+     "dose": "4.5 mg/kg body weight/day",
+     "route": "oral",
+     "frequency": "in two divided doses",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Uncomplicated scrub typhus",
+     "patient_group": "children",
+     "notes": "For children below 45 kg"
+    },
+    {
+     "drug": "azithromycin",
+     "dose": "10 mg/kg body weight",
+     "route": "oral",
+     "frequency": "single dose",
+     "duration": "5 days",
+     "line_of_therapy": "",
+     "indication": "Uncomplicated scrub typhus (alternative to doxycycline)",
+     "patient_group": "children",
+     "notes": ""
+    },
+    {
+     "drug": "azithromycin",
+     "dose": "500 mg",
+     "route": "oral",
+     "frequency": "single dose",
+     "duration": "5 days",
+     "line_of_therapy": "first-line",
+     "indication": "Uncomplicated scrub typhus",
+     "patient_group": "pregnant women",
+     "notes": "Drug of choice in pregnant women, as doxycycline is contraindicated."
+    },
+    {
+     "drug": "doxycycline",
+     "dose": "100 mg",
+     "route": "IV followed by oral",
+     "frequency": "twice daily",
+     "duration": "7-15 days total therapy",
+     "line_of_therapy": "",
+     "indication": "Complicated cases at secondary and tertiary care",
+     "patient_group": "",
+     "notes": "Intravenous doxycycline (wherever available) administered in 100 ml normal saline as infusion over half an hour initially, followed by oral therapy to complete 7-15 days of therapy."
+    },
+    {
+     "drug": "azithromycin",
+     "dose": "500 mg",
+     "route": "IV followed by oral",
+     "frequency": "once daily",
+     "duration": "5 days total therapy",
+     "line_of_therapy": "",
+     "indication": "Complicated cases at secondary and tertiary care",
+     "patient_group": "",
+     "notes": "Intravenous azithromycin administered in 250 ml normal saline over 1 hour once daily for 1-2 days, followed by oral therapy to complete 5 days of therapy. Strains resistant to doxycycline and/or chloramphenicol in South-East Asia are sensitive to azithromycin."
+    },
+    {
+     "drug": "chloramphenicol",
+     "dose": "50-100 mg/kg/d",
+     "route": "IV followed by oral",
+     "frequency": "6 hourly doses",
+     "duration": "7-15 days total therapy",
+     "line_of_therapy": "",
+     "indication": "Complicated cases at secondary and tertiary care",
+     "patient_group": "",
+     "notes": "Administered as infusion over 1 hour initially, followed by oral therapy to complete 7-15 days of therapy."
+    }
+   ],
+   "non_drug_management": [
+    "Management of individual complications as per existing practices"
+   ],
+   "management_steps": [
+    "In community acquired pneumonia, initiate doxycycline when scrub typhus is considered likely.",
+    "In fever cases of duration of 5 days or more where malaria, dengue and typhoid have been ruled out, initiate treatment when scrub typhus is considered likely.",
+    "Treat uncomplicated cases in adults above 45 kg with either oral doxycycline 200 mg/day in two divided doses for 7 days or oral azithromycin 500 mg in a single dose for 5 days.",
+    "Treat uncomplicated cases in children below 45 kg with either oral doxycycline 4.5 mg/kg body weight/day in two divided doses or oral azithromycin 10 mg/kg body weight single dose for 5 days.",
+    "In pregnant women, administer azithromycin 500 mg in a single dose for 5 days as drug of choice.",
+    "At secondary and tertiary care, treat uncomplicated cases as specified above.",
+    "In complicated cases, initiate either IV doxycycline, IV azithromycin, or IV chloramphenicol followed by oral therapy, and manage individual complications as per existing practices."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Patients taking oral doxycycline should be advised to swallow capsules with plenty of fluid during meals while sitting or standing.",
+    "Do not administer doxycycline to pregnant women as it is contraindicated."
+   ]
+  }
+ ],
+ "model": "gemini-3.8-flash"
+}

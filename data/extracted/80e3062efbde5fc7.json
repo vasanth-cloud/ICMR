@@ -1,0 +1,87 @@
+{
+ "page_id": "80e3062efbde5fc7",
+ "doc_title": "2022- Guidance on Diagnosis & Management of Carbapenem Resistant Gram-negative Infections",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Diagnosis_and_management_of_CROs.pdf",
+ "page_no": 11,
+ "conditions": [
+  {
+   "name": "MBL-producing carbapenem resistant Enterobacterales infection",
+   "icd10": "",
+   "synonyms": [
+    "MBL-infections",
+    "MBL-expressing Enterobacterales infections"
+   ],
+   "patient_groups": [],
+   "definition": "Infections caused by metallo beta-lactamase (MBL)-producing Enterobacterales, including organisms producing New Delhi metallo beta-lactamases (NDM), Imipenemases (IMP), and Verona integron-mediated metallo-lactamase (VIM).",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Determining aztreonam MIC in the presence of a fixed 4 mg/L of avibactam using broth microdilution (BMD) and comparing MICs to CLSI aztreonam criteria.",
+    "A drop in combination MIC to 32 mg/L when standalone aztreonam and ceftazidime/avibactam MICs are >128 mg/L suggests synergy, but does not imply susceptibility."
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Broth microdilution (BMD) for aztreonam with fixed 4 mg/L avibactam",
+     "purpose": "To test susceptibility of MBL-isolate Enterobacterales to the aztreonam-ceftazidime-avibactam combination"
+    },
+    {
+     "name": "In-vitro susceptibility testing methods (broth disc elution, disc stacking, gradient strip stacking, strip crossing)",
+     "purpose": "Proposed alternative methods to assess efficacy of the aztreonam-ceftazidime-avibactam combination"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "aztreonam",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "salvage therapy",
+     "indication": "MBL-expressing Enterobacterales infections (used in combination with ceftazidime/avibactam)",
+     "patient_group": "",
+     "notes": "Extremely stable against MBLs (NDM, IMP, VIM), but hydrolyzed by ESBLs or Ambler class C beta-lactamases. Potency is compromised by efflux resistance mechanisms in MBL-expressing P. aeruginosa and Acinetobacter spp."
+    },
+    {
+     "drug": "ceftazidime",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "salvage therapy",
+     "indication": "MBL-expressing Enterobacterales infections (administered as ceftazidime/avibactam in combination with aztreonam)",
+     "patient_group": "",
+     "notes": "Has no effect in this triple combination because it is easily hydrolyzed by MBL."
+    },
+    {
+     "drug": "avibactam",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "salvage therapy",
+     "indication": "MBL-expressing Enterobacterales infections (administered as ceftazidime/avibactam in combination with aztreonam)",
+     "patient_group": "",
+     "notes": "Novel non-beta-lactam beta-lactamase inhibitor that neutralises Ambler class A (ESBLs and KPC), class C, and certain class D (OXA-48-like) enzymes. Ineffective in reversing aztreonam activity in MBL-expressing P. aeruginosa and Acinetobacter spp."
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Do use aztreonam plus ceftazidime/avibactam combination therapy as salvage therapy when susceptibility testing results are available.",
+    "Do not use aztreonam plus ceftazidime/avibactam combination therapy as empirical treatment.",
+    "Do not use aztreonam with ceftazidime/avibactam for MBL-expressing P. aeruginosa and Acinetobacter spp., as efflux resistance mechanisms compromise aztreonam potency and avibactam is ineffective.",
+    "Do not interpret MIC drop to 32 mg/L as susceptibility when standalone aztreonam and ceftazidime/avibactam MICs are >128 mg/L, as it only suggests synergy."
+   ]
+  }
+ ],
+ "model": "gemini-3.6-flash"
+}

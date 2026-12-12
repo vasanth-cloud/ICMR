@@ -1,0 +1,138 @@
+{
+ "page_id": "a912828b4a125c84",
+ "doc_title": "Neurosurgery (All)",
+ "specialty": "Neurosurgery",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645068_4_neurosurgery_all.pdf",
+ "page_no": 3,
+ "conditions": [
+  {
+   "name": "Spinal injury",
+   "icd10": "S14.109A",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Injury to vertebral column and its adnexae, spinal cord, or cauda equina and nerve roots.",
+   "symptoms": [
+    "Pain (neck or back)",
+    "Inability to move the limbs",
+    "Numbness",
+    "Breathing difficulty",
+    "Inability to void and defecate"
+   ],
+   "clinical_signs": [
+    "Deformity (swelling, gibbus)",
+    "Bruising",
+    "Open wound over spine",
+    "Tenderness over spine",
+    "Bradycardia with hypotension",
+    "Sensorimotor deficit in arms, legs",
+    "Labored breathing",
+    "Priapism"
+   ],
+   "risk_factors": [
+    "Poly-trauma"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "X-rays",
+     "purpose": "Imaging for spinal injury assessment"
+    },
+    {
+     "name": "CT whole spine scans",
+     "purpose": "Imaging for spinal injury assessment"
+    },
+    {
+     "name": "MRI",
+     "purpose": "Imaging for spinal injury assessment"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "morphine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Pain management",
+     "patient_group": "",
+     "notes": "Unless contraindicated"
+    },
+    {
+     "drug": "pethidine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Pain management",
+     "patient_group": "",
+     "notes": "Unless contraindicated"
+    },
+    {
+     "drug": "methylprednisolone sodium succinate",
+     "dose": "30mg/kg bolus and 5.4mg/Kg/hr x 23 hours",
+     "route": "IV",
+     "frequency": "bolus then continuous infusion for 23 hours",
+     "duration": "23 hours",
+     "line_of_therapy": "",
+     "indication": "Acute spinal cord injury less than 8 hours with incomplete neurology",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "heparin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "DVT prophylaxis",
+     "patient_group": "All neurologically compromised (non-ambulatory) patients within 72 hours",
+     "notes": "Subcutaneous LMW Heparin/ fixed low dose unfractionated heparin; No adjusted dose unfractionated heparin; Duration 8-12 weeks"
+    },
+    {
+     "drug": "nor-epinephrine",
+     "dose": "0.1 - 0.5 mcg/kg/min",
+     "route": "IV",
+     "frequency": "infusion",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "ATLS protocol (Airway-breathing-circulation-disability-exposure)",
+    "Intubate/ventilate with C spine control",
+    "IV Line Ringer Lactate",
+    "Collect blood for grouping and cross matching",
+    "Catheterise",
+    "Log roll and inspect neck and back",
+    "Immobilise with ambulance man's collar/philadelphia collar/spine board/sand bags",
+    "Apply collar/skull traction/halo vest, brace or spine board",
+    "Surgery as indicated (decompression/stabilisation)",
+    "Conservative care-skull traction, halo vest, SOMI brace, TLSO brace",
+    "Rehabilitation",
+    "Early tracheostomy (< 7 days) in high cervical injury (C1-C5) patients",
+    "Early neurosurgical decompression of acute spinal cord compression (< 72 hours)"
+   ],
+   "management_steps": [],
+   "red_flags": [
+    "Priapism in unconscious/unresponsive patients",
+    "Bradycardia with hypotension",
+    "Labored breathing"
+   ],
+   "referral_criteria": [
+    "Transfer to higher centre from primary care"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}

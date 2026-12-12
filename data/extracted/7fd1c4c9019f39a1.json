@@ -1,0 +1,168 @@
+{
+ "page_id": "7fd1c4c9019f39a1",
+ "doc_title": "Paediatric Lymph node Tuberculosis",
+ "specialty": "Paediatric Tuberculosis",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964682_3_paediatric_ln_tb.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Paediatric lymph node tuberculosis",
+   "icd10": "A18.2",
+   "synonyms": [],
+   "patient_groups": [
+    "Children"
+   ],
+   "definition": "Persistent enlargement of lymph node for >2 weeks in one or more areas in cervical, axillary, or inguinal regions.",
+   "symptoms": [
+    "Fever",
+    "Cough",
+    "Poor appetite",
+    "Weight loss"
+   ],
+   "clinical_signs": [
+    "Persistent enlargement of lymph node for >2 weeks",
+    "Size > 2 cm",
+    "Matted lymph nodes",
+    "Chronic sinus",
+    "Cold abscess",
+    "Chronically discharging sinus over neck, axilla, or groin"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [
+    "Malignancy",
+    "BCG lymphadenitis"
+   ],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Lymph node aspirate for NAAT and MGIT culture",
+     "purpose": "Essential investigation, particularly if patient is at risk of DRTB"
+    },
+    {
+     "name": "Smear for AFB",
+     "purpose": "Essential investigation of lymph node aspirate"
+    },
+    {
+     "name": "Lymph node cytopathology",
+     "purpose": "Desirable if NAAT and smear negative"
+    },
+    {
+     "name": "Lymph node Biopsy (Core/Excision)",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "Chest X-ray",
+     "purpose": "Should particularly be done if FNAC not possible"
+    },
+    {
+     "name": "Hemogram with peripheral smear",
+     "purpose": "Desirable investigation"
+    },
+    {
+     "name": "Sputum / Induced sputum / Gastric aspirate for NAAT and AFB",
+     "purpose": "Done if chest X-ray is abnormal"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "isoniazid",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "New case and Rifampicin resistance not detected or not known",
+     "patient_group": "children",
+     "notes": "Part of 2 HRZE + 4 HRE regimen"
+    },
+    {
+     "drug": "rifampicin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "New case and Rifampicin resistance not detected or not known",
+     "patient_group": "children",
+     "notes": "Part of 2 HRZE + 4 HRE regimen"
+    },
+    {
+     "drug": "pyrazinamide",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "New case and Rifampicin resistance not detected or not known",
+     "patient_group": "children",
+     "notes": "Part of 2 HRZE + 4 HRE regimen"
+    },
+    {
+     "drug": "ethambutol",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "New case and Rifampicin resistance not detected or not known",
+     "patient_group": "children",
+     "notes": "Part of 2 HRZE + 4 HRE regimen"
+    },
+    {
+     "drug": "amoxicillin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Initial antibiotic trial for lymphadenopathy without matted nodes/cold abscess/sinus",
+     "patient_group": "children",
+     "notes": "Avoid Linezolid and quinolones"
+    },
+    {
+     "drug": "amoxicillin-clavulanate",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Initial antibiotic trial for lymphadenopathy without matted nodes/cold abscess/sinus",
+     "patient_group": "children",
+     "notes": "Avoid Linezolid and quinolones"
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [
+    "Evaluate peripheral lymph nodes greater than 2 cm in one or more sites.",
+    "Perform chest X-ray and check for matted lymph nodes, cold abscess, or sinus.",
+    "Aspirate pus from sinus or fluctuating lymph node, or perform FNAC if no pus is present.",
+    "Send samples for NAAT, AFB smear, and cytopathology.",
+    "Treat with 2 HRZE + 4 HRE if new case and Rifampicin resistance not detected.",
+    "Conduct follow-up as per NTEP guidelines."
+   ],
+   "red_flags": [
+    "Skin or mucosal bleed",
+    "Significant pallor",
+    "Generalised adenopathy",
+    "Associated hepato-splenomegaly"
+   ],
+   "referral_criteria": [
+    "Diagnosis is not established with FNAC/NAAT",
+    "Surgical facility is not available to do excision or core biopsy",
+    "Drug resistance is suspected due to any reason including non-response and facility for DRTB testing is not available",
+    "Any pointer towards possible malignancy"
+   ],
+   "complications": [],
+   "follow_up": [
+    "Review after 2 weeks if antibiotics given for non-specific lymphadenopathy",
+    "Children with disappearance of constitutional symptoms with no increase in lymph node size at the end of 6 months therapy can be kept on follow-up with no extension of therapy"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "Do not treat for TB based on only positive mantoux test or FNAC suggestive of reactive lymph node with negative NAAT/AFB on smear",
+    "Avoid Linezolid and quinolones when prescribing empirical antibiotics"
+   ]
+  }
+ ]
+}

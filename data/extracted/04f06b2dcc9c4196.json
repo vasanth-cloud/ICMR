@@ -1,0 +1,122 @@
+{
+ "page_id": "04f06b2dcc9c4196",
+ "doc_title": "1733131852_stw_vol_4_2024",
+ "specialty": "STWs Volume IV",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1733131852_stw_vol_4_2024.pdf",
+ "page_no": 39,
+ "conditions": [
+  {
+   "name": "Tibial Plateau Fractures",
+   "icd10": "S82.109A",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "A fracture involving the proximal end of the tibia which may or may not extend to the articular surface and/or diaphyseal region",
+   "symptoms": [
+    "Pain at or below the knee",
+    "Swelling at or below the knee",
+    "Deformity at or below the knee",
+    "Pain out of proportion"
+   ],
+   "clinical_signs": [
+    "Tenderness below the knee",
+    "Blisters",
+    "Ecchymosis",
+    "Distal neurovascular deficit"
+   ],
+   "risk_factors": [
+    "High-energy trauma in young patients",
+    "Road Traffic Accident",
+    "Low-energy falls in elderly"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "AP view Schatɿker classification",
+    "Lateral view for posterior fracture component",
+    "Three Column Classification Luo"
+   ],
+   "severity_classification": [
+    "Type 1: Lateral split fracture",
+    "Type 2: Lateral Split-depressed fracture",
+    "Type 3: Lateral Pure depression fracture",
+    "Type 4: Medial plateau fracture",
+    "Type 5: Bicondylar fracture",
+    "Type 6: Metaphyseal-diapyseal dissociation",
+    "One column fracture: independent articular depression with a break in the column",
+    "Zero-column fracture: purely articular"
+   ],
+   "investigations": [
+    {
+     "name": "Radiographs",
+     "purpose": "AP and lateral views for initial assessment and Schatzker classification"
+    },
+    {
+     "name": "CT Scans",
+     "purpose": "Detailed assessment of fracture pathoanatomy, preoperative planning, and column classification"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Analgesia",
+     "patient_group": "",
+     "notes": "Analgesics as part of initial management"
+    }
+   ],
+   "non_drug_management": [
+    "Limb elevation",
+    "Ice packs",
+    "Splintage",
+    "Airway and cervical spine management",
+    "Breathing and ventilation",
+    "Circulation and haemorrhage control",
+    "Disability and neurological status assessment",
+    "Exposure and environment control",
+    "Fasciotomy",
+    "External Fixator application",
+    "Open reduction internal fixation",
+    "Screws alone for simple split or depressed fracture elevated percutaneously",
+    "Hybrid External fixator/Ilizarov for poor skin condition or post fasciotomy",
+    "Anatomical locking plates",
+    "Bone graft substitutes"
+   ],
+   "management_steps": [
+    "Manage patient as per ATLS protocols.",
+    "Perform physical examination looking circumferentially to rule out open injury and assess for compartment syndrome.",
+    "Obtain radiographs and consider CT scan.",
+    "Apply limb elevation, ice packs, splintage, and analgesics.",
+    "Assess need for external fixator based on skin condition, swelling, blisters, and compartment syndrome.",
+    "Perform open reduction internal fixation only after appearance of wrinkle sign."
+   ],
+   "red_flags": [
+    "Active bleed",
+    "Suspected compartment syndrome",
+    "Open fracture",
+    "Vascular injury",
+    "Complex fracture dislocation",
+    "Multi-system injury"
+   ],
+   "referral_criteria": [
+    "Urgent referral to higher centre for consideration for Fasciotomy and External Fixator application in open fractures",
+    "Refer to secondary or tertiary centre based on injury severity and facility level"
+   ],
+   "complications": [
+    "Compartment syndrome",
+    "Vascular injury"
+   ],
+   "follow_up": [
+    "Final fixation once swelling subsides, blisters resolve, and patient is physiologically fit"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "Look circumferentially to rule out an open injury",
+    "Rule out compartment syndrome",
+    "Attempt to reduce and fix each column individually"
+   ]
+  }
+ ]
+}

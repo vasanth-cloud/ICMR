@@ -1,0 +1,186 @@
+{
+ "page_id": "dc4c50f94dd221d8",
+ "doc_title": "Image Guided Management of Obstructive Jaundice",
+ "specialty": "Interventional Radiology",
+ "source_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726644019_4_image_guided_management_of_obstructive_jaundice.pdf",
+ "page_no": 1,
+ "conditions": [
+  {
+   "name": "Obstructive Jaundice",
+   "icd10": "K83.1",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Jaundice",
+    "Pruritus",
+    "Dark coloured urine",
+    "Pale stool",
+    "Pain in right hypochondrium",
+    "Fever",
+    "Chills"
+   ],
+   "clinical_signs": [
+    "Tachycardia",
+    "Tachypnoea",
+    "Gall bladder stone/mass",
+    "Dilatation of Common bile duct/intrahepatic biliary radicles"
+   ],
+   "risk_factors": [
+    "Choledocholithiasis",
+    "Benign stricture",
+    "Worm",
+    "Primary sclerosing cholangitis",
+    "Bilio-enteric anastomotic stricture (HJ stricture)",
+    "Carcinoma GB",
+    "Hepatocellular carcinoma",
+    "Cholangiocarcinoma",
+    "Hepatic metastasis",
+    "Pancreatic head carcinoma",
+    "Extrinsic compression by lymph node/mass",
+    "Pseudotumor"
+   ],
+   "differential_diagnoses": [
+    "Viral hepatitis (A, B, C, E)",
+    "NASH",
+    "Alcohol-related liver disease",
+    "Auto-immune cirrhosis"
+   ],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "LFT",
+     "purpose": "Assess bilirubin, AST, ALT, ALP, and GGT levels"
+    },
+    {
+     "name": "CBC",
+     "purpose": "Check Hb, TLC, and hematological status"
+    },
+    {
+     "name": "PT/INR",
+     "purpose": "Evaluate coagulation profile"
+    },
+    {
+     "name": "USG Abdomen",
+     "purpose": "Differentiate between obstructive and non-obstructive causes and identify biliary dilatation or stones"
+    },
+    {
+     "name": "MRCP",
+     "purpose": "Confirm diagnosis and ascertain level and cause of obstruction"
+    },
+    {
+     "name": "CECT Abdomen",
+     "purpose": "Identify malignancy and extent of disease to decide for definitive vs palliative care"
+    },
+    {
+     "name": "Hepatitis A/E markers",
+     "purpose": "Screen for viral hepatitis"
+    },
+    {
+     "name": "Hepatitis B/C markers",
+     "purpose": "Screen for viral hepatitis"
+    },
+    {
+     "name": "KFT",
+     "purpose": "Assess renal function"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "phytonadione",
+     "dose": "5-10 mg",
+     "route": "IV",
+     "frequency": "daily",
+     "duration": "3 to 5 days",
+     "line_of_therapy": "",
+     "indication": "Elective cases with deranged coagulation prior to PTBD",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ofloxacin",
+     "dose": "200 mg",
+     "route": "oral",
+     "frequency": "12 hrly",
+     "duration": "3-5 days",
+     "line_of_therapy": "",
+     "indication": "After care following PTBD",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cefixime",
+     "dose": "200 mg",
+     "route": "oral",
+     "frequency": "12 hrly",
+     "duration": "3-5 days",
+     "line_of_therapy": "",
+     "indication": "After care following PTBD",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cefoperazone + sulbactam",
+     "dose": "20-40 mg/kg/day",
+     "route": "IV",
+     "frequency": "in equal doses over duration of 6-12 hrs",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "PTBD in cholangitis / red flags (1:1 ratio)",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "piperacillin + tazobactam",
+     "dose": "4 gm + 0.5 gm",
+     "route": "IV",
+     "frequency": "every 8 hrs",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "PTBD in cholangitis",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Fluid resuscitation",
+    "ERCP",
+    "PTBD",
+    "Biliary stenting",
+    "Surgery",
+    "Chemotherapy",
+    "Radiotherapy",
+    "Fresh frozen plasma (FFP) - 10ml/kg body weight",
+    "Percutaneous cholecystostomy"
+   ],
+   "management_steps": [
+    "Perform clinical examination and hematological investigations including LFT, CBC, PT/INR, and USG abdomen.",
+    "If cholangitis is suspected, initiate fluid resuscitation and IV antibiotics immediately.",
+    "Perform MRCP to confirm diagnosis and CECT abdomen to decide between definitive versus palliative care.",
+    "Perform biliary drainage via ERCP for lower CBD obstruction or PTBD for high CBD/hilar obstruction.",
+    "Proceed with definitive surgery or palliative chemotherapy/radiotherapy once bilirubin starts reducing."
+   ],
+   "red_flags": [
+    "Cholangitis",
+    "Pain in right hypochondrium",
+    "Fever",
+    "Chills",
+    "Tachycardia & tachypnoea"
+   ],
+   "referral_criteria": [
+    "Urgent referral to higher centre if signs of cholangitis are present"
+   ],
+   "complications": [
+    "Development of cholangitis post PTBD",
+    "Haemorrhagic output"
+   ],
+   "follow_up": [
+    "Follow-up with IR in case of non-reducing or rise in bilirubin/sign of cholangitis/stent block",
+    "Patients to follow with respective physician after successful biliary drainage and normalization of bilirubin"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ]
+}
