@@ -1,0 +1,144 @@
+{
+ "page_id": "d4c68a22ab26098b",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 166,
+ "conditions": [
+  {
+   "name": "HACEK endocarditis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Infectious endocarditis caused by HACEK group organisms.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "beta-lactamase-stable cephalosporin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "HACEK endocarditis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "amoxicillin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "HACEK endocarditis if the isolate is susceptible",
+     "patient_group": "",
+     "notes": "Gentamicin should only be added for the first 2 weeks of therapy"
+    },
+    {
+     "drug": "gentamicin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "HACEK endocarditis",
+     "patient_group": "",
+     "notes": "Added for the first 2 weeks of therapy"
+    },
+    {
+     "drug": "ciprofloxacin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "HACEK endocarditis",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [
+    "NVE should receive 4 weeks and PVE 6 weeks of treatment."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Infective endocarditis prophylaxis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Antibiotic prophylaxis prior to invasive procedures for patients at highest risk for IE.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Patients with any prosthetic valve, including a transcatheter valve, or those in whom any prosthetic material was used for cardiac valve repair",
+    "Patients with a previous episode of IE",
+    "Patients with cyanotic congenital heart disease (CHD)",
+    "Patients with CHD repaired with a prosthetic material up to 6 months after the procedure or lifelong if residual shunt or valvular regurgitation remains"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "amoxicillin",
+     "dose": "50 mg/kg",
+     "route": "orally or i.v.",
+     "frequency": "30-60 minutes before the procedure",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Antibiotic prophylaxis for high-risk dental procedures in high-risk patients",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ampicillin",
+     "dose": "50 mg/kg",
+     "route": "orally or i.v.",
+     "frequency": "30-60 minutes before the procedure",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Antibiotic prophylaxis for high-risk dental procedures in high-risk patients",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "clindamycin",
+     "dose": "20 mg/kg",
+     "route": "orally",
+     "frequency": "30-60 minutes before the procedure",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Antibiotic prophylaxis for high-risk dental procedures in high-risk patients",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Antibiotic prophylaxis is not recommended in other forms of valvular or CHD."
+   ]
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

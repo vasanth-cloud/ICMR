@@ -1,0 +1,236 @@
+{
+ "page_id": "8823530ca2be3d51",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 85,
+ "conditions": [
+  {
+   "name": "Acute bacterial meningitis",
+   "icd10": "",
+   "synonyms": [
+    "Community acquired acute bacterial meningitis"
+   ],
+   "patient_groups": [
+    "Age < 1 month",
+    "1 month - 50 years",
+    ">50 years, alcoholism or other diseases of impaired CMI"
+   ],
+   "definition": "Suspected or probable bacterial meningitis requiring empiric antibiotic therapy.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Age < 1 month",
+    ">50 years",
+    "Alcoholism",
+    "Other diseases of impaired CMI"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Blood cultures",
+     "purpose": "Done prior to giving the first dose of antibiotic"
+    },
+    {
+     "name": "Lumbar puncture",
+     "purpose": "Done prior to giving the first dose of antibiotic and for CSF reports"
+    },
+    {
+     "name": "Molecular tests",
+     "purpose": "For confirmation of etiology of meningitis"
+    },
+    {
+     "name": "Repeat CSF analysis",
+     "purpose": "Done in cases of clinical non response at 48 hours, patients with penicillin/cephalosporin resistant strains who have received adjunctive dexamethasone, and in neonates"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "meropenem",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Suspected bacterial meningitis in age < 1 month",
+     "patient_group": "Age < 1 month",
+     "notes": "Add vancomycin if risk of MRSA"
+    },
+    {
+     "drug": "vancomycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Suspected bacterial meningitis in age < 1 month with risk of MRSA",
+     "patient_group": "Age < 1 month",
+     "notes": "Added to meropenem"
+    },
+    {
+     "drug": "cefotaxime",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Suspected bacterial meningitis in age < 1 month",
+     "patient_group": "Age < 1 month",
+     "notes": "Given with gentamicin"
+    },
+    {
+     "drug": "gentamicin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Suspected bacterial meningitis in age < 1 month",
+     "patient_group": "Age < 1 month",
+     "notes": "Given with cefotaxime"
+    },
+    {
+     "drug": "ceftriaxone",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Suspected bacterial meningitis in patients aged 1 month - 50 years",
+     "patient_group": "1 month - 50 years",
+     "notes": "Given with vancomycin"
+    },
+    {
+     "drug": "vancomycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Suspected bacterial meningitis in patients aged 1 month - 50 years",
+     "patient_group": "1 month - 50 years",
+     "notes": "Given with ceftriaxone"
+    },
+    {
+     "drug": "cefotaxime",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Suspected bacterial meningitis in patients aged 1 month - 50 years",
+     "patient_group": "1 month - 50 years",
+     "notes": "Given with vancomycin"
+    },
+    {
+     "drug": "vancomycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Suspected bacterial meningitis in patients aged 1 month - 50 years",
+     "patient_group": "1 month - 50 years",
+     "notes": "Given with cefotaxime"
+    },
+    {
+     "drug": "ampicillin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Suspected bacterial meningitis in patients >50 years, alcoholism or other diseases of impaired CMI",
+     "patient_group": ">50 years, alcoholism or other diseases of impaired CMI",
+     "notes": "Given with ceftriaxone and vancomycin"
+    },
+    {
+     "drug": "ceftriaxone",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Suspected bacterial meningitis in patients >50 years, alcoholism or other diseases of impaired CMI",
+     "patient_group": ">50 years, alcoholism or other diseases of impaired CMI",
+     "notes": "Given with ampicillin and vancomycin"
+    },
+    {
+     "drug": "vancomycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Suspected bacterial meningitis in patients >50 years, alcoholism or other diseases of impaired CMI",
+     "patient_group": ">50 years, alcoholism or other diseases of impaired CMI",
+     "notes": "Given with ampicillin and ceftriaxone"
+    },
+    {
+     "drug": "meropenem",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Suspected bacterial meningitis in patients >50 years, alcoholism or other diseases of impaired CMI",
+     "patient_group": ">50 years, alcoholism or other diseases of impaired CMI",
+     "notes": "Given with vancomycin"
+    },
+    {
+     "drug": "vancomycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Suspected bacterial meningitis in patients >50 years, alcoholism or other diseases of impaired CMI",
+     "patient_group": ">50 years, alcoholism or other diseases of impaired CMI",
+     "notes": "Given with meropenem"
+    },
+    {
+     "drug": "dexamethasone",
+     "dose": "0.15 mg/kg (10 mg in adults)",
+     "route": "",
+     "frequency": "every 6 hours (6 hourly in adults)",
+     "duration": "48 hours -96 hours",
+     "line_of_therapy": "adjunct",
+     "indication": "Pneumococcal meningitis in adults and Hemophilus influenza meningitis in children",
+     "patient_group": "adults and children",
+     "notes": "Administer 15-20 minutes prior to giving the first dose of antibiotic. Steroids are not recommended for meningitis in neonates."
+    },
+    {
+     "drug": "rifampicin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "adjunct",
+     "indication": "If cephalosporin MIC >=4 ug/mL, if child's condition worsening after 48 hours of vancomycin + ceftriaxone, if dexamethasone has been given, or if repeat LP shows presence of bacteria",
+     "patient_group": "",
+     "notes": "Consider adding rifampicin"
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [
+    "Give the first dose of antibiotic soon after drawing blood cultures and doing the lumbar puncture even before basic CSF reports come in.",
+    "Administer dexamethasone 15-20 minutes prior to giving the first dose of antibiotic for pneumococcal meningitis in adults and Hemophilus influenza meningitis in children.",
+    "Modify therapy accordingly if an organism is identified.",
+    "Stop vancomycin if the organism is cephalosporin susceptible.",
+    "Consider adding rifampicin if cephalosporin MIC >=4 ug/mL, if the child's condition worsens after 48 hours of vancomycin + ceftriaxone, if dexamethasone has been given, or if repeat LP shows the presence of bacteria.",
+    "Repeat CSF analysis in cases of clinical non response at 48 hours, patients with penicillin/cephalosporin resistant strains who have received adjunctive dexamethasone, and in neonates to document improvement."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [
+    "In patients improving clinically, there is no need to repeat CSF analysis to demonstrate improvement or prior to stopping therapy."
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

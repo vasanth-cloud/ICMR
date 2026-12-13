@@ -1,0 +1,273 @@
+{
+ "page_id": "c1894159ed4ef366",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 112,
+ "conditions": [
+  {
+   "name": "Methicillin-sensitive Staphylococcus aureus bacteraemia",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "cefazolin",
+     "dose": "2 gm",
+     "route": "IV",
+     "frequency": "q8h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Methicillin sensitive S. aureus",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cloxacillin",
+     "dose": "2 gm",
+     "route": "IV",
+     "frequency": "q4h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Methicillin sensitive S. aureus",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "vancomycin",
+     "dose": "15 mg/kg",
+     "route": "IV",
+     "frequency": "q8-12h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Methicillin sensitive S. aureus in patients unable to tolerate a beta-lactam",
+     "patient_group": "",
+     "notes": "Vancomycin is less effective and should be reserved for patients unable to tolerate a beta-lactam due to allergy/adverse effects"
+    }
+   ],
+   "non_drug_management": [
+    "Echo to rule out infective endocarditis is desirable"
+   ],
+   "management_steps": [
+    "Patients with hematogenous complications- treat for 4-6 weeks.",
+    "A beta-lactam is a preferred agent for treatment of MSSA."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Methicillin resistant Coagulase negative Staphylococcus (CONS) bacteraemia",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "vancomycin",
+     "dose": "15 mg/kg",
+     "route": "IV",
+     "frequency": "q8-12h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Methicillin resistant Coagulase negative Staphylococcus (CONS)",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "teicoplanin",
+     "dose": "400 mg",
+     "route": "IV",
+     "frequency": "every 12h for 3 doses followed by 400mg IV q24h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Methicillin resistant Coagulase negative Staphylococcus (CONS)",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "daptomycin",
+     "dose": "6 mg/kg",
+     "route": "IV",
+     "frequency": "q24h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Methicillin resistant Coagulase negative Staphylococcus (CONS)",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Catheter salvage may be attempted"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [
+    "Duration of therapy for uncomplicated bacteraemia- 10 to 14 days from the day the culture was negative"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Methicillin sensitive Coagulase negative Staphylococcus (CONS) bacteraemia",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "cefazolin",
+     "dose": "2 gm",
+     "route": "IV",
+     "frequency": "q8h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Methicillin sensitive Coagulase negative Staphylococcus (CONS)",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cloxacillin",
+     "dose": "2 gm",
+     "route": "IV",
+     "frequency": "q4h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Methicillin sensitive Coagulase negative Staphylococcus (CONS)",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "vancomycin",
+     "dose": "15 mg/kg",
+     "route": "IV",
+     "frequency": "q8-12h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Methicillin sensitive Coagulase negative Staphylococcus (CONS)",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Enterococcus bacteraemia",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "ampicillin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Ampicillin susceptible",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "gentamicin",
+     "dose": "80 mg",
+     "route": "IV",
+     "frequency": "q8h",
+     "duration": "",
+     "line_of_therapy": "adjunct",
+     "indication": "Ampicillin susceptible, used with ampicillin",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "vancomycin",
+     "dose": "15 mg/kg",
+     "route": "IV",
+     "frequency": "q8-12h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Ampicillin susceptible or Ampicillin resistant Vancomycin susceptible",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "linezolid",
+     "dose": "600 mg",
+     "route": "",
+     "frequency": "q 12h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Ampicillin resistant Vancomycin susceptible or Ampicillin resistant Vancomycin resistant",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "daptomycin",
+     "dose": "6 mg/kg",
+     "route": "IV",
+     "frequency": "q24h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Ampicillin resistant Vancomycin susceptible or Ampicillin resistant Vancomycin resistant",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Catheter removal is encouraged if feasible"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [
+    "Duration of therapy for uncomplicated bacteraemia- 10 to 14 days from the day the culture was negative"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,158 @@
+{
+ "page_id": "451fb53da50c85ca",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 86,
+ "conditions": [
+  {
+   "name": "Health care associated meningitis/ ventriculitis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [
+    "patients undergoing neurosurgeries, head trauma, external ventricular drainage, lumbar punctures etc."
+   ],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [
+    "sensorial obtundation"
+   ],
+   "risk_factors": [
+    "neurosurgeries",
+    "head trauma",
+    "external ventricular drainage",
+    "lumbar punctures"
+   ],
+   "differential_diagnoses": [
+    "chemical meningitis"
+   ],
+   "diagnostic_criteria": [
+    "Elevated CSF lactate (> 4 mmol/l)",
+    "Elevated procalcitonin"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "CSF cell count, protein, sugar and aerobic cultures",
+     "purpose": "To diagnose infection and identify causative organisms"
+    },
+    {
+     "name": "Contrast MRI",
+     "purpose": "To pick up meningitis, ventricular enhancement, abscesses, cerebritis, and empyemas"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "meropenem",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Empirical therapy for health care associated meningitis/ventriculitis",
+     "patient_group": "",
+     "notes": "High dose used"
+    },
+    {
+     "drug": "vancomycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Empirical therapy for health care associated meningitis/ventriculitis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "colistin",
+     "dose": "",
+     "route": "intraventricular / intrathecal",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "For carbapenem resistant pathogens",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "polymyxin B",
+     "dose": "",
+     "route": "intraventricular / intrathecal",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "For carbapenem resistant pathogens",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "aminoglycosides",
+     "dose": "",
+     "route": "intraventricular / intrathecal",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "For carbapenem resistant pathogens",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Surgical drainage of pus",
+    "Removal of hardware"
+   ],
+   "management_steps": [
+    "CSF should be sampled and sent for cell count, protein, sugar and aerobic cultures.",
+    "Perform contrast MRI to pick up meningitis, ventricular enhancement, abscesses, cerebritis, and empyemas.",
+    "Initiate empirical therapy with high dose meropenem with vancomycin.",
+    "Modify therapy based on culture reports.",
+    "Perform surgical drainage of pus and removal of hardware if needed.",
+    "For carbapenem resistant pathogens, administer intraventricular / intrathecal therapy with colistin/ polymyxin B/ aminoglycosides."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [
+    "subdural empyema",
+    "cerebral abscess",
+    "ventriculitis"
+   ],
+   "follow_up": [
+    "Duration of therapy is generally 2-3 weeks and varies depending on the causative organism"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Bacterial meningitis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [
+    "The duration of therapy for uncomplicated meningitis is generally 10-14 days.",
+    "Duration is 7 days for meningococcus and H. influenzae",
+    "Duration is 10-14 days for pneumococcus",
+    "Duration is 2-3 weeks for group B Streptococcus",
+    "Duration is 3-6 weeks for Listeria",
+    "Duration is 3 weeks for gram negative meningitis"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

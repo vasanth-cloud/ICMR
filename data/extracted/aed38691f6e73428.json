@@ -1,0 +1,69 @@
+{
+ "page_id": "aed38691f6e73428",
+ "doc_title": "Guidelines for Management of Type 2 Diabetes",
+ "specialty": "Type 2 Diabetes",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_GuidelinesType2diabetes2018_0.pdf",
+ "page_no": 19,
+ "conditions": [
+  {
+   "name": "Type 2 Diabetes",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "FPG WHO normoglycemia: < 110 mg/dl",
+    "FPG ADA normoglycemia: < 100 mg/dl",
+    "FPG WHO prediabetes (IFG): 110-125 mg/dl",
+    "FPG ADA prediabetes (IFG): 100-125 mg/dl",
+    "FPG diabetes: >= 126 mg/dl",
+    "2-h PG normoglycemia WHO/ADA: < 140 mg/dl",
+    "2-h PG prediabetes (IGT) WHO/ADA: 140-199 mg/dl",
+    "2-h PG diabetes: >= 200 mg/dl",
+    "HbA1c normoglycemia WHO/ADA: < 5.7%",
+    "HbA1c prediabetes WHO/ADA: 5.7-6.4%",
+    "HbA1c diabetes: >= 6.5%",
+    "Random plasma glucose diabetes: >= 200 mg/dl with symptoms of diabetes",
+    "Individuals with random plasma glucose between 140-199 mg/dl are recommended to undergo OGTT"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Fasting Plasma Glucose",
+     "purpose": "Diagnosis of diabetes and prediabetes"
+    },
+    {
+     "name": "2 hour post load Glucose test plasma glucose",
+     "purpose": "Diagnosis of diabetes and prediabetes"
+    },
+    {
+     "name": "Glycosylated Haemoglobin",
+     "purpose": "Diagnosis of diabetes and prediabetes"
+    },
+    {
+     "name": "Oral Glucose Tolerance Test",
+     "purpose": "Diagnosis of diabetes and prediabetes, and recommended for individuals with random plasma glucose between 140-199 mg/dl"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [
+    "Person to be tested for OGTT should be on a normal diet with at least 200 g carbohydrate per day for at least 3 days before the test",
+    "OGTT should be done after an overnight fast of 8-10 hours",
+    "Administer 75 g of glucose dissolved in at least 250 ml of water for adults, or 1.75 g/kg body weight for children to a maximum of 75 g, to be drunk within 5 minutes during OGTT",
+    "Subject should be resting and refrain from smoking and eating in between sample collections during OGTT"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

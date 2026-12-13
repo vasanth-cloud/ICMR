@@ -1,0 +1,96 @@
+{
+ "page_id": "08f672f7bb6e1437",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 160,
+ "conditions": [
+  {
+   "name": "Infective endocarditis",
+   "icd10": "",
+   "synonyms": [
+    "IE"
+   ],
+   "patient_groups": [
+    "elderly patients",
+    "patients with chronic liver disease",
+    "patients with urinary tract infection"
+   ],
+   "definition": "Infective endocarditis diagnosed using clinical suspicion, blood culture, echocardiography, and Modified Duke's Criteria.",
+   "symptoms": [
+    "Fever, temperature >38°C"
+   ],
+   "clinical_signs": [
+    "Oscillating intracardiac mass on valve or supporting structures",
+    "Abscess",
+    "New partial dehiscence of prosthetic valve",
+    "New valvular regurgitation",
+    "Vascular phenomena",
+    "Major arterial emboli",
+    "Septic pulmonary infarcts",
+    "Mycotic aneurysm",
+    "Intracranial hemorrhage",
+    "Conjunctival hemorrhages",
+    "Janeway lesions",
+    "Immunological phenomena glomerulonephritis",
+    "Osler nodes",
+    "Roth spots",
+    "Rheumatoid factor"
+   ],
+   "risk_factors": [
+    "Predisposition",
+    "Predisposing heart condition",
+    "IDU",
+    "Chronic liver disease",
+    "Urinary tract infection",
+    "Elderly age"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Presence of 2 major criteria or 1 major and 3 minor criteria or 5 minor criteria is suggestive of definite IE",
+    "Presence of 1 major and 1 minor or 3 minor criteria is suggestive of possible IE",
+    "Rejected IE is firm alternative diagnosis explaining evidence of IE; or resolution of IE syndrome with antibiotic therapy for <=4 days; or no pathological evidence of IE at surgery or autopsy with antibiotic therapy for <=4 days; or does not meet criteria for possible IE",
+    "Major criteria 1: Blood culture positive for IE with typical microorganisms from 2 separate blood cultures or persistently positive blood cultures",
+    "Major criteria 1: Single positive blood culture for Coxiella burnetii or anti-phase 1 IgG antibody titer >=1:800",
+    "Major criteria 2: Evidence of endocardial involvement with echocardiogram positive for IE",
+    "Minor criteria 1: Predisposition, predisposing heart condition, or IDU",
+    "Minor criteria 2: Fever, temperature >38°C",
+    "Minor criteria 3: Vascular phenomena, major arterial emboli, septic pulmonary infarcts, mycotic aneurysm, intracranial hemorrhage, conjunctival hemorrhages, and Janeway lesions",
+    "Minor criteria 4: Immunological phenomena glomerulonephritis, Osler nodes, Roth spots, and rheumatoid factor",
+    "Minor criteria 5: Microbiological evidence: positive blood culture but does not meet a major criterion"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Blood culture",
+     "purpose": "Cornerstone of diagnosis of IE; identifying typical microorganisms or persistently positive blood cultures"
+    },
+    {
+     "name": "Echocardiography",
+     "purpose": "Cornerstone of diagnosis of IE; detecting evidence of endocardial involvement"
+    },
+    {
+     "name": "Transesophageal echocardiography (TEE)",
+     "purpose": "Recommended for patients with prosthetic valves, rated at least possible IE by clinical criteria, or complicated IE (paravalvular abscess)"
+    },
+    {
+     "name": "Transthoracic echocardiography (TTE)",
+     "purpose": "As first test in other patients"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "Use clinical suspicion, blood culture, and echocardiography as the cornerstone of diagnosis of IE.",
+    "Apply Modified Duke's Criteria to evaluate for definite IE, possible IE, or rejected IE."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

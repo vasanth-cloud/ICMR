@@ -1,0 +1,45 @@
+{
+ "page_id": "7baa99cd8c002d26",
+ "doc_title": "ICMR Guideline on Diagnosis and Management of Celiac Disease",
+ "specialty": "Celiac Disease",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR - Diagnosis and Managmemnt.pdf",
+ "page_no": 37,
+ "conditions": [
+  {
+   "name": "Celiac disease",
+   "icd10": "",
+   "synonyms": [
+    "CeD"
+   ],
+   "patient_groups": [
+    "Patients with confirmed or suspected celiac disease",
+    "Children below 2 years"
+   ],
+   "definition": "Celiac disease is a condition where gluten rechallenge may be used to confirm diagnosis if results show recurrence of mucosal and/or clinical abnormalities.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "Gluten rechallenge should be done in a graded manner under proper medical supervision.",
+    "Gluten rechallenge should be avoided during the development of dentition and during puberty.",
+    "Gluten rechallenge is not mandatory in children below 2 years with positive serology, histology, and response to GFD."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Avoid gluten rechallenge during the development of dentition and during puberty.",
+    "Do not consider gluten rechallenge mandatory in children below 2 years with positive serology and histology and response to GFD if other corroborative evidence is available."
+   ]
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

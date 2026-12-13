@@ -1,0 +1,53 @@
+{
+ "page_id": "e42c649c46344ea4",
+ "doc_title": "Guidelines for Management of Type 2 Diabetes",
+ "specialty": "Type 2 Diabetes",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_GuidelinesType2diabetes2018_0.pdf",
+ "page_no": 37,
+ "conditions": [
+  {
+   "name": "Type 2 diabetes",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Metformin mediates its effect by enhancing sensitivity of the liver and peripheral tissues to circulating insulin.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "metformin",
+     "dose": "500 mg",
+     "route": "",
+     "frequency": "every two weeks",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "type 2 diabetes",
+     "patient_group": "adults",
+     "notes": "Starting daily dose is 500 mg after meals, which may be increased by 500 mg every two weeks until desired therapeutic goals are achieved or maximum daily doses (2500 mg) are reached. It can be used in combination with any other oral or injectable anti-hyperglycaemic agents."
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [
+    "Gastrointestinal side effects like abdominal discomfort and diarrhoea",
+    "Lactic acidosis",
+    "Vitamin B12 deficiency"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Administer after meals with slow titration of doses and with the use of sustained release preparations to minimize gastrointestinal side effects",
+    "Stop metformin at least 24 hours before elective major surgery or use of radiocontrast media",
+    "Withdraw metformin if any contraindications to its use occur"
+   ]
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

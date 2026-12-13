@@ -1,0 +1,51 @@
+{
+ "page_id": "a568c37071290d8f",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 10,
+ "conditions": [
+  {
+   "name": "Community-onset acute undifferentiated fever",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [
+    "Previously healthy (non-immunosuppressed) community dwelling adults (ages 19-64 yrs.) reporting no previous medical illness or recent hospitalization in the preceding 30 days"
+   ],
+   "definition": "Previously healthy community dwelling adult presenting with acute onset of fever > 38.3° C (101.0° F) for >2 days and lasting up to 14 days and having received no specific treatment for this current illness with antimalarials or antibiotics.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Blood cultures",
+     "purpose": "Two sets should be taken before starting empiric antibiotic treatment"
+    },
+    {
+     "name": "Cultures of appropriate samples",
+     "purpose": "Normally sterile body fluids, deep pus etc. should be taken as clinically indicated before starting empiric antibiotic treatment"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "Take two sets of blood cultures and other appropriate samples before starting empiric antibiotic treatment.",
+    "Limit empiric antibiotic treatment for common infections to conditions where early initiation of antibiotics has been shown to be beneficial.",
+    "Re-assess the situation within 48 hours based on test results and examination of the patient.",
+    "Adjust the drug's dosage and duration or de-escalate the antibiotic regimen based upon patient response and culture and susceptibility reports."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [
+    "Re-assessment of the situation within 48 hours based on the test results and examination of the patient is required"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

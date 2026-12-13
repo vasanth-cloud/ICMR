@@ -1,0 +1,87 @@
+{
+ "page_id": "091e82136847736d",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 101,
+ "conditions": [
+  {
+   "name": "Superficial incisional Surgical Site Infection",
+   "icd10": "",
+   "synonyms": [
+    "Superficial incisional SSI"
+   ],
+   "patient_groups": [],
+   "definition": "Infection occurs within 30 days after the operation and infection involves only skin or subcutaneous tissue of the incision.",
+   "symptoms": [
+    "pain",
+    "tenderness"
+   ],
+   "clinical_signs": [
+    "Purulent drainage from the superficial incision",
+    "localized swelling",
+    "redness",
+    "heat"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Infection occurs within 30 days after the operation and involves only skin or subcutaneous tissue of the incision with purulent drainage, organisms isolated from culture, signs of infection with incision deliberately opened, or diagnosis by surgeon or attending physician."
+   ],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Do not report stitch abscess as SSI",
+    "Do not report infection of an episiotomy or newborn circumcision site as SSI",
+    "Do not report infected burn wound as SSI",
+    "Do not report incisional SSI that extends into the fascial and muscle layers as superficial SSI"
+   ]
+  },
+  {
+   "name": "Deep incisional Surgical Site Infection",
+   "icd10": "",
+   "synonyms": [
+    "Deep incisional SSI"
+   ],
+   "patient_groups": [],
+   "definition": "Infection occurs within 30 days after the operation if no implant is left in place or within 1 year if the implant is in place and the infection appears to be related to the operation and involves deep soft tissues of the incision.",
+   "symptoms": [
+    "localized pain",
+    "tenderness"
+   ],
+   "clinical_signs": [
+    "Purulent drainage from the deep incision",
+    "fever (>38 ºC)",
+    "deep incision spontaneously dehisces or is deliberately opened",
+    "abscess or other evidence of infection involving the deep incision found on direct examination, reoperation, histopathologic, or radiologic examination"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Infection occurs within 30 days (no implant) or 1 year (with implant) involving deep soft tissues like fascial and muscle layers with purulent drainage, spontaneous dehiscence or opening with fever or pain, abscess on examination, or diagnosis by surgeon or attending physician."
+   ],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "Report infection that involves both superficial and deep incision sites as deep incisional SSI."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

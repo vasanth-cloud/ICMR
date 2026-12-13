@@ -1,0 +1,54 @@
+{
+ "page_id": "84005c81f727aa2d",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 68,
+ "conditions": [
+  {
+   "name": "Bone and joint infection",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Wound culture",
+     "purpose": "Collect specimen prior to initiation of therapy and only from wounds that are clinically infected"
+    },
+    {
+     "name": "Blood culture",
+     "purpose": "Obtained along with wound and bone culture for all patients presenting with acute Osteomyelitis"
+    },
+    {
+     "name": "Bone culture",
+     "purpose": "Obtained along with wound and blood culture for all patients presenting with acute Osteomyelitis"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "Preferable to collect specimen prior to initiation of therapy and only from wounds that are clinically infected.",
+    "In case the patient is currently on antibiotics which appear to be ineffective it is advisable to discontinue for 1-2 weeks if possible.",
+    "Use standard techniques to collect sample.",
+    "Collect swab cultures from wounds only when tissue or aspirate cannot be obtained.",
+    "For sinus tract, samples should be collected using a syringe and needle and placed in a sterile container.",
+    "Place a portion of the sample in a sterile tube containing anaerobic medium like RCM if an anaerobic culture is required.",
+    "Obtain blood culture along with wound and bone culture for all patients presenting with acute Osteomyelitis."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

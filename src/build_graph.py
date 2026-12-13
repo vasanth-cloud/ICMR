@@ -48,25 +48,46 @@ def clean(s: str) -> str:
     return s
 
 
+# British -> American spellings and common variant spellings seen in the guidelines
+SPELLING = [(r"sulph", "sulf"), (r"amoxycillin", "amoxicillin"), (r"mycin\b", "micin"), (r"aemia", "emia"),
+            (r"haem", "hem"), (r"oedema", "edema"), (r"oesoph", "esoph"), (r"paediatric", "pediatric"),
+            (r"tubercular", "tuberculous"), (r"ae", "e"), (r"oe", "e")]
+STOPWORDS = {"of", "in", "the", "and", "or", "with", "a", "an", "to", "for"}
+
+
 def key_of(s: str) -> str:
-    return clean(s).lower()
+    """Matching key for entity resolution (the display name keeps the original wording).
+    'ECG (12 lead)' == '12 lead ECG', 'Pain in abdomen' == 'Pain abdomen', 'X-rays' == 'X-ray',
+    'Community acquired pneumonia (CAP)' == 'Community acquired pneumonia', 'Amoxycillin' == 'Amoxicillin'.
+    Numbers are kept, so 'type 1' and 'type 2' never collide."""
+    s = clean(s)
+    s = re.sub(r"\(\s*[A-Z]{2,6}\s*\)", " ", s)          # trailing acronym in brackets
+    s = s.lower()
+    for pat, rep in SPELLING:
+        s = re.sub(pat, rep, s)
+    words = re.findall(r"[a-z0-9]+", s)
+    words = [w[:-1] if len(w) > 3 and w.endswith("s") and not w.endswith("ss") else w for w in words]
+    words = [w for w in words if w not in STOPWORDS]
+    return " ".join(sorted(words))
 
 
 def drug_key(s: str) -> str:
-    s = DRUG_NOISE.sub(" ", clean(s).lower())
-    return re.sub(r"\s+", " ", s).strip(" .,;:-")
+    return key_of(DRUG_NOISE.sub(" ", clean(s).lower()))
 
 
 GROUP_RULES = [
+    (r"\bhiv\b|plhiv", "People living with HIV"),
+    (r"immuno(suppress|compromis)|transplant|hsct|\bbmt\b|neutropeni", "Immunocompromised"),
+    (r"\bicu\b|critically ill|intensive care", "Critically ill / ICU"),
     (r"neonat|newborn", "Neonates"),
-    (r"infant", "Infants"),
+    (r"infan", "Infants"),
     (r"child|paediatric|pediatric|kid", "Children"),
     (r"adolescen", "Adolescents"),
     (r"pregnan|antenatal|obstetric", "Pregnant women"),
     (r"elder|geriatric|older", "Elderly"),
     (r"adult", "Adults"),
     (r"women|female", "Women"),
-    (r"men\b|male", "Men"),
+    (r"\bmen\b|\bmale", "Men"),
 ]
 
 
@@ -77,7 +98,7 @@ def patient_group(s: str) -> str | None:
     for pat, name in GROUP_RULES:
         if re.search(pat, s, re.I):
             return name
-    return s[:60].capitalize()
+    return None
 
 
 def hid(*parts: str) -> str:
@@ -287,7 +308,8 @@ def main() -> None:
                     continue
                 tid = g.node(f"Treatment:{hid(cid, pid, text)}", "Treatment", text=text, page_id=pid, condition=cname,
                              **{k: clean(t.get(k, "")) for k in ("dose", "route", "frequency", "duration",
-                                                                 "line_of_therapy", "indication", "notes")})
+                                                                 "line_of_therapy", "indication", "notes",
+                                                                 "patient_group")})
                 g.rel(cid, "HAS_TREATMENT", tid)
                 g.rel(tid, "SOURCE", page_node)
                 if (did := ent(g, "Drug", t["drug"], drug_key)):

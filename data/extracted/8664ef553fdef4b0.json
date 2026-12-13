@@ -1,0 +1,66 @@
+{
+ "page_id": "8664ef553fdef4b0",
+ "doc_title": "ICMR Guideline on Diagnosis and Management of Celiac Disease",
+ "specialty": "Celiac Disease",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR - Diagnosis and Managmemnt.pdf",
+ "page_no": 27,
+ "conditions": [
+  {
+   "name": "Celiac disease",
+   "icd10": "",
+   "synonyms": [
+    "CeD"
+   ],
+   "patient_groups": [],
+   "definition": "The diagnosis of CeD should be based on the basis of a combination of clinical manifestations, a positive serology and presence of villous abnormalities of at least Marsh grade 2 on duodenal biopsy.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Combination of clinical manifestations, positive IgA anti-tTG antibody, and a deep duodenal biopsy demonstrating the presence of villous abnormalities of at least Marsh grade 2",
+    "In absence of duodenal biopsy: presence of clinical manifestations, a positive serology of two different kinds such as anti-tTG Ab and a positive anti-endomysial Ab, and the presence of either HLA-DQ2 or DQ8 in the individual",
+    "IgA anti-tTG titres x 10 times the ULN has been shown to be associated with histological changes of Marsh grade 2 or 3 in Indian patients with CeD"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "IgA anti-tTG antibody",
+     "purpose": "Serology testing for diagnosis of Celiac disease"
+    },
+    {
+     "name": "Duodenal biopsy",
+     "purpose": "To demonstrate the presence of villous abnormalities of at least Marsh grade 2"
+    },
+    {
+     "name": "Anti-endomysial antibody",
+     "purpose": "Positive serology test of a different kind when duodenal biopsy is not feasible"
+    },
+    {
+     "name": "HLA-DQ2 or HLA-DQ8 testing",
+     "purpose": "To support diagnosis in the absence of duodenal biopsy"
+    },
+    {
+     "name": "Recombinant antigen and deamidated gliadin peptides tests",
+     "purpose": "Serological testing options"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "Include clinical manifestations, positive serology, and villous abnormalities of at least Marsh grade 2 on duodenal biopsy in making a diagnosis of CeD.",
+    "Follow up patients over time who are serology positive but have normal biopsies to determine whether they are likely to develop CeD.",
+    "Use suggestive clinical manifestations, characteristic HLA profile, and positive serology using two antibody tests to confirm a clinical diagnosis of CeD when intestinal biopsy is not possible."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [
+    "Patients who are serology positive but have normal biopsies can be followed up over time to determine whether they are likely to develop CeD."
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

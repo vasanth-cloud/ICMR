@@ -90,7 +90,9 @@ Page text (reading order may be scrambled for flowcharts and tables):
 
 
 # ---------------------------------------------------------------- worker
-EXTRACT_MODELS = ["gemini-2.5-flash", "gemini-3.5-flash", "gemini-3.6-flash", "gemini-3.7-flash", "gemini-3.8-flash"]
+# STW flowcharts need gemini-2.5-flash (lite models lose flowchart structure - all STWs are already extracted with it);
+# narrative clinical-guideline pages extract equally well with gemini-3.5-flash-lite (tested), which has its own daily quota.
+EXTRACT_MODELS = ["gemini-3.5-flash-lite", "gemini-2.5-flash"]
 
 
 REF_PATTERNS = [r"\bet al\b", r"\b(19|20)\d{2}\s*[;:]\s*\d+", r"\bdoi\b", r"\bPMID\b", r"\bJ\s+[A-Z][a-z]+\b"]

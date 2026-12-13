@@ -1,0 +1,97 @@
+{
+ "page_id": "4a2f60e119c114aa",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 11,
+ "conditions": [
+  {
+   "name": "Acute undifferentiated fever",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [
+    "Ambulatory care settings at the primary level (PHC), doctor's office/clinic, an emergency room in a Community Hospital",
+    "Elderly"
+   ],
+   "definition": "Febrile illness seen in ambulatory or emergency care settings with no localizing symptoms or organ-specific physical signs.",
+   "symptoms": [
+    "Chills",
+    "Headaches",
+    "Retro-orbital pain",
+    "Myalgia",
+    "Malaise",
+    "Nausea",
+    "Vomiting",
+    "Mild sore throat",
+    "Cough",
+    "Polyarthralgia",
+    "Continuous fever"
+   ],
+   "clinical_signs": [
+    "Fever",
+    "Normal vital signs (excepting fever)",
+    "Maculo-papular rash",
+    "Exanthem",
+    "Hemorrhagic or purpuric rash",
+    "Epistaxis",
+    "Conjunctival haemorrhage",
+    "Bleeding gums",
+    "Bleeding at puncture sites",
+    "Hematuria",
+    "Hematemesis",
+    "Hemoptysis",
+    "Blood in the stool",
+    "Skin eschar",
+    "Regional lymphadenopathy",
+    "Conjunctival suffusion",
+    "Muscle tenderness",
+    "Jaundice",
+    "Splenomegaly"
+   ],
+   "risk_factors": [
+    "Visit to high malaria endemic zone",
+    "Flood water or sewage exposure"
+   ],
+   "differential_diagnoses": [
+    "Malaria",
+    "Viral febrile illness",
+    "Influenza-like illness",
+    "Mononucleosis syndrome (EBV, CMV, HIV)",
+    "Exanthematous viral illness (measles, rubella, etc.)",
+    "Primary or secondary dengue",
+    "Hemorrhagic fever",
+    "Scrub typhus",
+    "Murine typhus",
+    "Leptospirosis",
+    "Typhoid",
+    "Community acquired secondary bacteremia"
+   ],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "Perform a complete and thorough physical examination including a record of vital signs.",
+    "Search for hidden foci such as throat examination, sinus tenderness, renal or hepatic tenderness, heart murmurs, chest examination, lymph nodes, and splenomegaly.",
+    "Perform fundus examination if headache or bleeding tendency is present.",
+    "Examine the skin for eschar and petechiae or purpura.",
+    "Suspect malaria in all cases of acute undifferentiated fever, especially after a visit to high malaria endemic zone.",
+    "Consider mononucleosis syndrome or exanthematous viral illness if rash or exanthem is present without drug exposure after ruling out drug allergy.",
+    "Consider primary or secondary dengue if accompanied by maculo-papular rash or polyarthralgia.",
+    "Consider hemorrhagic fever if two or more hemorrhagic symptoms are present.",
+    "Consider scrub typhus or murine typhus if presenting with skin eschar, regional lymphadenopathy, and maculopapular rash.",
+    "Consider leptospirosis if presenting with conjunctival suffusion, muscle tenderness, and jaundice, and ask for flood water or sewage exposure.",
+    "Suspect typhoid in the presence of continuous fever, gastro intestinal symptoms, and splenomegaly.",
+    "Consider community acquired secondary bacteremia with underlying pneumonia, intra-abdominal infection, or urosepsis, keeping in mind that symptoms may not be manifest in the elderly."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

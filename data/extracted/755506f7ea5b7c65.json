@@ -1,0 +1,82 @@
+{
+ "page_id": "755506f7ea5b7c65",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 104,
+ "conditions": [
+  {
+   "name": "Surgical site infection and soft tissue infections",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [
+    "History of anaphylaxis, urticaria, or rash occurring immediately after penicillin therapy"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Pus or wound swab sample",
+     "purpose": "Sample collection for laboratory investigations"
+    },
+    {
+     "name": "Aerobic culture",
+     "purpose": "Using Blood agar, Mac Conkey agar, 37 0C in air"
+    },
+    {
+     "name": "Anaerobic culture",
+     "purpose": "Using Brain Heart Infusion agar with hemin and vitamin K under anaerobic conditions at 37 0C"
+    },
+    {
+     "name": "Fungal culture",
+     "purpose": "Using SDA or BHI-BA with appropriate antibiotics and incubation temperatures at 25 0C and/or 37 0C, if needed"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "cefazolin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Surgical antibiotic prophylaxis targeting skin flora like Staphylococcus",
+     "patient_group": "",
+     "notes": "First-generation cephalosporins are recommended in most studies"
+    },
+    {
+     "drug": "cefuroxime",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Surgical antibiotic prophylaxis recommended by some studies",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [
+    "Choose antibiotics on the basis of effectiveness against pathogens most likely to be encountered rather than against every possible pathogen.",
+    "Give the first dose of prophylactic antibiotic within one hour before incision.",
+    "Administer antibiotics before an incision is made to ensure adequate antimicrobial levels in tissue maintained for the duration of the procedure.",
+    "In culture confirmed cases of SSI or soft tissue infections, base antimicrobials on lab AST reports."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Patients with a history of anaphylaxis or urticaria or rash occurring immediately after penicillin therapy should not receive prophylaxis with a beta-lactam antibiotic."
+   ]
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

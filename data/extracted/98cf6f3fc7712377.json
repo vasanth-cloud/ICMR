@@ -1,0 +1,120 @@
+{
+ "page_id": "98cf6f3fc7712377",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 111,
+ "conditions": [
+  {
+   "name": "Catheter-related bloodstream infection",
+   "icd10": "",
+   "synonyms": [
+    "CLABSI"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "catheter tip culture",
+     "purpose": "Diagnosis"
+    },
+    {
+     "name": "blood cultures",
+     "purpose": "Diagnosis"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "imipenem-cilastatin",
+     "dose": "500 mg",
+     "route": "IV",
+     "frequency": "q6h",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Empiric therapy for Gram-negative and Gram-positive coverage",
+     "patient_group": "",
+     "notes": "Used as part of empiric therapy plus gentamicin and vancomycin or teicoplanin"
+    },
+    {
+     "drug": "gentamicin",
+     "dose": "80 mg",
+     "route": "IV",
+     "frequency": "q8h",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Empiric therapy",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "vancomycin",
+     "dose": "15 mg/kg",
+     "route": "IV",
+     "frequency": "q8-12h",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Empiric therapy or Methicillin-resistant S. aureus",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "teicoplanin",
+     "dose": "400 mg",
+     "route": "IV",
+     "frequency": "every 12h for 3 doses followed by 400mg IV q24h",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Empiric therapy or Methicillin-resistant S. aureus",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cefoperazone-sulbactam",
+     "dose": "3 g",
+     "route": "IV",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Empiric therapy",
+     "patient_group": "",
+     "notes": "Used as alternative empiric therapy plus gentamicin and vancomycin or teicoplanin"
+    },
+    {
+     "drug": "daptomycin",
+     "dose": "6 mg/kg",
+     "route": "IV",
+     "frequency": "q24h",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Methicillin-resistant S. aureus",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Catheter removal is warranted in septic shock, hemodynamic instability, suppurative thrombophlebitis, endocarditis or evidence of metastatic infection, persistent bacteraemia after 72 hours of appropriate therapy, and CLABSI caused by Staphylococcus aureus, enterococci, GNB, fungi, mycobacteria (for short-term catheters)"
+   ],
+   "management_steps": [
+    "Catheter removal is essential for Methicillin-resistant S. aureus."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [
+    "Duration of therapy for uncomplicated bacteraemia is 10 to 14 days from the day the culture was negative.",
+    "Persistent bacteraemia after 72 hours of catheter removal should be treated for 4 to 6 weeks.",
+    "Following catheter removal for Methicillin-resistant S. aureus, a new catheter may be placed if additional blood cultures demonstrate no growth at 72 hours.",
+    "Duration of treatment for Methicillin-resistant S. aureus is at least 2 weeks in absence of hematogenous complications."
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

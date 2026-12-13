@@ -1,0 +1,47 @@
+{
+ "page_id": "6eefcb7de260a8c6",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 177,
+ "conditions": [
+  {
+   "name": "Antimicrobial Administration Guidelines",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "teicoplanin",
+     "dose": "Loading dose of 6 mg/kg for first 3 doses followed by 6 mg/kg OD; Usual dose: 400 mg for 3 doses followed by 400 mg OD; For more serious infections 12 mg/kg for 3 doses followed by 12 mg/kg OD",
+     "route": "IV",
+     "frequency": "12 hourly for first 3 doses followed by OD (or BD for more serious infections)",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Teicoplanin Inj. BOLUS and Teicoplanin Inj. INFUSION administration",
+     "patient_group": "",
+     "notes": "In patients with renal impairment (< 60-40 or on HD), the chosen dose (6 or 12 mg/kg) should be administered every 48 hours and 72 hours, respectively. Maximum dose in patients on HD: 10 mg/kg every 48 to 72 hours. If red-man syndrome occurs, infusion can be increased over 3 hours."
+    }
+   ],
+   "non_drug_management": [
+    "Monitor bone marrow suppression with CBC weekly"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

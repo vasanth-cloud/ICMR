@@ -1,0 +1,144 @@
+{
+ "page_id": "138c96c307c0c78e",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 173,
+ "conditions": [
+  {
+   "name": "Antimicrobial Administration Guidelines",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "ceftazidime",
+     "dose": "2 g",
+     "route": "IV",
+     "frequency": "8 hourly",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Usual dose",
+     "patient_group": "",
+     "notes": "Max dose 8 g. Renal dose modification: < 50-30: 1g iv bd; 30-10: 1g iv OD; <10: 500 mg OD. Nephrotoxicity with concomitantly administered nephrotoxic agents such as aminoglycosides or potent diuretic such as furosemide. Contains 2.3mEq of Na per gram of ceftazidime."
+    },
+    {
+     "drug": "ceftazidime",
+     "dose": "2 g",
+     "route": "IV",
+     "frequency": "6-8 hourly",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Severe infections",
+     "patient_group": "",
+     "notes": "Max dose 8 g."
+    },
+    {
+     "drug": "cefoperazone",
+     "dose": "40-80 mg/kg/day",
+     "route": "IV",
+     "frequency": "12 hourly",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Usual dose (4 g/day)",
+     "patient_group": "",
+     "notes": "Max dose 8 g. Concomitant severe hepatic & renal dysfunction : Not more than 2 g/day."
+    },
+    {
+     "drug": "cefoperazone",
+     "dose": "2-4 g",
+     "route": "IV",
+     "frequency": "8 hourly",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Severe infections",
+     "patient_group": "",
+     "notes": "Max dose 8 g."
+    },
+    {
+     "drug": "sulbactam",
+     "dose": "40-80 mg/kg/day",
+     "route": "IV",
+     "frequency": "12 hourly",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Usual dose for SBT/CPZ (1:1)",
+     "patient_group": "",
+     "notes": "Max dose SBT/CPZ (1:1): 8 g (i.e. SBT 4 g/CPZ 4g). Renal dose modification < 30-15: 1 g 12 hourly (max 2 g/day); < 15 : 500 mg 12 hourly (max 1 g/day)."
+    },
+    {
+     "drug": "cefoperazone",
+     "dose": "40-80 mg/kg/day",
+     "route": "IV",
+     "frequency": "12 hourly",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Usual dose for SBT/CPZ (1:1)",
+     "patient_group": "",
+     "notes": "Max dose SBT/CPZ (1:1): 8 g (i.e. SBT 4 g/CPZ 4g)."
+    },
+    {
+     "drug": "sulbactam",
+     "dose": "60-120 mg/kg/day",
+     "route": "IV",
+     "frequency": "12 hourly",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Usual dose for SBT/CPZ (1:2)",
+     "patient_group": "",
+     "notes": "Max dose SBT/CPZ (1:2): 12 g (i.e. SBT 4 g/CPZ 8g)."
+    },
+    {
+     "drug": "cefoperazone",
+     "dose": "60-120 mg/kg/day",
+     "route": "IV",
+     "frequency": "12 hourly",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Usual dose for SBT/CPZ (1:2)",
+     "patient_group": "",
+     "notes": "Max dose SBT/CPZ (1:2): 12 g (i.e. SBT 4 g/CPZ 8g)."
+    },
+    {
+     "drug": "sulbactam",
+     "dose": "3 g",
+     "route": "IV",
+     "frequency": "12 hourly",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Serious infections for SBT/CPZ (1:2)",
+     "patient_group": "",
+     "notes": "Max dose SBT/CPZ (1:2): 12 g."
+    },
+    {
+     "drug": "cefoperazone",
+     "dose": "3 g",
+     "route": "IV",
+     "frequency": "12 hourly",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Serious infections for SBT/CPZ (1:2)",
+     "patient_group": "",
+     "notes": "Max dose SBT/CPZ (1:2): 12 g."
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

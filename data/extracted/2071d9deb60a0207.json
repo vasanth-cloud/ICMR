@@ -1,0 +1,480 @@
+{
+ "page_id": "2071d9deb60a0207",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 15,
+ "conditions": [
+  {
+   "name": "Suspected Gram negative infections",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Empiric therapy for suspected Gram negative infections (e.g. pyelonephritis or intra-abdominal infections)",
+   "symptoms": [],
+   "clinical_signs": [
+    "E. coli",
+    "Klebsiella pneumoniae",
+    "anaerobes especially Bacteroides sp in IAI"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "piperacillin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Suspected Gram negative infections",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "tazobactam",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Suspected Gram negative infections",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cefoperazone",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Suspected Gram negative infections",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "sulbactam",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Suspected Gram negative infections",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "imipenem",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "preferred for more seriously ill patients",
+     "indication": "Suspected Gram negative infections",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "meropenem",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "preferred for more seriously ill patients",
+     "indication": "Suspected Gram negative infections",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ertapenem",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "preferred for more seriously ill patients",
+     "indication": "Suspected Gram negative infections",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ciprofloxacin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "De-escalate if the isolate is sensitive",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cotrimoxazole",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "De-escalate if the isolate is sensitive",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Separate anaerobic coverage unnecessary for IAI, when using BL-BLIs or carbapenems",
+    "De-escalate to ciprofloxacin, cotrimoxazole or third generation cephalosporin if the isolate is sensitive"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Rickettsial infections",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [
+    "Orientia tsutsugamushi",
+    "Rickettsia conorii",
+    "R. typhi"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "doxycycline",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "7 days",
+     "line_of_therapy": "first-line",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "azithromycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "7 days",
+     "line_of_therapy": "alternative",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "chloramphenicol",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "7 days",
+     "line_of_therapy": "alternative",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Leptospirosis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [
+    "Leptospira sp"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "benzylpenicillin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "7 days",
+     "line_of_therapy": "first-line",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "doxycycline",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "7 days",
+     "line_of_therapy": "first-line",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ceftriaxone",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "7 days",
+     "line_of_therapy": "alternative",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Vivax malaria",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [
+    "P. vivax"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "chloroquine",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "artemether",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "lumefantrine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "primaquine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "follow-up",
+     "indication": "Followed by primaquine",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Falciparum malaria",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [
+    "P. falciparum"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "artesunate",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "If the patient is able to take orally, except for North eastern states, on the first day",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "pyrimethamine",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "If the patient is able to take orally, except for North eastern states, on the first day",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "artemether",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "In Northeastern states if able to take orally",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "lumefantrine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "In Northeastern states if able to take orally",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "artesunate",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "If the patient is unable to take orally",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "doxycycline",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "adjunct",
+     "indication": "Add as a second agent when patient is unable to take orally",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "clindamycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "adjunct",
+     "indication": "Add as a second agent when patient is unable to take orally",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "artemether",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "follow-up",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "lumefantrine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "follow-up",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "primaquine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "follow-up",
+     "indication": "Followed by primaquine single dose",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "primaquine",
+     "dose": "0.25 mg per kg daily",
+     "route": "",
+     "frequency": "",
+     "duration": "14 days",
+     "line_of_therapy": "",
+     "indication": "All mixed infections should be treated with full course of ACT and primaquine",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [
+    "Switch over to oral therapy when as soon as possible if initially unable to take orally.",
+    "All these regimens need to be tailored according to susceptibility patterns at individual centres."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

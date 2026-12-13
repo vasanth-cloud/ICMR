@@ -1,0 +1,165 @@
+{
+ "page_id": "5801cf7ff3210085",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 119,
+ "conditions": [
+  {
+   "name": "Hospital-acquired pneumonia and ventilator-associated pneumonia",
+   "icd10": "",
+   "synonyms": [
+    "HAP",
+    "VAP"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "amikacin",
+     "dose": "15-20 mg/kg",
+     "route": "IV",
+     "frequency": "q24h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "imipenem",
+     "dose": "0.5- mg",
+     "route": "IV",
+     "frequency": "q6h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cilastatin",
+     "dose": "0.5- mg",
+     "route": "IV",
+     "frequency": "q6h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "imipenem",
+     "dose": "1 g",
+     "route": "IV",
+     "frequency": "q8h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cilastatin",
+     "dose": "1 g",
+     "route": "IV",
+     "frequency": "q8h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "meropenem",
+     "dose": "1 g",
+     "route": "IV",
+     "frequency": "q8h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "piperacillin",
+     "dose": "4.5 g",
+     "route": "IV",
+     "frequency": "q6h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "tazobactam",
+     "dose": "4.5 g",
+     "route": "IV",
+     "frequency": "q6h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "amikacin",
+     "dose": "15-20 mg/kg",
+     "route": "IV",
+     "frequency": "q24h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "levofloxacin",
+     "dose": "750 mg",
+     "route": "IV",
+     "frequency": "q24h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "levofloxacin",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "In susceptible cases, as step-down therapy",
+     "patient_group": "",
+     "notes": "Oral step-down therapy"
+    }
+   ],
+   "non_drug_management": [
+    "De-escalation should be done once the culture reports are available",
+    "Antibiotic doses should be adjusted according to GFR and ideal body weight except in those with morbid obesity where the dose is calculated using this formula = (actual body weight + ideal body weight)/ 2",
+    "Clinical picture and procalcitonin levels may be used to guide discontinuation of antibiotics"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Faropenem should not be used as a step-down therapy in VAP/HAP susceptible to Carbapenems",
+    "Tigecycline is not recommended routinely in the treatment of VAP"
+   ]
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

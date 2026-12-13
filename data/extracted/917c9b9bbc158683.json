@@ -1,0 +1,53 @@
+{
+ "page_id": "917c9b9bbc158683",
+ "doc_title": "Index-TB Guidelines for Extra-pulmonary Tuberculosis",
+ "specialty": "Index TB Guidelines",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Index-TB Guidelines - green colour 2594164.pdf",
+ "page_no": 40,
+ "conditions": [
+  {
+   "name": "Lymph node tuberculosis",
+   "icd10": "",
+   "synonyms": [
+    "Lymph node TB",
+    "LNTB"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Xpert MTB/RIF",
+     "purpose": "Should be used as an additional test to conventional smear microscopy, culture and cytology in FNAC specimens."
+    },
+    {
+     "name": "Conventional smear microscopy",
+     "purpose": "Used in conjunction with Xpert MTB/RIF for lymph node TB"
+    },
+    {
+     "name": "Culture",
+     "purpose": "Used in conjunction with Xpert MTB/RIF for lymph node TB"
+    },
+    {
+     "name": "Cytology",
+     "purpose": "Used in conjunction with Xpert MTB/RIF in FNAC specimens"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

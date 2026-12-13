@@ -1,0 +1,54 @@
+{
+ "page_id": "3cc33f1adc165c03",
+ "doc_title": "Guidelines for Management of Type 2 Diabetes",
+ "specialty": "Type 2 Diabetes",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_GuidelinesType2diabetes2018_0.pdf",
+ "page_no": 28,
+ "conditions": [
+  {
+   "name": "Type 2 diabetes",
+   "icd10": "E11",
+   "synonyms": [],
+   "patient_groups": [
+    "people with type 2 diabetes",
+    "persons with hypertension and diabetes"
+   ],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [
+    "Consume polyunsaturated fats (PUFA) at 10% energy, with n6 at 3-7% energy, n3 at >1% energy, and an n6/n3 ratio of 5-10",
+    "Consume monounsaturated fatty acids (MUFA) at 10-15% energy plus any calories left from the carbohydrate portion",
+    "Keep trans fats below 1% energy and preferably totally avoid them",
+    "Use MUFA-rich cooking oils and nuts in moderation to benefit glycemic control and CVD risk factors",
+    "Use MUFA-rich oils like mustard, rice bran, peanut (groundnut), and gingelly",
+    "Mix oils rich in n6 PUFA (like safflower, sunflower, and cotton seed) with oils rich in n3 (like soy and mustard) to maintain an N6:N3 ratio between 5-10",
+    "Use mixed oils or alternate oils",
+    "Keep added (iodized) salt intake to less than 5 g/day",
+    "Restrict added salt intake to less than 3 g/day for persons with hypertension and diabetes",
+    "Implement sodium restriction for hypertensive patients or edematous patients with nephropathy",
+    "Restrict all preserved and processed foods such as pickles, chutneys, packaged namkeens/savouries, and sauces",
+    "Avoid alcohol, or if used, take it in moderation and do not count it as part of the meal plan"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Trans fats should preferably be totally avoided",
+    "All preserved and processed foods such as pickles, chutneys, packaged namkeens/savouries, sauces should be restricted",
+    "It is best to avoid alcohol, but if used, should be taken in moderation and not counted as part of the meal plan",
+    "In the fasting state, alcohol may produce hypoglycaemia and can exacerbate fatty liver, neuropathy, dyslipidaemia, obesity, and worsen blood glucose levels"
+   ]
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,109 @@
+{
+ "page_id": "581d3eb124a9a713",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 147,
+ "conditions": [
+  {
+   "name": "Puerperal sepsis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Infection of the genital tract occurring between rupture of membranes or labour and the 42nd day postpartum with 2 or more specified features.",
+   "symptoms": [
+    "Pelvic pain",
+    "Abnormal vaginal discharge, e.g. presence of pus or discharge with a foul odour"
+   ],
+   "clinical_signs": [
+    "Pyrexia i.e. oral temperature 38.5°C or higher on any occasion",
+    "Delay in the rate of reduction of the size of the uterus (<2cm/day during the first 8 days)"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Infection of the genital tract occurring between rupture of membranes or labour and the 42nd day postpartum",
+    "Presence of 2 or more of the following: pelvic pain, pyrexia (oral temperature 38.5°C or higher on any occasion), abnormal vaginal discharge (e.g. presence of pus or discharge with a foul odour), delay in the rate of reduction of the size of the uterus (<2cm/day during the first 8 days)"
+   ],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Pelvic inflammatory disease",
+   "icd10": "",
+   "synonyms": [
+    "PID"
+   ],
+   "patient_groups": [],
+   "definition": "Comprises inflammatory disorders of the upper genital tract, including endometritis, salpingitis, tubo-ovarian abscess, or pelvic peritonitis.",
+   "symptoms": [
+    "Fever",
+    "Pelvic pain",
+    "Dyspareunia",
+    "Abnormal vaginal discharge",
+    "Symptoms of pelvic or lower abdominal pain"
+   ],
+   "clinical_signs": [
+    "Presence of cervical motion tenderness or uterine tenderness or adnexal tenderness on clinical examination"
+   ],
+   "risk_factors": [
+    "Sexually active young women"
+   ],
+   "differential_diagnoses": [
+    "No other cause identified for the above symptoms and signs"
+   ],
+   "diagnostic_criteria": [
+    "Sexually active young women",
+    "Symptoms of pelvic or lower abdominal pain",
+    "Presence of cervical motion tenderness or uterine tenderness or adnexal tenderness on clinical examination",
+    "No other cause identified for the above symptoms and signs"
+   ],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Surgical Site Infection",
+   "icd10": "",
+   "synonyms": [
+    "SSI"
+   ],
+   "patient_groups": [],
+   "definition": "These are defined by the Centre for Disease Control, USA (CDC) and may be superficial, deep or involving organ/space.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,69 @@
+{
+ "page_id": "532380d3f8ee22c5",
+ "doc_title": "ICMR Guideline on Diagnosis and Management of Celiac Disease",
+ "specialty": "Celiac Disease",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR - Diagnosis and Managmemnt.pdf",
+ "page_no": 32,
+ "conditions": [
+  {
+   "name": "Celiac disease",
+   "icd10": "K90.0",
+   "synonyms": [
+    "CeD"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [
+    "Avoid commercial nutritional drinks such as bournvita, complan, boost, horlicks, and maltova",
+    "Avoid chocolate drinks",
+    "Avoid barley water",
+    "Avoid canned soup and soup mixes",
+    "Avoid thick soups (broth thickened by barley or macaroni)",
+    "Avoid most stews thickened by refined flour",
+    "Avoid mozzarella cheese",
+    "Avoid corn flakes due to malt added",
+    "Avoid sauces, puree, and instant curry mixes",
+    "Avoid white vinegar",
+    "Avoid mayonnaise, commercial salad dressing, and pickles in white vinegar",
+    "Avoid mathri, bread pakora, bread roll, and samosa",
+    "Avoid recipes thickened by wheat flour",
+    "Avoid recipes with stuffing of bread crumb",
+    "Avoid food coated by wheat flour or bread crumb",
+    "Consume allowed beverages and soups including milk, butter milk, coffee, tea, squashes, fruit juices, and home prepared clear soups using only stock without refined flour",
+    "Consume allowed processed products including cottage cheese (preferred home prepared), home prepared sauces such as tomato sauce, rice or cider vinegar, and home prepared pickles",
+    "Consume allowed namkeens and snacks including dal namkeen, besan ke sev (home prepared), potato chips, idli, finger chips, banana chips, popcorn, roasted channa, sprouted dal (lobia, moong, and channa), and tikki (aloo, channa dal)",
+    "Use allowed food thickening agents including recipes thickened by corn starch, arrowroot flour, rice flour, potato starch, tapioca starch, water chestnut (singhary ka atta), starch, ground onion, coconut, poppy seeds, and food coated by gram flour batter",
+    "Avoid oats as they are often contaminated with wheat and about 5 percent of celiac disease patients may be intolerant to pure oats",
+    "Confirm the presence and absence of gluten from the nutritional counsellor as the food list is indicative and regional differences exist"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Do avoid commercial nutritional drinks, chocolate drinks, and barley water",
+    "Do avoid canned soup, soup mixes, thick soups, and stews thickened with refined flour",
+    "Do avoid mozzarella cheese, corn flakes with added malt, commercial sauces, puree, instant curry mixes, and white vinegar",
+    "Do avoid mayonnaise, commercial salad dressings, pickles in white vinegar, mathri, bread pakora, bread roll, and samosa",
+    "Do avoid wheat-flour thickened recipes, bread crumb stuffings, and wheat flour or bread crumb coatings",
+    "Do consume allowed beverages and soups like milk, buttermilk, coffee, tea, squashes, fruit juices, and home-prepared clear soups",
+    "Do consume allowed processed products such as home-prepared cottage cheese, home-prepared sauces, rice or cider vinegar, and home-prepared pickles",
+    "Do consume allowed namkeens and snacks like dal namkeen, home-prepared besan ke sev, potato chips, idli, finger chips, banana chips, popcorn, roasted channa, sprouted dal, and tikkis",
+    "Do use allowed thickeners like corn starch, arrowroot flour, rice flour, potato starch, tapioca starch, water chestnut flour, starch, ground onion, coconut, poppy seeds, and gram flour batter",
+    "Do avoid oats due to wheat contamination and potential pure oat intolerance",
+    "Do confirm presence and absence of gluten with a nutritional counsellor"
+   ]
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

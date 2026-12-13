@@ -1,0 +1,119 @@
+{
+ "page_id": "2003a2978e13f401",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 32,
+ "conditions": [
+  {
+   "name": "Scrub typhus",
+   "icd10": "",
+   "synonyms": [
+    "Scrub typhus infection"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "sudden onset fever",
+    "respiratory symptoms"
+   ],
+   "clinical_signs": [
+    "mild hepatitis",
+    "thromocytopaenia"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [
+    "dengue viral infection",
+    "leptospirosis",
+    "malaria",
+    "pneumonia"
+   ],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "IgM ELISA",
+     "purpose": "Serological testing that continues to be the mainstay in the laboratory diagnosis of scrub typhus"
+    },
+    {
+     "name": "Indirect immunoflourescence test",
+     "purpose": "Gold standard diagnostic test for scrub typhus"
+    },
+    {
+     "name": "Weil-Felix agglutination test",
+     "purpose": "Can be a useful tool when used and interpreted in correct clinical context (not very sensitive, but has high specificity and a positive predictive value)"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "doxycycline",
+     "dose": "100mg per dose (adults) or 2.2mg per Kg (children less than 45.5 Kg)",
+     "route": "orally or intravenously",
+     "frequency": "twice daily",
+     "duration": "7 days to a maximum of 15 days",
+     "line_of_therapy": "first-line",
+     "indication": "Primary treatment for scrub typhus infection",
+     "patient_group": "adults and children less than 45.5 Kg",
+     "notes": ""
+    },
+    {
+     "drug": "chloramphenicol",
+     "dose": "500 mg (adults) or 150 mg per kg per day (children)",
+     "route": "orally",
+     "frequency": "4 times a day (adults)",
+     "duration": "7 days (adults) or 5 days (children)",
+     "line_of_therapy": "alternative",
+     "indication": "Alternative regimen for scrub typhus infection",
+     "patient_group": "adults and children",
+     "notes": ""
+    },
+    {
+     "drug": "rifampicin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Effective in doxycycline resistant strains of scrub typhus",
+     "patient_group": "",
+     "notes": "Monotherapy with rifampicin is strongly discouraged in India where tuberculosis is endemic"
+    },
+    {
+     "drug": "azithromycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Effective in doxycycline resistant strains of scrub typhus",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "clarithromycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Effective in doxycycline resistant strains of scrub typhus",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [
+    "Empiric treatment with doxycycline or macrolides may be given in cases where scrub typhus is suspected if facilities for diagnosis are not available."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [
+    "Delay in treatment may lead to complications and higher mortality."
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

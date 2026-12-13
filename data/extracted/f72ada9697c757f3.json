@@ -1,0 +1,171 @@
+{
+ "page_id": "f72ada9697c757f3",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 118,
+ "conditions": [
+  {
+   "name": "Hospital-acquired pneumonia / Ventilator-associated pneumonia",
+   "icd10": "",
+   "synonyms": [
+    "HAP",
+    "VAP"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [
+    "Acinetobacter baumannii",
+    "Klebsiella pneumoniae",
+    "Pseudomonas aeruginosa",
+    "MRSA"
+   ],
+   "risk_factors": [
+    "carbapenem resistance >20%",
+    "MRSA prevalence >10-20%",
+    "septic shock",
+    "at high risk for the poor outcome"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "sulbactam",
+     "dose": "3g",
+     "route": "IV",
+     "frequency": "q12h",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "VAP/HAP empirical therapy either alone or with amikacin",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "piperacillin-tazobactam",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "VAP/HAP empirical therapy either alone or with amikacin, or culture proved VAP/HAP",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "amikacin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "VAP/HAP empirical therapy with sulbactam or piperacillin-tazobactam",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "imipenem-cilastatin",
+     "dose": "500 mg",
+     "route": "IV",
+     "frequency": "q6h",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "VAP/HAP empirical therapy plus amikacin or colistin/polymyxin B, or culture proved VAP/HAP",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "colistin",
+     "dose": "9MU IV stat followed by 4.5 MU IV q12h or 3MU q8h",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "second-line",
+     "indication": "VAP/HAP empirical therapy as second anti-pseudomonal agent or for carbapenem resistant organisms, or culture proved VAP/HAP when resistant to all other tested antibiotics",
+     "patient_group": "",
+     "notes": "Consider adding nebulized colistin for carbapenem resistant organisms along with IV colistin; should be used only when there is resistance to all the other tested antibiotics"
+    },
+    {
+     "drug": "polymyxin B",
+     "dose": "15000-25,000 U/kg/day",
+     "route": "IV",
+     "frequency": "in two divided doses",
+     "duration": "",
+     "line_of_therapy": "second-line",
+     "indication": "VAP/HAP empirical therapy or culture proved VAP/HAP when resistant to all other tested antibiotics",
+     "patient_group": "",
+     "notes": "Should be used only when there is resistance to all the other tested antibiotics"
+    },
+    {
+     "drug": "cefoperazone-sulbactam",
+     "dose": "3g",
+     "route": "IV",
+     "frequency": "q12h",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Culture proved VAP/HAP",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "meropenem",
+     "dose": "1 g",
+     "route": "IV",
+     "frequency": "q8h",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Culture proved VAP/HAP",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "linezolid",
+     "dose": "600 mg",
+     "route": "IV",
+     "frequency": "q12h",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Empirical therapy for MRSA or culture proved MRSA VAP/HAP",
+     "patient_group": "",
+     "notes": "Choice between vancomycin and linezolid to be guided by patient-specific factors (renal functions, concomitant bacteraemia)"
+    },
+    {
+     "drug": "vancomycin",
+     "dose": "15 mg/kg",
+     "route": "IV",
+     "frequency": "q8-12h",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Empirical therapy for MRSA or culture proved MRSA VAP/HAP",
+     "patient_group": "",
+     "notes": "Choice between vancomycin and linezolid to be guided by patient-specific factors (renal functions, concomitant bacteraemia)"
+    },
+    {
+     "drug": "teicoplanin",
+     "dose": "400mg for 3 doses followed by 10 mg/kg",
+     "route": "IV",
+     "frequency": "every 12h for 3 doses followed by q24h",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Empirical therapy for MRSA or culture proved MRSA VAP/HAP",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Consider adding nebulized colistin for carbapenem resistant organisms along with IV colistin",
+    "Combination therapy using 2 antibiotics to which the isolate is susceptible rather than monotherapy is preferred for HAP/VAP due to CRE who remain in septic shock or at high risk for poor outcome"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,68 @@
+{
+ "page_id": "98287c7aba7adbe5",
+ "doc_title": "Index-TB Guidelines for Extra-pulmonary Tuberculosis",
+ "specialty": "Index TB Guidelines",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Index-TB Guidelines - green colour 2594164.pdf",
+ "page_no": 63,
+ "conditions": [
+  {
+   "name": "Ocular tuberculosis",
+   "icd10": "",
+   "synonyms": [
+    "Ocular TB"
+   ],
+   "patient_groups": [
+    "All patients presenting with presumptive ocular TB"
+   ],
+   "definition": "Extra-pulmonary tuberculosis affecting the eye, presenting with various forms of uveitis, scleritis, or keratitis.",
+   "symptoms": [],
+   "clinical_signs": [
+    "Granulomatous anterior uveitis",
+    "Non-granulomatous anterior uveitis, not associated with any other known clinical entity, e.g. HLA-B27",
+    "Intermediate uveitis, with/without healed/active focal lesions",
+    "Posterior uveitis, including subretinal abscess, choroidal/disc granuloma, multifocal choroiditis, retinal periphlebitis and multifocal serpiginous choroiditis",
+    "Panuveitis",
+    "Rarely, scleritis (anterior and posterior)",
+    "Interstitial and disciform keratitis"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "X-ray of chest",
+     "purpose": "All patients presenting with symptoms consistent with TB should have a chest X-ray to look for evidence of current or previous pulmonary TB infection."
+    },
+    {
+     "name": "CT of the chest",
+     "purpose": "May be useful as this test is more sensitive for evidence of current or previous pulmonary TB infection."
+    },
+    {
+     "name": "HIV test",
+     "purpose": "Offered via integrated counselling and testing because EPTB is associated with HIV infection."
+    },
+    {
+     "name": "Ocular imaging",
+     "purpose": "Required depending on presentation to assess extent or complications of disease, and to monitor response to treatment (includes fundus photography, fluorescein angiography, optical coherence tomography, or multimodal imaging)."
+    },
+    {
+     "name": "Tuberculin skin testing (Mantoux test)",
+     "purpose": "May be useful in establishing supporting evidence of TB infection."
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [
+    "Evaluation by a TB specialist or general physician as well as the ophthalmology team is advised."
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

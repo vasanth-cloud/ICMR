@@ -1,0 +1,54 @@
+{
+ "page_id": "cf9fe38d72c44b64",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 124,
+ "conditions": [
+  {
+   "name": "Catheter-associated urinary tract infection",
+   "icd10": "",
+   "synonyms": [
+    "CA-UTI"
+   ],
+   "patient_groups": [],
+   "definition": "CA-UTI occurs in patients with indwelling urethral, suprapubic, or intermittent catheters who have compatible signs or symptoms and a positive urine culture of 1000 cfu/mL of >=1 bacterial species.",
+   "symptoms": [
+    "New onset fever",
+    "Supra-pubic tenderness",
+    "Costo-vetebral angle pain or tenderness",
+    "Acute haematuria",
+    "Urinary urgency",
+    "Urinary frequency",
+    "Dysuria",
+    "Increased spasticity in patients with spinal cord injury",
+    "Autonomic dysreflexia in patients with spinal cord injury",
+    "Sense of unease in patients with spinal cord injury"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Patient has at least one sign or symptom compatible with UTI with no other identified source",
+    "Urine culture with 1000 cfu/mL of >=1 bacterial species in a single catheter urine specimen or midstream voided urine specimen from a patient whose catheter was removed within the previous 48 hours"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Urine culture",
+     "purpose": "To identify >=1 bacterial species with count of 1000 cfu/mL"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,234 @@
+{
+ "page_id": "c95724b1fab3acd7",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 93,
+ "conditions": [
+  {
+   "name": "Asymptomatic bacteriuria",
+   "icd10": "",
+   "synonyms": [
+    "ASB"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Nil"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Blood cultures (two sets)",
+     "purpose": "Should be sent before the first dose of antibiotics if the patient is febrile, has suspected acute pyelonephritis or complicated UTI"
+    },
+    {
+     "name": "Ultrasound of kidney, urinary tract and bladder",
+     "purpose": "Essential for all complicated and recurrent (more than 2 episodes) UTI"
+    },
+    {
+     "name": "CECT of kidney and the urinary system",
+     "purpose": "Indicated when pyelonephritis, perinephric abscess or intra-renal abscess are suspected"
+    },
+    {
+     "name": "Routine urine analysis",
+     "purpose": "May or may not have significant pyuria and/or dipstick leukocyte esterase test positive"
+    },
+    {
+     "name": "Urine culture",
+     "purpose": "Positive"
+    },
+    {
+     "name": "Radiology",
+     "purpose": "Normal"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Acute Cystitis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Fever with chills",
+    "Frequency, urgency, dysuria",
+    "Suprapubic tenderness"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Blood cultures (two sets)",
+     "purpose": "Should be sent before the first dose of antibiotics if the patient is febrile, has suspected acute pyelonephritis or complicated UTI"
+    },
+    {
+     "name": "Ultrasound of kidney, urinary tract and bladder",
+     "purpose": "Essential for all complicated and recurrent (more than 2 episodes) UTI"
+    },
+    {
+     "name": "CECT of kidney and the urinary system",
+     "purpose": "Indicated when pyelonephritis, perinephric abscess or intra-renal abscess are suspected"
+    },
+    {
+     "name": "Routine urine analysis",
+     "purpose": "Significant pyuria and/or Dipstick leukocyte esterase test positive"
+    },
+    {
+     "name": "Urine culture",
+     "purpose": "Positive"
+    },
+    {
+     "name": "Radiology",
+     "purpose": "Bladder wall thickening"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Acute Pyelonephritis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "In addition to cystitis- Vomiting, flank pain, renal angle tenderness",
+    "Hypotension",
+    "Features of septicemia in young infants"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Blood cultures (two sets)",
+     "purpose": "Should be sent before the first dose of antibiotics if the patient is febrile, has suspected acute pyelonephritis or complicated UTI"
+    },
+    {
+     "name": "Ultrasound of kidney, urinary tract and bladder",
+     "purpose": "Essential for all complicated and recurrent (more than 2 episodes) UTI"
+    },
+    {
+     "name": "CECT of kidney and the urinary system",
+     "purpose": "Indicated when pyelonephritis, perinephric abscess or intra-renal abscess are suspected"
+    },
+    {
+     "name": "Routine urine analysis",
+     "purpose": "Significant pyuria and/or Dipstick leukocyte esterase test positive"
+    },
+    {
+     "name": "Urine culture",
+     "purpose": "Positive"
+    },
+    {
+     "name": "Ultrasound",
+     "purpose": "Renal swelling"
+    },
+    {
+     "name": "CECT",
+     "purpose": "Renomegaly, decreased opacification of affected area, perinephric fat stranding underlying Congenital anomalies of the kidney and urinary tract (CAKUT)"
+    },
+    {
+     "name": "DMSA",
+     "purpose": "Photopenic area"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Acute epididymo-orchitis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Acute onset unilateral scrotal pain with / without swelling"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [
+    "Testicular torsion"
+   ],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Blood cultures (two sets)",
+     "purpose": "Should be sent before the first dose of antibiotics if the patient is febrile, has suspected acute pyelonephritis or complicated UTI"
+    },
+    {
+     "name": "Ultrasound of kidney, urinary tract and bladder",
+     "purpose": "Essential for all complicated and recurrent (more than 2 episodes) UTI"
+    },
+    {
+     "name": "CECT of kidney and the urinary system",
+     "purpose": "Indicated when pyelonephritis, perinephric abscess or intra-renal abscess are suspected"
+    },
+    {
+     "name": "Routine urine analysis",
+     "purpose": "Significant pyuria and/or dipstick leukocyte esterase test positive"
+    },
+    {
+     "name": "Urethral swab for N. gonorrhoeae culture",
+     "purpose": "Culture"
+    },
+    {
+     "name": "MSU for microscopy and culture",
+     "purpose": "Culture"
+    },
+    {
+     "name": "First pass urine / urethral swab",
+     "purpose": "Culture"
+    },
+    {
+     "name": "Colour Doppler ultrasound",
+     "purpose": "Testicular vascularity assessment to differentiate between epididymo-orchitis and testicular torsion"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

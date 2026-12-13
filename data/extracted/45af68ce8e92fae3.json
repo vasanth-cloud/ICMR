@@ -1,0 +1,256 @@
+{
+ "page_id": "45af68ce8e92fae3",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 14,
+ "conditions": [
+  {
+   "name": "Acute undifferentiated fever",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [
+    "adult patients"
+   ],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Fever >= 100 oF",
+    "For < 14 day"
+   ],
+   "severity_classification": [
+    "SIRS / Sepsis: Altered sensorium",
+    "SIRS / Sepsis: Hypotension: SBP < 90 mm Hg",
+    "SIRS / Sepsis: Tachypnoea: RR > 24/ min"
+   ],
+   "investigations": [
+    {
+     "name": "Total leukocyte count with differential",
+     "purpose": "Day 3 or 4 of acute undifferentiated fever"
+    },
+    {
+     "name": "Malaria parasite slide and rapid diagnostic kits",
+     "purpose": "Day 3 or 4 of acute undifferentiated fever"
+    },
+    {
+     "name": "Dengue test",
+     "purpose": "Day 3 or 4 if suspicion high, or > 5 days"
+    },
+    {
+     "name": "Paired blood cultures",
+     "purpose": "Greater than 5 days of acute undifferentiated fever"
+    },
+    {
+     "name": "Chikungunya test",
+     "purpose": "Greater than 5 days if suspicion high"
+    },
+    {
+     "name": "Scrub typhus test",
+     "purpose": "Greater than 5 days if suspicion high"
+    },
+    {
+     "name": "Leptospirosis test",
+     "purpose": "Greater than 5 days if suspicion high"
+    },
+    {
+     "name": "X-ray chest",
+     "purpose": "Greater than 7 days of acute undifferentiated fever"
+    },
+    {
+     "name": "USG abdomen",
+     "purpose": "Greater than 7 days of acute undifferentiated fever"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "Day 1 or 2: Defer investigation and anti-microbials",
+    "Day 3 or 4: Total leukocyte count with differential, Malaria parasite slide and rapid diagnostic kits, may test for Dengue if suspicion high.",
+    "Greater than 5 days: As per Day 3 or 4 plus paired blood cultures. May test for Dengue, Chikungunya, Scrub typhus, Leptospirosis if suspicion high.",
+    "Greater than 7 days: As per greater than 5 days plus X-ray chest and USG abdomen"
+   ],
+   "red_flags": [],
+   "referral_criteria": [
+    "Hospitalization (Sepsis algorithm) for SIRS / Sepsis"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Typhoid fever",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [
+    "Salmonella Typhi",
+    "Salmonella Paratyphi A"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "cotrimoxazole",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "preferred",
+     "indication": "Typhoid fever",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "azithromycin",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "preferred",
+     "indication": "Typhoid fever",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ceftriaxone",
+     "dose": "",
+     "route": "parenteral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "preferred",
+     "indication": "Typhoid fever",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cefixime",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Typhoid fever",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "chloramphenicol",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Typhoid fever",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ciprofloxacin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Typhoid fever",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [
+    "Duration of treatment: 10-14 days",
+    "Change the empiric regimen based on susceptibility testing"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Empiric therapy of suspected Gram positive infections",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [
+    "S. pneumoniae",
+    "Streptococcus pyogenes",
+    "S. aureus"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "cefazolin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "preferred",
+     "indication": "Empiric therapy of suspected Gram positive infections",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cloxacillin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "preferred",
+     "indication": "Empiric therapy of suspected Gram positive infections",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "amoxicillin clavulanate",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Empiric therapy of suspected Gram positive infections",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "vancomycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Empiric therapy of suspected Gram positive infections",
+     "patient_group": "",
+     "notes": "if anaphylactic penicillin allergy or MRSA clinically possible"
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [
+    "Adjust regimen after receipt of culture and susceptibility data"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

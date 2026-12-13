@@ -1,0 +1,219 @@
+{
+ "page_id": "622eddd079cd0809",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 75,
+ "conditions": [
+  {
+   "name": "Prosthetic Joint and Implant-Associated Infections",
+   "icd10": "",
+   "synonyms": [
+    "B&J Infections"
+   ],
+   "patient_groups": [],
+   "definition": "Approach and pathogen-specific antibiotic management for prosthetic joint and implant-associated bone and joint infections.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "cloxacillin",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "MSSA infection",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "flucloxacillin",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "MSSA infection",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cefazolin",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "MSSA infection",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ceftriaxone",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "MSSA infection",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "daptomycin",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "MSSA infection",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "rifampicin",
+     "dose": "300-450mg",
+     "route": "PO",
+     "frequency": "day",
+     "duration": "",
+     "line_of_therapy": "adjunct",
+     "indication": "MSSA infection in presence of hardware",
+     "patient_group": "",
+     "notes": "Possible antagonism with Beta-lactams. Best results if along with FQN."
+    },
+    {
+     "drug": "vancomycin",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "MRSA infection",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "teicoplanin",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "MRSA infection",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "daptomycin",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "MRSA infection",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "linezolid",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "MRSA infection",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "rifampicin",
+     "dose": "300-450mg",
+     "route": "PO",
+     "frequency": "day",
+     "duration": "",
+     "line_of_therapy": "adjunct",
+     "indication": "MRSA infection in presence of hardware",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "vancomycin",
+     "dose": "15-20mg/kg",
+     "route": "",
+     "frequency": "q8-12h",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "MRSA infection (High dose)",
+     "patient_group": "",
+     "notes": "Max 2g/dose. Monitor trough levels, renal function."
+    },
+    {
+     "drug": "penicillin G",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Beta-hemolytic Streptococcus infection",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ampicillin",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Beta-hemolytic Streptococcus infection",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ceftriaxone",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Beta-hemolytic Streptococcus infection",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "vancomycin",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Beta-hemolytic Streptococcus infection if immediate hypersensitivity to Penicillin",
+     "patient_group": "",
+     "notes": "Monitor vancomycin trough levels."
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [
+    "For duration of symptoms <3 weeks or infection within 4 weeks after implantation with stable implant, absence of sinus tract/SSTI, and susceptible pathogen identified prior to procedure, perform debridement with retention of implant.",
+    "For cases not meeting retention criteria with good soft tissue envelope or THR and susceptible pathogen identified prior to procedure, perform one stage implant exchange.",
+    "For damaged soft tissue, abscess, sinus tract, or susceptible organism, perform two stage exchange with short interval (2-4 weeks).",
+    "For microorganism resistant or difficult to treat, perform two stage exchange with long interval (4-6 weeks).",
+    "For inoperable, debilitated, or bedridden patients, provide long term/indefinite suppressive antimicrobial treatment.",
+    "For patients unable to undergo 2 stage exchange, no functional improvement after exchange, poor bone stock/soft tissue, or highly resistant organism, perform implant removal without replacement (joint fusion) or amputation."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

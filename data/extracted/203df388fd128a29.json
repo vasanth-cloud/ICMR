@@ -1,0 +1,37 @@
+{
+ "page_id": "203df388fd128a29",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 30,
+ "conditions": [
+  {
+   "name": "Scrub typhus",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Scrub typhus is caused by Orientia tsutsugamushi (O.tsutsugamushi) an obligatory intra-cellular gram-negative bacterium.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Transmission is seasonal, and the peak of scrub typhus occurs during monsoon and continues in to cooler months in India"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [
+    "Transmitted to humans by the bite of larval mites (chiggers) of Leptotrombidium deliense"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

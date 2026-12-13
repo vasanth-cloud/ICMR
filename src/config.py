@@ -46,8 +46,11 @@ def neo4j_database() -> str | None:
 
 def gemini_client():
     from google import genai
+    from google.genai import types
 
-    return genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+    # explicit timeout: without one a stalled request can block forever
+    return genai.Client(api_key=os.environ["GEMINI_API_KEY"],
+                        http_options=types.HttpOptions(timeout=90_000))
 
 
 def read_jsonl(path) -> list[dict]:
@@ -115,7 +118,8 @@ def generate(contents, models: list[str] | None = None, max_rounds: int = 4, **c
                     elif (d := re.search(r"retry in ([\d.]+)s", msg)):
                         wait = min(wait if rnd else float(d.group(1)), float(d.group(1)))
                     continue
-                if any(c in msg for c in ("500", "503", "UNAVAILABLE", "INTERNAL", "404", "NOT_FOUND")):
+                if any(c in msg.lower() for c in ("500", "503", "unavailable", "internal", "404", "not_found", "timed out",
+                                                    "timeout", "deadline")):
                     continue
                 raise
         if all(m in _exhausted_today for m in models):

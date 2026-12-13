@@ -1,0 +1,104 @@
+{
+ "page_id": "576ddea118a37dec",
+ "doc_title": "Guidelines for Management of Type 2 Diabetes",
+ "specialty": "Type 2 Diabetes",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_GuidelinesType2diabetes2018_0.pdf",
+ "page_no": 22,
+ "conditions": [
+  {
+   "name": "Type 2 Diabetes",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Total Cholesterol < 200 mg/dl",
+    "HDL Cholesterol > 40 mg/dl for men",
+    "HDL Cholesterol > 50 mg/dl for women",
+    "LDL Cholesterol < 100 mg/dl",
+    "LDL Cholesterol < 70 mg/dl for those at high risk (established CVD, smoking, obesity, hypertension, family history of premature CVD and evidence of other vascular disease)",
+    "Non-HDL Cholesterol < 130 mg/dl",
+    "Triglycerides < 150 mg/dl"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Total Cholesterol",
+     "purpose": "Lipid control monitoring in diabetes"
+    },
+    {
+     "name": "HDL Cholesterol",
+     "purpose": "Lipid control monitoring in diabetes"
+    },
+    {
+     "name": "LDL Cholesterol",
+     "purpose": "Lipid control monitoring in diabetes"
+    },
+    {
+     "name": "Non-HDL Cholesterol",
+     "purpose": "Lipid control monitoring in diabetes"
+    },
+    {
+     "name": "Triglycerides",
+     "purpose": "Lipid control monitoring in diabetes"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Diabetes in Pregnancy",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [
+    "pregnant women"
+   ],
+   "definition": "Tight glycemic control is most essential during pregnancy.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Ideal Fasting Plasma Glucose < 90 mg/dl",
+    "Ideal 1 hour Postprandial Glucose < 140 mg/dl",
+    "Ideal 2 hour Postprandial Glucose < 120 mg/dl"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Fasting Plasma Glucose",
+     "purpose": "Glycemic monitoring during pregnancy"
+    },
+    {
+     "name": "1 hour Postprandial Glucose",
+     "purpose": "Glycemic monitoring during pregnancy"
+    },
+    {
+     "name": "2 hour Postprandial Glucose",
+     "purpose": "Glycemic monitoring during pregnancy"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

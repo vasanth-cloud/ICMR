@@ -1,0 +1,293 @@
+{
+ "page_id": "50e23a9b989eaddc",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 150,
+ "conditions": [
+  {
+   "name": "Rescue cervical encerclage",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [
+    "pregnant women"
+   ],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "ampicillin",
+     "dose": "2 g",
+     "route": "IV",
+     "frequency": "single dose",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Rescue cervical encerclage",
+     "patient_group": "",
+     "notes": "To reduce the risk of infection due to exposed membranes in the vagina."
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [
+    "Administer ampicillin 2 g IV single dose for rescue cervical encerclage."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Hysterectomy and pelvic organ prolapse or stress urinary incontinence surgery",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [
+    "women"
+   ],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "cefazolin",
+     "dose": "2 g",
+     "route": "IV",
+     "frequency": "single dose",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Laparoscopic, vaginal, or abdominal hysterectomy, or surgery for stress urinary incontinence",
+     "patient_group": "",
+     "notes": "The dose is 3 gm if weight is >100 kg. Administer 15 to 60 minutes prior to incision."
+    },
+    {
+     "drug": "cefuroxime",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Alternative for cephalosporin-eligible patients undergoing hysterectomy or pelvic organ prolapse/stress urinary incontinence surgery",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "clindamycin",
+     "dose": "600 mg",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "If allergic to cephalosporins",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "metronidazole",
+     "dose": "500 mg",
+     "route": "oral",
+     "frequency": "BD",
+     "duration": "7 days",
+     "line_of_therapy": "",
+     "indication": "Prevent post-operative vaginal cuff infection if there is evidence of bacterial vaginosis",
+     "patient_group": "",
+     "notes": "Starting at least 4 days before surgery"
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [
+    "All women undergoing laparoscopic, vaginal, or abdominal hysterectomy, or surgery for stress urinary incontinence should receive prophylactic antibiotics.",
+    "Administer a single dose of cefazolin 2 g IV (3 g if weight is >100 kg) 15 to 60 minutes prior to incision.",
+    "Give an additional dose 3 hours after the initial dose if the surgical procedure is lengthy (>3 hours) or blood loss is >1500 mL.",
+    "Give oral metronidazole 500 mg BD for 7 days, starting at least 4 days before surgery, if there is evidence of bacterial vaginosis."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Other gynaecological procedures (Laparoscopy, hysteroscopy, ectopic pregnancy)",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [
+    "women"
+   ],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "cefazolin",
+     "dose": "1 gm",
+     "route": "IV",
+     "frequency": "single dose",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Laparoscopy (uterus and/or vagina not entered), hysteroscopy, or ectopic pregnancy",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "clindamycin",
+     "dose": "600 mg",
+     "route": "IV",
+     "frequency": "single dose",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "If allergic to cefazolin during laparoscopy, hysteroscopy, or ectopic pregnancy surgery",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cefuroxime",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Alternative second-generation cephalosporin for laparoscopy, hysteroscopy, or ectopic pregnancy surgery",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "doxycycline",
+     "dose": "100 mg",
+     "route": "oral",
+     "frequency": "twice daily",
+     "duration": "5 days",
+     "line_of_therapy": "adjunct",
+     "indication": "Post-operatively if there is a history of PID or if fallopian tubes are dilated at the procedure",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Abortions",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [
+    "women"
+   ],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "doxycycline",
+     "dose": "100 mg",
+     "route": "oral",
+     "frequency": "twice daily",
+     "duration": "7 days",
+     "line_of_therapy": "first-line",
+     "indication": "Induced abortion (surgical or medical)",
+     "patient_group": "",
+     "notes": "Starting on the day of abortion, given with metronidazole."
+    },
+    {
+     "drug": "metronidazole",
+     "dose": "800 mg",
+     "route": "oral",
+     "frequency": "single dose",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Induced abortion (surgical or medical) at the time of abortion",
+     "patient_group": "",
+     "notes": "Given in combination with either doxycycline or azithromycin."
+    },
+    {
+     "drug": "azithromycin",
+     "dose": "1 g",
+     "route": "oral",
+     "frequency": "single dose",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Induced abortion (surgical or medical) at the time of abortion",
+     "patient_group": "",
+     "notes": "Given with metronidazole."
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [
+    "Women undergoing an induced abortion (surgical or medical) must receive antibiotics effective against Chlamydia trachomatis and anaerobes.",
+    "There is no need for antibiotics following curettage for a missed or incomplete abortion."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Hysterosalpingography (HSG)",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [
+    "women"
+   ],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "doxycycline",
+     "dose": "100 mg",
+     "route": "oral",
+     "frequency": "twice daily",
+     "duration": "5 days",
+     "line_of_therapy": "",
+     "indication": "Prior to HSG procedure if there is a history of PID or fallopian tubes are found dilated",
+     "patient_group": "",
+     "notes": "To be continued twice daily for 5 days if history of PID or dilated fallopian tubes."
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,95 @@
+{
+ "page_id": "86062a2bfbdbbf89",
+ "doc_title": "Index-TB Guidelines for Extra-pulmonary Tuberculosis",
+ "specialty": "Index TB Guidelines",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Index-TB Guidelines - green colour 2594164.pdf",
+ "page_no": 41,
+ "conditions": [
+  {
+   "name": "Tuberculous meningitis",
+   "icd10": "",
+   "synonyms": [
+    "TB meningitis",
+    "TBM"
+   ],
+   "patient_groups": [],
+   "definition": "Tuberculous meningitis assessed using Xpert MTB/RIF as an adjunctive test.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Decision to give ATT should be based on clinical features and CSF profile",
+    "Xpert may be used as an adjunctive test for tuberculous meningitis"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Xpert MTB/RIF",
+     "purpose": "Adjunctive test for tuberculous meningitis; positive result is highly likely to be TBM"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Lymph node tuberculosis",
+   "icd10": "",
+   "synonyms": [
+    "Lymph node TB",
+    "LNTB"
+   ],
+   "patient_groups": [],
+   "definition": "Tuberculosis affecting lymph nodes diagnosed using cytological examination, smear microscopy, fine needle aspiration (FNAC), and biopsy, with Xpert MTB/RIF used to confirm diagnosis alongside FNAC results.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Current basis for diagnosis under RNTCP is cytological examination and smear microscopy for acid-fast bacilli of fine needle aspirate from an affected lymph node (FNAC)",
+    "Xpert MTB/RIF can be useful in confirming a diagnosis when considered alongside the results of FNAC",
+    "Negative Xpert MTB/RIF test does not rule out LNTB"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Cytological examination",
+     "purpose": "Diagnosis of lymph node TB under RNTCP"
+    },
+    {
+     "name": "Smear microscopy for acid-fast bacilli",
+     "purpose": "Diagnosis of lymph node TB on fine needle aspirate"
+    },
+    {
+     "name": "Fine needle aspiration (FNAC)",
+     "purpose": "Diagnostic sampling from lymph nodes"
+    },
+    {
+     "name": "Biopsy",
+     "purpose": "Obtaining lymph node specimens for diagnosis"
+    },
+    {
+     "name": "Xpert MTB/RIF",
+     "purpose": "Confirming a diagnosis in patients suspected of LNTB alongside FNAC"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

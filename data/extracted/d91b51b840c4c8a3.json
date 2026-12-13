@@ -1,0 +1,97 @@
+{
+ "page_id": "d91b51b840c4c8a3",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 84,
+ "conditions": [
+  {
+   "name": "Acute bacterial meningitis",
+   "icd10": "",
+   "synonyms": [
+    "ABM",
+    "meningitis"
+   ],
+   "patient_groups": [
+    "children",
+    "neonates"
+   ],
+   "definition": "Suspected meningitis was defined as acute onset of fever (more than 38 degrees Celsius of body temperature) for a duration of less than seven days along with one of the following signs; neck stiffness, bulging fontanelle, altered or reduced level of consciousness, prostration or lethargy, convulsions without documented seizure disorder.",
+   "symptoms": [],
+   "clinical_signs": [
+    "neck stiffness",
+    "bulging fontanelle",
+    "altered or reduced level of consciousness",
+    "prostration or lethargy",
+    "convulsions without documented seizure disorder"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Clinically probable meningitis was defined as a child presenting with suspected meningitis and CSF examination showing turbid appearance, leukocytosis >100 cells/mm3 or leukocytosis 10-100 cells/mm3 with either decreased glucose (<40 mg/dl) or elevated protein (>100 mg/dl) levels.",
+    "Confirmed meningitis was defined as a patient with a positive CSF latex/ culture/ PCR and or positive blood culture with clinical syndrome consistent with meningitis."
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "complete blood count",
+     "purpose": "Initial evaluation for a patient with suspected bacterial meningitis"
+    },
+    {
+     "name": "blood cultures",
+     "purpose": "Two sets should be included in initial evaluation, or drawn when lumbar puncture cannot be done immediately"
+    },
+    {
+     "name": "CRP",
+     "purpose": "Initial evaluation if available"
+    },
+    {
+     "name": "PCT",
+     "purpose": "Initial evaluation if available"
+    },
+    {
+     "name": "CSF evaluation",
+     "purpose": "Must be done; sent for cell count, sugar and protein, gram stain and culture"
+    },
+    {
+     "name": "CSF latex agglutination test",
+     "purpose": "Can be positive in confirmed meningitis; sensitivity is kit dependent and variable"
+    },
+    {
+     "name": "CSF culture",
+     "purpose": "For identifying bacterial pathogens; samples should ideally be examined within 30-60 minutes"
+    },
+    {
+     "name": "CSF PCR",
+     "purpose": "Can be positive in confirmed meningitis"
+    },
+    {
+     "name": "Molecular tests",
+     "purpose": "Enhanced sensitivity compared to cultures and can be requested if available"
+    },
+    {
+     "name": "Commercially available multiplex meningitis panels",
+     "purpose": "Cover common bacterial, viral and fungal pathogens causing community acquired meningitis"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "Perform initial evaluation including complete blood count, two sets of blood cultures, and if available CRP and PCT.",
+    "Perform CSF evaluation including cell count, sugar and protein, gram stain, and culture.",
+    "When a lumbar puncture cannot be done immediately, draw blood cultures and administer empiric antibiotics.",
+    "Examine CSF samples ideally within 30-60 minutes to increase positivity in CSF culture and for accurate assessment of cell counts.",
+    "Keep CSF samples at room temperature and never refrigerate if delay is expected."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Never refrigerate CSF samples if a delay in examination is expected."
+   ]
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

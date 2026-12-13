@@ -1,0 +1,301 @@
+{
+ "page_id": "c25263463dd2d6c4",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 127,
+ "conditions": [
+  {
+   "name": "Catheter-Associated Urinary Tract Infection",
+   "icd10": "",
+   "synonyms": [
+    "CA-UTI",
+    "CA-ASB"
+   ],
+   "patient_groups": [
+    "Patients with CA-UTI -not severely ill/without upper UTI symptoms",
+    "Patients with CA-UTI who are severely ill",
+    "Asymptomatic CA-ASB",
+    "Candiduria",
+    "Post-op infections following solid organ transplant (kidney, liver, heart, lung) with CA-UTI"
+   ],
+   "definition": "Guidelines for antimicrobial use in catheter-associated urinary tract infections and associated conditions.",
+   "symptoms": [
+    "Upper UTI symptoms"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Catheter in place for >7 days"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Isolation of Candida in urine usually suggest a colonization"
+   ],
+   "severity_classification": [
+    "Asymptomatic CA-ASB",
+    "Patients with CA-UTI -not severely ill/without upper UTI symptoms",
+    "Patients with CA-UTI who are severely ill",
+    "Symptomatic Neutropenia (rule out candidemia) urological surgery",
+    "Post-op infections following solid organ transplant (kidney, liver, heart, lung) with CA-UTI"
+   ],
+   "investigations": [
+    {
+     "name": "Blood culture",
+     "purpose": "Obtain blood and urine cultures before starting antibiotics in post-op solid organ transplant patients"
+    },
+    {
+     "name": "Urine culture",
+     "purpose": "Obtain blood and urine cultures before starting antibiotics in post-op solid organ transplant patients; targeted therapy should be initiated according to urine culture result"
+    },
+    {
+     "name": "Imaging",
+     "purpose": "Always rule out obstructive uropathy with imaging if symptomatic candidal urinary infection is suspected"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "nitrofurantoin",
+     "dose": "100 mg",
+     "route": "PO",
+     "frequency": "BID",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Patients with CA-UTI -not severely ill/without upper UTI symptoms",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "fosfomycin",
+     "dose": "3 g",
+     "route": "PO",
+     "frequency": "once stat",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Patients with CA-UTI -not severely ill/without upper UTI symptoms",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "levofloxacin",
+     "dose": "750 mg",
+     "route": "PO",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Patients with CA-UTI -not severely ill/without upper UTI symptoms",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ciprofloxacin",
+     "dose": "500 mg",
+     "route": "PO",
+     "frequency": "BID",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Patients with CA-UTI -not severely ill/without upper UTI symptoms",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "amikacin",
+     "dose": "15 mg/kg",
+     "route": "single dose",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Patients with CA-UTI -not severely ill/without upper UTI symptoms",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "piperacillin",
+     "dose": "4.5 g",
+     "route": "IV",
+     "frequency": "q6hr",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Patients with CA-UTI who are severely ill",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "tazobactam",
+     "dose": "4.5 g",
+     "route": "IV",
+     "frequency": "q6hr",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Patients with CA-UTI who are severely ill",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ertapenem",
+     "dose": "1 g",
+     "route": "IV",
+     "frequency": "q24hr",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Patients with CA-UTI who are severely ill",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "meropenem",
+     "dose": "1 g",
+     "route": "IV",
+     "frequency": "q8hr",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Patients with CA-UTI who are severely ill",
+     "patient_group": "",
+     "notes": "preferably used in patients with sepsis and septic shock"
+    },
+    {
+     "drug": "fluconazole",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Candiduria - Susceptible strains",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "flucytosine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Candiduria - Candida glabrata and Candida krusei",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "piperacillin",
+     "dose": "4.5 g",
+     "route": "IV",
+     "frequency": "q6h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Post-op infections following solid organ transplant (kidney, liver, heart, lung) with CA-UTI",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "tazobactam",
+     "dose": "4.5 g",
+     "route": "IV",
+     "frequency": "q6h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Post-op infections following solid organ transplant (kidney, liver, heart, lung) with CA-UTI",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cefoperazone",
+     "dose": "3 g",
+     "route": "IV",
+     "frequency": "q12h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Post-op infections following solid organ transplant (kidney, liver, heart, lung) with CA-UTI",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "sulbactam",
+     "dose": "3 g",
+     "route": "IV",
+     "frequency": "q12h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Post-op infections following solid organ transplant (kidney, liver, heart, lung) with CA-UTI",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "imipenem",
+     "dose": "1 g",
+     "route": "IV",
+     "frequency": "q8h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Post-op infections following solid organ transplant (kidney, liver, heart, lung) with CA-UTI",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cilastatin",
+     "dose": "1 g",
+     "route": "IV",
+     "frequency": "q8h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Post-op infections following solid organ transplant (kidney, liver, heart, lung) with CA-UTI",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ertapenem",
+     "dose": "1 g",
+     "route": "IV",
+     "frequency": "q24hr",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Post-op infections following solid organ transplant (kidney, liver, heart, lung) with CA-UTI",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "meropenem",
+     "dose": "1 g",
+     "route": "IV",
+     "frequency": "q8h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Post-op infections following solid organ transplant (kidney, liver, heart, lung) with CA-UTI",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "colistin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "For multidrug resistant organisms, colistin may be necessary; its empiric use is preferably avoided.",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Replace the catheter before the therapy if it has been in place for >7 days"
+   ],
+   "management_steps": [
+    "Replace the catheter before the therapy if it has been in place for >7 days.",
+    "Start empirical treatment with broad-spectrum antibiotics according to local susceptibility patterns.",
+    "Obtain blood and urine cultures before starting antibiotics in transplant patients.",
+    "De-escalate to narrow spectrum agent on receipt of sensitivities.",
+    "Initiate targeted therapy according to urine culture result and tailor according to the susceptibility report."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [
+    "Routine use of prophylactic antimicrobials at the time of catheter removal or replacement has not been shown to be beneficial."
+   ],
+   "dos_and_donts": [
+    "Asymptomatic CA-ASB antimicrobial treatment is not recommended except before urologic surgery or implantation of prosthesis in the urinary tract and in pregnancy.",
+    "Empiric use of colistin is preferably avoided."
+   ]
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

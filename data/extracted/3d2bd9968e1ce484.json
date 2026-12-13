@@ -1,0 +1,95 @@
+{
+ "page_id": "3d2bd9968e1ce484",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 25,
+ "conditions": [
+  {
+   "name": "Dengue fever",
+   "icd10": "",
+   "synonyms": [
+    "Dengue",
+    "break-bone fever"
+   ],
+   "patient_groups": [],
+   "definition": "Dengue virus infection is an acute febrile illness caused by dengue viruses (DEN-1 to 4) belonging to the family Flaviviridae.",
+   "symptoms": [
+    "Moderate to a high-grade fever which is sudden in onset",
+    "Severe headache",
+    "Retro-orbital pain",
+    "Backache",
+    "Severe myalgias",
+    "Pain in abdomen",
+    "Nausea/vomiting",
+    "Aches and pains",
+    "Persistent vomiting",
+    "Lethargy or restlessness"
+   ],
+   "clinical_signs": [
+    "Rash",
+    "Leukopenia",
+    "Positive tourniquet test",
+    "Abdominal tenderness",
+    "Clinical fluid accumulation (ascites or pleural effusion)",
+    "Mucosal bleeding",
+    "Liver enlargement >2 cm",
+    "Increase in hematocrit with concurrent rapid fall in platelet count",
+    "Plasma leakage leading to shock (dengue shock syndrome)",
+    "Fluid accumulation with respiratory distress",
+    "Severe bleeding",
+    "Severe organ involvement (AST or ALT 1000 or greater, impaired consciousness or organ failure)"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "DF without warning signs: defined as fever along with two of the following criteria: nausea/vomiting, rash, aches and pains, leukopenia, positive tourniquet test.",
+    "DF with warning signs: defined as fever with abdominal pain or tenderness, persistent vomiting, clinical fluid accumulation (ascites or pleural effusion), mucosal bleeding, lethargy or restlessness, liver enlargement >2 cm, or when a laboratory parameter includes an increase in hematocrit with concurrent rapid fall in platelet count.",
+    "DF is severe dengue: defined as fever with evidence of plasma leakage leading to shock (dengue shock syndrome) or fluid accumulation with respiratory distress, severe bleeding (as evaluated by a clinician), and /or severe organ involvement (i.e., AST or ALT 1000 or greater, impaired consciousness or organ failure)."
+   ],
+   "severity_classification": [
+    "DF without warning signs",
+    "DF with warning signs",
+    "DF is severe dengue"
+   ],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [
+    "Supportive care"
+   ],
+   "management_steps": [
+    "Assess patients using the WHO grading system to help decide regarding admission, close monitoring, providing supportive care, and prognosticate."
+   ],
+   "red_flags": [
+    "Pain in abdomen",
+    "Persistent vomiting",
+    "Clinical fluid accumulation (ascites or pleural effusion)",
+    "Mucosal bleeding",
+    "Lethargy or restlessness",
+    "Liver enlargement >2 cm",
+    "Increase in hematocrit with concurrent rapid fall in platelet count"
+   ],
+   "referral_criteria": [
+    "Pain in abdomen in dengue fever suggests the need for admission and close monitoring."
+   ],
+   "complications": [
+    "Hepatitis",
+    "Pancreatitis",
+    "Acalculous cholecystitis",
+    "Peptic ulcer",
+    "Plasma leakage leading to shock (dengue shock syndrome)",
+    "Fluid accumulation with respiratory distress",
+    "Severe bleeding",
+    "Severe organ involvement"
+   ],
+   "follow_up": [
+    "Close monitoring for patients with warning signs"
+   ],
+   "prevention": [
+    "Transmission through the bite of infected Aedes mosquitoes, principally Aedes aegypti"
+   ],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

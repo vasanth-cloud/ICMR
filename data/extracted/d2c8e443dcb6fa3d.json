@@ -1,0 +1,250 @@
+{
+ "page_id": "d2c8e443dcb6fa3d",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 78,
+ "conditions": [
+  {
+   "name": "Bone and joint infections",
+   "icd10": "",
+   "synonyms": [
+    "B&J Infections"
+   ],
+   "patient_groups": [
+    "Open Injuries- Soil contamination",
+    "Recent health-care contact/ lines/ devices etc.",
+    "Special hosts (neutropenic, immunosuppressants, HIV, post-transplant, CKD)"
+   ],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Soil contamination",
+    "Recent health-care contact/ lines/ devices etc.",
+    "Neutropenia",
+    "Immunosuppressants",
+    "HIV",
+    "Post-transplant",
+    "Chronic kidney disease (CKD)",
+    "Sickle cell",
+    "Thalassemias",
+    "Diabetes",
+    "Alcoholism"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "Cloxacillin",
+     "dose": "2 g",
+     "route": "",
+     "frequency": "q4-6h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Flucloxacillin",
+     "dose": "2 g",
+     "route": "",
+     "frequency": "q4-6h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Cefazolin",
+     "dose": "2 g",
+     "route": "",
+     "frequency": "q8h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Ceftriaxone",
+     "dose": "2-4g",
+     "route": "",
+     "frequency": "q24h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Vancomycin",
+     "dose": "1 5mg/kg",
+     "route": "",
+     "frequency": "q12h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Teicoplanin",
+     "dose": "12 mg/kg x 3 doses; foll. by 12 mg/kg/d",
+     "route": "",
+     "frequency": "q12h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Daptomycin",
+     "dose": "8-10 mg/kg/d",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "MRSA",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Linezolid",
+     "dose": "600 mg",
+     "route": "",
+     "frequency": "q12h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Penicillin G",
+     "dose": "20-24mu/day",
+     "route": "",
+     "frequency": "divided into 6 doses",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Ampicillin",
+     "dose": "2 g",
+     "route": "",
+     "frequency": "q4-6h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Ceftazidime",
+     "dose": "2 g",
+     "route": "",
+     "frequency": "q8h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Cefepime",
+     "dose": "2 g",
+     "route": "",
+     "frequency": "q 12h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Piperacillin tazobactam",
+     "dose": "4.5 g",
+     "route": "",
+     "frequency": "q6-8h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Meropenem",
+     "dose": "1g",
+     "route": "",
+     "frequency": "q8h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Polymyxin",
+     "dose": "15L IV loading dose, 5L IV q8h",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Colistin",
+     "dose": "9 mU loading dose, 3mU IVq8h",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Clindamycin",
+     "dose": "600-900 mg",
+     "route": "",
+     "frequency": "q8h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Metronidazole",
+     "dose": "500 mg",
+     "route": "",
+     "frequency": "q8h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

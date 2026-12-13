@@ -1,0 +1,190 @@
+{
+ "page_id": "7a2789288b281b5c",
+ "doc_title": "Index-TB Guidelines for Extra-pulmonary Tuberculosis",
+ "specialty": "Index TB Guidelines",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Index-TB Guidelines - green colour 2594164.pdf",
+ "page_no": 22,
+ "conditions": [
+  {
+   "name": "Lymph node tuberculosis",
+   "icd10": "",
+   "synonyms": [
+    "Lymph node TB"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Xpert MTB/RIF test",
+     "purpose": "Used as an additional test to conventional smear microscopy, culture and cytology in fine-needle aspiration cytology (FNAC) specimens"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Tuberculous meningitis",
+   "icd10": "",
+   "synonyms": [
+    "TB meningitis",
+    "TBM"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Xpert MTB/RIF test",
+     "purpose": "Used as an adjunctive test for tuberculous meningitis (TBM) on cerebrospinal fluid (CSF) specimens"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "steroids",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "at least 4 weeks with tapering as appropriate",
+     "line_of_therapy": "first-line",
+     "indication": "Recommended for TB meningitis",
+     "patient_group": "HIV-negative people",
+     "notes": "Strong recommendation, high quality evidence"
+    },
+    {
+     "drug": "steroids",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "May be used for TB meningitis where other life-threatening opportunistic infections are absent",
+     "patient_group": "HIV-positive people",
+     "notes": "Conditional recommendation, very low quality evidence"
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [
+    "A negative Xpert MTB/RIF result on a cerebrospinal fluid (CSF) specimen does not rule out TBM.",
+    "The decision to give anti-tuberculosis treatment (ATT) should be based on clinical features and CSF profile."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Pleural tuberculosis",
+   "icd10": "",
+   "synonyms": [
+    "Pleural TB"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Xpert MTB/RIF test",
+     "purpose": "Should not be routinely used to diagnose pleural TB"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "steroids",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Not routinely recommended in pleural TB",
+     "patient_group": "",
+     "notes": "Conditional, low quality evidence"
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Xpert MTB/RIF should not be routinely used to diagnose pleural TB.",
+    "Steroids are not routinely recommended in pleural TB."
+   ]
+  },
+  {
+   "name": "Tuberculous pericarditis",
+   "icd10": "",
+   "synonyms": [
+    "TB pericarditis"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "steroids",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Recommended for TB pericarditis with pericardial effusion",
+     "patient_group": "HIV-negative patients",
+     "notes": "Conditional, low quality evidence"
+    },
+    {
+     "drug": "steroids",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Recommended for TB pericarditis with pericardial effusion",
+     "patient_group": "HIV-positive patients",
+     "notes": "Conditional, low quality evidence"
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

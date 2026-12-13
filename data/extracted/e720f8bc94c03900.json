@@ -1,0 +1,177 @@
+{
+ "page_id": "e720f8bc94c03900",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 172,
+ "conditions": [
+  {
+   "name": "Bacterial infections treated with Cefuroxime, Cefotaxime, and Ceftriaxone",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "cefuroxime",
+     "dose": "30-100 (60 mg/kg/day) in three divided doses",
+     "route": "IV",
+     "frequency": "every 8 hours",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Children",
+     "patient_group": "",
+     "notes": "Available strengths: 250 mg / 750 mg / 1.5 g; Reconstitution: 2/6/15 ml of WFI; Dilution: None or 50-100 ml of NS; Incompatibilities: Aminoglycosides, sodium bicarbonate; Infusion time: 5 min (BOLUS) or 15-30 min (INFUSION); Do not give as prolonged infusion for preoperative prophylaxis"
+    },
+    {
+     "drug": "cefuroxime",
+     "dose": "750 mg",
+     "route": "IV",
+     "frequency": "8 hourly",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Adults",
+     "patient_group": "",
+     "notes": "Available strengths: 250 mg / 750 mg / 1.5 g; Reconstitution: 2/6/15 ml of WFI; Dilution: 50-100 ml of NS; Incompatibilities: Aminoglycosides, sodium bicarbonate; Infusion time: 15-30 min (INFUSION)"
+    },
+    {
+     "drug": "cefuroxime",
+     "dose": "1.5 g",
+     "route": "IV",
+     "frequency": "8 hourly",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Serious infections in adults",
+     "patient_group": "",
+     "notes": "Available strengths: 250 mg / 750 mg / 1.5 g; Reconstitution: 2/6/15 ml of WFI; Dilution: 50-100 ml of NS; Incompatibilities: Aminoglycosides, sodium bicarbonate; Infusion time: 15-30 min (INFUSION)"
+    },
+    {
+     "drug": "cefuroxime",
+     "dose": "750 mg",
+     "route": "IV",
+     "frequency": "12 hourly",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Renal impairment (10-20 clearance)",
+     "patient_group": "",
+     "notes": "Available strengths: 250 mg / 750 mg / 1.5 g; Reconstitution: 2/6/15 ml of WFI; Dilution: 50-100 ml of NS; Incompatibilities: Aminoglycosides, sodium bicarbonate; Infusion time: 15-30 min (INFUSION)"
+    },
+    {
+     "drug": "cefuroxime",
+     "dose": "750 mg",
+     "route": "IV",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Renal impairment (< 10 clearance)",
+     "patient_group": "",
+     "notes": "Available strengths: 250 mg / 750 mg / 1.5 g; Reconstitution: 2/6/15 ml of WFI; Dilution: 50-100 ml of NS; Incompatibilities: Aminoglycosides, sodium bicarbonate; Infusion time: 15-30 min (INFUSION)"
+    },
+    {
+     "drug": "cefotaxime",
+     "dose": "100 mg/kg/day in 3-4 divided doses",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Children / Pediatric",
+     "patient_group": "",
+     "notes": "Max dose: 12 g; Available strengths: 250 mg / 1 g; Reconstitution: 5 ml of WFI; Dilution: 20 ml of NS; Incompatibilities: Aminoglycosides; Infusion time: 10 min; Prolonged infusion*"
+    },
+    {
+     "drug": "cefotaxime",
+     "dose": "1 g",
+     "route": "IV",
+     "frequency": "8 hourly",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Usual dose",
+     "patient_group": "",
+     "notes": "Max dose: 12 g; Available strengths: 250 mg / 1 g; Reconstitution: 5 ml of WFI; Dilution: 20 ml of NS; Incompatibilities: Aminoglycosides; Infusion time: 10 min; Prolonged infusion*"
+    },
+    {
+     "drug": "cefotaxime",
+     "dose": "2 g",
+     "route": "IV",
+     "frequency": "4-8 hourly",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Severe infections",
+     "patient_group": "",
+     "notes": "Max dose: 12 g; Available strengths: 250 mg / 1 g; Reconstitution: 5 ml of WFI; Dilution: 20 ml of NS; Incompatibilities: Aminoglycosides; Infusion time: 10 min; Prolonged infusion*"
+    },
+    {
+     "drug": "cefotaxime",
+     "dose": "2 g",
+     "route": "IV",
+     "frequency": "12 hourly",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Renal impairment (< 50-10)",
+     "patient_group": "",
+     "notes": "Max dose: 12 g; Available strengths: 250 mg / 1 g; Reconstitution: 5 ml of WFI; Dilution: 20 ml of NS; Incompatibilities: Aminoglycosides; Infusion time: 10 min; Prolonged infusion*"
+    },
+    {
+     "drug": "cefotaxime",
+     "dose": "2 g",
+     "route": "IV",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Renal impairment (<10)",
+     "patient_group": "",
+     "notes": "Max dose: 12 g; Available strengths: 250 mg / 1 g; Reconstitution: 5 ml of WFI; Dilution: 20 ml of NS; Incompatibilities: Aminoglycosides; Infusion time: 10 min; Prolonged infusion*"
+    },
+    {
+     "drug": "ceftriaxone",
+     "dose": "50-100 (60 mg/kg/day) in two divided doses",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Children / Pediatric",
+     "patient_group": "",
+     "notes": "Max dose: 4 g; Available strengths: 250 mg / 1 g; Reconstitution: 10 ml of WFI; Dilution: 50 ml of NS; Incompatibilities: Aminoglycosides, Vancomycin, fluconazole, calcium-containing IV solutions like RL, TPN; Infusion time: 30 min; Contraindicated in hyperbilirubinemia"
+    },
+    {
+     "drug": "ceftriaxone",
+     "dose": "2 gm",
+     "route": "IV",
+     "frequency": "OD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Usual dose",
+     "patient_group": "",
+     "notes": "Max dose: 4 g; Available strengths: 250 mg / 1 g; Reconstitution: 10 ml of WFI; Dilution: 50 ml of NS; Incompatibilities: Aminoglycosides, Vancomycin, fluconazole, calcium-containing IV solutions like RL, TPN; Infusion time: 30 min; Contraindicated in hyperbilirubinemia"
+    },
+    {
+     "drug": "ceftriaxone",
+     "dose": "2 g",
+     "route": "IV",
+     "frequency": "12 hourly",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Meningitis, synergistic treatment for enterococcal endocarditis",
+     "patient_group": "",
+     "notes": "Max dose: 4 g; Available strengths: 250 mg / 1 g; Reconstitution: 10 ml of WFI; Dilution: 50 ml of NS; Incompatibilities: Aminoglycosides, Vancomycin, fluconazole, calcium-containing IV solutions like RL, TPN; Infusion time: 30 min; Contraindicated in hyperbilirubinemia"
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

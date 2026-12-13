@@ -1,0 +1,132 @@
+{
+ "page_id": "4ceb81de9486cda8",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 121,
+ "conditions": [
+  {
+   "name": "Clostridioides difficile infection",
+   "icd10": "",
+   "synonyms": [
+    "CDI"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Glutamate dehydrogenase [GDH] plus C. difficile toxic A & B assays",
+     "purpose": "Diagnostic method with 60-90% sensitivity, 76-98% specificity, and 6 hours turnaround time"
+    },
+    {
+     "name": "Xpert C. difficile assay",
+     "purpose": "Diagnostic method with 90-100% sensitivity, 94.6-100% specificity, and 45 mins turnaround time"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "vancomycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "initial episode of mild CDI",
+     "patient_group": "adults",
+     "notes": "appropriate for an initial episode of mild CDI"
+    },
+    {
+     "drug": "metronidazole",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "initial episode of mild CDI",
+     "patient_group": "adults",
+     "notes": "much less expensive, appropriate for an initial episode of mild CDI"
+    },
+    {
+     "drug": "vancomycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "drug of choice",
+     "indication": "moderate to severe CDI",
+     "patient_group": "adults",
+     "notes": ""
+    },
+    {
+     "drug": "vancomycin",
+     "dose": "500 mg",
+     "route": "oral",
+     "frequency": "4 times per day",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "fulminant CDI with ileus present",
+     "patient_group": "adults",
+     "notes": ""
+    },
+    {
+     "drug": "vancomycin",
+     "dose": "500 mg in approximately 100 mL normal saline",
+     "route": "per rectum",
+     "frequency": "every 6 hours",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "fulminant CDI with ileus present",
+     "patient_group": "adults",
+     "notes": "administered as a retention enema"
+    },
+    {
+     "drug": "metronidazole",
+     "dose": "500 mg",
+     "route": "intravenously",
+     "frequency": "every 8 hours",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "fulminant CDI, particularly if ileus is present",
+     "patient_group": "adults",
+     "notes": "administered together with oral or rectal vancomycin"
+    },
+    {
+     "drug": "vancomycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "recommended over metronidazole",
+     "indication": "initial episode of severe CDI",
+     "patient_group": "children",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Discontinuing antibiotics as soon as possible",
+    "Subtotal colectomy with preservation of the rectum for severely ill patients if surgical management is necessary",
+    "Diverting loop ileostomy with colonic lavage followed by antegrade vancomycin flushes as an alternative surgical approach"
+   ],
+   "management_steps": [
+    "Discontinue antibiotics as soon as possible as this may influence the risk of CDI recurrence.",
+    "Start therapy for CDI empirically only for fulminant CDI or in situations where a substantial delay in laboratory confirmation is expected.",
+    "Perform subtotal colectomy with preservation of the rectum if surgical management is necessary for severely ill patients."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Do not recommend the administration of probiotics for primary prevention of CDI outside of clinical trials due to insufficient data."
+   ]
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

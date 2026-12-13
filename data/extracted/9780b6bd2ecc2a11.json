@@ -1,0 +1,196 @@
+{
+ "page_id": "9780b6bd2ecc2a11",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 133,
+ "conditions": [
+  {
+   "name": "Post-Transplant Prophylaxis and Surveillance",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [
+    "Autologous BMT",
+    "Allogeneic BMT",
+    "Haplo and MUD transplant",
+    "Matched sibling transplant",
+    "Patients on GVHD treatment",
+    "Stable and engrafted patient",
+    "Patients with splenectomy",
+    "Patients with sickle cell anemia",
+    "Individuals with a bleeding disorder"
+   ],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "CMV viral load",
+     "purpose": "Surveillance in Haplo and MUD transplant (D+14, then every 7-14 days), Matched sibling transplant (D+28), and patients on GVHD treatment (once every 2 weeks)"
+    },
+    {
+     "name": "CMV PCR",
+     "purpose": "Treatment response assessment once every 2 weeks"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "posaconazole",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Antifungal prophylaxis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Amphotericin",
+     "dose": "",
+     "route": "liposomal",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Alternative antifungal agent if posaconazole is contraindicated",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Micafungin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Alternative antifungal agent if posaconazole is contraindicated",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Anidulafungin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Alternative antifungal agent if posaconazole is contraindicated",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "acyclovir",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Antiviral prophylaxis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ganciclovir",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Definitive therapy of CMV disease with any viral load",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "valganciclovir",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Definitive therapy of CMV disease with any viral load",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "sulfamethoxazole + trimethoprim",
+     "dose": "960 mg",
+     "route": "oral",
+     "frequency": "Q12H for twice weekly",
+     "duration": "1 year",
+     "line_of_therapy": "",
+     "indication": "Antibiotic prophylaxis for stable and engrafted BMT patients",
+     "patient_group": "Stable and engrafted patient",
+     "notes": ""
+    },
+    {
+     "drug": "benzylpenicillin",
+     "dose": "400 mg",
+     "route": "oral",
+     "frequency": "Q12H",
+     "duration": "1 year",
+     "line_of_therapy": "",
+     "indication": "Antibiotic prophylaxis for stable and engrafted BMT patients",
+     "patient_group": "Stable and engrafted patient",
+     "notes": ""
+    },
+    {
+     "drug": "pneumococcal conjugate vaccine",
+     "dose": "13-valent, 0.5 ML",
+     "route": "intramuscular",
+     "frequency": "X 1 stat",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Vaccination following splenectomy or functional asplenia, upper arm",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "pneumococcal polysaccharide vaccine",
+     "dose": "23 valent, 0.5 ML",
+     "route": "intramuscular",
+     "frequency": "X 1 stat",
+     "duration": "at least 8 weeks later",
+     "line_of_therapy": "",
+     "indication": "Vaccination following splenectomy or functional asplenia, upper arm",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "Haemophilus influenzae type b vaccine",
+     "dose": "0.5 ML",
+     "route": "intramuscular",
+     "frequency": "X 1 stat",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Vaccination following splenectomy or functional asplenia, upper arm",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Influenza vaccination yearly, preferably at the beginning of flu season (April-September) and at least 2 weeks before starting chemotherapy",
+    "Consider pre-emptive anti-CMV therapy if 2 consecutive viral loads (1000-10,000 copies/mL) show an upward trend",
+    "Start pre-emptive anti-CMV therapy if CMV viral load is high (>10,000 copies/mL)",
+    "Continue penicillin prophylaxis in those with splenectomy or sickle cell anemia till 14 years",
+    "Continue penicillin prophylaxis in patients who have not taken Pneumococcus, Haemophilus, and Meningococcal vaccination",
+    "Administer Pneumococcal, Hib, Influenza, and Meningococcus vaccines at least 14 days prior to splenectomy or 14 days after splenectomy simultaneously into different limbs",
+    "Individuals with a bleeding disorder should be given vaccines by deep intramuscular injection"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [
+    "Acyclovir continued in the post transplant period for 6 months for autologous and 1 year for allogeneic BMT",
+    "Treatment response assessment once every 2 weeks clinically as well as based on CMV PCR"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

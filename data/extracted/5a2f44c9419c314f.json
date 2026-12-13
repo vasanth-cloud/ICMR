@@ -1,0 +1,367 @@
+{
+ "page_id": "5a2f44c9419c314f",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 63,
+ "conditions": [
+  {
+   "name": "Deep neck space infections",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Deep neck space infections usually arise from an infected dental source or the tonsils, parotid gland, deep cervical lymph nodes, middle ear, or sinuses.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [
+    "History of healthcare exposure",
+    "Indwelling lines/devices",
+    "Intravenous drug use",
+    "Co-morbid disease (e.g., diabetes mellitus, CKD on dialysis)",
+    "Prior history of MRSA infection",
+    "Residing in a community or hospital where there is a substantial incidence of MRSA"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "linezolid",
+     "dose": "600 mg",
+     "route": "orally or IV",
+     "frequency": "every 12 hours",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Patients with risk factors for MRSA infection",
+     "patient_group": "",
+     "notes": "Empirical treatment"
+    },
+    {
+     "drug": "vancomycin",
+     "dose": "15 to 20 mg/kg",
+     "route": "IV",
+     "frequency": "every 12 hours",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Patients with risk factors for MRSA infection",
+     "patient_group": "",
+     "notes": "Empirical treatment"
+    },
+    {
+     "drug": "clindamycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Peri-tonsillar abscess (Quinsy) in immunocompetent patients",
+     "patient_group": "immunocompetent",
+     "notes": ""
+    },
+    {
+     "drug": "ampicillin-sulbactam",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Peri-tonsillar abscess (Quinsy) in immunocompetent patients",
+     "patient_group": "immunocompetent",
+     "notes": ""
+    },
+    {
+     "drug": "amoxicillin-clavulanate",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Peri-tonsillar abscess (Quinsy) in immunocompetent patients",
+     "patient_group": "immunocompetent",
+     "notes": ""
+    },
+    {
+     "drug": "piperacillin-tazobactam",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Peri-tonsillar abscess (Quinsy) in immunosuppressed patients",
+     "patient_group": "immunosuppressed",
+     "notes": ""
+    },
+    {
+     "drug": "clindamycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Suppurative parotitis in immunocompetent patients",
+     "patient_group": "immunocompetent",
+     "notes": ""
+    },
+    {
+     "drug": "ampicillin-sulbactam",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Suppurative parotitis in immunocompetent patients",
+     "patient_group": "immunocompetent",
+     "notes": ""
+    },
+    {
+     "drug": "amoxicillin-clavulanate",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Suppurative parotitis in immunocompetent patients",
+     "patient_group": "immunocompetent",
+     "notes": ""
+    },
+    {
+     "drug": "piperacillin-tazobactam",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Suppurative parotitis in immunosuppressed patients",
+     "patient_group": "immunosuppressed",
+     "notes": ""
+    },
+    {
+     "drug": "clindamycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Suppurative parotitis in immunosuppressed patients",
+     "patient_group": "immunosuppressed",
+     "notes": ""
+    },
+    {
+     "drug": "clindamycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Ludwig’s angina in immunocompetent patients",
+     "patient_group": "immunocompetent",
+     "notes": ""
+    },
+    {
+     "drug": "ampicillin-sulbactam",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Ludwig’s angina in immunocompetent patients",
+     "patient_group": "immunocompetent",
+     "notes": ""
+    },
+    {
+     "drug": "amoxicillin-clavulanate",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Ludwig’s angina in immunocompetent patients",
+     "patient_group": "immunocompetent",
+     "notes": ""
+    },
+    {
+     "drug": "piperacillin-tazobactam",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Ludwig’s angina in immunosuppressed patients",
+     "patient_group": "immunosuppressed",
+     "notes": ""
+    },
+    {
+     "drug": "clindamycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Ludwig’s angina in immunosuppressed patients",
+     "patient_group": "immunosuppressed",
+     "notes": ""
+    },
+    {
+     "drug": "clindamycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Odontogenic deep neck space infections in immunocompetent patients",
+     "patient_group": "immunocompetent",
+     "notes": ""
+    },
+    {
+     "drug": "ampicillin-sulbactam",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Odontogenic deep neck space infections in immunocompetent patients",
+     "patient_group": "immunocompetent",
+     "notes": ""
+    },
+    {
+     "drug": "amoxicillin-clavulanate",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Odontogenic deep neck space infections in immunocompetent patients",
+     "patient_group": "immunocompetent",
+     "notes": ""
+    },
+    {
+     "drug": "piperacillin-tazobactam",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Odontogenic deep neck space infections in immunosuppressed patients",
+     "patient_group": "immunosuppressed",
+     "notes": ""
+    },
+    {
+     "drug": "clindamycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Odontogenic deep neck space infections in immunosuppressed patients",
+     "patient_group": "immunosuppressed",
+     "notes": ""
+    },
+    {
+     "drug": "ceftriaxone",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Rhinogenic deep neck space infections in immunocompetent patients",
+     "patient_group": "immunocompetent",
+     "notes": ""
+    },
+    {
+     "drug": "linezolid",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Rhinogenic deep neck space infections in immunocompetent patients",
+     "patient_group": "immunocompetent",
+     "notes": ""
+    },
+    {
+     "drug": "piperacillin-tazobactam",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Rhinogenic deep neck space infections in immunosuppressed patients",
+     "patient_group": "immunosuppressed",
+     "notes": ""
+    },
+    {
+     "drug": "clindamycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Rhinogenic deep neck space infections in immunosuppressed patients",
+     "patient_group": "immunosuppressed",
+     "notes": ""
+    },
+    {
+     "drug": "ceftriaxone",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Otologic deep neck space infections in immunocompetent patients",
+     "patient_group": "immunocompetent",
+     "notes": ""
+    },
+    {
+     "drug": "metronidazole",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Otologic deep neck space infections in immunocompetent patients",
+     "patient_group": "immunocompetent",
+     "notes": ""
+    },
+    {
+     "drug": "piperacillin-tazobactam",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Otologic deep neck space infections in immunosuppressed patients",
+     "patient_group": "immunosuppressed",
+     "notes": ""
+    },
+    {
+     "drug": "clindamycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Otologic deep neck space infections in immunosuppressed patients",
+     "patient_group": "immunosuppressed",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Surgical source control in case of loculated collections"
+   ],
+   "management_steps": [
+    "Adequate antibiotics with surgical source control in case of loculated collections are essential for successful management of these infections.",
+    "Patients with risk factors for MRSA infection should be treated empirically with linezolid or vancomycin."
+   ],
+   "red_flags": [],
+   "referral_criteria": [
+    "Urgent ENT reference in case of obstructed salivary duct"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

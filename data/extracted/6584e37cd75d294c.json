@@ -1,0 +1,84 @@
+{
+ "page_id": "6584e37cd75d294c",
+ "doc_title": "Guidelines for Management of Type 2 Diabetes",
+ "specialty": "Type 2 Diabetes",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_GuidelinesType2diabetes2018_0.pdf",
+ "page_no": 65,
+ "conditions": [
+  {
+   "name": "Diabetic Neuropathy",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "A complication of type 2 diabetes involving sensory, motor, cranial, or autonomic nerve damage.",
+   "symptoms": [
+    "Paresthesiae such as tingling, numbness and pain",
+    "Loss of sensation of touch, pain, temperature and vibration",
+    "Motor weakness of small muscles of foot",
+    "Inability to grip footwear",
+    "Orthostatic hypotension",
+    "Gastroparesis",
+    "Diarrhoea /constipation",
+    "Impotence",
+    "Cystopathy",
+    "Gustatory sweating"
+   ],
+   "clinical_signs": [
+    "Neuropathic foot ulcers",
+    "Alteration of arch of foot, bringing pressure on the head of first metatarsal and heel",
+    "Quadriceps wasting",
+    "Absent knee jerk",
+    "Bilateral hip muscle weakness",
+    "Cranial motor neuropathy involving 3rd, 6th and rarely 7th nerve"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [
+    "Nutritional deficiency",
+    "Hypothyroidism",
+    "Spinal disorders",
+    "Paraneoplastic syndrome",
+    "Drug induced neuropathy",
+    "Alcohol abuse",
+    "Uremic neuropathies"
+   ],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Sensation assessment",
+     "purpose": "For sensation as described under foot examination"
+    },
+    {
+     "name": "Motor power assessment and tendon jerks",
+     "purpose": "To evaluate motor weakness"
+    },
+    {
+     "name": "Blood pressure examination in sitting and standing positions",
+     "purpose": "Useful in diagnosing autonomic neuropathy"
+    },
+    {
+     "name": "ECG for heart rate variability",
+     "purpose": "Useful in diagnosing autonomic neuropathy"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [
+    "Foot deformities",
+    "Dryness of plantar skin",
+    "Neuropathic foot ulcers",
+    "Infection",
+    "Cellulitis",
+    "Osteomyelitis",
+    "Partial foot amputation"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

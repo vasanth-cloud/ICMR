@@ -1,0 +1,2374 @@
+{
+  "summary": {
+    "questions": 80,
+    "guideline_hit@1": 0.9,
+    "guideline_hit@3": 1.0,
+    "answer_cites_gold_guideline": 0.963,
+    "answer_fully_correct (score=2)": 0.887,
+    "answer_at_least_partial (score>=1)": 0.975,
+    "mean_answer_score (0-2)": 1.863,
+    "answer_models": {
+      "gemini-3.1-flash-lite": 80
+    },
+    "judge_models": [
+      "gemini-3.1-flash-lite"
+    ],
+    "[STW] questions": 60,
+    "[STW] hit@1": 0.9,
+    "[STW] hit@3": 1.0,
+    "[STW] fully correct": 0.9,
+    "[Clinical guideline] questions": 20,
+    "[Clinical guideline] hit@1": 0.9,
+    "[Clinical guideline] hit@3": 1.0,
+    "[Clinical guideline] fully correct": 0.85
+  },
+  "results": [
+    {
+      "question": "What are the pre-operative medication recommendations regarding beta-blockers, statins, and aspirin before elective coronary artery bypass surgery?",
+      "key_points": [
+        "Beta-blockers should not be discontinued to avoid acute ischemia",
+        "Statins should be continued till day of surgery or initiated if not previously started",
+        "Before elective surgery, discontinue Aspirin 48 hours before surgery"
+      ],
+      "gold_title": "Surgical Management of Coronary Artery Disease",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726643576_5_surgery_for_cad.pdf",
+      "gold_page_id": "18c080bccdb085af",
+      "specialty": "Cardiothoracic and Vascular Surgery(CTVS)",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately reflects all three key points from the reference guidelines regarding beta-blockers, statins, and aspirin.",
+      "retrieved": [
+        "Surgical Management of Coronary Artery Disease",
+        "NSTEMI",
+        "Stable angina"
+      ],
+      "matched_conditions": [
+        "Coronary Artery Disease",
+        "Infective endocarditis prophylaxis",
+        "Unstable angina / NSTEMI"
+      ],
+      "answer": "Based on the ICMR Standard Treatment Workflow for the Surgical Management of Coronary Artery Disease, the pre-operative medication recommendations for elective surgery are as follows:\n\n*   **Beta-blockers:** Should not be discontinued to avoid acute ischemia [S1].\n*   **Statins:** Should be continued until the day of surgery or initiated if not previously started [S1].\n*   **Aspirin:** Should be discontinued 48 hours before elective surgery [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What is the recommended target SpO2 for patients with acute exacerbation of COPD receiving oxygen therapy?",
+      "key_points": [
+        "Target SpO2 = 88-92%",
+        "Keep lower target SpO2 for patients with AECOPD"
+      ],
+      "gold_title": "Respiratory failure",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952328_pulmonology_respiratory_failure.pdf",
+      "gold_page_id": "22d3600c18f6e218",
+      "specialty": "Pulmonology",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer correctly identifies the target SpO2 range of 88-92% for patients with AECOPD, which aligns with the provided reference key points.",
+      "retrieved": [
+        "Respiratory failure",
+        "Chronic Obstructive Pulmonary Disease(COPD)",
+        "Respiratory Distress in Neonates"
+      ],
+      "matched_conditions": [
+        "Respiratory failure",
+        "Hypoxic-ischemic encephalopathy",
+        "Chronic Obstructive Pulmonary Disease"
+      ],
+      "answer": "For patients with acute exacerbation of COPD (AECOPD) receiving oxygen therapy, the recommended target SpO2 is 88-92% [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What is the recommended antibiotic regimen and duration for managing an open fracture?",
+      "key_points": [
+        "Early administration of antibiotics ideally within 1 hour of injury",
+        "Cephalosporin (cefuroxime 1.5 gm) 3 doses 8 hours apart",
+        "Type III - Add aminoglycoside (gentamycin 5mg/kg every 24 hours)",
+        "Duration - 3 days after wound closure",
+        "Potential soil contamination - Add metronidazole 500 mg IV every 8 hours"
+      ],
+      "gold_title": "Open Fractures",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645314_9_open_fracture.pdf",
+      "gold_page_id": "df1f82928d98d4a2",
+      "specialty": "Orthopaedics",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately captures all the key points from the ICMR guidelines, including the specific antibiotic dosages, the addition of aminoglycosides for Type III fractures, the addition of metronidazole for soil contamination, the duration of treatment, and the importance of early administration.",
+      "retrieved": [
+        "Open Fractures",
+        "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+        "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition"
+      ],
+      "matched_conditions": [
+        "Open fractures",
+        "Surgical Site Infection Prophylaxis",
+        "Supracondylar fracture of humerus in children"
+      ],
+      "answer": "The recommended antibiotic regimen for managing an open fracture is as follows:\n\n*   **Antibiotic Choice:**\n    *   **Standard:** Cefuroxime 1.5 gm, administered in 3 doses, 8 hours apart [S1].\n    *   **Type III Injuries:** Add Gentamycin 5 mg/kg every 24 hours [S1].\n    *   **Potential Soil Contamination:** Add Metronidazole 500 mg IV every 8 hours [S1].\n*   **Duration:** All antibiotics should be continued for 3 days after wound closure [S1].\n*   **Timing:** Early administration is the single most important factor in reducing infection rates, ideally within 1 hour of injury [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What are the specific indications and dosage guidelines for managing alcohol withdrawal symptoms with medications like Diazepam and Thiamine?",
+      "key_points": [
+        "Tab Diazepam (20-40mg/day in divided doses) based on severity of withdrawals",
+        "Reduce dose of medication by 10% to 20% per day, taper within 7 to 10 days if patient is comfortable",
+        "Thiamine 100 mg OD",
+        "For significant liver dysfunction use Lorazepam (2 mg Lorazepam equal to 5 mg Diazepam)"
+      ],
+      "gold_title": "Alcohol Use Disorder",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952335_psychiatry_alcohol_use_disorders.pdf",
+      "gold_page_id": "b5f306249b43eb4c",
+      "specialty": "Psychiatry",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately captures all the key points from the reference, including the dosage for Diazepam, the tapering schedule, the dosage for Thiamine, and the specific alternative for patients with liver dysfunction.",
+      "retrieved": [
+        "Alcohol Use Disorder",
+        "Jaundice",
+        "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition"
+      ],
+      "matched_conditions": [
+        "Alcohol Use Disorder",
+        "Jaundice",
+        "Antimicrobial Administration Guidelines"
+      ],
+      "answer": "Based on the ICMR Standard Treatment Workflow for Alcohol Use Disorders, the management guidelines for withdrawal symptoms are as follows:\n\n### **Diazepam**\n*   **Indication:** Withdrawal management based on the severity of withdrawals [S1].\n*   **Dosage:** 20–40 mg/day in divided oral doses [S1].\n*   **Administration Notes:**\n    *   Monitor and titrate the dose [S1].\n    *   If the patient is comfortable, reduce the dose by 10% to 20% per day [S1].\n    *   Taper the medication within 7 to 10 days [S1].\n*   **Special Consideration:** In cases of significant liver dysfunction, use Lorazepam instead (2 mg of Lorazepam is equivalent to 5 mg of Diazepam) [S1].\n\n### **Thiamine**\n*   **Indication:** Withdrawal management [S1].\n*   **Dosage:** 100 mg oral OD (once a day) [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What is the recommended primary care management including antidepressant dosage and instructions for treating a patient with somatoform disorder?",
+      "key_points": [
+        "Low dose of antidepressant medications - Amitriptyline 12.5 mg to 50 mg (max) night dose",
+        "Explain that onset of medication effect will take 2-3 weeks",
+        "Avoid irrational use of pain medications",
+        "Validate the somatic symptoms and advise to engage in routine activities, physical exercise and relaxation techniques"
+      ],
+      "gold_title": "Somatoform Disorders",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952330_psychiatry_somatoform_disorder.pdf",
+      "gold_page_id": "00fd61c022728fb4",
+      "specialty": "Psychiatry",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately incorporates all the key points from the ICMR guidelines, including the specific dosage for Amitriptyline, the expected onset time, the advice on lifestyle modifications, and the warning against irrational pain medication use.",
+      "retrieved": [
+        "Somatoform Disorders",
+        "Anxiety and OCD",
+        "Depression"
+      ],
+      "matched_conditions": [
+        "Somatoform Disorder",
+        "Anxiety and Obsessive-Compulsive Disorders",
+        "Depression"
+      ],
+      "answer": "The recommended primary care management for Somatoform Disorder includes the following:\n\n*   **Clinical Assessment:** Perform a detailed physical and clinical examination to rule out medical illnesses that might explain the symptoms [S1].\n*   **General Management:**\n    *   Validate the somatic symptoms [S1].\n    *   Manage any identified anemia and nutritional deficiencies [S1].\n    *   Advise the patient to engage in routine activities, physical exercise, and relaxation techniques like deep breathing [S1].\n    *   Discuss with family members that the symptoms, distress, and disability are genuine [S1].\n    *   Avoid the irrational use of pain medications [S1].\n    *   Keep a high threshold for invasive procedures [S1].\n*   **Pharmacotherapy:**\n    *   Use low-dose antidepressant medication: **Amitriptyline 12.5 mg to 50 mg (max)** as a night dose [S1].\n    *   Explain to the patient that the onset of the medication's effect will take 2–3 weeks [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What are the red flag signs associated with uterine fibroids that require clinical attention?",
+      "key_points": [
+        "Severe Anemia",
+        "Severe pain eg due to degeneration, torsion",
+        "Excessive bleeding not responding to medical management",
+        "Acute retention of urine"
+      ],
+      "gold_title": "Fibroids and polyps",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382529_updateduterinefibroidsandpolyps.pdf",
+      "gold_page_id": "5d92abe58742337d",
+      "specialty": "Obstetrics & Gynecology",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer correctly identifies all the key points listed in the reference, including severe anemia, severe pain, excessive bleeding, and acute retention of urine.",
+      "retrieved": [
+        "Fibroids and polyps",
+        "Hysterectomy",
+        "Image Guided Management of Vaginal Bleeding"
+      ],
+      "matched_conditions": [
+        "Uterine fibroids and polyps",
+        "Benign gynaecological conditions requiring hysterectomy",
+        "Heavy menstrual bleeding"
+      ],
+      "answer": "The red flag signs associated with uterine fibroids that require clinical attention are:\n\n*   Severe Anemia [S1]\n*   Severe pain (e.g., due to degeneration or torsion) [S1]\n*   Excessive bleeding not responding to medical management [S1]\n*   Acute retention of urine [S1]\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What is the recommended follow-up timeline for a patient being treated for cutaneous tuberculosis, and when should they be referred to a higher center if there is no response?",
+      "key_points": [
+        "1st follow-up after 4-6 weeks",
+        "If no response after 8 weeks",
+        "Alternate diagnosis/DR-TB; refer to higher centre"
+      ],
+      "gold_title": "Cutaneous Tuberculosis",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964688_7_skin_tuberculosis_18032022.pdf",
+      "gold_page_id": "4228e6c0cf03be85",
+      "specialty": "Adult Extrapulmonary Tuberculosis",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately captures all the key points from the reference: the 4-6 week follow-up timeline, the 8-week threshold for assessing lack of response, and the recommendation to refer to a higher center for alternate diagnosis or DR-TB.",
+      "retrieved": [
+        "Cutaneous Tuberculosis",
+        "ATT Drug Dosages",
+        "Index-TB Guidelines for Extra-pulmonary Tuberculosis"
+      ],
+      "matched_conditions": [
+        "Cutaneous Tuberculosis",
+        "Tuberculous meningitis",
+        "Paediatric Intrathoracic Tuberculosis"
+      ],
+      "answer": "Based on the provided ICMR Standard Treatment Workflows:\n\n**Follow-up Timeline**\n*   The first follow-up for cutaneous tuberculosis should occur after 4–6 weeks, at which point the majority of patients show improvement [S1].\n\n**Referral Criteria**\n*   If there is no response after 8 weeks of treatment, the patient should be evaluated for an alternate diagnosis or drug-resistant TB (DR-TB) and referred to a higher center [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What is the recommended first-line anti-tubercular treatment regimen for adults and children diagnosed with abdominal tuberculosis?",
+      "key_points": [
+        "Start treatment & follow-up as per NTEP guidelines",
+        "1st line treatment for adults & children with abdominal TB: 2HRZE/4HRE"
+      ],
+      "gold_title": "Adult Abdominal Tuberculosis",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964690_1_adult_abdominal_tb_18032022.pdf",
+      "gold_page_id": "a6cd076df41ee855",
+      "specialty": "Adult Extrapulmonary Tuberculosis",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer correctly identifies the 2HRZE/4HRE regimen for abdominal tuberculosis and aligns with the NTEP/ICMR guidelines provided in the reference key points.",
+      "retrieved": [
+        "Adult Abdominal Tuberculosis",
+        "Index-TB Guidelines for Extra-pulmonary Tuberculosis",
+        "Index-TB Guidelines for Extra-pulmonary Tuberculosis"
+      ],
+      "matched_conditions": [
+        "Abdominal tuberculosis",
+        "Paediatric abdominal tuberculosis",
+        "Adult Abdominal Tuberculosis"
+      ],
+      "answer": "The recommended first-line anti-tubercular treatment (ATT) regimen for adults and children with abdominal tuberculosis is a **six-month standard regimen** [S2, S4].\n\n### Regimen Structure\n*   **Intensive Phase (2 months):** Isoniazid, rifampicin, pyrazinamide, and ethambutol [S1, S6].\n*   **Continuation Phase (4 months):** Isoniazid, rifampicin, and ethambutol [S6]. \n    *   *Note:* Some sources describe the continuation phase as isoniazid and rifampicin [S1].\n\n### Clinical Management Points\n*   **Standardization:** The regimen is generally applied to new patients with a low risk of drug resistance [S2].\n*   **Monitoring:** Perform clinical assessments at 4 and 8 weeks to check for resolution of fever/pain, disappearance of abdominal distension, and weight gain [S6].\n*   **Duration:** While 6 months is the standard recommendation, the treating clinician may assess the need for extension based on the patient's response and total ATT dosing [S2, S6].\n*   **Exclusions:** Do not provide continued ATT for lasting sequelae such as peritoneal adhesions or luminal strictures, as this is unnecessary and potentially harmful [S2].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What is the recommended dose and administration for mannitol when treating high intracranial pressure or red flag signs in head injury?",
+      "key_points": [
+        "Osmotic therapy: mannitol: 0.25 - 1.00 g/kg IV bolus",
+        "Or give 200ml 20% mannitol IV over 30 minutes if red flag signs present and systolic BP > 90 mmHg"
+      ],
+      "gold_title": "Head Injury",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645069_2_head_injury.pdf",
+      "gold_page_id": "ef3bcea5fbd81ef3",
+      "specialty": "Neurosurgery",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately reflects the dosage and administration guidelines for mannitol as specified in the reference key points, including the weight-based dosing for general ICP and the specific volume/time/BP criteria for red flag signs.",
+      "retrieved": [
+        "Head Injury",
+        "Acute Encephalitis Syndrome(AES)",
+        "Suspected Brain Tumor"
+      ],
+      "matched_conditions": [
+        "Head Injury",
+        "Antibiotic Therapy Dosing and Administration",
+        "Acute Encephalitis Syndrome"
+      ],
+      "answer": "For the management of high intracranial pressure or red flag signs in head injury, the recommended doses for mannitol are as follows:\n\n*   **General high intracranial pressure:** 0.25 - 1.00 g/kg IV bolus [S1].\n*   **If red flag signs are present:** 200 ml of 20% solution (for adult patients or as per weight for children) administered IV over 30 minutes, provided the systolic blood pressure is > 90 mmHg [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "When should a ventral hernia case be referred to a higher center based on the defect size or location?",
+      "key_points": [
+        "Defect size > 6 cms as it might need component separation",
+        "Uncommon site, eg subxiphoid, suprapubic, large lateral hernias",
+        "Loss of domain"
+      ],
+      "gold_title": "Ventral Hernia",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567741_ventral_hernia.pdf",
+      "gold_page_id": "530b158bd48a28f2",
+      "specialty": "General Surgery",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately captures all the key points from the reference, including defect size, specific locations, and loss of domain, without any contradicting or unsafe information.",
+      "retrieved": [
+        "Ventral Hernia",
+        "Hernia in children/ Congenital Hernia",
+        "Diabetic Foot"
+      ],
+      "matched_conditions": [
+        "Incisional/Ventral Hernia",
+        "Congenital inguinal hernia",
+        "Diabetic foot"
+      ],
+      "answer": "Based on the provided ICMR Standard Treatment Workflow for Ventral Hernia, a case should be referred to a higher center under the following conditions:\n\n*   **Defect size:** If the defect size is > 6 cm, as it may require component separation [S1].\n*   **Location:** For uncommon sites, including subxiphoid, suprapubic, and large lateral hernias [S1].\n*   **Other criteria:** Cases involving loss of domain [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What is the initial dosing schedule for escitalopram when treating anxiety at the primary care level?",
+      "key_points": [
+        "Escitalopram 5mg / day at night",
+        "Increase to 10 mg/d in a week",
+        "May increase to 20 mg / day if no satisfactory improvement in 4-6 weeks"
+      ],
+      "gold_title": "Anxiety and OCD",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952333_psychiatry_anxiety_disorder.pdf",
+      "gold_page_id": "53d257abc2451fc5",
+      "specialty": "Psychiatry",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately reflects all the key points from the ICMR guidelines regarding the initial dosing, titration schedule, and maximum dosage for escitalopram in anxiety treatment.",
+      "retrieved": [
+        "Anxiety and OCD",
+        "Depression",
+        "Somatoform Disorders"
+      ],
+      "matched_conditions": [
+        "Anxiety and Obsessive-Compulsive Disorders",
+        "Depression",
+        "Somatoform Disorder"
+      ],
+      "answer": "For the treatment of anxiety at the primary care level, the initial dosing schedule for escitalopram is:\n\n*   **Initial dose:** 5 mg/day at night [S1].\n*   **Dose adjustment:** Increase to 10 mg/day in a week if there is no improvement [S1].\n*   **Further adjustment:** May increase to 20 mg/day if there is no satisfactory improvement in 4-6 weeks [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What is the recommended treatment regimen for filarial elephantiasis at the PHC or CHC level?",
+      "key_points": [
+        "DEC 100 mg TDS x 20 days",
+        "Doxycycline 100 mg BD x 20 days",
+        "Scrotal Elevation/support"
+      ],
+      "gold_title": "Scrotal swelling",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768800255_scrotalswelling3.pdf",
+      "gold_page_id": "bc0909b2576f7b0c",
+      "specialty": "Urology",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately includes all the key points from the reference: DEC 100 mg TDS for 20 days, Doxycycline 100 mg BD for 20 days, and scrotal elevation/support.",
+      "retrieved": [
+        "Scrotal swelling",
+        "Hearing Impairment",
+        "Scabies"
+      ],
+      "matched_conditions": [
+        "Scrotal swelling",
+        "Scabies",
+        "Hearing Impairment"
+      ],
+      "answer": "The recommended treatment regimen for filarial elephantiasis at the PHC/CHC level is:\n\n*   **Diethylcarbamazine (DEC):** 100 mg TDS for 20 days [S1].\n*   **Doxycycline:** 100 mg BD for 20 days [S1].\n*   **Supportive care:** Scrotal elevation/support [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What is the recommended medical treatment for managing an acute bleeding episode in a patient presenting with heavy menstrual bleeding?",
+      "key_points": [
+        "IV Tranexamic acid 1g stat slowly followed by oral Tranexamic acid 0.5-1g, 6-8 hourly for 5 days",
+        "Blood transfusion if Hb <7g/dL or acute ongoing blood loss"
+      ],
+      "gold_title": "Heavy menstrual bleeding",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382529_updatedheavymenstrualbleeding.pdf",
+      "gold_page_id": "56a44f851d149f9d",
+      "specialty": "Obstetrics & Gynecology",
+      "hit1": false,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 1,
+      "judge_reason": "The answer correctly identifies the Tranexamic acid regimen but fails to mention the critical recommendation regarding blood transfusion for patients with Hb <7g/dL or acute ongoing blood loss.",
+      "retrieved": [
+        "Image Guided Management of Vaginal Bleeding",
+        "Heavy menstrual bleeding",
+        "Post partum haemorrhage(PPH)"
+      ],
+      "matched_conditions": [
+        "Heavy menstrual bleeding",
+        "Postpartum Haemorrhage",
+        "Post partum haemorrhage"
+      ],
+      "answer": "For the management of an acute bleeding episode in a patient with heavy menstrual bleeding, the recommended medical treatment is:\n\n*   **Tranexamic acid:** 1g stat slowly, followed by oral Tranexamic acid 0.5-1g, 6-8 hourly for 5 days [S2].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What are the initial acute management steps and discharge criteria for a patient admitted with severe acute asthma?",
+      "key_points": [
+        "Oxygen supplementation to maintain spO2 92-95%",
+        "Nebulized levosalbutamol/ipratropium (1.25 mg/0.5 mg) three doses at 20-minute interval, then 4-6 hourly or as needed",
+        "Injection hydrocortisone 200 mg intravenously, then oral prednisolone 0.5 mg/kg daily for five days",
+        "Discharge only when symptoms improve, wheezing absent or significantly reduced, heart rate <100 bpm, respiratory rate <30/min, room air sPo2 >94%"
+      ],
+      "gold_title": "Asthma",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952329_pulmonology_asthma.pdf",
+      "gold_page_id": "0d0569185319f06e",
+      "specialty": "Pulmonology",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 0,
+      "judge_reason": "The answer fails to provide the specific pharmacological management (nebulization and steroids) required by the reference key points and incorrectly states that the ICMR guidelines do not list discharge criteria, despite them being present in the reference.",
+      "retrieved": [
+        "Asthma",
+        "Respiratory failure",
+        "Acute respiratory infections(ARI)"
+      ],
+      "matched_conditions": [
+        "Acute respiratory infections",
+        "Asthma",
+        "Respiratory failure"
+      ],
+      "answer": "Based on the provided ICMR Standard Treatment Workflows, the management and discharge criteria for severe acute asthma are as follows:\n\n### Initial Acute Management\n*   **Admission:** Patients presenting with severe acute asthma must be admitted [S2].\n*   **Clinical Indicators for Admission:** Inability to complete sentences, agitation, use of accessory muscles, respiratory rate >30/min, heart rate >110/min, pulsus paradoxus >25 mm Hg, silent chest, and/or room air SpO2 <92% [S2].\n*   **Oxygen:** Provide oxygen supplementation [S2].\n*   **Referral:** Immediately refer to a higher centre with ICU facilities for life-threatening exacerbations or if there is no improvement in severe acute asthma [S2].\n\n### Follow-up and Discharge\n*   **Follow-up:** Schedule an outpatient follow-up visit at one week for exacerbation management [S2].\n*   **Ongoing Monitoring:** Reassess at 3-4 weeks, follow up at 4-12 weeks to assess disease control, and follow up three-monthly to modulate treatment as needed [S2].\n*   **Patient Education:** Ensure education regarding compliance, warning signs, triggers, inhaler technique, and PEF monitoring [S2].\n\n*Note: The provided STW for Asthma does not explicitly list specific \"discharge criteria\" (e.g., hemodynamic stability or duration of symptom-free status) beyond the scheduling of follow-up visits.*\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What is the recommended starting dose and maintenance dose for Levetiracetam when treating generalized seizures?",
+      "key_points": [
+        "Starting dose: 250mg BD",
+        "Maintenance Dose: 1000-3000"
+      ],
+      "gold_title": "Epilepsy",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952345_neurology_epilepsy.pdf",
+      "gold_page_id": "d6d3d63a4ac8c6dd",
+      "specialty": "Neurology",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer correctly identifies both the starting dose (250mg BD) and the maintenance dose (1000-3000mg) as specified in the reference key points.",
+      "retrieved": [
+        "Epilepsy",
+        "Neonatal Seizures",
+        "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition"
+      ],
+      "matched_conditions": [
+        "Neonatal Seizures",
+        "Epilepsy",
+        "General Antibiotic Therapy (Amikacin and Gentamicin Dosing and Administration Guidelines)"
+      ],
+      "answer": "For the treatment of generalized seizures, the recommended dosing for Levetiracetam is as follows:\n\n*   **Starting dose:** 250 mg BD [S2]\n*   **Maintenance dose:** 1000–3000 mg oral BD [S2]\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What is the initial fluid resuscitation dose for a newborn presenting with shock and suspected congenital heart disease?",
+      "key_points": [
+        "Intravenous/Intraosseous access and fluid resuscitation 10 ml per kg of isotonic fluid",
+        "Max 40 ml per kg until perfusion improves or hepatomegaly develops"
+      ],
+      "gold_title": "Critical Heart Disease in the Newborn",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651147_2_critical_heart_disease_in_the_newborn.pdf",
+      "gold_page_id": "7b4aeeb98676db03",
+      "specialty": "Pediatric Cardiology",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately includes both the initial fluid resuscitation dose of 10 ml/kg and the maximum limit of 40 ml/kg, along with the clinical indicators for stopping, as specified in the reference key points.",
+      "retrieved": [
+        "Critical Heart Disease in the Newborn",
+        "Sepsis",
+        "Neonatal Triage"
+      ],
+      "matched_conditions": [
+        "Critical Heart Disease in the Newborn",
+        "Neonatal emergency triage, assessment and management",
+        "Sepsis and Septic Shock in Children"
+      ],
+      "answer": "For a newborn presenting with shock and suspected congenital heart disease, the initial fluid resuscitation dose is 10 ml per kg of isotonic fluid (maximum 40 ml per kg until perfusion improves or hepatomegaly develops) [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What are the acceptable blood sugar limits for determining surgical fitness in a patient scheduled for cataract surgery?",
+      "key_points": [
+        "Blood sugar (mg/dl) FBS < 150",
+        "PPBS < 200",
+        "RBS < 200"
+      ],
+      "gold_title": "Cataract",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569103_cataract.pdf",
+      "gold_page_id": "ed0df3985a70e10c",
+      "specialty": "Ophthalmology",
+      "hit1": true,
+      "hit3": true,
+      "cited": false,
+      "answer_score": 1,
+      "judge_reason": "The answer provides stricter limits (FBS < 140 and PPBS < 180) than the ICMR guideline reference points (FBS < 150 and PPBS < 200), which may lead to unnecessary delays in surgery.",
+      "retrieved": [
+        "Cataract",
+        "Diabetic Retinopathy",
+        "Guidelines for Management of Type 2 Diabetes"
+      ],
+      "matched_conditions": [
+        "Cataract",
+        "Diabetic Retinopathy",
+        "Type 2 Diabetes"
+      ],
+      "answer": "For a patient scheduled for cataract surgery, the acceptable blood sugar levels (mg/dl) to determine fitness for surgery are:\n\n*   **FBS:** < 140 mg/dl [S2]\n*   **PPBS:** < 180 mg/dl [S2]\n*   **RBS:** < 200 mg/dl [S2]\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What is the recommended treatment schedule and duration for a pediatric patient presenting with moderate to severe carditis due to acute rheumatic fever?",
+      "key_points": [
+        "Prednisolone 2mg/kg/day once daily",
+        "Aspirin while tapering Prednisolone",
+        "Duration of 8-12 weeks"
+      ],
+      "gold_title": "Acute Rheumatic Fever",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651147_1_acute_rheumatic_fever.pdf",
+      "gold_page_id": "8fb8226489f39e0c",
+      "specialty": "Pediatric Cardiology",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer correctly identifies the prednisolone dosage, the duration of treatment, and the requirement for aspirin during the tapering phase, matching all key points from the reference.",
+      "retrieved": [
+        "Acute Rheumatic Fever",
+        "Acute Rheumatic Fever",
+        "Severe pneumonia"
+      ],
+      "matched_conditions": [
+        "Acute Rheumatic Fever",
+        "Severe pneumonia in children",
+        "Rheumatic fever"
+      ],
+      "answer": "For a pediatric patient with moderate to severe carditis due to acute rheumatic fever, the recommended treatment is as follows:\n\n*   **Drug Treatment:** Prednisolone 2mg/kg/day once daily [S1].\n*   **Duration:** 8-12 weeks [S1].\n*   **Additional Management:** Aspirin should be administered while tapering the prednisolone [S1].\n*   **Supportive Care:** If heart failure is present, manage with bed rest, diuretics, and digoxin vasodilators [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What is the appropriate antibiotic regimen for treating infections empirically in a child with severe acute malnutrition?",
+      "key_points": [
+        "Inj. Ampicillin - 50 mg/kg/iv or im X 6hrly Plus inj. Gentamicin- 7.5 mg/kg iv or im, OD for 7-10 days",
+        "If no response within 48 hrs or critically ill give inj. Ceftriaxone 50 mg/kg, OD for 7-10 days",
+        "When accepting orally, switch to oral amoxicillin 40-45 mg/kg/dose twice a day for 7 days"
+      ],
+      "gold_title": "Severe Acute Malnutrition(SAM)",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952337_paediatrics_severe_acute_malnutrition.pdf",
+      "gold_page_id": "5955b9d20245e5fc",
+      "specialty": "Paediatrics",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately includes all the key points from the ICMR guidelines regarding the empirical antibiotic regimen for SAM, including the first-line injectable therapy, the second-line escalation to Ceftriaxone, and the transition to oral Amoxicillin. It also provides additional context that does not contradict the core requirements.",
+      "retrieved": [
+        "Severe Acute Malnutrition(SAM)",
+        "Severe pneumonia",
+        "ATT Drug Dosages"
+      ],
+      "matched_conditions": [
+        "Severe Acute Malnutrition with Complications",
+        "Paediatric osteoarticular tuberculosis",
+        "Severe pneumonia in children"
+      ],
+      "answer": "For a child with Severe Acute Malnutrition (SAM) and complications, the following antibiotic regimens are recommended for empirical treatment during the stabilization phase:\n\n*   **First-line (Injectable):**\n    *   **Ampicillin:** 50 mg/kg IV or IM every 6 hours for 7–10 days [S1].\n    *   **Gentamicin:** 7.5 mg/kg IV or IM once daily (OD) for 7–10 days [S1].\n*   **Second-line (If no response within 48 hours or if the child is critically ill):**\n    *   **Ceftriaxone:** 50 mg/kg IV or IM once daily (OD) for 7–10 days [S1].\n*   **Oral (When the child is accepting oral feeds):**\n    *   **Amoxicillin:** 40–45 mg/kg/dose orally twice a day for 7 days [S1].\n*   **Adjunct (If prolonged diarrhea >7 days):**\n    *   **Metronidazole:** 10–12 mg/kg injectable or oral every 8 hours for 7–10 days [S1].\n\nFor children with SAM who have a good appetite and no medical complications (home-based treatment), the recommended regimen is:\n*   **Amoxicillin:** 50 mg/kg/dose orally twice a day for 7–10 days [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What is the recommended pharmacological step-up protocol starting with Amlodipine 5mg according to the hypertension treatment guidelines?",
+      "key_points": [
+        "Prescribe Amlodipine 5mg and measure BP again after 4 weeks.",
+        "If still high, add Telmisartan 40mg and measure BP again after 4 weeks.",
+        "If still high, increase Telmisartan to 80mg and measure BP again after 4 weeks."
+      ],
+      "gold_title": "Hypertension in Adults",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1778941063_hypertensioninadults_final.pdf",
+      "gold_page_id": "4014b2da905146d3",
+      "specialty": "Cardiology",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 1,
+      "judge_reason": "The answer correctly identifies the initial step and the subsequent addition of Telmisartan, but it incorrectly suggests increasing the Amlodipine dose to 10mg as the second step, which contradicts the provided reference key points.",
+      "retrieved": [
+        "Hypertension in Adults",
+        "Guidelines for Management of Type 2 Diabetes",
+        "Surgical Management of Coronary Artery Disease"
+      ],
+      "matched_conditions": [
+        "Hypertension",
+        "Hypertension in Adults",
+        "Antimicrobial Administration Guidelines"
+      ],
+      "answer": "According to the ICMR Standard Treatment Workflow for Hypertension in Adults, the recommended pharmacological step-up protocol starting with Amlodipine 5mg is as follows:\n\n*   **Initial Step:** Prescribe Amlodipine 5mg [S2].\n*   **Follow-up 1:** After 4 weeks, measure blood pressure. If still high (≥140/90 mmHg), increase Amlodipine to 10mg [S2].\n*   **Follow-up 2:** After 4 weeks, measure blood pressure. If still high, add Telmisartan 40mg [S2].\n*   **Follow-up 3:** After 4 weeks, measure blood pressure. If still high, increase Telmisartan to 80mg [S2].\n*   **Follow-up 4:** After 4 weeks, measure blood pressure. If still high, add Chlorthalidone 12.5mg [S2].\n\nAt every visit, ensure the patient has been taking medications regularly and correctly [S2].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What liver function test parameters serve as a contraindication for performing TACE in primary liver tumor patients?",
+      "key_points": [
+        "Serum bilirubin >3 mg/dl",
+        "AST > five times the upper limit of normal"
+      ],
+      "gold_title": "Image Guided Therapies for Primary Liver Tumors",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726644027_3_therapies_for_primary_liver_tumors.pdf",
+      "gold_page_id": "9f29e40e0d04692f",
+      "specialty": "Interventional Radiology",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately identifies both key contraindications specified in the reference key points.",
+      "retrieved": [
+        "Image Guided Therapies for Primary Liver Tumors",
+        "Liver failure",
+        "Image Guided Therapies for Primary Liver Tumors"
+      ],
+      "matched_conditions": [
+        "Primary liver tumors",
+        "Hepatocellular carcinoma",
+        "Liver failure"
+      ],
+      "answer": "For patients with primary liver tumors, the following liver function test parameters are contraindications for performing Transarterial Chemoembolization (TACE):\n\n*   Serum bilirubin > 3 mg/dL [S1]\n*   AST > five times the upper limit of normal [S1]\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What is the correct dosing and administration schedule for Inj. Methyl Ergometrine when managing atonic postpartum hemorrhage?",
+      "key_points": [
+        "Inj Methyl Ergometrine 0.2 mg IM or IV slowly",
+        "Contraindicated in hypertension, severe anemia, heart disease",
+        "Can be repeated after 15 minutes to a maximum of 5 doses (1mg)"
+      ],
+      "gold_title": "Post partum haemorrhage(PPH)",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382528_updatedpostpartumhaemorrhage.pdf",
+      "gold_page_id": "3711e5c72922c591",
+      "specialty": "Obstetrics & Gynecology",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately includes all the key points from the reference, including the dosage, route, frequency, maximum dose, and contraindications.",
+      "retrieved": [
+        "Post partum haemorrhage(PPH)",
+        "Image Guided Management of Vaginal Bleeding",
+        "Heavy menstrual bleeding"
+      ],
+      "matched_conditions": [
+        "Postpartum Haemorrhage",
+        "Post partum haemorrhage",
+        "Heavy menstrual bleeding"
+      ],
+      "answer": "For the management of atonic postpartum hemorrhage, the dosing and administration schedule for Inj. Methyl Ergometrine is as follows:\n\n*   **Dose:** 0.2 mg [S2].\n*   **Route:** IM or IV slowly [S2].\n*   **Frequency:** Can be repeated after 15 minutes [S2].\n*   **Maximum dose:** Up to a maximum of 5 doses (1 mg) [S2].\n*   **Contraindications:** It is contraindicated in patients with hypertension, severe anemia, or heart disease [S2].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What infections must be ruled out before initiating systemic immunosuppressive treatment in a psoriasis patient?",
+      "key_points": [
+        "Rule out tuberculosis",
+        "Rule out HIV",
+        "Rule out Hepatitis B and C infections"
+      ],
+      "gold_title": "Psoriasis",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967366_psoriasis.pdf",
+      "gold_page_id": "ee1e5ba08fb10edd",
+      "specialty": "Dermatology",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer correctly identifies all the infections listed in the reference key points (Tuberculosis, HIV, Hepatitis B, and Hepatitis C) and contains no contradicting or unsafe information.",
+      "retrieved": [
+        "Psoriasis",
+        "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+        "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition"
+      ],
+      "matched_conditions": [
+        "Psoriasis",
+        "Solid organ transplant infections",
+        "Infections in Hematopoietic Stem Cell Transplantation"
+      ],
+      "answer": "Before initiating systemic immunosuppressive treatment in a patient with psoriasis, the following infections must be ruled out:\n\n*   Tuberculosis [S1]\n*   HIV [S1]\n*   Hepatitis B [S1]\n*   Hepatitis C [S1]\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What are the systemic fitness criteria regarding blood pressure and blood sugar for a patient undergoing diabetic retinopathy surgery?",
+      "key_points": [
+        "General health stable",
+        "BP <= 150/90mm Hg",
+        "Blood sugar (mg/dl) FBS < 140, PPBS < 180 / RBS < 200"
+      ],
+      "gold_title": "Diabetic Retinopathy",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569102_diabetic_retinopathy.pdf",
+      "gold_page_id": "a2eefdae94668f5e",
+      "specialty": "Ophthalmology",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately includes all the key points from the reference, including general health stability, blood pressure limits, and the specific blood sugar thresholds for FBS, PPBS, and RBS.",
+      "retrieved": [
+        "Diabetic Retinopathy",
+        "Cataract",
+        "Guidelines for Management of Type 2 Diabetes"
+      ],
+      "matched_conditions": [
+        "Diabetic Retinopathy",
+        "Cataract",
+        "Chronic complications of Type 2 Diabetes"
+      ],
+      "answer": "For a patient undergoing surgery for diabetic retinopathy, the systemic fitness criteria are as follows:\n\n*   **General health:** Must be stable [S1].\n*   **Blood pressure:** ≤ 150/90 mm Hg [S1].\n*   **Blood sugar:**\n    *   FBS: < 140 mg/dl [S1]\n    *   PPBS: < 180 mg/dl [S1]\n    *   RBS: < 200 mg/dl [S1]\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What empirical antibiotic options should be considered for at least two weeks if nasal purulent discharge is present and the culture is negative in a patient with chronic rhinosinusitis?",
+      "key_points": [
+        "Amoxycillin",
+        "Coamoxyclav",
+        "Fluoroquinolone",
+        "Roxithromycin"
+      ],
+      "gold_title": "Chronic Rhinosinusitis",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952351_ent_chronic_rhinosinusitis.pdf",
+      "gold_page_id": "f6f21a41504526e3",
+      "specialty": "ENT",
+      "hit1": false,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer correctly lists all the empirical antibiotic options specified in the reference key points and includes the recommended duration of at least two weeks.",
+      "retrieved": [
+        "Acute Rhinosinusitis",
+        "Chronic Rhinosinusitis",
+        "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition"
+      ],
+      "matched_conditions": [
+        "Chronic Rhinosinusitis",
+        "Acute Rhinosinusitis",
+        "Bacterial sinusitis"
+      ],
+      "answer": "In patients with chronic rhinosinusitis who present with nasal purulent discharge and have a negative culture, the following empirical antibiotic options should be considered for at least 2 weeks [S1]:\n\n*   Amoxicillin [S1]\n*   Co-amoxiclav [S1]\n*   Fluoroquinolone [S1]\n*   Roxithromycin [S1]\n\nAdditionally, if the maxillary sinusitis is caused by an upper dental infection (particularly the 1st molar), metronidazole should be used [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What is the recommended duration of antibiotic treatment for a neonate diagnosed with sepsis who has a CRP greater than 12 mg/L, a sterile blood culture, and a normal CSF analysis?",
+      "key_points": [
+        "Sepsis with CRP >12 mg/L AND sterile blood culture AND normal CSF analysis",
+        "Duration of antibiotics is 5-7 days"
+      ],
+      "gold_title": "Neonatal Sepsis",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568618_sepsis_neonates.pdf",
+      "gold_page_id": "d033e674fad79b38",
+      "specialty": "Neonatology",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 1,
+      "judge_reason": "The answer provides a duration of 7-10 days, which partially overlaps with the recommended 5-7 days but extends beyond the guideline's upper limit.",
+      "retrieved": [
+        "Neonatal Sepsis",
+        "Sepsis",
+        "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition"
+      ],
+      "matched_conditions": [
+        "Neonatal Sepsis",
+        "Sepsis and Septic Shock in Children",
+        "Acute bacterial meningitis"
+      ],
+      "answer": "For a neonate diagnosed with sepsis who has a CRP >12 mg/L, a sterile blood culture, and a normal CSF analysis, the recommended duration of antibiotic treatment is 7–10 days [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What is the recommended starting dose and titration schedule for Donepezil in Alzheimer's dementia?",
+      "key_points": [
+        "5 mg once after breakfast x 1 month",
+        "Then 10 mg after breakfast to continue"
+      ],
+      "gold_title": "Dementia",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952345_neurology_dementia.pdf",
+      "gold_page_id": "095f15bd123acfe4",
+      "specialty": "Neurology",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately reflects the ICMR guideline recommendations for both the starting dose and the titration schedule.",
+      "retrieved": [
+        "Dementia",
+        "Epilepsy",
+        "Guidelines for Management of Type 2 Diabetes"
+      ],
+      "matched_conditions": [
+        "Dementia",
+        "Type 2 Diabetes",
+        "Epilepsy"
+      ],
+      "answer": "The recommended starting dose and titration schedule for Donepezil in Alzheimer's dementia is as follows:\n\n*   **Starting dose:** 5 mg once daily after breakfast for 1 month [S1].\n*   **Titration:** After the first month, increase to 10 mg once daily after breakfast [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What specific test results confirm a diagnosis of definite female genital tuberculosis requiring anti-tuberculosis therapy?",
+      "key_points": [
+        "AFB microscopy positive",
+        "AFB culture positive",
+        "Gene Xpert or other NAAT +ve",
+        "Histopathological demonstration of epithelioid granuloma"
+      ],
+      "gold_title": "Female Genital Tuberculosis",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964688_8_fgtm_15032022.pdf",
+      "gold_page_id": "36f890ecfbe7c295",
+      "specialty": "Adult Extrapulmonary Tuberculosis",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately lists all the key diagnostic criteria specified in the reference key points for confirming a diagnosis of female genital tuberculosis.",
+      "retrieved": [
+        "Female Genital Tuberculosis",
+        "Index-TB Guidelines for Extra-pulmonary Tuberculosis",
+        "Genitourinary Tuberculosis"
+      ],
+      "matched_conditions": [
+        "Female Genital Tuberculosis",
+        "Extra-pulmonary tuberculosis",
+        "Genitourinary Tuberculosis"
+      ],
+      "answer": "A diagnosis of definite female genital tuberculosis (FGTB) requiring anti-tuberculosis therapy (ATT) is confirmed if any of the following tests are positive:\n\n*   AFB microscopy [S1]\n*   AFB culture [S1]\n*   Gene Xpert or other NAAT [S1]\n*   Histopathological demonstration of epithelioid granuloma [S1]\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What is the recommended dosage and preparation for Furosemide in a pediatric patient with a left to right shunt lesion?",
+      "key_points": [
+        "Furosemide: 1-2 mg/kg/dose twice or thrice daily",
+        "Oral suspension contains 10 mg/ml",
+        "Can be given as 0.1 ml/kg/dose twice or thrice daily",
+        "Reduce or temporarily stop during diarrhea or vomiting"
+      ],
+      "gold_title": "Left to Right Shunt Lesions",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651145_5_left_to_right_shunt_lesions.pdf",
+      "gold_page_id": "2ed75bb95aa63fad",
+      "specialty": "Pediatric Cardiology",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately includes all the key points from the reference, including the dosage, concentration, volume calculation, and the necessary precaution during illness.",
+      "retrieved": [
+        "Left to Right Shunt Lesions",
+        "Pediatric Heart Failure",
+        "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition"
+      ],
+      "matched_conditions": [
+        "Left to Right Shunt Lesions",
+        "Pediatric Heart Failure",
+        "CSF shunt infections"
+      ],
+      "answer": "For a pediatric patient with a left to right shunt lesion, the recommended dosage and preparation for Furosemide are as follows:\n\n*   **Dosage:** 1–2 mg/kg/dose, administered orally twice or thrice daily [S1].\n*   **Preparation:** The oral suspension contains 10 mg/ml, which can be administered as 0.1 ml/kg/dose twice or thrice daily [S1].\n*   **Note:** The dose should be reduced or temporarily stopped during episodes of diarrhea or vomiting [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What is the recommended dosing for nebulized tranexamic acid in the management of haemoptysis?",
+      "key_points": [
+        "1gm followed by 0.5 gm Q8H",
+        "Nebulized Tranexamic acid"
+      ],
+      "gold_title": "Image Guided Management of Haemoptysis",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726644027_2_image_guided_management_of_haemoptysis.pdf",
+      "gold_page_id": "c3c145483b7477f4",
+      "specialty": "Interventional Radiology",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer correctly identifies the recommended dosing regimen of 1gm followed by 0.5gm every 8 hours for nebulized tranexamic acid as per the reference key points.",
+      "retrieved": [
+        "Image Guided Management of Haemoptysis",
+        "Image Guided Management of Haemoptysis",
+        "Acute respiratory infections(ARI)"
+      ],
+      "matched_conditions": [
+        "Haemoptysis",
+        "Acute respiratory infections",
+        "Heavy menstrual bleeding"
+      ],
+      "answer": "The recommended dosing for nebulized tranexamic acid in the management of haemoptysis (Life-Threatening Haemoptysis - LTH) is 1 gm followed by 0.5 gm nebulized every 8 hours [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What is the recommended duration of antibiotic therapy for septic arthritis?",
+      "key_points": [
+        "IV antibiotic to be continued for two weeks",
+        "followed by oral antibiotics for four weeks"
+      ],
+      "gold_title": "Septic arthritis",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1728474671_septic.pdf",
+      "gold_page_id": "c199913256b569b9",
+      "specialty": "Orthopaedics",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer correctly identifies the recommended duration of 2 weeks of IV antibiotics followed by 4 weeks of oral antibiotics, matching the reference key points.",
+      "retrieved": [
+        "Septic arthritis",
+        "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+        "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition"
+      ],
+      "matched_conditions": [
+        "Septic arthritis",
+        "Bone and joint infections",
+        "Septic arthritis of native joint"
+      ],
+      "answer": "The recommended duration of antibiotic therapy for septic arthritis is **4 weeks** [S2].\n\nThe treatment regimen typically involves:\n*   **Intravenous (IV) therapy:** 2 weeks [S1, S2].\n*   **Oral therapy:** 4 weeks following the initial 2 weeks of IV therapy [S1]. \n*   **Conversion to oral antibiotics:** This is based on clinical improvement, resolution of systemic symptoms, and a fall in inflammatory markers (CRP and ESR) [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What is the recommended first-line treatment and dosage for acute seizures in a child presenting with acute encephalitis syndrome?",
+      "key_points": [
+        "IV Lorazepam 0.1mg/kg or Midazolam 0.2 mg/kg or Diazepam 0.3 mg/kg",
+        "If no IV access: IM Midazolam 0.2 mg/kg",
+        "2nd Line: Inj. Phenytoin 20 mg/kg in Normal saline 1mg/kg/min"
+      ],
+      "gold_title": "Acute Encephalitis Syndrome(AES)",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725959608_paediatrics_acute_encephalitis_syndrome.pdf",
+      "gold_page_id": "2cfd39dca249415f",
+      "specialty": "Paediatrics",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer correctly identifies the first-line medications and dosages as specified in the reference key points, including the alternative for when IV access is unavailable.",
+      "retrieved": [
+        "Acute Encephalitis Syndrome(AES)",
+        "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+        "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition"
+      ],
+      "matched_conditions": [
+        "Acute Encephalitis Syndrome",
+        "Acute Febrile Encephalopathy / Acute Encephalitis Syndrome",
+        "Acute Febrile Encephalopathy"
+      ],
+      "answer": "The recommended first-line treatments and dosages for acute seizures in a child with Acute Encephalitis Syndrome (AES) are as follows:\n\n*   **Lorazepam:** 0.1 mg/kg IV [S1]\n*   **Midazolam:** 0.2 mg/kg IV [S1]\n*   **Diazepam:** 0.3 mg/kg [S1]\n*   **Midazolam (if no IV access):** 0.2 mg/kg IM [S1]\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What is the recommended dosing and administration protocol for IV tPA in acute ischemic stroke patients presenting within 0 to 4.5 hours?",
+      "key_points": [
+        "Dose is 0.9 mg/kg/wt",
+        "10% given as bolus",
+        "Remaining 90% given as I/V infusion over an hour",
+        "BP maintained below 180/110 mm/Hg"
+      ],
+      "gold_title": "Image Guided Management of Stroke",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726644021_5_image_guided_management_of_stroke.pdf",
+      "gold_page_id": "bc85a297804586c9",
+      "specialty": "Interventional Radiology",
+      "hit1": false,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 1,
+      "judge_reason": "The answer correctly identifies the dosing and administration protocol but fails to mention the critical blood pressure management requirement (BP maintained below 180/110 mm/Hg) specified in the reference key points.",
+      "retrieved": [
+        "STEMI",
+        "Image Guided Management of Stroke",
+        "Stroke"
+      ],
+      "matched_conditions": [
+        "Acute limb ischemia",
+        "Stroke",
+        "ST Elevation Myocardial Infarction"
+      ],
+      "answer": "For patients with acute ischemic stroke presenting within 0 to 4.5 hours of symptom onset, the recommended protocol for IV alteplase (tPA) is as follows:\n\n*   **Dose:** 0.9 mg/kg body weight [S2].\n*   **Administration:** \n    *   10% of the total dose should be administered as an intravenous bolus [S2].\n    *   The remaining 90% should be administered as an intravenous infusion over one hour [S2].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What are the specific red flag signs in pediatric constipation that require careful evaluation?",
+      "key_points": [
+        "Constipation reported from birth or first few weeks of life",
+        "Failure to pass meconium/delay more than 48 hours after birth in term baby",
+        "All abnormal location or calibre of anal opening",
+        "Ribbon stools"
+      ],
+      "gold_title": "Constipation",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569368_constipation.pdf",
+      "gold_page_id": "7600c770e3cca93d",
+      "specialty": "Paediatric Surgery",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer correctly includes all the key points from the reference and provides additional relevant clinical red flags without contradicting the guideline.",
+      "retrieved": [
+        "Constipation",
+        "Paediatric Abdominal Tuberculosis",
+        "Pediatric Heart Failure"
+      ],
+      "matched_conditions": [
+        "Constipation",
+        "Severe pneumonia in children",
+        "Pediatric Heart Failure"
+      ],
+      "answer": "In pediatric constipation, the following red flag signs require careful evaluation:\n\n*   Constipation reported from birth or the first few weeks of life [S1].\n*   Failure to pass meconium or a delay of more than 48 hours after birth in a term baby [S1].\n*   Any abnormal location or calibre of the anal opening [S1].\n*   Ribbon stools [S1].\n*   Previously unknown or undiagnosed weakness in the legs, locomotor delay, or signs of hypothyroidism [S1].\n*   Abdominal distension with vomiting [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What is the recommended daily weight-based dosage range for Isoniazid (H) and Rifampicin (R) in paediatric patients?",
+      "key_points": [
+        "Isoniazid (H): 7-15 mg/kg with a maximum dose of 300 mg/day",
+        "Rifampicin (R): 10-20 mg/kg with a maximum dose of 600 mg/day"
+      ],
+      "gold_title": "Paediatric Intrathoracic Tuberculosis",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964684_2_paediatric_intrathoracis_tb.pdf",
+      "gold_page_id": "522c5888c6028ae2",
+      "specialty": "Paediatric Tuberculosis",
+      "hit1": false,
+      "hit3": true,
+      "cited": false,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately reflects the weight-based dosage ranges and maximum daily limits for both Isoniazid and Rifampicin as specified in the reference key points.",
+      "retrieved": [
+        "ATT Drug Dosages",
+        "Paediatric Intrathoracic Tuberculosis",
+        "ATT Hepatitis"
+      ],
+      "matched_conditions": [
+        "Paediatric tuberculosis",
+        "Paediatric Tubercular Meningitis",
+        "Paediatric osteoarticular tuberculosis"
+      ],
+      "answer": "The recommended daily weight-based dosage ranges for paediatric patients are as follows:\n\n*   **Isoniazid (H):** 7–15 mg/kg (maximum dose 300 mg/day) [S1, S5].\n*   **Rifampicin (R):** 10–20 mg/kg (maximum dose 600 mg/day) [S1, S5].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What investigations are desirable when evaluating a female infant with an inguinal hernia?",
+      "key_points": [
+        "Ultrasonography",
+        "Karyotype (in all female inguinal hernias) to rule out complete androgen insensitivity syndrome"
+      ],
+      "gold_title": "Hernia in children/ Congenital Hernia",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569368_congenital_inguinal_hernias.pdf",
+      "gold_page_id": "cbfe0bd64cc14572",
+      "specialty": "Paediatric Surgery",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer correctly identifies both key points (ultrasonography and karyotype) as recommended by the ICMR guidelines for female infants with inguinal hernias.",
+      "retrieved": [
+        "Hernia in children/ Congenital Hernia",
+        "Female Genital Tuberculosis",
+        "Dilatation & Curettage(D&C)"
+      ],
+      "matched_conditions": [
+        "Congenital inguinal hernia",
+        "Incisional/Ventral Hernia",
+        "Paediatric abdominal tuberculosis"
+      ],
+      "answer": "For a female infant with an inguinal hernia, the following investigations are considered desirable:\n\n*   **Ultrasonography** [S1]\n*   **Karyotype** (to rule out complete androgen insensitivity syndrome) [S1]\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What are the specific conditions under which a hysterectomy should not be performed?",
+      "key_points": [
+        "White discharge per vaginum",
+        "Cervicitis",
+        "Non specific abdominal or pelvic pain",
+        "Minor degree of utero vaginal prolapse",
+        "Fibroids which are small (less than 5 cm) or Asymptomatic (less than 12 weeks size uterus)",
+        "Simple ovarian cyst less than or equal to 5 cm"
+      ],
+      "gold_title": "Hysterectomy",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382528_updatedhysterectomyforbenigngynaecologicalconditions.pdf",
+      "gold_page_id": "e009a4729e0198da",
+      "specialty": "Obstetrics & Gynecology",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately lists all the specific conditions mentioned in the reference key points under which a hysterectomy should not be performed.",
+      "retrieved": [
+        "Hysterectomy",
+        "Dilatation & Curettage(D&C)",
+        "Fibroids and polyps"
+      ],
+      "matched_conditions": [
+        "Benign gynaecological conditions requiring hysterectomy",
+        "Dilatation and Curettage",
+        "Hysterectomy and pelvic organ prolapse or stress urinary incontinence surgery"
+      ],
+      "answer": "According to the ICMR Standard Treatment Workflow for hysterectomy in benign gynaecological conditions, a hysterectomy should not be performed for the following conditions:\n\n*   White discharge per vaginum [S1]\n*   Cervicitis [S1]\n*   Non-specific abdominal or pelvic pain [S1]\n*   Minor degree of utero-vaginal prolapse [S1]\n*   Fibroids which are small (less than 5 cm) or asymptomatic (less than 12 weeks size uterus) [S1]\n*   Simple ovarian cyst less than or equal to 5 cm [S1]\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What are the designated red flag signs to watch out for in patients presenting with immunobullous dermatoses?",
+      "key_points": [
+        "Fever ± chills and rigors",
+        "Hypotension (indicating hypovolemia due to fluid loss or sepsis)",
+        "Altered sensorium (indicating dyselectrolytemia or sepsis)"
+      ],
+      "gold_title": "Immunobullous dermatoses",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967366_immunobullous.pdf",
+      "gold_page_id": "a4547d6de40b36e1",
+      "specialty": "Dermatology",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately includes all the key points specified in the reference guideline.",
+      "retrieved": [
+        "Immunobullous dermatoses",
+        "Image Guided Management of Varicose Veins (Chronic Venous Insufficiency)",
+        "Varicella and Herpes"
+      ],
+      "matched_conditions": [
+        "Immunobullous dermatoses",
+        "Photosensitive dermatoses",
+        "Maculopapular/Exanthematous reactions"
+      ],
+      "answer": "The designated red flag signs for patients presenting with immunobullous dermatoses are:\n\n*   **Fever:** With or without chills and rigors [S1].\n*   **Hypotension:** Indicating hypovolemia due to fluid loss or sepsis [S1].\n*   **Altered sensorium:** Indicating dyselectrolytemia or sepsis [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What are the immediate emergency steps for managing acute bleeding from superficial varicose veins as a red flag sign?",
+      "key_points": [
+        "Leg elevation higher than the heart",
+        "Application of pressure over the bleeding site",
+        "Followed by a pressure dressing"
+      ],
+      "gold_title": "Image Guided Management of Varicose Veins (Chronic Venous Insufficiency)",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726644017_7_image_guided_management_of_varicose_veins.pdf",
+      "gold_page_id": "dd2ce89762625573",
+      "specialty": "Interventional Radiology",
+      "hit1": false,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer correctly includes all the key points from the reference (leg elevation, pressure application, and pressure dressing) and provides accurate, safe clinical advice.",
+      "retrieved": [
+        "Gastrointestinal Bleed Part A",
+        "Gastrointestinal Bleed Part B",
+        "Image Guided Management of Varicose Veins (Chronic Venous Insufficiency)"
+      ],
+      "matched_conditions": [
+        "Varicose Veins (Chronic Venous Insufficiency)",
+        "Acute Gastrointestinal Bleed",
+        "Post partum haemorrhage"
+      ],
+      "answer": "For managing acute bleeding from superficial varicose veins, the immediate emergency steps are:\n\n*   **Leg elevation:** Elevate the leg higher than the heart [S1].\n*   **Pressure application:** Apply pressure over the bleeding site [S1].\n*   **Dressing:** Follow the pressure application with a pressure dressing [S1].\n*   **Referral:** Refer the patient to a tertiary centre for endovenous ablation treatment [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What are the general management principles and application guidelines for moisturizers in eczema?",
+      "key_points": [
+        "Avoidance of allergens and irritant materials",
+        "Daily bath with mild soap, keep nails short, avoid scratching",
+        "Moisturizers are cornerstone in the management of eczema",
+        "To be applied immediately after bathing while the skin is still damp and apply multiple times during the day"
+      ],
+      "gold_title": "Eczema/Dermatitis",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967367_eczema.pdf",
+      "gold_page_id": "d17de1d59b18c138",
+      "specialty": "Dermatology",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer correctly identifies moisturizers as the cornerstone of therapy, specifies the timing (immediately after bathing on damp skin), and the frequency (multiple times a day). It also includes additional relevant management principles like avoidance of irritants, fulfilling the requirements of the reference key points.",
+      "retrieved": [
+        "Eczema/Dermatitis",
+        "Rationale use of Topical Steroids",
+        "Psoriasis"
+      ],
+      "matched_conditions": [
+        "Eczema/Dermatitis",
+        "Eczema",
+        "General Antimicrobial Administration Principles"
+      ],
+      "answer": "Based on the provided ICMR Standard Treatment Workflows, the management principles and application guidelines for moisturizers in eczema are as follows:\n\n### General Management Principles\n*   **Cornerstone of Therapy:** Moisturizers are considered the cornerstone in the management of eczema [S1].\n*   **Therapeutic Value:** Moisturizers alone can be therapeutic in conditions like eczema [S2].\n*   **Prevention:** Along with the avoidance of provoking agents and early treatment, the use of moisturizers is a primary aim of eczema management [S1, S2].\n\n### Application Guidelines\n*   **Timing:** Apply moisturizers immediately after bathing while the skin is still damp [S1].\n*   **Frequency:** Apply multiple times during the day [S1].\n*   **Product Selection:** Bland, fragrance-free moisturizers should be preferred [S2].\n*   **Commonly Used Moisturizers:** These include white soft paraffin, light liquid paraffin, glycerin with water, and coconut oil [S2].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What is the recommended treatment regimen for crusted scabies?",
+      "key_points": [
+        "Ivermectin on days 1, 2, 8, 9 and 15 (additionally on days 22, 29 days in severe cases)",
+        "Permethrin 5% cream daily for 7 days, then twice weekly until cure",
+        "A keratolytic such as 3-6% Salicylic acid may be used over crusts"
+      ],
+      "gold_title": "Scabies",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967365_scabies.pdf",
+      "gold_page_id": "bd1b39845426932d",
+      "specialty": "Dermatology",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately includes all the key points from the ICMR guidelines regarding the dosage schedule for Ivermectin, the application frequency for Permethrin 5% cream, and the use of a keratolytic agent.",
+      "retrieved": [
+        "Scabies",
+        "Eczema/Dermatitis",
+        "Rationale use of Topical Steroids"
+      ],
+      "matched_conditions": [
+        "Scabies",
+        "Eczema/Dermatitis",
+        "Psoriasis"
+      ],
+      "answer": "The recommended treatment regimen for crusted scabies is as follows:\n\n*   **Oral Medication:** Ivermectin on days 1, 2, 8, 9, and 15. In severe cases, continue treatment on days 22 and 29 [S1].\n*   **Topical Medication:** Permethrin 5% cream applied daily for 7 days, followed by twice-weekly application until cure [S1].\n*   **Keratolytic:** Salicylic acid 3-6% may be used over crusts [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What is the appropriate Tenecteplase dosage for a patient with STEMI weighing between 70 and 80 Kg?",
+      "key_points": [
+        "Tenecteplase 40 mg IV bolus if 70-80 Kg"
+      ],
+      "gold_title": "STEMI",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823342_cardiology_1-5.pdf",
+      "gold_page_id": "e24c4e05df89abdf",
+      "specialty": "Cardiology",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer correctly identifies the dosage of 40 mg IV bolus for a patient weighing between 70 and 80 kg as specified in the reference key points.",
+      "retrieved": [
+        "STEMI",
+        "NSTEMI",
+        "Surgical Management of Coronary Artery Disease"
+      ],
+      "matched_conditions": [
+        "ST Elevation Myocardial Infarction",
+        "Unstable angina / NSTEMI",
+        "Coronary Artery Disease"
+      ],
+      "answer": "For a patient with STEMI weighing between 70 and 80 kg, the appropriate dosage of Tenecteplase is 40 mg IV bolus [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What is the recommended anti-TB drug regimen and corticosteroid dosage for treating paediatric tubercular meningitis?",
+      "key_points": [
+        "2 HRZE and 10 HRE (in appropriate doses)",
+        "Pyridoxine 10 mg/day",
+        "Prednisolone 2 mg/kg/day for 4 weeks & then taper over 4 weeks"
+      ],
+      "gold_title": "Paediatric Tubercular Meningitis",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964680_5_paediatric_tubercular_meningitis.pdf",
+      "gold_page_id": "335557c21dcd28db",
+      "specialty": "Paediatric Tuberculosis",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately includes all the key points from the reference, including the specific anti-TB regimen (2 HRZE/10 HRE), the pyridoxine dosage, and the corticosteroid regimen (2 mg/kg/day for 4 weeks followed by a 4-week taper).",
+      "retrieved": [
+        "Paediatric Tubercular Meningitis",
+        "ATT Drug Dosages",
+        "Index-TB Guidelines for Extra-pulmonary Tuberculosis"
+      ],
+      "matched_conditions": [
+        "Paediatric Tubercular Meningitis",
+        "Tuberculous meningitis",
+        "Tuberculosis meningitis"
+      ],
+      "answer": "The recommended treatment for paediatric tubercular meningitis is as follows:\n\n### Anti-TB Drug Regimen\n*   **Regimen:** 2 months of HRZE (isoniazid, rifampicin, pyrazinamide, and ethambutol) followed by 10 months of HRE (isoniazid, rifampicin, and ethambutol) [S1, S2].\n*   **Supportive therapy:** Pyridoxine 10 mg/day oral [S1, S2].\n\n### Corticosteroid Dosage\n*   **Drug:** Prednisolone [S1, S2].\n*   **Dosage:** 2 mg/kg/day oral daily for 4 weeks, followed by a taper over 4 weeks [S1, S2].\n*   **Notes:** \n    *   An equivalent dose of another steroid formulation (injectable or oral) may be used [S1, S2].\n    *   Some patients may require a slower taper [S1, S2].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What are the specific clinical criteria for when a patient with lymph node tuberculosis should be referred to a higher center?",
+      "key_points": [
+        "Non responders",
+        "Needs treatment for Drug Resistance",
+        "Large Nodal Mass/Abscess requiring surgical intervention"
+      ],
+      "gold_title": "Adult Lymph Node Tuberculosis",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964690_2_adult_lymphadenopathy_18032022.pdf",
+      "gold_page_id": "0350085ca6c4d3e5",
+      "specialty": "Adult Extrapulmonary Tuberculosis",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer correctly identifies all the key points from the reference and provides additional relevant clinical context for both adult and pediatric populations.",
+      "retrieved": [
+        "Adult Lymph Node Tuberculosis",
+        "Paediatric Lymph node Tuberculosis",
+        "Index-TB Guidelines for Extra-pulmonary Tuberculosis"
+      ],
+      "matched_conditions": [
+        "Adult Lymph Node Tuberculosis",
+        "Paediatric lymph node tuberculosis",
+        "Peripheral lymph node tuberculosis"
+      ],
+      "answer": "Based on the provided ICMR Standard Treatment Workflows, the referral criteria for lymph node tuberculosis are as follows:\n\n### Adult Lymph Node Tuberculosis\nReferral to a higher center or a DOTS-plus center is indicated for:\n*   Non-responders to therapy [S1].\n*   Patients requiring treatment for drug-resistant TB [S1].\n*   Patients with a large nodal mass or abscess requiring surgical intervention [S1].\n\n### Paediatric Lymph Node Tuberculosis\nReferral to an expert/higher center is indicated if:\n*   The diagnosis is not established via FNAC or NAAT [S2].\n*   Surgical facilities are unavailable for excision or core biopsy [S2].\n*   Drug resistance is suspected (e.g., due to non-response) and facilities for DRTB testing are unavailable [S2].\n*   There are pointers towards possible malignancy, such as:\n    *   Skin or mucosal bleed [S2].\n    *   Significant pallor [S2].\n    *   Generalized adenopathy (irrespective of size) [S2].\n    *   Associated hepato-splenomegaly [S2].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What is the appropriate first-line topical treatment for vitiligo lesions located on the face, flexures, and genitals at the primary or secondary care level?",
+      "key_points": [
+        "Tacrolimus 0.1% ointment BD",
+        "Face, flexures, genitals"
+      ],
+      "gold_title": "Vitiligo",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967363_vitiligo.pdf",
+      "gold_page_id": "f09ee89ab8712ef8",
+      "specialty": "Dermatology",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer correctly identifies the first-line treatment (tacrolimus 0.1% ointment BD) for the specified body areas (face, flexures, and genitals) as per the reference key points.",
+      "retrieved": [
+        "Vitiligo",
+        "Eczema/Dermatitis",
+        "Bacterial skin Infections"
+      ],
+      "matched_conditions": [
+        "Vitiligo",
+        "Folliculitis",
+        "Eczema/Dermatitis"
+      ],
+      "answer": "For vitiligo lesions located on the face, flexures, and genitals at the primary or secondary care level, the appropriate first-line topical treatment is **tacrolimus 0.1% ointment BD** [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What are the clinical signs that indicate serious jaundice in a newborn?",
+      "key_points": [
+        "Visible jaundice in first 24 hrs",
+        "Yellow palms and soles anytime",
+        "Signs of acute bilirubin encephalopathy (ABE) like poor suck/feeding, lethargy, hypotonia",
+        "Abnormal posturing such as arching, retrocollis, opisthotonus, convulsion, fever, high pitched cry"
+      ],
+      "gold_title": "Neonatal Jaundice",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568620_neonatal_jaundice.pdf",
+      "gold_page_id": "9874267f0d1f1c57",
+      "specialty": "Neonatology",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately includes all the key points from the reference, including the timing of jaundice, physical signs like yellow palms/soles, signs of ABE, and specific neurological symptoms.",
+      "retrieved": [
+        "Neonatal Jaundice",
+        "Neonatal Triage",
+        "Jaundice"
+      ],
+      "matched_conditions": [
+        "Neonatal jaundice",
+        "Jaundice",
+        "Obstructive Jaundice"
+      ],
+      "answer": "According to the ICMR Standard Treatment Workflow for Neonatal Jaundice, clinical signs that indicate **serious jaundice** in a newborn include:\n\n*   Visible jaundice in the first 24 hours of life [S1].\n*   Yellow palms and soles at any time [S1].\n*   Signs of acute bilirubin encephalopathy (ABE), such as:\n    *   Poor suck/feeding [S1].\n    *   Lethargy [S1].\n    *   Hypotonia [S1].\n*   Abnormal posturing, such as:\n    *   Arching [S1].\n    *   Retrocollis [S1].\n    *   Opisthotonus [S1].\n*   Convulsions [S1].\n*   Fever [S1].\n*   High-pitched cry [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What are the clinical presentation features that should raise suspicion for spine tuberculosis in an adult patient?",
+      "key_points": [
+        "Persistent localized pain in spine region >6 weeks, night pains",
+        "Local tenderness/cold abscess",
+        "Recent onset deformity in the back",
+        "Recent neurological deficit",
+        "Persistent heaviness around the waist/Girdle pain",
+        "Fever, cough, weight loss & night pains",
+        "History of close contact with TB"
+      ],
+      "gold_title": "Adult Musculoskeletal Tuberculosis",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964689_3_eptb-musculoskeletal_18032022.pdf",
+      "gold_page_id": "c65f2c7e564534ce",
+      "specialty": "Adult Extrapulmonary Tuberculosis",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer comprehensively covers all the key points mentioned in the reference, including pain characteristics, physical findings, constitutional symptoms, and risk factors, without any contradictions.",
+      "retrieved": [
+        "Adult Musculoskeletal Tuberculosis",
+        "Paediatric Osteoarticular Tuberculosis",
+        "Adult Tubercular Meningitis"
+      ],
+      "matched_conditions": [
+        "Adult Musculoskeletal Tuberculosis",
+        "Adult Tubercular Meningitis",
+        "Paediatric osteoarticular tuberculosis"
+      ],
+      "answer": "Based on the provided ICMR Standard Treatment Workflows, suspicion for spine tuberculosis in an adult patient should be raised by the following clinical presentation features:\n\n*   **Pain:** Persistent localized pain in the spine region for >6 weeks [S1]. This may include night pains, localized or referred root pain, and girdle pain [S1, S3].\n*   **Deformity:** Recent onset deformity in the back [S1].\n*   **Neurological signs:** Recent neurological deficit [S1].\n*   **Physical examination findings:** Local tenderness, cold abscess, or persistent heaviness around the waist [S1].\n*   **Constitutional symptoms:** Fever, cough, weight loss, and night pains [S1].\n*   **Risk factors:** History of close contact with a TB case [S1].\n\nAdditionally, clinical manifestations of Pott's spine (the commonest form of osteoarticular TB) include:\n*   Insidious onset back pain for >6 weeks (thoracic > lumbar > cervical) [S3].\n*   CNS complications such as paraparesis (20-50%), cauda equina syndrome, paraspinal muscle wasting, and severe pain [S3].\n*   Examination findings of local tenderness or Gibbus, and potential neurological abnormalities such as exaggerated deep tendon reflexes (DTRs) or deficits [S3].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What is the recommended initial insulin administration dosage range and how is the total daily requirement typically split between basal and bolus components for a type 1 diabetes patient?",
+      "key_points": [
+        "Insulin administration (0.25 to 1.0U/kg depending on age and pubertal status)",
+        "Basal: glargine or detemir or NPH 40-50% of daily requirement",
+        "Bolus: regular or rapid acting 50% of daily requirement/3 injections before each meal"
+      ],
+      "gold_title": "Diabetes Type I",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567249_diabetes_mellitus_type_1.pdf",
+      "gold_page_id": "4c779c5e8106def1",
+      "specialty": "Endocrinology",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately reflects all the key points from the ICMR guidelines, including the dosage range (0.25-1.0 U/kg), the basal-bolus split (40-50% basal, 50% bolus), and the specific insulin types and administration frequency mentioned in the reference.",
+      "retrieved": [
+        "Diabetes Type I",
+        "Guidelines for Management of Type 2 Diabetes",
+        "Diabetic Ketoacidosis"
+      ],
+      "matched_conditions": [
+        "Diabetes mellitus type 1",
+        "Type 2 Diabetes",
+        "Type 2 diabetes mellitus"
+      ],
+      "answer": "For a patient with Type 1 diabetes, the recommended insulin administration dosage is **0.25 to 1.0 U/kg** depending on age and pubertal status [S1].\n\nThe total daily insulin requirement is typically split as follows:\n*   **Basal component:** 40–50% of the daily requirement (using glargine, detemir, or NPH) [S1].\n*   **Bolus component:** 50% of the daily requirement (using regular or rapid-acting insulin), administered as 3 injections before each meal [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What is the recommended duration for administering trastuzumab in HER-2/neu positive breast cancer patients?",
+      "key_points": [
+        "All HER-2/neu positive (3+) or FISH HER-2 amplified patients should receive trastuzumab for 12 months",
+        "Shorter schedules: 9 weeks to 6 months acceptable in some patients"
+      ],
+      "gold_title": "Breast Cancer",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568905_breast_cancer.pdf",
+      "gold_page_id": "f99f11095b72d917",
+      "specialty": "Oncology",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer correctly identifies the standard 12-month duration for trastuzumab therapy as per the ICMR guidelines.",
+      "retrieved": [
+        "Breast Cancer",
+        "Index-TB Guidelines for Extra-pulmonary Tuberculosis",
+        "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition"
+      ],
+      "matched_conditions": [
+        "Breast cancer",
+        "Peripheral lymph node tuberculosis",
+        "General Antimicrobial Administration Principles"
+      ],
+      "answer": "The recommended duration for administering trastuzumab in HER-2/neu positive (3+) or FISH HER-2 amplified breast cancer patients is 12 months [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What are the recommended first aid management steps for a patient with a suspected fracture of the neck of femur?",
+      "key_points": [
+        "Pain relief",
+        "Immobilisation of the hip, knee, and ankle to minimize movements at the fracture site during transport"
+      ],
+      "gold_title": "Fracture Neck of Femur",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645315_4_fracture_neck_of_femur.pdf",
+      "gold_page_id": "2f0b9f0739242158",
+      "specialty": "Orthopaedics",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer correctly identifies both key points from the reference: pain relief and the immobilization of the hip, knee, and ankle to minimize movement during transport.",
+      "retrieved": [
+        "Fracture Neck of Femur",
+        "Distal Femur Fractures",
+        "Open Fractures"
+      ],
+      "matched_conditions": [
+        "Fracture neck of femur",
+        "Distal femur fractures",
+        "Open fractures"
+      ],
+      "answer": "The recommended first aid management steps for a patient with a suspected fracture of the neck of femur are:\n\n*   **Pain relief:** Provide appropriate analgesia [S1].\n*   **Immobilisation:** Apply splintage that includes the hip, knee, and ankle to minimize movements at the fracture site during transport [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What is the standard antitubercular treatment (ATT) regimen recommended for intraocular tuberculosis?",
+      "key_points": [
+        "2 months of RHEZ + 7 months of RH depending on clinical response and side effects to treatment",
+        "Add pyridoxine 10 mg/day"
+      ],
+      "gold_title": "Intraocular Tuberculosis",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964687_10_intraocular_tuberculosis_15032022.pdf",
+      "gold_page_id": "b41b36b9c86f5aaa",
+      "specialty": "Adult Extrapulmonary Tuberculosis",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer correctly identifies the 2 months of RHEZ followed by 7 months of RH regimen and includes the recommendation for 10 mg/day of pyridoxine, matching the reference key points perfectly.",
+      "retrieved": [
+        "Intraocular Tuberculosis",
+        "Index-TB Guidelines for Extra-pulmonary Tuberculosis",
+        "ATT Drug Dosages"
+      ],
+      "matched_conditions": [
+        "Intra-ocular tuberculosis",
+        "Ocular tuberculosis",
+        "Peripheral lymph node tuberculosis"
+      ],
+      "answer": "The standard antitubercular treatment (ATT) regimen for intraocular tuberculosis is as follows:\n\n*   **Regimen:** Rifampicin, Isoniazid, Pyrazinamide, and Ethambutol (RHEZ) for the first 2 months, followed by Rifampicin and Isoniazid (RH) for 7 months [S1].\n*   **Duration:** The total duration is 9 months, subject to clinical response and side effects [S1].\n*   **Adjunctive Therapy:** Pyridoxine 10 mg/day orally is recommended daily [S1, S2].\n\n*Note: The Index-TB Guidelines for ocular tuberculosis (which includes intraocular TB) suggest a total treatment duration of 6 to 9 months using an RHZE/4RHE regimen [S3].*\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "When should open reduction internal fixation (ORIF) be performed in the management of tibial plateau fractures?",
+      "key_points": [
+        "Final fixation once swelling subsides/ blisters resolve/ patient physiologically fit",
+        "Open reduction internal fixation should be performed only after appearance of wrinkle sign"
+      ],
+      "gold_title": "Tibial Plateau Fractures",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1742815718_tibialplateaufractures.pdf",
+      "gold_page_id": "ffe6a5ac63e455fd",
+      "specialty": "Orthopaedics",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately captures all the key points from the reference, including the requirement for swelling to subside, blisters to resolve, the appearance of the wrinkle sign, and the patient being physiologically fit.",
+      "retrieved": [
+        "Tibial Plateau Fractures",
+        "Open Fractures",
+        "Distal Femur Fractures"
+      ],
+      "matched_conditions": [
+        "Tibial Plateau Fractures",
+        "Open fractures",
+        "Distal femur fractures"
+      ],
+      "answer": "For tibial plateau fractures, open reduction internal fixation (ORIF) should be performed only after the following conditions are met:\n\n*   The swelling has subsided [S1].\n*   The blisters have resolved [S1].\n*   The \"wrinkle sign\" has appeared [S1].\n*   The patient is physiologically fit [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What are the specific clinical criteria for initiating empiric anti-TB therapy in a patient with a pleural effusion and an ADA level between 40-69 U/L?",
+      "key_points": [
+        "Age <40 years",
+        "Fever",
+        "Non-smoker",
+        "Alternate etiology unlikely"
+      ],
+      "gold_title": "Adult Pleural Tuberculosis",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964689_5_plural_tb_18032022.pdf",
+      "gold_page_id": "45b2eb2f0c4b6099",
+      "specialty": "Adult Extrapulmonary Tuberculosis",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately includes all the key points specified in the reference criteria for initiating empiric anti-TB therapy in the given clinical scenario.",
+      "retrieved": [
+        "Adult Pleural Tuberculosis",
+        "Paediatric Intrathoracic Tuberculosis",
+        "Paediatric Tubercular Meningitis"
+      ],
+      "matched_conditions": [
+        "Adult Pleural Tuberculosis",
+        "Pleural tuberculosis",
+        "Paediatric Intrathoracic Tuberculosis"
+      ],
+      "answer": "For a patient with pleural effusion and a pleural fluid ADA level between 40-69 U/L, empiric anti-TB therapy should be initiated if the patient meets all of the following criteria [S1]:\n\n*   Age < 40 years [S1]\n*   Presence of fever [S1]\n*   Non-smoker status [S1]\n*   Alternate etiology is considered unlikely [S1]\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What is the recommended vaccination schedule for a newly diagnosed Hepatitis B negative chronic kidney disease patient?",
+      "key_points": [
+        "If HBV -ve",
+        "20 g IM in each deltoid at 0, 1, 2 and 6 months",
+        "Pneumococcal, Shingles, Annual Influenza Vaccine"
+      ],
+      "gold_title": "Chronic Kidney Disease(CKD)",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807344_chronickidneydisease-updated.pdf",
+      "gold_page_id": "ade13a69550ea81f",
+      "specialty": "Nephrology",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately includes all the key points from the reference, including the specific dosage, route, and schedule for the Hepatitis B vaccine, as well as the additional recommended vaccines for CKD patients.",
+      "retrieved": [
+        "Chronic Kidney Disease(CKD)",
+        "Hemodialysis",
+        "Sickle Cell Disease"
+      ],
+      "matched_conditions": [
+        "Chronic Kidney Disease",
+        "Hemodialysis",
+        "Antitubercular therapy related hepatitis"
+      ],
+      "answer": "For a newly diagnosed Chronic Kidney Disease (CKD) patient who is Hepatitis B negative, the recommended vaccination schedule is:\n\n*   **Hepatitis B Vaccine:** 20 µg administered intramuscularly (IM) in each deltoid at 0, 1, 2, and 6 months [S1].\n*   **Other Recommended Vaccines:** Pneumococcal vaccine, Shingles vaccine, and Annual Influenza vaccine [S1].\n*   **Children:** Complete the primary vaccination schedule [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What are the red flags indicating the need for urgent hearing evaluation in a 2-year-old child?",
+      "key_points": [
+        "Not pointing to pictures or body parts when named",
+        "Speaking less than 10 words",
+        "Has regressed or lost previously acquired speech or language milestones"
+      ],
+      "gold_title": "Hearing Impairment",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952350_ent_hearing_impairment.pdf",
+      "gold_page_id": "ae37d73cefaefbce",
+      "specialty": "ENT",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately includes all the key points from the reference provided in the ICMR guidelines.",
+      "retrieved": [
+        "Hearing Impairment",
+        "Otorrhoea",
+        "Fever in Children"
+      ],
+      "matched_conditions": [
+        "Hearing Impairment",
+        "Acute otitis media",
+        "Severe pneumonia in children"
+      ],
+      "answer": "For a 2-year-old child, the red flags indicating the need for urgent hearing evaluation are:\n\n*   Not pointing to pictures or body parts when named [S1].\n*   Speaking less than 10 words [S1].\n*   At any age, if the child has regressed or lost previously acquired speech or language milestones [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What are the recommended criteria or indications for referring a dermatophytosis patient to a specialist or tertiary centre?",
+      "key_points": [
+        "Very extensive disease",
+        "No/ minimal improvement with regular treatment after 4 weeks",
+        "Cure not achieved despite prolonged treatment and good compliance",
+        "Recurrent infection",
+        "Co-morbid conditions present: Pregnancy/lactation/hepatic disease/renal disease or cardiac disease",
+        "History of prolonged topical/ oral/parenteral/ steroid use"
+      ],
+      "gold_title": "Dermatophytosis",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967367_dermatophytoses.pdf",
+      "gold_page_id": "aaf911c4a623c6f2",
+      "specialty": "Dermatology",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately captures all the key points listed in the reference criteria for referring a dermatophytosis patient to a specialist or tertiary centre.",
+      "retrieved": [
+        "Dermatophytosis",
+        "Alopecia",
+        "Cutaneous Tuberculosis"
+      ],
+      "matched_conditions": [
+        "Dermatophytosis",
+        "Dissecting cellulitis of scalp",
+        "Eczema/Dermatitis"
+      ],
+      "answer": "According to the ICMR Standard Treatment Workflow for Dermatophytosis, patients should be referred to a specialist or tertiary centre if any of the following criteria are met:\n\n*   **Disease extent:** Very extensive disease [S1].\n*   **Treatment response:** No or minimal improvement with regular treatment after 4 weeks [S1].\n*   **Treatment failure:** Cure is not achieved despite prolonged treatment and good compliance [S1].\n*   **Recurrence:** Recurrent infection [S1].\n*   **Co-morbid conditions:** Presence of pregnancy, lactation, hepatic disease, renal disease, or cardiac disease [S1].\n*   **Steroid history:** History of prolonged topical, oral, parenteral, or steroid use [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What is the recommended acute management and dosage for a patient presenting with an acute migraine attack?",
+      "key_points": [
+        "Analgesics (Paracetamol 650 mg, or Indomethacin 50 mg)",
+        "Antiemetics (Prochlorperazine 10mg)"
+      ],
+      "gold_title": "Headache",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952344_neurology_headache.pdf",
+      "gold_page_id": "0a485e401b5ffd2c",
+      "specialty": "Neurology",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately includes all the key points from the reference, specifically the correct dosages for analgesics (Paracetamol 650 mg or Indomethacin 50 mg) and the antiemetic (Prochlorperazine 10 mg).",
+      "retrieved": [
+        "Headache",
+        "Neuro-infections",
+        "Head Injury"
+      ],
+      "matched_conditions": [
+        "Migraine",
+        "Atypical Migraine",
+        "Continuous Headaches"
+      ],
+      "answer": "For the acute management of a migraine attack, the following medications are recommended:\n\n*   **Analgesics:** Paracetamol 650 mg OR Indomethacin 50 mg [S1].\n*   **Antiemetics:** Prochlorperazine 10 mg [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "At what age should a female patient undergo expedited versus immediate evaluation for infertility?",
+      "key_points": [
+        "Women > 35 years require expedited evaluation",
+        "Women > 40 years require immediate evaluation"
+      ],
+      "gold_title": "Female Infertility",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568410_female_infertility.pdf",
+      "gold_page_id": "0c1b8cdb1c9e5660",
+      "specialty": "Infertility",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately reflects the ICMR guidelines for both expedited and immediate evaluation based on the patient's age.",
+      "retrieved": [
+        "Female Infertility",
+        "Male infertility",
+        "Hysterectomy"
+      ],
+      "matched_conditions": [
+        "Female Infertility",
+        "Male infertility",
+        "Benign gynaecological conditions requiring hysterectomy"
+      ],
+      "answer": "Based on the provided ICMR Standard Treatment Workflows:\n\n*   **Expedited evaluation:** Recommended for women > 35 years [S1].\n*   **Immediate evaluation:** Recommended for women > 40 years [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What is the recommended antibiotic treatment and dosage for a pediatric patient diagnosed with GABHS pharyngitis?",
+      "key_points": [
+        "Amoxicillin is the first choice for GABHS infection",
+        "Dosage is 50 mg/kg/d in 2-3 doses orally",
+        "Duration of treatment is 10 days",
+        "Erythromycin or Azithromycin are alternatives for patients sensitive to the penicillin group"
+      ],
+      "gold_title": "Pharyngitis and Sore Throat",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952349_ent_pharyngitis_and_sore_throat.pdf",
+      "gold_page_id": "4879c72ee18e35c8",
+      "specialty": "ENT",
+      "hit1": false,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer correctly identifies Amoxicillin as the first-line treatment with the correct dosage (50 mg/kg/day) and duration (10 days). It also correctly lists Erythromycin and Azithromycin as alternatives for penicillin-sensitive patients, aligning with the provided reference key points.",
+      "retrieved": [
+        "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+        "Pharyngitis and Sore Throat",
+        "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition"
+      ],
+      "matched_conditions": [
+        "Bacterial pharyngitis",
+        "Streptococcal pharyngitis",
+        "Respiratory Infections and General Antimicrobial Dosing"
+      ],
+      "answer": "For a pediatric patient diagnosed with Group A beta-hemolytic streptococcal (GABHS) pharyngitis, the recommended antibiotic treatments and dosages are as follows:\n\n**First-line Treatment:**\n*   **Amoxicillin:** 50 mg/kg/day in 2–3 divided doses orally for 10 days [S4].\n\n**Alternative Treatments (for patients sensitive to the penicillin group):**\n*   **Azithromycin:** 10 mg/kg once daily [S3].\n*   **Erythromycin:** (Dosage not specified in the provided text) [S4].\n\n**Other Options (based on general respiratory infection guidelines):**\n*   **Penicillin V:** 250 mg twice daily [S3]. Note: Penicillin V is the preferred drug for streptococcal pharyngitis, though it is not easily available in India [S2].\n*   **Benzathine penicillin:** 6,00,000 units IM single dose (for children <27 kg) [S3].\n*   **Cephalexin:** 20 mg/kg PO twice daily [S3].\n*   **Cefadroxil:** 30 mg/kg once daily [S3].\n*   **Clindamycin:** 7 mg/kg thrice daily [S3].\n\n**Important Considerations:**\n*   Antibiotic therapy is indicated for patients positive for all 4 Centor criteria or those with a Centor score of 2 or 3 who test positive via antigen testing or throat swab culture [S4].\n*   Patients with a Centor score of only 1 should not be treated with antibiotics [S4].\n*   Presence of viral features (coryza, conjunctivitis, cough, hoarseness, diarrhea, ulcerations, and viral exanthema) indicates a viral etiology, and antimicrobial therapy is not indicated [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What is the recommended starting dose and titration schedule for Tablet Risperidone when treating severe and persistent aggression in a child?",
+      "key_points": [
+        "Starting dose: 0.25 mg, single daily morning dose after breakfast",
+        "Based on response, increase by 0.25 mg weekly up to 1 mg single daily dose",
+        "Not to exceed 1 mg/day"
+      ],
+      "gold_title": "Child and Adolescent Behavioral Disorders",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952332_psychiatry_child_behavioral_disorder.pdf",
+      "gold_page_id": "a1c420bfc5e778b0",
+      "specialty": "Psychiatry",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately reflects all the key points from the ICMR guidelines regarding the starting dose, titration schedule, and maximum daily dose for Risperidone in children.",
+      "retrieved": [
+        "Child and Adolescent Behavioral Disorders",
+        "Psychotic Disorders",
+        "Depression"
+      ],
+      "matched_conditions": [
+        "Psychotic Disorders",
+        "Child and Adolescent Behavioral Disorders",
+        "Severe and complicated malaria"
+      ],
+      "answer": "For the treatment of severe and persistent aggression in children, the recommended dosing for Tablet Risperidone is as follows:\n\n*   **Starting dose:** 0.25 mg, administered as a single daily morning dose after breakfast [S2].\n*   **Titration schedule:** Based on the clinical response, the dose may be increased by 0.25 mg weekly [S2].\n*   **Maximum dose:** The dose should not exceed 1 mg/day [S2].\n\n**Important considerations:**\n*   Treatment should be conducted under close supervision [S2].\n*   Monitor for adverse effects, specifically weight gain and extra-pyramidal symptoms (EPS) [S2].\n*   If there is a negative response after a 4-week trial, the patient should be referred [S2].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "Which clinical presentations and high-risk patient groups warrant screening for celiac disease?",
+      "key_points": [
+        "Patients presenting with chronic diarrhea, iron or folate deficiency anemia (especially if refractory to oral therapy), unexplained short stature, failure to thrive in childhood, or unexplained osteopenia/osteoporosis.",
+        "Individuals with reproductive issues including unexplained infertility, recurrent miscarriage, or intrauterine growth retardation (IUGR).",
+        "Siblings of index patients with celiac disease, given their higher familial risk compared to parents or offspring.",
+        "Patients with type 1 diabetes mellitus, particularly those with abdominal symptoms, labile metabolic control, frequent hypoglycemia, or growth failure, as well as those with autoimmune thyroiditis or unexplained hypertransaminasemia."
+      ],
+      "gold_title": "ICMR Guideline on Diagnosis and Management of Celiac Disease",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR - Diagnosis and Managmemnt.pdf",
+      "gold_page_id": "60ccb3f03381a228",
+      "specialty": "Celiac Disease",
+      "doc_type": "Clinical guideline",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately covers all the key clinical presentations and high-risk groups mentioned in the reference key points, including reproductive issues, familial risk, and associated autoimmune conditions.",
+      "retrieved": [
+        "ICMR Guideline on Diagnosis and Management of Celiac Disease",
+        "ICMR Guideline on Diagnosis and Management of Celiac Disease",
+        "ICMR Guideline on Diagnosis and Management of Celiac Disease"
+      ],
+      "matched_conditions": [
+        "Celiac disease",
+        "refractory celiac disease",
+        "Enteropathy Associated T-Cell Lymphoma"
+      ],
+      "answer": "Screening for Celiac disease (CeD) should be considered in the following groups:\n\n### Clinical Presentations\nScreening should be considered in both adults and children presenting with:\n*   Chronic diarrhea [S3]\n*   Chronic iron deficiency anaemia [S3]\n*   Folate deficiency anaemia (particularly if refractory to oral therapy) [S3]\n*   Unexplained short stature [S3]\n*   Failure to thrive in childhood [S3]\n*   Unexplained infertility [S3]\n*   Unexplained osteopenia or osteoporosis [S3]\n\n### High-Risk Groups\n*   **Family History:** Siblings of index patients with CeD should be screened, even if they are asymptomatic [S3].\n*   **Type 1 Diabetes Mellitus:** Targeted screening is recommended for patients with type 1 diabetes who have classic symptoms or are at higher risk for microvascular comorbidities [S3].\n*   **Associated Autoimmune Diseases:** Maintain a high index of suspicion and perform targeted screening in patients with associated autoimmune diseases, such as autoimmune thyroiditis and autoimmune liver disease [S3].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What is the recommended steroid regimen and duration for an HIV-negative patient presenting with tuberculous meningitis?",
+      "key_points": [
+        "Steroids are recommended for at least 4 weeks, followed by appropriate tapering.",
+        "The suggested in-hospital regimen is intravenous dexamethasone 0.4 mg/kg/24 hours administered in 3 to 4 divided doses.",
+        "Patients should be transitioned slowly from intravenous to oral therapy before tapering."
+      ],
+      "gold_title": "Index-TB Guidelines for Extra-pulmonary Tuberculosis",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Index-TB Guidelines - green colour 2594164.pdf",
+      "gold_page_id": "f855e6d38d59f560",
+      "specialty": "Index TB Guidelines",
+      "doc_type": "Clinical guideline",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 1,
+      "judge_reason": "The answer correctly identifies the duration of at least 4 weeks and the need for tapering, but it fails to mention the specific recommended regimen of intravenous dexamethasone 0.4 mg/kg/24 hours in divided doses, which is a key component of the ICMR guideline.",
+      "retrieved": [
+        "Index-TB Guidelines for Extra-pulmonary Tuberculosis",
+        "Index-TB Guidelines for Extra-pulmonary Tuberculosis",
+        "Index-TB Guidelines for Extra-pulmonary Tuberculosis"
+      ],
+      "matched_conditions": [
+        "Tuberculous meningitis",
+        "Tuberculous pericarditis",
+        "Tuberculosis meningitis"
+      ],
+      "answer": "For an HIV-negative patient presenting with tuberculous meningitis, the recommended steroid regimen is as follows:\n\n*   **Recommendation:** Corticosteroids are recommended as a first-line treatment [S2, S3].\n*   **Duration:** Steroids should be administered for at least 4 weeks, followed by tapering as appropriate [S2, S3, S4].\n*   **Evidence Strength:** This is a strong recommendation based on high-quality evidence [S2, S3, S4].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What are the typical clinical characteristics of an eschar in scrub typhus, and how does its appearance vary on moist intertriginous areas?",
+      "key_points": [
+        "It is typically a painless ulcer up to 1 cm in size with a black necrotic centre, resembling a cigarette burn mark.",
+        "Usually present as a single lesion located on the neck, axillae, chest, abdomen, or groin (though multiple eschars can occur).",
+        "On moist intertriginous surfaces (such as the axilla, scrotum, or perianal region), it may lack the classic black scab and instead present as a shallow yellow-based ulcer without surrounding hyperemia."
+      ],
+      "gold_title": "ICMR Guidelines on diagnosis and management of Rickettsial diseases in India",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/DHR-ICMR Guidelines on Ricketesial Diseases.pdf",
+      "gold_page_id": "55633ffec9e68974",
+      "specialty": "Ricketesial Diseases",
+      "doc_type": "Clinical guideline",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately captures all the key points from the reference, including the description of the eschar, its typical locations, and the specific variation in appearance on moist intertriginous surfaces.",
+      "retrieved": [
+        "ICMR Guidelines on diagnosis and management of Rickettsial diseases in India",
+        "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+        "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition"
+      ],
+      "matched_conditions": [
+        "Scrub typhus",
+        "Rickettsial diseases",
+        "Acute undifferentiated fever"
+      ],
+      "answer": "The clinical characteristics of an eschar in scrub typhus are as follows:\n\n*   **General appearance:** It is a painless ulcer, up to 1 cm in size, with a black necrotic center that resembles the mark of a cigarette burn [S4, S6].\n*   **Location:** It is commonly found on the neck, axillae, chest, abdomen, and groin [S4, S6].\n*   **Appearance on moist intertriginous surfaces:** On moist areas such as the axilla, scrotum, or perianal region, the eschar may appear as a shallow, yellow-based ulcer that lacks the typical black scab and surrounding hyperemia [S4].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What clinical pointers and MRI findings suggest Japanese encephalitis in a patient with acute febrile encephalopathy, and which diagnostic test should be sent?",
+      "key_points": [
+        "Clinical pointers include epidemiology and the presence of dystonic and extrapyramidal movements.",
+        "MRI typically reveals changes in the thalami, basal ganglia, and substantia nigra.",
+        "Recommended diagnostic test is detection of IgM antibody in serum and CSF."
+      ],
+      "gold_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+      "gold_page_id": "d25ec8ad48bd93d5",
+      "specialty": "Antimicrobial Resistance",
+      "doc_type": "Clinical guideline",
+      "hit1": true,
+      "hit3": true,
+      "cited": false,
+      "answer_score": 0,
+      "judge_reason": "The answer explicitly states that the provided ICMR guidelines do not contain information regarding the clinical pointers or MRI findings for Japanese encephalitis, failing to provide the requested information which was present in the reference key points. It also fails to mention the specific diagnostic test (IgM antibody detection) required for Japanese encephalitis.",
+      "retrieved": [
+        "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+        "Acute Encephalitis Syndrome(AES)",
+        "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition"
+      ],
+      "matched_conditions": [
+        "Acute Febrile Encephalopathy / Acute Encephalitis Syndrome",
+        "Acute Encephalitis Syndrome",
+        "Acute Febrile Encephalopathy"
+      ],
+      "answer": "The provided ICMR Standard Treatment Workflows do not contain information regarding specific clinical pointers or MRI findings suggestive of Japanese encephalitis.\n\nRegarding diagnostic investigations for Acute Encephalitis Syndrome (AES), the following are listed as essential or relevant:\n*   **Essential investigations:** LFT, CBC, blood sugar, KFT, CECT Brain, peripheral smear for malarial parasite, and Rapid Malarial Antigen Test [S2].\n*   **Desirable investigation:** MRI Brain [S2].\n*   **CSF examination:** Includes cytology, biochemistry, culture, AFB staining, and Gene Xpert [S2].\n\nPlease note that lumbar puncture is contraindicated or must be preceded by neuroimaging if any of the following red flags are present: papilledema, platelet count < 50,000, focal neurological deficits, asymmetric/unreactive pupils, or decerebrate/decorticate posturing [S2].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "Which atypical or non-classical presentations should raise clinical suspicion for celiac disease?",
+      "key_points": [
+        "Chronic anaemia unresponsive to oral iron therapy or unexplained by blood loss.",
+        "Short stature, failure to thrive, or metabolic bone disease (such as osteopenia, osteoporosis, bone pains, and fractures).",
+        "Neurological disorders such as intractable epilepsy, cerebellar ataxia, and peripheral neuropathy.",
+        "Reproductive abnormalities (late menarche, unexplained infertility, recurrent abortions), elevated transaminases, or dental enamel defects and recurrent oral ulcers."
+      ],
+      "gold_title": "ICMR Guideline on Diagnosis and Management of Celiac Disease",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR - Diagnosis and Managmemnt.pdf",
+      "gold_page_id": "f1263ac3a5cc4a98",
+      "specialty": "Celiac Disease",
+      "doc_type": "Clinical guideline",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer comprehensively covers all the key points mentioned in the reference, including hematological, growth-related, neurological, and reproductive manifestations, while also providing additional relevant clinical context.",
+      "retrieved": [
+        "ICMR Guideline on Diagnosis and Management of Celiac Disease",
+        "ICMR Guideline on Diagnosis and Management of Celiac Disease",
+        "ICMR Guideline on Diagnosis and Management of Celiac Disease"
+      ],
+      "matched_conditions": [
+        "Celiac disease",
+        "refractory celiac disease",
+        "Atypical Migraine"
+      ],
+      "answer": "Clinical suspicion for Celiac disease (CeD) should be raised in patients presenting with the following atypical or non-classical manifestations:\n\n*   **Hematological/Metabolic:** Chronic iron deficiency anaemia, folate deficiency anaemia, unexplained osteopenia or osteoporosis, and metabolic bone disease [S3, S6, S7].\n*   **Growth and Development:** Unexplained short stature, failure to thrive in childhood, stunting, and growth failure [S3, S6, S7].\n*   **Reproductive:** Unexplained infertility and recurrent miscarriage [S3, S6, S7].\n*   **Neurological/Psychiatric:** Gluten ataxia, peripheral neuropathy, intractable epilepsy, cerebellar ataxia, dementia, and myoclonus [S3, S7].\n*   **Other:** Dental enamel hypoplasia, dermatitis herpetiformis, joint and rheumatological complaints, aphthous ulcers, frequent hypoglycemia, and increase in serum transaminases [S3, S6, S7].\n\n**Targeted screening is also recommended for high-risk groups, including:**\n*   Siblings of index patients with CeD [S6].\n*   Patients with Type 1 diabetes mellitus (especially those with classic symptoms or at risk for microvascular comorbidities) [S6].\n*   Patients with associated autoimmune diseases, such as autoimmune thyroiditis and autoimmune liver disease [S6].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What vertical infection control interventions should be implemented for patients colonized or infected with carbapenem-resistant organisms such as CRE, CRAP, or CRPA?",
+      "key_points": [
+        "Isolate patients or cohort those infected/colonized with the same organism into a single room or separate area.",
+        "Follow contact precautions according to WHO guidelines.",
+        "Perform active surveillance (using rectal samples) to detect CRE and subsequently isolate positive patients as part of hospital policy."
+      ],
+      "gold_title": "2022- Guidance on Diagnosis & Management of Carbapenem Resistant Gram-negative Infections",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Diagnosis_and_management_of_CROs.pdf",
+      "gold_page_id": "2e2fd3780953db6a",
+      "specialty": "Antimicrobial Resistance",
+      "doc_type": "Clinical guideline",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately covers all key points from the reference, including isolation/cohorting, contact precautions, and active surveillance using rectal samples.",
+      "retrieved": [
+        "2022- Guidance on Diagnosis & Management of Carbapenem Resistant Gram-negative Infections",
+        "2022- Guidance on Diagnosis & Management of Carbapenem Resistant Gram-negative Infections",
+        "2022- Guidance on Diagnosis & Management of Carbapenem Resistant Gram-negative Infections"
+      ],
+      "matched_conditions": [
+        "Carbapenem-resistant Gram-negative infections",
+        "Carbapenem Resistant Enterobacterales Infection",
+        "Carbapenem Resistant Pseudomonas aeruginosa infection"
+      ],
+      "answer": "For patients infected or colonized with CRE, CRAP, or CRPA, the following vertical infection control interventions should be implemented:\n\n*   **Isolation/Cohorting:** Isolate these patients in a single room or cohort them into a designated separate area if multiple patients harbor the same organism [S1].\n*   **Contact Precautions:** Adhere strictly to contact precautions as per WHO guidelines [S1].\n*   **Active Surveillance:** Perform active surveillance using rectal samples to screen for CRE, followed by patient isolation according to hospital policy to mitigate the spread of the organism [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What is the recommended ACT regimen for Plasmodium falciparum malaria in the North-Eastern states, and in which patient populations is it contraindicated?",
+      "key_points": [
+        "Co-formulated tablet of Artemether (20 mg) - Lumefantrine (120 mg) (ACT-AL) is recommended due to AS-SP treatment failures.",
+        "Not recommended during the first trimester of pregnancy.",
+        "Not recommended for children weighing less than 5 kg."
+      ],
+      "gold_title": "Drug policy for p.falciparum Malaria in NothEastern States",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/drug policy.pdf",
+      "gold_page_id": "e8233f17d13f3455",
+      "specialty": "Malaria",
+      "doc_type": "Clinical guideline",
+      "hit1": false,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer correctly identifies the recommended ACT-AL regimen for the North-Eastern states and accurately lists both contraindications specified in the reference key points.",
+      "retrieved": [
+        "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+        "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+        "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition"
+      ],
+      "matched_conditions": [
+        "P. falciparum malaria",
+        "Malaria",
+        "Severe and complicated malaria"
+      ],
+      "answer": "For *Plasmodium falciparum* malaria in the North-Eastern states, the recommended treatment is the ACT-AL co-formulated tablet of **artemether (20 mg) and lumefantrine (120 mg)** [S3].\n\n**Contraindications:**\nThis combination therapy is not recommended for:\n*   Pregnant women during the first trimester [S3].\n*   Children weighing < 5 kg [S3].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "At what age should asymptomatic individuals be screened for type 2 diabetes, and what clinical risk factors indicate screening at an earlier age?",
+      "key_points": [
+        "Routine screening should be performed in all individuals older than 30 years of age.",
+        "Earlier screening is indicated in adults who are overweight or obese (BMI >= 23 kg/m2) or have increased waist circumference (>90 cm in males, >80 cm in females).",
+        "Earlier screening is indicated in those with a family history of diabetes, hypertension (>= 130/80 mmHg or on treatment), dyslipidaemia, or sedentary lifestyle.",
+        "Additional risk factors warranting earlier screening include a history of gestational diabetes or macrosomia (>3.5 kg), CVD (ischaemic heart disease or cerebrovascular disease), and PCOS or acanthosis nigricans."
+      ],
+      "gold_title": "Guidelines for Management of Type 2 Diabetes",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_GuidelinesType2diabetes2018_0.pdf",
+      "gold_page_id": "2fc23aa246f439a2",
+      "specialty": "Type 2 Diabetes",
+      "doc_type": "Clinical guideline",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately captures all the key points from the ICMR guidelines regarding the age of screening (30 years) and the specific clinical risk factors for earlier screening. It also provides additional relevant context regarding children and adolescents without contradicting the core requirements.",
+      "retrieved": [
+        "Guidelines for Management of Type 2 Diabetes",
+        "Guidelines for Management of Type 2 Diabetes",
+        "Guidelines for Management of Type 2 Diabetes"
+      ],
+      "matched_conditions": [
+        "Type 2 Diabetes",
+        "Type 2 diabetes mellitus",
+        "Type 2 Diabetes foot complications screening"
+      ],
+      "answer": "Based on the ICMR Standard Treatment Workflows, the screening recommendations for asymptomatic individuals are as follows:\n\n### Screening Age\n*   **General Population:** All individuals aged 30 years and above should be screened for diabetes [S3, S4].\n*   **Children and Adolescents:** Individuals aged 18 years and below should be screened if they are overweight (weight >120% of ideal body weight) and have specific risk factors [S5].\n\n### Risk Factors for Earlier Screening (Adults)\nScreening should be carried out at an earlier age in adults who have one or more of the following risk factors [S3, S4]:\n*   Family history of diabetes [S4]\n*   Overweight/obese (BMI ≥23 kg/m²) [S4]\n*   Increased waist circumference (>90 cm in males, >80 cm in females) [S4]\n*   History of hypertension (≥130/80 mmHg) or on treatment for hypertension [S4]\n*   History of dyslipidaemia [S4]\n*   Sedentary physical activity [S4]\n*   History of gestational diabetes or macrosomia (birth weight >3.5 kg) [S4]\n*   History of cardiovascular disease (ischaemic heart disease, cerebrovascular disease) [S4]\n*   History of polycystic ovarian syndrome (PCOS) and/or acanthosis nigricans [S4]\n\n### Risk Factors for Earlier Screening (Children and Adolescents)\nChildren and adolescents (≤18 years) who are overweight should be screened if they have any of the following [S5]:\n*   Family history of type 2 diabetes in first-degree relatives [S5]\n*   Signs of insulin resistance (acanthosis nigricans) [S5]\n*   Hypertension [S5]\n*   Dyslipidaemia [S5]\n*   Polycystic Ovary Syndrome (PCOS) [S5]\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What are the clinical indications that warrant catheter removal in a patient with CLABSI?",
+      "key_points": [
+        "Septic shock or hemodynamic instability",
+        "Suppurative thrombophlebitis, endocarditis, or evidence of metastatic infection",
+        "Persistent bacteraemia after 72 hours of appropriate therapy",
+        "CLABSI caused by Staphylococcus aureus, enterococci, Gram-negative bacilli (GNB), fungi, or mycobacteria (for short-term catheters)"
+      ],
+      "gold_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+      "gold_page_id": "98cf6f3fc7712377",
+      "specialty": "Antimicrobial Resistance",
+      "doc_type": "Clinical guideline",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately includes all the key points from the ICMR guidelines and provides additional relevant clinical context without contradicting the source material.",
+      "retrieved": [
+        "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+        "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+        "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition"
+      ],
+      "matched_conditions": [
+        "Catheter-related bloodstream infection",
+        "CLABSI due to Gram negative bacilli",
+        "Catheter-associated urinary tract infection"
+      ],
+      "answer": "In patients with catheter-related bloodstream infection (CLABSI), catheter removal is warranted in the following circumstances:\n\n*   Septic shock [S1]\n*   Hemodynamic instability [S1]\n*   Suppurative thrombophlebitis [S1]\n*   Endocarditis or evidence of metastatic infection [S1]\n*   Persistent bacteraemia after 72 hours of appropriate therapy [S1]\n*   CLABSI caused by *Staphylococcus aureus*, enterococci, Gram-negative bacilli (GNB), fungi, or mycobacteria (for short-term catheters) [S1]\n*   For Methicillin-resistant *S. aureus* (MRSA), catheter removal is essential [S1]\n*   For all Gram-negative infections in patients on short-term catheters, catheter removal is essential [S2]\n*   If blood culture results remain positive after 72 hours of appropriate antimicrobial therapy in patients where catheter salvage was attempted [S2]\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What pre-referral management and referral criteria should be followed at the primary care level for a patient presenting with complicated suspected rickettsial disease?",
+      "key_points": [
+        "Initiate antibiotic treatment immediately when rickettsial disease is suspected, without waiting for laboratory confirmation.",
+        "Start treatment with doxycycline before referring the patient if complications are present.",
+        "Refer to a secondary or tertiary centre in the presence of complications such as ARDS, acute renal failure, meningo-encephalitis, or multi-organ dysfunction."
+      ],
+      "gold_title": "ICMR Guidelines on diagnosis and management of Rickettsial diseases in India",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/DHR-ICMR Guidelines on Ricketesial Diseases.pdf",
+      "gold_page_id": "bda29700dbf5f097",
+      "specialty": "Ricketesial Diseases",
+      "doc_type": "Clinical guideline",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately captures all key points from the ICMR guidelines, including the immediate initiation of doxycycline before referral and the specific criteria for referral to higher centers.",
+      "retrieved": [
+        "ICMR Guidelines on diagnosis and management of Rickettsial diseases in India",
+        "ICMR Guidelines on diagnosis and management of Rickettsial diseases in India",
+        "Septic arthritis"
+      ],
+      "matched_conditions": [
+        "Rickettsial diseases",
+        "Rickettsial infections",
+        "Septic arthritis"
+      ],
+      "answer": "For a patient presenting with suspected rickettsial disease and complications at the primary care level, the following management and referral criteria apply:\n\n### Pre-referral Management\n*   **Initiate Antibiotic Therapy:** Do not wait for laboratory confirmation. Institute antibiotic therapy immediately when rickettsial disease is suspected [S1].\n*   **Doxycycline:** Initiate treatment with doxycycline before referring the patient to a secondary or tertiary centre [S1].\n\n### Referral Criteria\n*   Refer patients to a secondary or tertiary centre if they present with complications, including [S1]:\n    *   ARDS (Acute Respiratory Distress Syndrome) [S1]\n    *   Acute renal failure [S1]\n    *   Meningo-encephalitis [S1]\n    *   Multi-organ dysfunction [S1]\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What are the recommended skin and oral decolonization protocols for a patient colonized with Candida auris?",
+      "key_points": [
+        "Sponge the patient's skin with 2% chlorhexidine gluconate.",
+        "Perform oral decolonization using 0.2% chlorhexidine mouthwash or 1% chlorhexidine dental gel in ventilated patients.",
+        "Use oral nystatin for oropharyngeal colonization.",
+        "Apply chlorhexidine-impregnated protective disks at central vascular catheter exit sites to reduce line-associated bloodstream infections."
+      ],
+      "gold_title": "2017-Candida Auris Advisory",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/candida_Auris.pdf",
+      "gold_page_id": "0a99e86aca4012a8",
+      "specialty": "Antimicrobial Resistance",
+      "doc_type": "Clinical guideline",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately covers all the key points from the ICMR guidelines, including skin decolonization with 2% chlorhexidine, oral decolonization options (0.2% mouthwash/1% gel for ventilated patients), and the use of oral nystatin for oropharyngeal colonization.",
+      "retrieved": [
+        "2017-Candida Auris Advisory",
+        "2017-Candida Auris Advisory",
+        "2017-Candida Auris Advisory"
+      ],
+      "matched_conditions": [
+        "Candida auris infection",
+        "Invasive Candida infections",
+        "Candida glabrata infection"
+      ],
+      "answer": "Based on the ICMR Standard Treatment Workflows, the decolonization protocols for *Candida auris* are as follows:\n\n### Skin Decolonization\n*   **Protocol:** Patients should be sponged with 2% chlorhexidine gluconate [S1].\n*   **Procedure:**\n    *   Prepare the bedside with necessary articles: gloves, gauze pieces, two towels, a bowl for the chlorhexidine (CHG) 2% solution, a bowl for fresh water, and a clean gown [S2].\n    *   Wet the areas with a towel [S2].\n    *   Apply CHG 2% using different gauze pieces for each area in the following sequence:\n        1.  Neck to trunk (front)\n        2.  Fingers to axilla (both arms)\n        3.  Toes to thigh\n        4.  Neck to trunk (back)\n        5.  Buttocks to groin [S2].\n    *   Pay special attention to the axilla and groin [S2].\n    *   Ensure all areas have a minimum contact period of two minutes [S2].\n    *   Wipe the area with a second wet towel using the same sequence (I to V) [S2].\n    *   Provide the patient with a fresh gown [S2].\n\n### Oral Decolonization\nFor patients on ventilator support, the following options are recommended:\n*   **Mouthwash:** 0.2% chlorhexidine [S1].\n*   **Dental gel:** 1% chlorhexidine [S1].\n*   **Oropharyngeal colonization:** Oral nystatin has been used [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "Can tuberculous meningitis be ruled out if a CSF Xpert MTB/RIF test is negative, and what should guide the decision to start treatment?",
+      "key_points": [
+        "A negative Xpert MTB/RIF result on a CSF specimen does not rule out tuberculous meningitis (TBM).",
+        "Xpert MTB/RIF should be used only as an adjunctive test for TBM.",
+        "The decision to initiate anti-tuberculosis treatment (ATT) must be based on clinical features and the CSF profile."
+      ],
+      "gold_title": "Index-TB Guidelines for Extra-pulmonary Tuberculosis",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Index-TB Guidelines - green colour 2594164.pdf",
+      "gold_page_id": "7a2789288b281b5c",
+      "specialty": "Index TB Guidelines",
+      "doc_type": "Clinical guideline",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer correctly states that a negative Xpert MTB/RIF result does not rule out TBM and emphasizes that the decision to start treatment should be based on clinical features and CSF profile, aligning perfectly with the reference key points.",
+      "retrieved": [
+        "Index-TB Guidelines for Extra-pulmonary Tuberculosis",
+        "Index-TB Guidelines for Extra-pulmonary Tuberculosis",
+        "Index-TB Guidelines for Extra-pulmonary Tuberculosis"
+      ],
+      "matched_conditions": [
+        "Tuberculous meningitis",
+        "Tuberculosis meningitis",
+        "Pleural TB"
+      ],
+      "answer": "No, a negative Xpert MTB/RIF result on a cerebrospinal fluid (CSF) specimen does not rule out tuberculous meningitis (TBM) [S2, S3].\n\nThe decision to initiate anti-tuberculosis treatment (ATT) should be based on the patient's clinical features and CSF profile [S1, S2, S3].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What is the recommended pharmacological approach for managing painful diabetic peripheral neuropathy?",
+      "key_points": [
+        "Tight glycemic control is essential.",
+        "First-line medications include antiepileptics (gabapentin, pregabalin), tricyclic antidepressants (amitriptyline, imipramine), or SNRIs (venlafaxine, duloxetine).",
+        "Trial either the maximum dose of each drug or use a combination of two drugs to achieve relief.",
+        "In resistant painful neuropathies, second-line agents such as opioids (tramadol) are advised."
+      ],
+      "gold_title": "Guidelines for Management of Type 2 Diabetes",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_GuidelinesType2diabetes2018_0.pdf",
+      "gold_page_id": "fa333f6e864f459c",
+      "specialty": "Type 2 Diabetes",
+      "doc_type": "Clinical guideline",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately captures all the key points from the ICMR guidelines, including the importance of glycemic control, the specific first-line medication classes, the dosing strategy, and the use of second-line agents for resistant cases.",
+      "retrieved": [
+        "Guidelines for Management of Type 2 Diabetes",
+        "Diabetic Foot",
+        "Guidelines for Management of Type 2 Diabetes"
+      ],
+      "matched_conditions": [
+        "Diabetic peripheral neuropathy",
+        "Diabetic foot",
+        "Diabetic Neuropathy"
+      ],
+      "answer": "The recommended pharmacological approach for managing painful diabetic peripheral neuropathy is as follows:\n\n*   **First-line medications:**\n    *   Antiepileptics: Gabapentin, pregabalin [S1].\n    *   Tricyclic antidepressants (TCAs): Amitriptyline, imipramine [S1].\n    *   Serotonin and noradrenaline reuptake inhibitors (SNRIs): Venlafaxine, duloxetine [S1].\n*   **Dosing strategy:** Either the maximum dose of a single drug or a combination of two drugs must be tried to achieve relief [S1].\n*   **Second-line medications:** For resistant painful neuropathies, the use of opioids (e.g., tramadol) is advised [S1].\n*   **General requirement:** Tight glycemic control is essential [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What is the first-choice antibiotic regimen for treating carbapenem-resistant Enterobacterales producing metallo-β-lactamase (such as NDM)?",
+      "key_points": [
+        "First-choice regimen is the combination of ceftazidime-avibactam and aztreonam",
+        "Administered as a prolonged infusion over 3 hours"
+      ],
+      "gold_title": "2022- Guidance on Diagnosis & Management of Carbapenem Resistant Gram-negative Infections",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Diagnosis_and_management_of_CROs.pdf",
+      "gold_page_id": "637b66967c999432",
+      "specialty": "Antimicrobial Resistance",
+      "doc_type": "Clinical guideline",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer correctly identifies the first-choice regimen (ceftazidime-avibactam and aztreonam) and the requirement for prolonged infusion over 3 hours, as specified in the reference key points.",
+      "retrieved": [
+        "2022- Guidance on Diagnosis & Management of Carbapenem Resistant Gram-negative Infections",
+        "2022- Guidance on Diagnosis & Management of Carbapenem Resistant Gram-negative Infections",
+        "2022- Guidance on Diagnosis & Management of Carbapenem Resistant Gram-negative Infections"
+      ],
+      "matched_conditions": [
+        "MBL-producing carbapenem resistant Enterobacterales infection",
+        "Carbapenem Resistant Enterobacterales",
+        "Carbapenem Resistant Enterobacterales Infection"
+      ],
+      "answer": "For the treatment of carbapenem-resistant Enterobacterales producing metallo-β-lactamase (e.g., NDM), the first-line regimen is the combination of **ceftazidime-avibactam** and **aztreonam** [S4].\n\nKey clinical considerations for this regimen include:\n\n*   **Administration:** Both agents should be administered via prolonged infusion (over 3 hours) [S4].\n*   **Synergy Testing:** A synergy test demonstrating a zone of inhibition should be performed prior to using this combination [S1, S3].\n*   **Consultation:** Consultation with an Infectious Disease Physician or a physician experienced in treating such infections is advised [S1].\n*   **Usage:** This combination should be used as salvage therapy when susceptibility testing results are available; it should not be used as empirical treatment [S2].\n*   **Limitations:** This combination should not be used for MBL-expressing *P. aeruginosa* and *Acinetobacter* spp., as efflux resistance mechanisms compromise aztreonam potency and avibactam is ineffective in these species [S2].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "At what age should screening for type 2 diabetes begin, and what is the preferred diagnostic test?",
+      "key_points": [
+        "All individuals aged 30 years and above should be screened (or earlier in those with additional risk factors).",
+        "The oral glucose tolerance test (OGTT) is the diagnostic test of choice.",
+        "Diagnosis must be confirmed by a repeat test on a different day, unless there is unequivocal hyperglycemia."
+      ],
+      "gold_title": "Guidelines for Management of Type 2 Diabetes",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_GuidelinesType2diabetes2018_0.pdf",
+      "gold_page_id": "0ae59e0d5d4444f1",
+      "specialty": "Type 2 Diabetes",
+      "doc_type": "Clinical guideline",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer correctly identifies the screening age (30 years and above, or earlier with risk factors) and the preferred diagnostic test (OGTT). While it does not explicitly mention the requirement for a repeat test for confirmation, the core components of the question are addressed accurately according to the provided reference key points.",
+      "retrieved": [
+        "Guidelines for Management of Type 2 Diabetes",
+        "Guidelines for Management of Type 2 Diabetes",
+        "Guidelines for Management of Type 2 Diabetes"
+      ],
+      "matched_conditions": [
+        "Type 2 Diabetes",
+        "Type 1 diabetes",
+        "Type 2 diabetes mellitus"
+      ],
+      "answer": "Based on the provided ICMR Standard Treatment Workflows:\n\n*   **Screening Age:** All individuals aged 30 years and above should be screened for diabetes [S1, S3]. Screening should be performed at an earlier age for adults who have one or more risk factors [S1, S3]. Children and adolescents aged 18 years and below should be screened if they are overweight (weight >120% of ideal body weight) and have specific risk factors [S5].\n*   **Preferred Diagnostic Test:** The oral glucose tolerance test (OGTT) is the diagnostic test of choice [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "How is cure defined in bone and joint infections, and what management approach is required to achieve it?",
+      "key_points": [
+        "Cure is defined as a long-term, pain-free functional joint or limb with complete eradication of infection.",
+        "Achieving cure requires a combination of an appropriate surgical procedure (including debridement and removal of implants if possible) and long-term directed antimicrobials.",
+        "Achieving cure in the first attempt is critical because each episode of treatment failure leads to significant tissue damage and loss of functional integrity."
+      ],
+      "gold_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+      "gold_page_id": "6349b16957d1addd",
+      "specialty": "Antimicrobial Resistance",
+      "doc_type": "Clinical guideline",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately captures all the key points from the reference, including the definition of cure, the necessity of combined surgical and antimicrobial therapy, and the critical importance of achieving cure on the first attempt.",
+      "retrieved": [
+        "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+        "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+        "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition"
+      ],
+      "matched_conditions": [
+        "Bone and joint infections",
+        "Septic arthritis",
+        "Prosthetic Joint and Implant-Associated Infections"
+      ],
+      "answer": "According to the ICMR Standard Treatment Workflows, the management of bone and joint infections is defined as follows:\n\n### Definition of Cure\n*   Cure is defined as achieving a long-term, pain-free functional joint or limb with complete eradication of the infection [S5].\n\n### Management Approach\nTo achieve this cure, the following approach is required:\n*   **Combined Therapy:** A combination of an appropriate surgical procedure and long-term directed antimicrobials is essential [S5].\n*   **Surgical Intervention:** Surgical debridement is an integral part of successful management, including the removal of implants whenever possible [S5].\n*   **Antimicrobial Selection:** Regimens should prioritize bactericidal drugs, agents with good bone penetration, and drugs with biofilm activity, while also considering the least toxic and most affordable options [S2].\n*   **Treatment Principles:** Cure in the first attempt is essential, as each episode of treatment failure leads to significant tissue damage and loss of functional integrity [S5].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What threshold of intraepithelial lymphocytes (IELs) is recommended in India to consider a diagnosis of celiac disease, and what other differential diagnoses can cause elevated IELs?",
+      "key_points": [
+        "In India, it is recommended to retain the threshold of 40 IELs per 100 epithelial cells when considering a diagnosis of celiac disease.",
+        "An increase in IELs (>30/100 epithelial cells) is not specific to celiac disease.",
+        "Elevated IELs can be seen in other conditions, particularly giardiasis, tropical sprue, and small intestinal bacterial overgrowth."
+      ],
+      "gold_title": "ICMR Guideline on Diagnosis and Management of Celiac Disease",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR - Diagnosis and Managmemnt.pdf",
+      "gold_page_id": "0d31584ec2e01646",
+      "specialty": "Celiac Disease",
+      "doc_type": "Clinical guideline",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer accurately identifies the recommended threshold of 40 IELs/100 epithelial cells and correctly lists the differential diagnoses mentioned in the reference key points.",
+      "retrieved": [
+        "ICMR Guideline on Diagnosis and Management of Celiac Disease",
+        "ICMR Guideline on Diagnosis and Management of Celiac Disease",
+        "ICMR Guideline on Diagnosis and Management of Celiac Disease"
+      ],
+      "matched_conditions": [
+        "Celiac disease",
+        "refractory celiac disease",
+        "Enteropathy Associated T-Cell Lymphoma"
+      ],
+      "answer": "Based on the ICMR Standard Treatment Workflows for Celiac Disease:\n\n*   **IEL Threshold:** In India, it is recommended to retain the number of **40 IELs/100 epithelial cells** when considering a diagnosis of Celiac disease [S1].\n*   **Differential Diagnoses:** Elevated IELs are not specific to Celiac disease and can be present in several other conditions, including:\n    *   Giardiasis [S1]\n    *   Tropical sprue [S1]\n    *   Bacterial overgrowth [S1]\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What clinical criteria should prompt an investigation for suspected tuberculous meningitis in a patient?",
+      "key_points": [
+        "Clinical features of meningitis including fever, headache, neck rigidity, and vomiting",
+        "Presence or absence of altered sensorium and associated focal neurological deficits",
+        "Duration of symptoms for 5 days or more"
+      ],
+      "gold_title": "Index-TB Guidelines for Extra-pulmonary Tuberculosis",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Index-TB Guidelines - green colour 2594164.pdf",
+      "gold_page_id": "33b1dd372da66a43",
+      "specialty": "Index TB Guidelines",
+      "doc_type": "Clinical guideline",
+      "hit1": false,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 1,
+      "judge_reason": "The answer provides comprehensive diagnostic and management steps but fails to explicitly list the specific clinical criteria (fever, headache, neck rigidity, vomiting, altered sensorium, focal neurological deficits, and duration of symptoms >= 5 days) required by the reference key points to prompt an investigation.",
+      "retrieved": [
+        "Paediatric Tubercular Meningitis",
+        "Adult Tubercular Meningitis",
+        "Index-TB Guidelines for Extra-pulmonary Tuberculosis"
+      ],
+      "matched_conditions": [
+        "Tuberculous meningitis",
+        "Paediatric Tubercular Meningitis",
+        "Tuberculosis meningitis"
+      ],
+      "answer": "Based on the provided ICMR Standard Treatment Workflows, the following clinical criteria and steps should prompt investigation for suspected tuberculous meningitis (TBM):\n\n*   **Clinical Suspicion:** TBM should be suspected in patients presenting with clinical features suggestive of the condition [S2, S4, S5].\n*   **Red Flags:** Immediate action is required for patients presenting with a comatose state or a deteriorating clinical condition [S3].\n*   **Diagnostic Approach:**\n    *   The decision to initiate anti-tuberculosis treatment (ATT) should be based on clinical features and the cerebrospinal fluid (CSF) profile [S2, S4, S5].\n    *   A lumbar puncture should be performed in every patient unless there are absolute contraindications [S3].\n    *   CSF sampling should be performed prior to the initiation of treatment, though this should not unduly delay the start of ATT [S1].\n*   **Required Investigations:**\n    *   **CSF Analysis:** Collect at least 6 mL of CSF for adults and 2-3 mL for children [S3].\n    *   **Neuroimaging:** Perform a CT brain with contrast for all patients, prioritizing those who are comatose or deteriorating [S3]. An MRI brain with contrast may be used in complex cases, where the diagnosis is uncertain, or in HIV-positive patients [S3].\n    *   **Additional Tests:** Offer integrated counselling and HIV testing to all patients [S3]. Perform a chest X-ray to look for evidence of current or previous pulmonary TB [S3].\n*   **Pediatric Considerations:** In children, TBM is considered positive if at least 2 of the following 3 risk factors are present: HIV infection, severe acute malnutrition, or recent contact with infectious TB [S12].\n\n**Note:** A negative Xpert MTB/RIF result on a CSF specimen does not rule out TBM [S2, S5].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What is the recommended approach for treating a patient with a moderate to severe CRAB infection?",
+      "key_points": [
+        "Combination therapy with at least two active agents is suggested",
+        "Include high dose sulbactam in the combination even if non-susceptible"
+      ],
+      "gold_title": "2022- Guidance on Diagnosis & Management of Carbapenem Resistant Gram-negative Infections",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Diagnosis_and_management_of_CROs.pdf",
+      "gold_page_id": "a53ef5acfc3c115c",
+      "specialty": "Antimicrobial Resistance",
+      "doc_type": "Clinical guideline",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer correctly identifies both key points from the ICMR guidelines: the necessity of combination therapy with at least two active agents and the inclusion of high-dose sulbactam even in cases of non-susceptibility.",
+      "retrieved": [
+        "2022- Guidance on Diagnosis & Management of Carbapenem Resistant Gram-negative Infections",
+        "2022- Guidance on Diagnosis & Management of Carbapenem Resistant Gram-negative Infections",
+        "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition"
+      ],
+      "matched_conditions": [
+        "Carbapenem Resistant Acinetobacter baumannii infection",
+        "MBL-producing carbapenem resistant Enterobacterales infection",
+        "Carbapenem-resistant Gram-negative infections"
+      ],
+      "answer": "For the treatment of moderate to severe Carbapenem-Resistant *Acinetobacter baumannii* (CRAB) infections, the recommended approach is as follows:\n\n*   **Combination Therapy:** Initiate combination therapy with at least two active agents whenever possible [S2].\n*   **Sulbactam:** Include high-dose sulbactam (6–9 g/day) in the regimen, even if the organism is non-susceptible [S1, S2].\n*   **Other Agents:** Utilize other active agents based on antimicrobial susceptibility testing, such as polymyxins (colistin is preferred for UTI; polymyxin B is an alternative for non-UTI infections), minocycline, tigecycline (not for UTI), trimethoprim-sulfamethoxazole, or aminoglycosides [S1].\n*   **Avoidance:** Do not use nebulised antibiotics for respiratory CRAB infections due to the risk of bronchoconstriction and unequal drug distribution in the lung [S2].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    },
+    {
+      "question": "What is the recommended treatment regimen for a pregnant patient diagnosed with scrub typhus?",
+      "key_points": [
+        "Azithromycin 500 mg in a single dose for 5 days",
+        "Azithromycin is the drug of choice in pregnant women",
+        "Doxycycline is contraindicated in pregnant women"
+      ],
+      "gold_title": "ICMR Guidelines on diagnosis and management of Rickettsial diseases in India",
+      "gold_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/DHR-ICMR Guidelines on Ricketesial Diseases.pdf",
+      "gold_page_id": "a7bd4b18f16bda93",
+      "specialty": "Ricketesial Diseases",
+      "doc_type": "Clinical guideline",
+      "hit1": true,
+      "hit3": true,
+      "cited": true,
+      "answer_score": 2,
+      "judge_reason": "The answer correctly identifies Azithromycin as the drug of choice, specifies the correct dosage and duration, and correctly notes that Doxycycline is contraindicated in pregnancy, covering all key points from the reference.",
+      "retrieved": [
+        "ICMR Guidelines on diagnosis and management of Rickettsial diseases in India",
+        "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+        "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition"
+      ],
+      "matched_conditions": [
+        "Scrub typhus",
+        "Rickettsial diseases",
+        "Rickettsial infections"
+      ],
+      "answer": "For a pregnant patient diagnosed with scrub typhus, the recommended treatment is:\n\n*   **Drug of Choice:** Azithromycin 500 mg in a single dose for 5 days [S1].\n*   **Important Note:** Doxycycline is contraindicated in pregnant women and should not be administered [S1].\n\nSource: ICMR Standard Treatment Workflows - verify with the original document before clinical use.",
+      "answer_model": "gemini-3.1-flash-lite"
+    }
+  ]
+}

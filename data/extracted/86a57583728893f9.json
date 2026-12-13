@@ -1,0 +1,469 @@
+{
+ "page_id": "86a57583728893f9",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 142,
+ "conditions": [
+  {
+   "name": "Acute prostatitis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Urine culture",
+     "purpose": "Collect urine or preferably prostatic fluid for culture before antibiotics"
+    },
+    {
+     "name": "Prostatic fluid culture",
+     "purpose": "Collect urine or preferably prostatic fluid for culture before antibiotics"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "piperacillin-tazobactam",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "3-4 weeks",
+     "line_of_therapy": "empirical",
+     "indication": "Acute prostatitis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cefoperazone-sulbactam",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "3-4 weeks",
+     "line_of_therapy": "empirical",
+     "indication": "Acute prostatitis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ertapenem",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "3-4 weeks",
+     "line_of_therapy": "empirical",
+     "indication": "Acute prostatitis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "sulfamethoxazole-trimethoprim",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "3-4 weeks",
+     "line_of_therapy": "alternative",
+     "indication": "Acute prostatitis",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Chronic prostatitis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Urine culture",
+     "purpose": "Collect urine or preferably prostatic fluid for culture before antibiotics"
+    },
+    {
+     "name": "Prostatic fluid culture",
+     "purpose": "Collect urine or preferably prostatic fluid for culture before antibiotics"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "ciprofloxacin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "empirical",
+     "indication": "Chronic prostatitis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "sulfamethoxazole-trimethoprim",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Chronic prostatitis",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Acute osteomyelitis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "vancomycin",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "empirical",
+     "indication": "Acute osteomyelitis or septic arthritis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cefoperazone-sulbactam",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "empirical",
+     "indication": "Acute osteomyelitis or septic arthritis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "piperacillin-tazobactam",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Acute osteomyelitis or septic arthritis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "clindamycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Acute osteomyelitis or septic arthritis",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Surgical debridement essential"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Septic arthritis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "vancomycin",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "empirical",
+     "indication": "Acute osteomyelitis or septic arthritis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cefoperazone-sulbactam",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "empirical",
+     "indication": "Acute osteomyelitis or septic arthritis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "piperacillin-tazobactam",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Acute osteomyelitis or septic arthritis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "clindamycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Acute osteomyelitis or septic arthritis",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Surgical debridement essential"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Chronic osteomyelitis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "Definitive therapy based on culture result"
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Severe sepsis and septic shock of unknown source (Community acquired)",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [
+    "Community acquired"
+   ],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "imipenem-cilastatin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "empirical",
+     "indication": "Community acquired severe sepsis and septic shock of unknown source",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "meropenem",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "empirical",
+     "indication": "Community acquired severe sepsis and septic shock of unknown source",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "vancomycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "adjunct",
+     "indication": "Add if S. aureus is a concern",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "colistin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "adjunct",
+     "indication": "Add if risk factors",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "polymyxin B",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "adjunct",
+     "indication": "Add if risk factors",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Severe sepsis and septic shock of unknown source (Hospital acquired)",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [
+    "Hospital acquired"
+   ],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "imipenem",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "empirical",
+     "indication": "Hospital acquired severe sepsis and septic shock of unknown source",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "meropenem",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "empirical",
+     "indication": "Hospital acquired severe sepsis and septic shock of unknown source",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "polymyxin B",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "empirical",
+     "indication": "Hospital acquired severe sepsis and septic shock of unknown source",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "colistin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "empirical",
+     "indication": "Hospital acquired severe sepsis and septic shock of unknown source",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "vancomycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "empirical",
+     "indication": "Hospital acquired severe sepsis and septic shock of unknown source",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

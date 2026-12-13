@@ -1,0 +1,82 @@
+{
+ "page_id": "dedb422971bd8389",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 67,
+ "conditions": [
+  {
+   "name": "Osteomyelitis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Diagnosis of osteomyelitis should be based on clinical presentation.",
+   "symptoms": [
+    "Vague symptoms",
+    "Pain over the site of infection",
+    "Fever",
+    "Swelling",
+    "Tenderness"
+   ],
+   "clinical_signs": [
+    "Draining sinus tract over infected bone",
+    "Fracture non union following fracture",
+    "Cord compression in vertebral osteomyelitis"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Probe to bone test is useful bed side test for diagnosis of osteomyelitis especially in the diabetic foot"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Erythrocyte sedimentation rate (ESR)",
+     "purpose": "Often abnormal in osteomyelitis"
+    },
+    {
+     "name": "C-reactive protein (CRP)",
+     "purpose": "Often abnormal in osteomyelitis"
+    },
+    {
+     "name": "White blood cell count",
+     "purpose": "Can be normal or elevated"
+    },
+    {
+     "name": "Blood sugars",
+     "purpose": "Identification of systemic illness"
+    },
+    {
+     "name": "Renal and liver function tests",
+     "purpose": "Identification of systemic illness"
+    },
+    {
+     "name": "X-ray",
+     "purpose": "First radiological investigation for suspected osteomyelitis"
+    },
+    {
+     "name": "Contrast enhanced MRI",
+     "purpose": "Most sensitive and specific radiological investigation for both acute and chronic osteomyelitis"
+    },
+    {
+     "name": "Tracer scan with Tc99 or Gallium 67 citrate",
+     "purpose": "High sensitivity for the diagnosis of acute osteomyelitis in non traumatized bone"
+    },
+    {
+     "name": "F-Fluorodeoxyglucose Positron emission tomography (PET) scan",
+     "purpose": "Can be used if MRI is contraindicated due to high diagnostic accuracy"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

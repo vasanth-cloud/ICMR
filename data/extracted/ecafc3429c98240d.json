@@ -1,0 +1,96 @@
+{
+ "page_id": "ecafc3429c98240d",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 70,
+ "conditions": [
+  {
+   "name": "Septic arthritis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Infection of the joint characterised by acute onset high grade fever with tender swollen joint.",
+   "symptoms": [
+    "Acute onset high grade fever",
+    "Tender swollen joint"
+   ],
+   "clinical_signs": [
+    "Leucocytosis",
+    "High ESR",
+    "High CRP",
+    "Knee joint is the most common site",
+    "Hip, ankle and elbow joint involvement",
+    "Polyarticular involvement in gonococcal or pneumococcal septic arthritis"
+   ],
+   "risk_factors": [
+    "Use of NSAIDs",
+    "Immunosuppressive drugs like steroids which may mask classic symptoms"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Synovial WBC counts are more than 50000 cells /mm3"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Synovial fluid analysis",
+     "purpose": "WBC counts, gram stain, and culture before starting antibiotics"
+    },
+    {
+     "name": "Blood culture",
+     "purpose": "Obtained for all suspected cases of septic arthritis before starting antibiotics"
+    },
+    {
+     "name": "Radiology of infected joint",
+     "purpose": "Show periarticular soft tissue swelling, fat pad oedema with normal periarticular bone in early stages; loss of joint space, periarticular osteoporosis and periosteal reaction as infection worsens"
+    },
+    {
+     "name": "CT and MRI",
+     "purpose": "Very sensitive techniques to pick up early changes of septic arthritis"
+    },
+    {
+     "name": "Ultrasound",
+     "purpose": "Assessing the amount of joint effusion and to guide synovial fluid aspiration"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Prosthetic joint infection",
+   "icd10": "",
+   "synonyms": [
+    "PJI"
+   ],
+   "patient_groups": [],
+   "definition": "Worst complication of joint replacement surgeries where presence of biofilm on prosthesis makes diagnosis and treatment very challenging.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [
+    "Biofilm on prosthesis"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

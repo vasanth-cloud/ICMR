@@ -1,0 +1,109 @@
+{
+ "page_id": "ffde562b8d4f4352",
+ "doc_title": "Index-TB Guidelines for Extra-pulmonary Tuberculosis",
+ "specialty": "Index TB Guidelines",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Index-TB Guidelines - green colour 2594164.pdf",
+ "page_no": 46,
+ "conditions": [
+  {
+   "name": "Tuberculous meningitis",
+   "icd10": "",
+   "synonyms": [
+    "TBM"
+   ],
+   "patient_groups": [
+    "People with HIV and TBM"
+   ],
+   "definition": "Tuberculous meningitis condition where steroid use involves advantages like reduced mortality and disadvantages like adverse effects.",
+   "symptoms": [],
+   "clinical_signs": [
+    "Raised intracranial pressure",
+    "Mass effect from a tuberculoma"
+   ],
+   "risk_factors": [
+    "Advanced HIV disease",
+    "HIV coinfection"
+   ],
+   "differential_diagnoses": [
+    "Cryptococcal meningitis",
+    "Cerebral toxoplasmosis"
+   ],
+   "diagnostic_criteria": [
+    "Stage of TBM disease",
+    "Evidence of raised intracranial pressure or mass effect",
+    "CD4 cell count",
+    "Presence or absence of other opportunistic infections"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "CD4 cell count",
+     "purpose": "To take into account criteria for steroid use in TBM and advanced HIV disease"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "Specialist advice in managing TBM cases with HIV is warranted.",
+    "Rule out important opportunistic infections including cryptococcal meningitis and cerebral toxoplasmosis."
+   ],
+   "red_flags": [],
+   "referral_criteria": [
+    "Specialist advice in managing cases with HIV and TBM is warranted"
+   ],
+   "complications": [
+    "GI bleeding",
+    "Bacterial infection",
+    "High blood pressure",
+    "High blood sugar",
+    "Severe disability in survivors",
+    "Increased morbidity and mortality from opportunistic infections and HIV-associated cancers",
+    "Increased adverse drug reactions and interactions with ARVs",
+    "Serious, life-threatening opportunistic infections in patients with advanced HIV disease"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Giving long courses of steroids in patients with HIV may be undesirable, especially in patients with advanced HIV disease."
+   ]
+  },
+  {
+   "name": "Tuberculous pericarditis",
+   "icd10": "",
+   "synonyms": [
+    "TB pericarditis"
+   ],
+   "patient_groups": [
+    "HIV-negative people"
+   ],
+   "definition": "A potentially life-threatening form of EPTB characterized by pericardial effusion which can lead to constrictive pericardial disease and cardiac disability.",
+   "symptoms": [],
+   "clinical_signs": [
+    "Pericardial effusion",
+    "Constrictive pericardial disease"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [
+    "Immunosuppression",
+    "Gastrointestinal bleeding",
+    "Hyperglycaemia",
+    "Hypertension",
+    "Cardiac disability",
+    "Life-threatening constrictive pericardial disease"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

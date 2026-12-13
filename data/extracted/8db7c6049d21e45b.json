@@ -1,0 +1,61 @@
+{
+ "page_id": "8db7c6049d21e45b",
+ "doc_title": "Index-TB Guidelines for Extra-pulmonary Tuberculosis",
+ "specialty": "Index TB Guidelines",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Index-TB Guidelines - green colour 2594164.pdf",
+ "page_no": 38,
+ "conditions": [
+  {
+   "name": "Tuberculosis paradoxical reaction and Immune reconstitution inflammatory syndrome",
+   "icd10": "",
+   "synonyms": [
+    "Paradoxical reaction",
+    "TB-IRIS",
+    "Immune reconstitution inflammatory syndrome"
+   ],
+   "patient_groups": [
+    "HIV-positive people",
+    "HIV-negative patients"
+   ],
+   "definition": "Paradoxical reaction is an excessive immune response to Mtb antigens in patients on effective anti-tuberculosis treatment, while IRIS is an inflammatory response to an antigen observed in HIV-positive people after starting antiretroviral therapy due to immune reconstitution.",
+   "symptoms": [
+    "Inflammatory exacerbation of TB symptoms",
+    "Worsening of clinical features of EPTB"
+   ],
+   "clinical_signs": [
+    "Worsening of radiological features of EPTB"
+   ],
+   "risk_factors": [
+    "Commencing anti-tuberculosis treatment in TB patients",
+    "Starting antiretroviral therapy in HIV-positive people"
+   ],
+   "differential_diagnoses": [
+    "Treatment failure due to drug-resistant TB",
+    "Drug-sensitive TB not responding to ATT due to malabsorption or inadequate adherence",
+    "Another ongoing disease process",
+    "Drug fever"
+   ],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "Evaluate if the patient has treatment failure due to drug-resistant TB.",
+    "Evaluate if the patient has drug-sensitive TB not responding to ATT due to malabsorption or inadequate adherence.",
+    "Assess whether another ongoing disease process is present.",
+    "Determine if the patient has a drug fever.",
+    "Consider whether the regimen should be changed.",
+    "Evaluate if the patient should be admitted for inpatient care.",
+    "Determine if adjunctive treatments are required to manage the inflammation."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

@@ -15,6 +15,7 @@ Metrics
   answer score    : LLM judge (0 = wrong/unsupported, 1 = partially correct, 2 = correct & complete)
 """
 import argparse
+import os
 import json
 import random
 import sys
@@ -27,7 +28,8 @@ from config import EXTRACT_DIR, PAGES_FILE, ROOT, generate, read_jsonl
 
 EVAL_DIR = ROOT / "eval"
 # question writing / judging prefer a different model family than the answer model (gemini-2.5-flash)
-JUDGE_MODELS = ["gemini-3.5-flash", "gemini-3.6-flash", "gemini-3.7-flash", "gemini-2.5-flash"]
+JUDGE_MODELS = [m.strip() for m in os.getenv("EVAL_JUDGE_MODELS", "gemini-3.5-flash,gemini-3.6-flash,gemini-2.5-flash").split(",")]
+ANSWER_MODELS_EVAL = [m.strip() for m in os.getenv("EVAL_ANSWER_MODELS", "").split(",") if m.strip()] or None
 
 
 class QItem(BaseModel):
@@ -113,7 +115,7 @@ def run() -> None:
     for i, it in enumerate(items, 1):
         for attempt in range(4):
             try:
-                out = answer(it["question"])
+                out = answer(it["question"], models=ANSWER_MODELS_EVAL)
                 R = out["retrieval"]
                 ranked_urls = []
                 for pid in R.page_rank:
@@ -134,7 +136,7 @@ def run() -> None:
                "answer_score": j.score, "judge_reason": j.reason,
                "retrieved": [R.pages[p]["title"] for p in R.page_rank[:3]],
                "matched_conditions": [c["name"] for c in out["conditions"]],
-               "answer": out["answer"]}
+               "answer": out["answer"], "answer_model": out.get("model")}
         results.append(res)
         print(f"[{i}/{len(items)}] hit1={res['hit1']} hit3={res['hit3']} cited={res['cited']} "
               f"score={j.score} | {it['gold_title']}", flush=True)
@@ -149,6 +151,9 @@ def run() -> None:
         "answer_at_least_partial (score>=1)": round(sum(r["answer_score"] >= 1 for r in results) / n, 3),
         "mean_answer_score (0-2)": round(sum(r["answer_score"] for r in results) / n, 3),
     }
+    from collections import Counter
+    summary["answer_models"] = dict(Counter(r.get("answer_model") or "?" for r in results))
+    summary["judge_models"] = JUDGE_MODELS
     for dt in ("STW", "Clinical guideline"):
         sub = [r for r in results if r.get("doc_type", "STW") == dt]
         if sub:

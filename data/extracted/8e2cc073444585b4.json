@@ -1,0 +1,348 @@
+{
+ "page_id": "8e2cc073444585b4",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 46,
+ "conditions": [
+  {
+   "name": "Empyema",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Empyema is a common complication of bacterial CAP.",
+   "symptoms": [
+    "persistent fever"
+   ],
+   "clinical_signs": [
+    "leukocytosis",
+    "effusion on the CXR"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "USG",
+     "purpose": "to confirm the diagnosis"
+    },
+    {
+     "name": "pleural fluid tap",
+     "purpose": "to check if it is purulent or has organisms on the gram stain or culture"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [
+    "Drainage of the infected fluid by chest tube with or without fibrinolytics",
+    "VATS or thoracotomy in certain cases with organized empyema"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [
+    "complicated para-pneumonic effusions"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Pediatric Community-Acquired Pneumonia",
+   "icd10": "",
+   "synonyms": [
+    "Pediatric CAP"
+   ],
+   "patient_groups": [
+    "Newborns < 1 month",
+    "Age less than 5 years"
+   ],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "cefotaxime",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Newborns < 1 month",
+     "patient_group": "Newborns < 1 month",
+     "notes": ""
+    },
+    {
+     "drug": "gentamicin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Newborns < 1 month",
+     "patient_group": "Newborns < 1 month",
+     "notes": ""
+    },
+    {
+     "drug": "azithromycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "If Chlamydia suspected (afebrile, staccato cough) in newborns < 1 month",
+     "patient_group": "Newborns < 1 month",
+     "notes": ""
+    },
+    {
+     "drug": "clarithromycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "If Chlamydia suspected (afebrile, staccato cough) in newborns < 1 month",
+     "patient_group": "Newborns < 1 month",
+     "notes": ""
+    },
+    {
+     "drug": "amoxicillin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Outpatient, age less than 5 years",
+     "patient_group": "Age less than 5 years",
+     "notes": ""
+    },
+    {
+     "drug": "co-amoxiclav",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Outpatient, age less than 5 years",
+     "patient_group": "Age less than 5 years",
+     "notes": ""
+    },
+    {
+     "drug": "ceftriaxone",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Inpatient, age less than 5 years",
+     "patient_group": "Age less than 5 years",
+     "notes": ""
+    },
+    {
+     "drug": "cefotaxime",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Inpatient, age less than 5 years",
+     "patient_group": "Age less than 5 years",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Community-Acquired Pneumonia",
+   "icd10": "",
+   "synonyms": [
+    "CAP"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Chronic heart, liver, renal or lung disease, diabetes mellitus, malignancies, alcoholism or use of immunosuppressive drugs",
+    "Chronic respiratory disease (COPD, bronchiectasis, asthma, chronic bronchitis)",
+    "neurologic disorders",
+    "enteral tube feeding",
+    "immunocompromised states"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "ceftriaxone",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Inpatient ICU",
+     "patient_group": "Inpatient ICU",
+     "notes": ""
+    },
+    {
+     "drug": "cefotaxime",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Inpatient ICU",
+     "patient_group": "Inpatient ICU",
+     "notes": ""
+    },
+    {
+     "drug": "piperacillin-tazobactam",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Inpatient ICU",
+     "patient_group": "Inpatient ICU",
+     "notes": ""
+    },
+    {
+     "drug": "azithromycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Inpatient ICU",
+     "patient_group": "Inpatient ICU",
+     "notes": ""
+    },
+    {
+     "drug": "clarithromycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Inpatient ICU",
+     "patient_group": "Inpatient ICU",
+     "notes": ""
+    },
+    {
+     "drug": "doxycycline",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Inpatient ICU",
+     "patient_group": "Inpatient ICU",
+     "notes": ""
+    },
+    {
+     "drug": "piperacillin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Inpatient ICU with risk factors for Pseudomonas aeruginosa/ other enteric gram negative bacteria",
+     "patient_group": "Inpatient ICU with risk factors for Pseudomonas aeruginosa/ other enteric gram negative bacteria",
+     "notes": ""
+    },
+    {
+     "drug": "tazobactam",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Inpatient ICU with risk factors for Pseudomonas aeruginosa/ other enteric gram negative bacteria",
+     "patient_group": "Inpatient ICU with risk factors for Pseudomonas aeruginosa/ other enteric gram negative bacteria",
+     "notes": ""
+    },
+    {
+     "drug": "cefepime",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Inpatient ICU with risk factors for Pseudomonas aeruginosa/ other enteric gram negative bacteria",
+     "patient_group": "Inpatient ICU with risk factors for Pseudomonas aeruginosa/ other enteric gram negative bacteria",
+     "notes": ""
+    },
+    {
+     "drug": "imipenem",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Inpatient ICU with risk factors for Pseudomonas aeruginosa/ other enteric gram negative bacteria",
+     "patient_group": "Inpatient ICU with risk factors for Pseudomonas aeruginosa/ other enteric gram negative bacteria",
+     "notes": ""
+    },
+    {
+     "drug": "oseltamivir",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Empiric addition in patients with CAP in the setting of an influenza outbreak",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "vancomycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "If CA MRSA is suspected",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "teicoplanin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "If CA MRSA is suspected",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [
+    "The use of carbapenems is preferred over beta lactam beta lactamase inhibitor combinations in patients with septic shock",
+    "The empiric addition of oseltamivir in patients with CAP should be considered in the setting of an influenza outbreak",
+    "If CA MRSA is suspected then vancomycin or teicoplanin may be added"
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,51 @@
+{
+ "page_id": "a68fe18404911228",
+ "doc_title": "Index-TB Guidelines for Extra-pulmonary Tuberculosis",
+ "specialty": "Index TB Guidelines",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Index-TB Guidelines - green colour 2594164.pdf",
+ "page_no": 50,
+ "conditions": [
+  {
+   "name": "Pleural tuberculosis",
+   "icd10": "",
+   "synonyms": [
+    "pleural TB"
+   ],
+   "patient_groups": [],
+   "definition": "Tuberculosis affecting the pleural cavity, not associated with high mortality.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [
+    "HIV-positive status"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Steroids are not routinely recommended in pleural TB."
+   ],
+   "severity_classification": [
+    "Conditional recommendation against the use of steroids"
+   ],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "Steroids are not routinely recommended in pleural TB."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [
+    "GI bleeding",
+    "bacterial infection",
+    "high blood pressure",
+    "high blood sugar",
+    "HIV-related cancer due to further immunosuppression in HIV-positive people"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Do not use steroids routinely in pleural TB."
+   ]
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

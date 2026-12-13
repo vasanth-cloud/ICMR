@@ -1,0 +1,62 @@
+{
+ "page_id": "867727261722af0e",
+ "doc_title": "Guidelines for Management of Type 2 Diabetes",
+ "specialty": "Type 2 Diabetes",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_GuidelinesType2diabetes2018_0.pdf",
+ "page_no": 26,
+ "conditions": [
+  {
+   "name": "Type 2 Diabetes",
+   "icd10": "E11",
+   "synonyms": [
+    "Diabetes mellitus type 2",
+    "T2D"
+   ],
+   "patient_groups": [
+    "Adults",
+    "Children",
+    "Adolescents",
+    "Pregnant women",
+    "Lactating women"
+   ],
+   "definition": "Diet should be planned based on factors like age, sex, physical activity, height, weight, body mass index (BMI), and cultural factors.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [
+    "Plan diet based on factors like age, sex, physical activity, height, weight, body mass index (BMI), and cultural factors",
+    "Ensure diet is individualized, close to family pattern, flexible, and has variety",
+    "Align meal timing with patient's daily schedule",
+    "Provide sufficient energy to attain or maintain reasonable body weight for adults, normal growth and development for children and adolescents, and meet increased needs during pregnancy, lactation, and recovery",
+    "Consider daily physical activity and exercise needs when determining energy intake",
+    "Calculate Ideal Body Weight (IBW) using the formula: (Height in cm - 100) * 0.9",
+    "Provide approximately 25 kcals/kg ideal body weight/day to a moderately active patient with diabetes",
+    "Change daily calories gradually, by not more than 500 calories/day",
+    "Aim for 55-60% of energy from carbohydrates as an ideal recommendation",
+    "Consume complex carbohydrates and manage total carbohydrate intake",
+    "Consume foods high in fibre such as whole grains (unpolished cereals and millets), legumes, peas, beans, oats, barley, and some fruits with low glycemic index and glycemic load",
+    "Encourage patients to take 6 small meals a day",
+    "Follow a food exchange system to give more variety and individualization to the diet plan"
+   ],
+   "management_steps": [
+    "Plan the diet individualized to the patient considering age, sex, physical activity, height, weight, BMI, and cultural factors.",
+    "Calculate Ideal Body Weight (IBW) as (Height in cm - 100) * 0.9.",
+    "Provide approximately 25 kcals/kg ideal body weight/day for moderately active patients, changing calories by no more than 500 calories/day.",
+    "Target 55-60% of energy from complex carbohydrates.",
+    "Encourage high-fiber foods and 6 small meals a day using a food exchange system."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

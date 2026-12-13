@@ -1,0 +1,108 @@
+{
+ "page_id": "160834dcfec844ab",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 54,
+ "conditions": [
+  {
+   "name": "Spontaneous Bacterial Peritonitis",
+   "icd10": "",
+   "synonyms": [
+    "SBP"
+   ],
+   "patient_groups": [
+    "patients with cirrhosis",
+    "patients with ascites"
+   ],
+   "definition": "Spontaneous bacterial peritonitis (SBP) refers to ascitic fluid infection with no recognizable source and occurs commonly in patients with cirrhosis.",
+   "symptoms": [
+    "abdominal pain",
+    "vomiting",
+    "diarrhea",
+    "paralytic ileus",
+    "fever"
+   ],
+   "clinical_signs": [
+    "hypotension",
+    "leukocytosis",
+    "acidosis",
+    "hypothermia",
+    "hepatic encephalopathy",
+    "renal failure",
+    "worsening liver function"
+   ],
+   "risk_factors": [
+    "cirrhosis",
+    "ascitic fluid protein less than 1g/dl",
+    "total serum bilirubin greater than 2.5 mg/dl",
+    "variceal bleeding",
+    "previous episode of SBP"
+   ],
+   "differential_diagnoses": [
+    "secondary bacterial peritonitis"
+   ],
+   "diagnostic_criteria": [
+    "ascitic fluid absolute polymorphonuclear leukocyte (PMN) count > 250 cells/mm3",
+    "positive ascitic fluid bacterial culture without an intra-abdominal surgically treatable source of infection"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "diagnostic peritoneal fluid aspiration",
+     "purpose": "To rule out SBP"
+    },
+    {
+     "name": "ascitic fluid albumin",
+     "purpose": "Performed during initial diagnostic paracentesis as clinically warranted"
+    },
+    {
+     "name": "ascitic fluid total protein",
+     "purpose": "Performed during initial diagnostic paracentesis as clinically warranted"
+    },
+    {
+     "name": "ascitic fluid glucose",
+     "purpose": "Performed during initial diagnostic paracentesis as clinically warranted"
+    },
+    {
+     "name": "ascitic fluid lactate dehydrogenase",
+     "purpose": "Performed during initial diagnostic paracentesis as clinically warranted"
+    },
+    {
+     "name": "ascitic fluid amylase",
+     "purpose": "Performed during initial diagnostic paracentesis as clinically warranted"
+    },
+    {
+     "name": "ascitic fluid bilirubin",
+     "purpose": "Performed during initial diagnostic paracentesis as clinically warranted"
+    },
+    {
+     "name": "ascitic fluid bacterial culture",
+     "purpose": "To identify bacterial etiology; directly inoculated into a blood culture bottle at the bedside"
+    },
+    {
+     "name": "blood cultures",
+     "purpose": "Separate and simultaneous blood cultures to check for concomitant bacteremia"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "Perform diagnostic peritoneal fluid aspiration for indications such as emergency visit, hospital admission, local signs or symptoms of peritonitis, systemic signs and symptoms of infection, hepatic encephalopathy, renal failure, and worsening liver function.",
+    "Obtain at least 10 ml of ascitic fluid and directly inoculate it into a blood culture bottle at the bedside prior to administering antibiotics.",
+    "Obtain separate and simultaneous blood cultures.",
+    "Distinguish SBP from secondary bacterial peritonitis to determine whether surgical intervention is needed.",
+    "Initiate empirical antibiotic therapy targeting likely organisms immediately after the diagnosis of SBP."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [
+    "concomitant bacteremia"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

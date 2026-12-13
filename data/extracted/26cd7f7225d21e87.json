@@ -1,0 +1,541 @@
+{
+ "page_id": "26cd7f7225d21e87",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 141,
+ "conditions": [
+  {
+   "name": "Spontaneous bacterial peritonitis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "piperacillin-tazobactam",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Empirical antimicrobial for Spontaneous bacterial peritonitis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cefoperazone-sulbactam",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Empirical antimicrobial for Spontaneous bacterial peritonitis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ertapenem",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Empirical antimicrobial for Spontaneous bacterial peritonitis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "imipenem-cilastatin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Alternative antimicrobial for Spontaneous bacterial peritonitis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "meropenem",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Alternative antimicrobial for Spontaneous bacterial peritonitis",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Secondary peritonitis, intra-abdominal abscess",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "piperacillin-tazobactam",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Empirical antimicrobial for Secondary peritonitis, intra-abdominal abscess",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cefoperazone-sulbactam",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Empirical antimicrobial for Secondary peritonitis, intra-abdominal abscess",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ertapenem",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Empirical antimicrobial for Secondary peritonitis, intra-abdominal abscess",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "imipenem-cilastatin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Alternative antimicrobial for Secondary peritonitis, intra-abdominal abscess",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "meropenem",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Alternative antimicrobial for Secondary peritonitis, intra-abdominal abscess",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Source control is important"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Cellulitis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "cefazolin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Empirical antimicrobial for Cellulitis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "clindamycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Alternative antimicrobial for Cellulitis",
+     "patient_group": "",
+     "notes": "Shift to oral when improving"
+    }
+   ],
+   "non_drug_management": [
+    "Shift to oral when improving"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Abscess, carbuncle",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "clindamycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Empirical antimicrobial for Abscess, carbuncle",
+     "patient_group": "",
+     "notes": "Cover for MRSA till sensitivities back"
+    },
+    {
+     "drug": "cefazolin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "MSSA",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "vancomycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "MRSA",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "linezolid",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Alternative antimicrobial for Abscess, carbuncle",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "clindamycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "MRSA alternative",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Cover for MRSA till sensitivities back"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Necrotizing fascitis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "piperacillin-tazobactam",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Empirical antimicrobial for Necrotizing fascitis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cefoperazone-sulbactam",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Empirical antimicrobial for Necrotizing fascitis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "clindamycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Adjunct empirical antimicrobial for Necrotizing fascitis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "imipenem-cilastatin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Alternative antimicrobial for Necrotizing fascitis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "meropenem",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Alternative antimicrobial for Necrotizing fascitis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "clindamycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Alternative adjunct antimicrobial for Necrotizing fascitis",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Early surgical debridement essential"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Cystitis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "urine culture",
+     "purpose": "Collect urine for culture before antibiotics"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "nitrofurantoin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Empirical antimicrobial for Cystitis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "co-trimoxazole",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Alternative antimicrobial for Cystitis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ciprofloxacin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Alternative antimicrobial for Cystitis",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Collect urine for culture before antibiotics"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Acute pyelonephritis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "urine culture",
+     "purpose": "Collect urine for culture before antibiotics"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "piperacillin-tazobactam",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Empirical antimicrobial for Acute pyelonephritis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cefoperazone-sulbactam",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Empirical antimicrobial for Acute pyelonephritis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ertapenem",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Empirical antimicrobial for Acute pyelonephritis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "imipenem-cilastatin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Alternative antimicrobial for Acute pyelonephritis",
+     "patient_group": "",
+     "notes": "Duration 10-14 days"
+    },
+    {
+     "drug": "meropenem",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Alternative antimicrobial for Acute pyelonephritis",
+     "patient_group": "",
+     "notes": "Duration 10-14 days"
+    }
+   ],
+   "non_drug_management": [
+    "Collect urine for culture before antibiotics"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

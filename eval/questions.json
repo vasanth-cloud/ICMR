@@ -721,5 +721,269 @@
     "gold_url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952332_psychiatry_child_behavioral_disorder.pdf",
     "gold_page_id": "a1c420bfc5e778b0",
     "specialty": "Psychiatry"
+  },
+  {
+    "question": "Which clinical presentations and high-risk patient groups warrant screening for celiac disease?",
+    "key_points": [
+      "Patients presenting with chronic diarrhea, iron or folate deficiency anemia (especially if refractory to oral therapy), unexplained short stature, failure to thrive in childhood, or unexplained osteopenia/osteoporosis.",
+      "Individuals with reproductive issues including unexplained infertility, recurrent miscarriage, or intrauterine growth retardation (IUGR).",
+      "Siblings of index patients with celiac disease, given their higher familial risk compared to parents or offspring.",
+      "Patients with type 1 diabetes mellitus, particularly those with abdominal symptoms, labile metabolic control, frequent hypoglycemia, or growth failure, as well as those with autoimmune thyroiditis or unexplained hypertransaminasemia."
+    ],
+    "gold_title": "ICMR Guideline on Diagnosis and Management of Celiac Disease",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR - Diagnosis and Managmemnt.pdf",
+    "gold_page_id": "60ccb3f03381a228",
+    "specialty": "Celiac Disease",
+    "doc_type": "Clinical guideline"
+  },
+  {
+    "question": "What is the recommended steroid regimen and duration for an HIV-negative patient presenting with tuberculous meningitis?",
+    "key_points": [
+      "Steroids are recommended for at least 4 weeks, followed by appropriate tapering.",
+      "The suggested in-hospital regimen is intravenous dexamethasone 0.4 mg/kg/24 hours administered in 3 to 4 divided doses.",
+      "Patients should be transitioned slowly from intravenous to oral therapy before tapering."
+    ],
+    "gold_title": "Index-TB Guidelines for Extra-pulmonary Tuberculosis",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Index-TB Guidelines - green colour 2594164.pdf",
+    "gold_page_id": "f855e6d38d59f560",
+    "specialty": "Index TB Guidelines",
+    "doc_type": "Clinical guideline"
+  },
+  {
+    "question": "What are the typical clinical characteristics of an eschar in scrub typhus, and how does its appearance vary on moist intertriginous areas?",
+    "key_points": [
+      "It is typically a painless ulcer up to 1 cm in size with a black necrotic centre, resembling a cigarette burn mark.",
+      "Usually present as a single lesion located on the neck, axillae, chest, abdomen, or groin (though multiple eschars can occur).",
+      "On moist intertriginous surfaces (such as the axilla, scrotum, or perianal region), it may lack the classic black scab and instead present as a shallow yellow-based ulcer without surrounding hyperemia."
+    ],
+    "gold_title": "ICMR Guidelines on diagnosis and management of Rickettsial diseases in India",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/DHR-ICMR Guidelines on Ricketesial Diseases.pdf",
+    "gold_page_id": "55633ffec9e68974",
+    "specialty": "Ricketesial Diseases",
+    "doc_type": "Clinical guideline"
+  },
+  {
+    "question": "What clinical pointers and MRI findings suggest Japanese encephalitis in a patient with acute febrile encephalopathy, and which diagnostic test should be sent?",
+    "key_points": [
+      "Clinical pointers include epidemiology and the presence of dystonic and extrapyramidal movements.",
+      "MRI typically reveals changes in the thalami, basal ganglia, and substantia nigra.",
+      "Recommended diagnostic test is detection of IgM antibody in serum and CSF."
+    ],
+    "gold_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+    "gold_page_id": "d25ec8ad48bd93d5",
+    "specialty": "Antimicrobial Resistance",
+    "doc_type": "Clinical guideline"
+  },
+  {
+    "question": "Which atypical or non-classical presentations should raise clinical suspicion for celiac disease?",
+    "key_points": [
+      "Chronic anaemia unresponsive to oral iron therapy or unexplained by blood loss.",
+      "Short stature, failure to thrive, or metabolic bone disease (such as osteopenia, osteoporosis, bone pains, and fractures).",
+      "Neurological disorders such as intractable epilepsy, cerebellar ataxia, and peripheral neuropathy.",
+      "Reproductive abnormalities (late menarche, unexplained infertility, recurrent abortions), elevated transaminases, or dental enamel defects and recurrent oral ulcers."
+    ],
+    "gold_title": "ICMR Guideline on Diagnosis and Management of Celiac Disease",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR - Diagnosis and Managmemnt.pdf",
+    "gold_page_id": "f1263ac3a5cc4a98",
+    "specialty": "Celiac Disease",
+    "doc_type": "Clinical guideline"
+  },
+  {
+    "question": "What vertical infection control interventions should be implemented for patients colonized or infected with carbapenem-resistant organisms such as CRE, CRAP, or CRPA?",
+    "key_points": [
+      "Isolate patients or cohort those infected/colonized with the same organism into a single room or separate area.",
+      "Follow contact precautions according to WHO guidelines.",
+      "Perform active surveillance (using rectal samples) to detect CRE and subsequently isolate positive patients as part of hospital policy."
+    ],
+    "gold_title": "2022- Guidance on Diagnosis & Management of Carbapenem Resistant Gram-negative Infections",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Diagnosis_and_management_of_CROs.pdf",
+    "gold_page_id": "2e2fd3780953db6a",
+    "specialty": "Antimicrobial Resistance",
+    "doc_type": "Clinical guideline"
+  },
+  {
+    "question": "What is the recommended ACT regimen for Plasmodium falciparum malaria in the North-Eastern states, and in which patient populations is it contraindicated?",
+    "key_points": [
+      "Co-formulated tablet of Artemether (20 mg) - Lumefantrine (120 mg) (ACT-AL) is recommended due to AS-SP treatment failures.",
+      "Not recommended during the first trimester of pregnancy.",
+      "Not recommended for children weighing less than 5 kg."
+    ],
+    "gold_title": "Drug policy for p.falciparum Malaria in NothEastern States",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/drug policy.pdf",
+    "gold_page_id": "e8233f17d13f3455",
+    "specialty": "Malaria",
+    "doc_type": "Clinical guideline"
+  },
+  {
+    "question": "At what age should asymptomatic individuals be screened for type 2 diabetes, and what clinical risk factors indicate screening at an earlier age?",
+    "key_points": [
+      "Routine screening should be performed in all individuals older than 30 years of age.",
+      "Earlier screening is indicated in adults who are overweight or obese (BMI >= 23 kg/m2) or have increased waist circumference (>90 cm in males, >80 cm in females).",
+      "Earlier screening is indicated in those with a family history of diabetes, hypertension (>= 130/80 mmHg or on treatment), dyslipidaemia, or sedentary lifestyle.",
+      "Additional risk factors warranting earlier screening include a history of gestational diabetes or macrosomia (>3.5 kg), CVD (ischaemic heart disease or cerebrovascular disease), and PCOS or acanthosis nigricans."
+    ],
+    "gold_title": "Guidelines for Management of Type 2 Diabetes",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_GuidelinesType2diabetes2018_0.pdf",
+    "gold_page_id": "2fc23aa246f439a2",
+    "specialty": "Type 2 Diabetes",
+    "doc_type": "Clinical guideline"
+  },
+  {
+    "question": "What are the clinical indications that warrant catheter removal in a patient with CLABSI?",
+    "key_points": [
+      "Septic shock or hemodynamic instability",
+      "Suppurative thrombophlebitis, endocarditis, or evidence of metastatic infection",
+      "Persistent bacteraemia after 72 hours of appropriate therapy",
+      "CLABSI caused by Staphylococcus aureus, enterococci, Gram-negative bacilli (GNB), fungi, or mycobacteria (for short-term catheters)"
+    ],
+    "gold_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+    "gold_page_id": "98cf6f3fc7712377",
+    "specialty": "Antimicrobial Resistance",
+    "doc_type": "Clinical guideline"
+  },
+  {
+    "question": "What pre-referral management and referral criteria should be followed at the primary care level for a patient presenting with complicated suspected rickettsial disease?",
+    "key_points": [
+      "Initiate antibiotic treatment immediately when rickettsial disease is suspected, without waiting for laboratory confirmation.",
+      "Start treatment with doxycycline before referring the patient if complications are present.",
+      "Refer to a secondary or tertiary centre in the presence of complications such as ARDS, acute renal failure, meningo-encephalitis, or multi-organ dysfunction."
+    ],
+    "gold_title": "ICMR Guidelines on diagnosis and management of Rickettsial diseases in India",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/DHR-ICMR Guidelines on Ricketesial Diseases.pdf",
+    "gold_page_id": "bda29700dbf5f097",
+    "specialty": "Ricketesial Diseases",
+    "doc_type": "Clinical guideline"
+  },
+  {
+    "question": "What are the recommended skin and oral decolonization protocols for a patient colonized with Candida auris?",
+    "key_points": [
+      "Sponge the patient's skin with 2% chlorhexidine gluconate.",
+      "Perform oral decolonization using 0.2% chlorhexidine mouthwash or 1% chlorhexidine dental gel in ventilated patients.",
+      "Use oral nystatin for oropharyngeal colonization.",
+      "Apply chlorhexidine-impregnated protective disks at central vascular catheter exit sites to reduce line-associated bloodstream infections."
+    ],
+    "gold_title": "2017-Candida Auris Advisory",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/candida_Auris.pdf",
+    "gold_page_id": "0a99e86aca4012a8",
+    "specialty": "Antimicrobial Resistance",
+    "doc_type": "Clinical guideline"
+  },
+  {
+    "question": "Can tuberculous meningitis be ruled out if a CSF Xpert MTB/RIF test is negative, and what should guide the decision to start treatment?",
+    "key_points": [
+      "A negative Xpert MTB/RIF result on a CSF specimen does not rule out tuberculous meningitis (TBM).",
+      "Xpert MTB/RIF should be used only as an adjunctive test for TBM.",
+      "The decision to initiate anti-tuberculosis treatment (ATT) must be based on clinical features and the CSF profile."
+    ],
+    "gold_title": "Index-TB Guidelines for Extra-pulmonary Tuberculosis",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Index-TB Guidelines - green colour 2594164.pdf",
+    "gold_page_id": "7a2789288b281b5c",
+    "specialty": "Index TB Guidelines",
+    "doc_type": "Clinical guideline"
+  },
+  {
+    "question": "What is the recommended pharmacological approach for managing painful diabetic peripheral neuropathy?",
+    "key_points": [
+      "Tight glycemic control is essential.",
+      "First-line medications include antiepileptics (gabapentin, pregabalin), tricyclic antidepressants (amitriptyline, imipramine), or SNRIs (venlafaxine, duloxetine).",
+      "Trial either the maximum dose of each drug or use a combination of two drugs to achieve relief.",
+      "In resistant painful neuropathies, second-line agents such as opioids (tramadol) are advised."
+    ],
+    "gold_title": "Guidelines for Management of Type 2 Diabetes",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_GuidelinesType2diabetes2018_0.pdf",
+    "gold_page_id": "fa333f6e864f459c",
+    "specialty": "Type 2 Diabetes",
+    "doc_type": "Clinical guideline"
+  },
+  {
+    "question": "What is the first-choice antibiotic regimen for treating carbapenem-resistant Enterobacterales producing metallo-β-lactamase (such as NDM)?",
+    "key_points": [
+      "First-choice regimen is the combination of ceftazidime-avibactam and aztreonam",
+      "Administered as a prolonged infusion over 3 hours"
+    ],
+    "gold_title": "2022- Guidance on Diagnosis & Management of Carbapenem Resistant Gram-negative Infections",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Diagnosis_and_management_of_CROs.pdf",
+    "gold_page_id": "637b66967c999432",
+    "specialty": "Antimicrobial Resistance",
+    "doc_type": "Clinical guideline"
+  },
+  {
+    "question": "At what age should screening for type 2 diabetes begin, and what is the preferred diagnostic test?",
+    "key_points": [
+      "All individuals aged 30 years and above should be screened (or earlier in those with additional risk factors).",
+      "The oral glucose tolerance test (OGTT) is the diagnostic test of choice.",
+      "Diagnosis must be confirmed by a repeat test on a different day, unless there is unequivocal hyperglycemia."
+    ],
+    "gold_title": "Guidelines for Management of Type 2 Diabetes",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_GuidelinesType2diabetes2018_0.pdf",
+    "gold_page_id": "0ae59e0d5d4444f1",
+    "specialty": "Type 2 Diabetes",
+    "doc_type": "Clinical guideline"
+  },
+  {
+    "question": "How is cure defined in bone and joint infections, and what management approach is required to achieve it?",
+    "key_points": [
+      "Cure is defined as a long-term, pain-free functional joint or limb with complete eradication of infection.",
+      "Achieving cure requires a combination of an appropriate surgical procedure (including debridement and removal of implants if possible) and long-term directed antimicrobials.",
+      "Achieving cure in the first attempt is critical because each episode of treatment failure leads to significant tissue damage and loss of functional integrity."
+    ],
+    "gold_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+    "gold_page_id": "6349b16957d1addd",
+    "specialty": "Antimicrobial Resistance",
+    "doc_type": "Clinical guideline"
+  },
+  {
+    "question": "What threshold of intraepithelial lymphocytes (IELs) is recommended in India to consider a diagnosis of celiac disease, and what other differential diagnoses can cause elevated IELs?",
+    "key_points": [
+      "In India, it is recommended to retain the threshold of 40 IELs per 100 epithelial cells when considering a diagnosis of celiac disease.",
+      "An increase in IELs (>30/100 epithelial cells) is not specific to celiac disease.",
+      "Elevated IELs can be seen in other conditions, particularly giardiasis, tropical sprue, and small intestinal bacterial overgrowth."
+    ],
+    "gold_title": "ICMR Guideline on Diagnosis and Management of Celiac Disease",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR - Diagnosis and Managmemnt.pdf",
+    "gold_page_id": "0d31584ec2e01646",
+    "specialty": "Celiac Disease",
+    "doc_type": "Clinical guideline"
+  },
+  {
+    "question": "What clinical criteria should prompt an investigation for suspected tuberculous meningitis in a patient?",
+    "key_points": [
+      "Clinical features of meningitis including fever, headache, neck rigidity, and vomiting",
+      "Presence or absence of altered sensorium and associated focal neurological deficits",
+      "Duration of symptoms for 5 days or more"
+    ],
+    "gold_title": "Index-TB Guidelines for Extra-pulmonary Tuberculosis",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Index-TB Guidelines - green colour 2594164.pdf",
+    "gold_page_id": "33b1dd372da66a43",
+    "specialty": "Index TB Guidelines",
+    "doc_type": "Clinical guideline"
+  },
+  {
+    "question": "What is the recommended approach for treating a patient with a moderate to severe CRAB infection?",
+    "key_points": [
+      "Combination therapy with at least two active agents is suggested",
+      "Include high dose sulbactam in the combination even if non-susceptible"
+    ],
+    "gold_title": "2022- Guidance on Diagnosis & Management of Carbapenem Resistant Gram-negative Infections",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Diagnosis_and_management_of_CROs.pdf",
+    "gold_page_id": "a53ef5acfc3c115c",
+    "specialty": "Antimicrobial Resistance",
+    "doc_type": "Clinical guideline"
+  },
+  {
+    "question": "What is the recommended treatment regimen for a pregnant patient diagnosed with scrub typhus?",
+    "key_points": [
+      "Azithromycin 500 mg in a single dose for 5 days",
+      "Azithromycin is the drug of choice in pregnant women",
+      "Doxycycline is contraindicated in pregnant women"
+    ],
+    "gold_title": "ICMR Guidelines on diagnosis and management of Rickettsial diseases in India",
+    "gold_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/DHR-ICMR Guidelines on Ricketesial Diseases.pdf",
+    "gold_page_id": "a7bd4b18f16bda93",
+    "specialty": "Ricketesial Diseases",
+    "doc_type": "Clinical guideline"
   }
 ]

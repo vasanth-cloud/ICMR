@@ -1,0 +1,151 @@
+{
+ "page_id": "f5116b59ff981971",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 60,
+ "conditions": [
+  {
+   "name": "Cellulitis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Cellulitis is an acute spreading infection that involves subcutaneous tissue; most commonly caused by Group A Streptococcus and Staphylococcus aureus.",
+   "symptoms": [
+    "Rapidly intensifying pain and redness",
+    "Fever",
+    "Lymphadenopathy"
+   ],
+   "clinical_signs": [
+    "Borders in cellulitis are not well demarcated"
+   ],
+   "risk_factors": [
+    "Trauma",
+    "Underlying skin lesions",
+    "Spread from adjacent infections such as osteomyelitis"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Furunculosis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Furunculosis is a deep infection of the hair follicle leading to abscess formation with an accumulation of pus and necrotic tissue.",
+   "symptoms": [
+    "Red, swollen, and tender nodules on hair-bearing parts of the body"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Carbuncle",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "It is a coalescence of several inflamed follicles into a single inflammatory mass with purulent drainage from multiple follicles.",
+   "symptoms": [],
+   "clinical_signs": [
+    "Purulent drainage from multiple follicles"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Erysipelas",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "It is characterized by abrupt onset of fiery red swelling of the face or extremities.",
+   "symptoms": [
+    "Intense pain",
+    "Rapid progression"
+   ],
+   "clinical_signs": [
+    "Fiery red swelling of the face or extremities",
+    "Well defined indurated margins, particularly along the naso-labial fold"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Necrotizing fasciitis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Necrotizing fasciitis is an infection of the deep soft tissues that result in progressive destruction of the muscle fascia and the overlying subcutaneous fat.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [
+    "Early and aggressive surgical debridement"
+   ],
+   "management_steps": [
+    "Early and aggressive surgical debridement and treatment with appropriate antibiotics are important to reduce mortality."
+   ],
+   "red_flags": [
+    "Notorious for rapid progression"
+   ],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,636 @@
+{
+ "page_id": "48487a7dcda3e8d4",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 114,
+ "conditions": [
+  {
+   "name": "Klebsiella infection",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [
+    "Carbapenem resistant"
+   ],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "colistin",
+     "dose": "9MU loading dose and 4.5MU",
+     "route": "IV",
+     "frequency": "q8h",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Carbapenem resistant Klebsiella spp",
+     "patient_group": "",
+     "notes": "Plus imipenem/cilastatin"
+    },
+    {
+     "drug": "imipenem",
+     "dose": "1g",
+     "route": "IV",
+     "frequency": "q6h",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Carbapenem resistant Klebsiella spp combined with colistin",
+     "patient_group": "",
+     "notes": "Plus colistin"
+    },
+    {
+     "drug": "cilastatin",
+     "dose": "1g",
+     "route": "IV",
+     "frequency": "q6h",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Carbapenem resistant Klebsiella spp combined with colistin",
+     "patient_group": "",
+     "notes": "Plus colistin"
+    },
+    {
+     "drug": "fosfomycin",
+     "dose": "8g",
+     "route": "IV",
+     "frequency": "q12h",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Carbapenem resistant Klebsiella spp",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Klebsiella infection",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [
+    "Carbapenem sensitive"
+   ],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "imipenem",
+     "dose": "500 mg",
+     "route": "IV",
+     "frequency": "q6h",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Carbapenem sensitive Klebsiella spp",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cilastatin",
+     "dose": "500 mg",
+     "route": "IV",
+     "frequency": "q6h",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Carbapenem sensitive Klebsiella spp",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "meropenem",
+     "dose": "1g",
+     "route": "IV",
+     "frequency": "q8h",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Carbapenem sensitive Klebsiella spp",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cefoperazone",
+     "dose": "3 g",
+     "route": "IV",
+     "frequency": "q12 h",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Carbapenem sensitive Klebsiella spp",
+     "patient_group": "",
+     "notes": "Sulbactam(2:1)"
+    },
+    {
+     "drug": "sulbactam",
+     "dose": "3 g",
+     "route": "IV",
+     "frequency": "q12 h",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Carbapenem sensitive Klebsiella spp",
+     "patient_group": "",
+     "notes": "Cefoperazone(2:1)"
+    },
+    {
+     "drug": "piperacillin",
+     "dose": "4.5g",
+     "route": "IV",
+     "frequency": "q6h",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Carbapenem sensitive Klebsiella spp",
+     "patient_group": "",
+     "notes": "Tazobactam combination"
+    },
+    {
+     "drug": "tazobactam",
+     "dose": "4.5g",
+     "route": "IV",
+     "frequency": "q6h",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Carbapenem sensitive Klebsiella spp",
+     "patient_group": "",
+     "notes": "Piperacillin combination"
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Klebsiella infection",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [
+    "Colistin resistant"
+   ],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "fosfomycin",
+     "dose": "8g",
+     "route": "IV",
+     "frequency": "q12h",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Colistin resistant Klebsiella spp",
+     "patient_group": "",
+     "notes": "Plus imipenem/cilastatin"
+    },
+    {
+     "drug": "imipenem",
+     "dose": "1g",
+     "route": "IV",
+     "frequency": "q6h",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Colistin resistant Klebsiella spp",
+     "patient_group": "",
+     "notes": "Plus fosfomycin"
+    },
+    {
+     "drug": "cilastatin",
+     "dose": "1g",
+     "route": "IV",
+     "frequency": "q6h",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Colistin resistant Klebsiella spp",
+     "patient_group": "",
+     "notes": "Plus fosfomycin"
+    },
+    {
+     "drug": "chloramphenicol",
+     "dose": "500mg",
+     "route": "IV",
+     "frequency": "q6h",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Colistin resistant Klebsiella spp",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "doxycycline",
+     "dose": "50mg",
+     "route": "IV",
+     "frequency": "q12h",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Colistin resistant Klebsiella spp",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Acinetobacter infection",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [
+    "Carbapenem resistant"
+   ],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "colistin",
+     "dose": "9MU loading dose and 4.5MU",
+     "route": "IV",
+     "frequency": "q8h",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Carbapenem resistant Acinetobacter spp",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cefoperazone",
+     "dose": "3 g",
+     "route": "IV",
+     "frequency": "q12h",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Carbapenem resistant Acinetobacter spp",
+     "patient_group": "",
+     "notes": "Sulbactam(2:1)"
+    },
+    {
+     "drug": "sulbactam",
+     "dose": "3 g",
+     "route": "IV",
+     "frequency": "q12h",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Carbapenem resistant Acinetobacter spp",
+     "patient_group": "",
+     "notes": "Cefoperazone(2:1) or with ampicillin"
+    },
+    {
+     "drug": "ampicillin",
+     "dose": "3g",
+     "route": "IV",
+     "frequency": "q6h",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Carbapenem resistant Acinetobacter spp",
+     "patient_group": "",
+     "notes": "With sulbactam"
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Acinetobacter infection",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [
+    "Carbapenem sensitive"
+   ],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "meropenem",
+     "dose": "1g",
+     "route": "IV",
+     "frequency": "q8h",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Carbapenem sensitive Acinetobacter spp",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "piperacillin",
+     "dose": "4.5g",
+     "route": "IV",
+     "frequency": "q6h",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Carbapenem sensitive Acinetobacter spp",
+     "patient_group": "",
+     "notes": "Tazobactam combination"
+    },
+    {
+     "drug": "tazobactam",
+     "dose": "4.5g",
+     "route": "IV",
+     "frequency": "q6h",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Carbapenem sensitive Acinetobacter spp",
+     "patient_group": "",
+     "notes": "Piperacillin combination"
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Pseudomonas infection",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [
+    "Carbapenem resistant"
+   ],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "colistin",
+     "dose": "9MU loading dose and 4.5MU",
+     "route": "IV",
+     "frequency": "q8h",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Carbapenem resistant Pseudomonas spp",
+     "patient_group": "",
+     "notes": "Plus piperacillin-tazobactam"
+    },
+    {
+     "drug": "piperacillin",
+     "dose": "4.5g",
+     "route": "IV",
+     "frequency": "q6h",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Carbapenem resistant Pseudomonas spp",
+     "patient_group": "",
+     "notes": "Plus colistin"
+    },
+    {
+     "drug": "tazobactam",
+     "dose": "4.5g",
+     "route": "IV",
+     "frequency": "q6h",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Carbapenem resistant Pseudomonas spp",
+     "patient_group": "",
+     "notes": "Plus colistin"
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Pseudomonas infection",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [
+    "Carbapenem sensitive"
+   ],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "meropenem",
+     "dose": "1g",
+     "route": "IV",
+     "frequency": "q8h",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Carbapenem sensitive Pseudomonas spp",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "piperacillin",
+     "dose": "4.5g",
+     "route": "IV",
+     "frequency": "first-line",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Carbapenem sensitive Pseudomonas spp",
+     "patient_group": "",
+     "notes": "Tazobactam combination"
+    },
+    {
+     "drug": "tazobactam",
+     "dose": "4.5g",
+     "route": "IV",
+     "frequency": "first-line",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Carbapenem sensitive Pseudomonas spp",
+     "patient_group": "",
+     "notes": "Piperacillin combination"
+    },
+    {
+     "drug": "ceftazidime",
+     "dose": "2 g",
+     "route": "IV",
+     "frequency": "q8h",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Carbapenem sensitive Pseudomonas spp",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cefepime",
+     "dose": "2 g",
+     "route": "IV",
+     "frequency": "q8h",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Carbapenem sensitive Pseudomonas spp",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Enterobacter/Citrobacter/Proteus/Serratia infection",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "imipenem",
+     "dose": "500 mg",
+     "route": "IV",
+     "frequency": "q6h",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Enterobacter, Citrobacter, Proteus, or Serratia infection",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cilastatin",
+     "dose": "500 mg",
+     "route": "IV",
+     "frequency": "q6h",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Enterobacter, Citrobacter, Proteus, or Serratia infection",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "meropenem",
+     "dose": "1g",
+     "route": "IV",
+     "frequency": "q8h",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Enterobacter, Citrobacter, Proteus, or Serratia infection",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Burkholderia cepacia complex infection",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "meropenem",
+     "dose": "1g",
+     "route": "IV",
+     "frequency": "q8h",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Burkholderia cepacia complex infection",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ceftazidime",
+     "dose": "2 g",
+     "route": "IV",
+     "frequency": "q8h or",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Burkholderia cepacia complex infection",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

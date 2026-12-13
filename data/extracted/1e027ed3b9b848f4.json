@@ -1,0 +1,102 @@
+{
+ "page_id": "1e027ed3b9b848f4",
+ "doc_title": "Index-TB Guidelines for Extra-pulmonary Tuberculosis",
+ "specialty": "Index TB Guidelines",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Index-TB Guidelines - green colour 2594164.pdf",
+ "page_no": 69,
+ "conditions": [
+  {
+   "name": "Tuberculous meningitis",
+   "icd10": "",
+   "synonyms": [
+    "TBM"
+   ],
+   "patient_groups": [],
+   "definition": "Extra-pulmonary tuberculosis affecting the meninges.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [
+    "Bacterial meningitis",
+    "Cryptococcal meningitis"
+   ],
+   "diagnostic_criteria": [
+    "Xpert may be used as an adjunctive test for TBM",
+    "A negative Xpert result does not rule out TBM",
+    "The decision to give ATT should be based on clinical features and CSF profile",
+    "Interferon-gamma release assays such as ELISPOT and Quantiferon Gold are not indicated in the diagnosis of TBM",
+    "Adenosine deaminase (ADA) is not useful in the diagnosis of TBM"
+   ],
+   "severity_classification": [
+    "British Medical Research Council (MRC) staging is a widely recognized system for classifying disease severity in TBM"
+   ],
+   "investigations": [
+    {
+     "name": "Cell count and differentiation",
+     "purpose": "Results available in hours to days"
+    },
+    {
+     "name": "Protein",
+     "purpose": "Results available in hours to days"
+    },
+    {
+     "name": "CSF:serum glucose ratio",
+     "purpose": "Results available in hours to days; serum samples need to be taken alongside the CSF"
+    },
+    {
+     "name": "Gram stain",
+     "purpose": "Bacterial meningitis (e.g. N. meningitidis, S. pneumonia); results available in hours to days"
+    },
+    {
+     "name": "AFB stain",
+     "purpose": "TB; results available in hours to days"
+    },
+    {
+     "name": "India ink and cryptococcal antigen testing",
+     "purpose": "Cryptococcal meningitis; results available in hours to days"
+    },
+    {
+     "name": "Xpert MTB/RIF",
+     "purpose": "Adjunctive test in the diagnosis of TBM; results available in hours to days; optimal volume is 1 mL of CSF if safe to obtain"
+    },
+    {
+     "name": "Other PCR-based tests for Mtb",
+     "purpose": "Diagnostic accuracy is highly variable; results available in hours to days"
+    },
+    {
+     "name": "PCR-based tests for viral pathogens",
+     "purpose": "As appropriate; results available in hours to days"
+    },
+    {
+     "name": "Bacterial culture, speciation and drug susceptibility testing",
+     "purpose": "Results available in days"
+    },
+    {
+     "name": "Cytological examination",
+     "purpose": "Malignant cells; results available in days"
+    },
+    {
+     "name": "Fungal culture, speciation and drug susceptibility testing",
+     "purpose": "Results available in days to weeks"
+    },
+    {
+     "name": "Mycobacterial culture, speciation and drug susceptibility testing",
+     "purpose": "Results available in days to weeks"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Do not use Interferon-gamma release assays such as ELISPOT and Quantiferon Gold in the diagnosis of TBM",
+    "Do not use Adenosine deaminase (ADA) in the diagnosis of TBM"
+   ]
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

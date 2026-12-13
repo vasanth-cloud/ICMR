@@ -1,0 +1,71 @@
+{
+ "page_id": "4e3af202a4c01c6b",
+ "doc_title": "Guidelines for Management of Type 2 Diabetes",
+ "specialty": "Type 2 Diabetes",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_GuidelinesType2diabetes2018_0.pdf",
+ "page_no": 18,
+ "conditions": [
+  {
+   "name": "Type 2 Diabetes",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "A chronic metabolic condition diagnosed based on specific plasma glucose or glycated haemoglobin thresholds, often presenting with osmotic symptoms and other clinical signs.",
+   "symptoms": [
+    "Osmotic symptoms including polyuria and polydipsia",
+    "Weight loss in spite of polyphagia",
+    "Tiredness",
+    "Weakness",
+    "Generalised pruritus",
+    "Recurrent urogenital infections",
+    "Delayed healing of wounds",
+    "More than half of all patients with diabetes will have no symptoms at all"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Symptoms of diabetes plus casual or random plasma glucose >= 200 mg/dl",
+    "Fasting plasma glucose >= 126 mg/dl",
+    "2 hour post 75 g glucose >= 200 mg/dl as part of OGTT",
+    "Glycated Haemoglobin >= 6.5%",
+    "Diabetes diagnosed using any of these criteria should be confirmed with another test subsequently"
+   ],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Prediabetes",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "A situation where the blood glucose levels are higher than normal, but not high enough to warrant a diagnosis of diabetes, consisting of impaired fasting glucose (IFG) and impaired glucose tolerance (IGT).",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

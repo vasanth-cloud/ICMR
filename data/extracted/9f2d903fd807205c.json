@@ -1,0 +1,66 @@
+{
+ "page_id": "9f2d903fd807205c",
+ "doc_title": "Index-TB Guidelines for Extra-pulmonary Tuberculosis",
+ "specialty": "Index TB Guidelines",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Index-TB Guidelines - green colour 2594164.pdf",
+ "page_no": 36,
+ "conditions": [
+  {
+   "name": "Extra-pulmonary tuberculosis",
+   "icd10": "",
+   "synonyms": [
+    "EPTB"
+   ],
+   "patient_groups": [],
+   "definition": "Extra-pulmonary tuberculosis guidelines providing working case and outcome definitions for India.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Presumptive case: A patient with symptoms and signs of EPTB who needs to be investigated.",
+    "Bacteriologically confirmed case: A patient who has a microbiological diagnosis of EPTB, based on positive microscopy, culture or a validated PCR-based test.",
+    "Clinically diagnosed case: A patient with negative microbiological tests for TB, but with strong clinical suspicion and other evidence of EPTB.",
+    "Non-EPTB case: A patient who has been investigated for EPTB and has been diagnosed with a different condition, with no microbiological evidence of EPTB found.",
+    "Presumptive relapse: A patient who was declared successfully treated at the end of ATT and now presents again with symptoms and signs of any form of TB.",
+    "Bacteriologically confirmed relapse: A patient with presumptive relapse who has microbiological evidence of persisting Mycobacterium tuberculosis infection on subsequent diagnostic sampling.",
+    "Clinically diagnosed relapse: A patient with presumptive relapse who does not have microbiological evidence of persisting Mtb infection on repeat diagnostic sampling, and has no evidence of another disease process."
+   ],
+   "severity_classification": [
+    "Successfully treated: A TB patient who has clinical and radiological evidence of resolution of active TB at the end of ATT."
+   ],
+   "investigations": [
+    {
+     "name": "microscopy",
+     "purpose": "Microbiological diagnosis of EPTB"
+    },
+    {
+     "name": "culture",
+     "purpose": "Microbiological diagnosis of EPTB"
+    },
+    {
+     "name": "validated PCR-based test",
+     "purpose": "Microbiological diagnosis of EPTB"
+    },
+    {
+     "name": "pleural fluid adenosine deaminase activity",
+     "purpose": "Ancillary diagnostic test in pleural TB"
+    },
+    {
+     "name": "CSF biochemistry and differential cell count",
+     "purpose": "Ancillary diagnostic test in TB meningitis"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

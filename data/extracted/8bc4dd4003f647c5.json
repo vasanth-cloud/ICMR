@@ -1,0 +1,61 @@
+{
+ "page_id": "8bc4dd4003f647c5",
+ "doc_title": "Index-TB Guidelines for Extra-pulmonary Tuberculosis",
+ "specialty": "Index TB Guidelines",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Index-TB Guidelines - green colour 2594164.pdf",
+ "page_no": 44,
+ "conditions": [
+  {
+   "name": "Tuberculous meningitis",
+   "icd10": "",
+   "synonyms": [
+    "TBM"
+   ],
+   "patient_groups": [
+    "HIV-negative people",
+    "adults",
+    "children"
+   ],
+   "definition": "Tuberculous meningitis (TBM) is a life-threatening condition affecting adults and children, which can leave survivors with a range of neurological disabilities.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "corticosteroid",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "at least 4 weeks, with tapering as appropriate",
+     "line_of_therapy": "first-line",
+     "indication": "Tuberculous meningitis in HIV-negative people",
+     "patient_group": "HIV-negative people",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [
+    "Administer steroids for TBM in HIV-negative people for at least 4 weeks, with tapering as appropriate."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [
+    "persistent or progressive raised intracranial pressure with or without hydrocephalus",
+    "arachnoiditis",
+    "involvement of optic nerves or optic chiasma leading to visual deficit",
+    "cranial neuropathies",
+    "vasculitis of the cerebral blood vessels leading to stroke",
+    "death",
+    "disabling neurological deficit"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

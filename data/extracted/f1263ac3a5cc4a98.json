@@ -1,0 +1,86 @@
+{
+ "page_id": "f1263ac3a5cc4a98",
+ "doc_title": "ICMR Guideline on Diagnosis and Management of Celiac Disease",
+ "specialty": "Celiac Disease",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR - Diagnosis and Managmemnt.pdf",
+ "page_no": 18,
+ "conditions": [
+  {
+   "name": "Celiac disease",
+   "icd10": "",
+   "synonyms": [
+    "CeD",
+    "classical disease",
+    "atypical CeD",
+    "potential CeD",
+    "latent CeD",
+    "celiac autoimmunity"
+   ],
+   "patient_groups": [],
+   "definition": "The clinical spectrum of celiac disease varies from asymptomatic disease with celiac autoimmunity and normal mucosa to severe manifestations with abnormal small intestinal mucosal histology.",
+   "symptoms": [
+    "chronic diarrhea",
+    "weight loss",
+    "failure to grow",
+    "abdominal distension",
+    "vomiting",
+    "recurrent abdominal pain",
+    "chronic fatigue",
+    "muscle weakness",
+    "bone pains",
+    "proximal muscle weakness",
+    "non-specific gastrointestinal symptoms"
+   ],
+   "clinical_signs": [
+    "pedal edema",
+    "anemia",
+    "recurrent oral ulcers",
+    "vitamin and other micronutrient deficiencies",
+    "osteoporosis",
+    "increase in transaminases",
+    "infertility",
+    "short stature",
+    "failure to thrive",
+    "osteopenia",
+    "fractures",
+    "intractable epilepsy",
+    "cerebellar ataxia",
+    "peripheral neuropathy",
+    "dementia",
+    "myoclonus",
+    "myelopathy",
+    "late menarche",
+    "unexplained infertility",
+    "unexplained abortions",
+    "dental enamel defects"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Presence of antibodies to transglutaminase 2 (TG2) detectable serologically as a positive IgA anti-tTG antibody test",
+    "Abnormal small intestinal mucosal histology characteristic of CeD"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "IgA anti-tTG antibody test",
+     "purpose": "To detect celiac autoimmunity"
+    },
+    {
+     "name": "small intestinal mucosal histology",
+     "purpose": "To assess for mucosal abnormalities characteristic of celiac disease"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

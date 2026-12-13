@@ -1,0 +1,64 @@
+{
+ "page_id": "660738b0e73e1ce1",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 110,
+ "conditions": [
+  {
+   "name": "Central line-associated bloodstream infection",
+   "icd10": "",
+   "synonyms": [
+    "CLABSI",
+    "CRBSI"
+   ],
+   "patient_groups": [],
+   "definition": "Bloodstream infection in a patient with a central venous catheter.",
+   "symptoms": [
+    "Fever in a patient with a central venous catheter with no other apparent source",
+    "Clinical signs of sepsis that start abruptly after catheter infusion"
+   ],
+   "clinical_signs": [
+    "Erythema, induration or tenderness within 2 cm of the catheter exit site",
+    "Catheter dysfunction (intraluminal clot)",
+    "Fever (>38°C)",
+    "Hypotension"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Patient has a recognized pathogen cultured from one or more blood cultures AND organism cultured from blood is not related to an infection at another site",
+    "Patient has at least one of the following signs or symptoms: fever (>38°C) or hypotension AND organism cultured from blood is not related to an infection at another site AND common skin contaminant is cultured from two or more blood cultures drawn on separate occasions",
+    "Growth of >15 colony-forming units (CFU) from a 5-cm segment tip by semiquantitative (roll-plate) culture",
+    "Growth of > 10^2 cfu by quantitative (sonication) broth culture of the same pathogen as in peripheral blood culture"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Blood culture",
+     "purpose": "Obtained prior to initiation of antibiotic therapy to confirm BSI"
+    },
+    {
+     "name": "Catheter tip culture",
+     "purpose": "To demonstrate that the infection is related to the catheter"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "Blood culture should be obtained prior to initiation of antibiotic therapy.",
+    "Paired blood samples, drawn from the catheter and a peripheral vein, should be sent for culture, and the bottles should be appropriately marked to reflect the site from which the samples were obtained.",
+    "If a blood sample cannot be drawn from a peripheral vein, it is recommended that 2 blood samples should be drawn through different catheter lumens.",
+    "Empiric antibiotic therapy must be started in sick patients (hypotension, organ dysfunction) in suspected CLABSI before culture and susceptibility reports are available.",
+    "Treatment should be appropriately modified after the culture and susceptibility report."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

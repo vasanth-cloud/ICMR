@@ -1,0 +1,120 @@
+{
+ "page_id": "a8d174a5d0759c57",
+ "doc_title": "Guidelines for Management of Type 2 Diabetes",
+ "specialty": "Type 2 Diabetes",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_GuidelinesType2diabetes2018_0.pdf",
+ "page_no": 24,
+ "conditions": [
+  {
+   "name": "Type 2 Diabetes",
+   "icd10": "E11",
+   "synonyms": [],
+   "patient_groups": [
+    "pregnancy",
+    "acute illness",
+    "patients with complications"
+   ],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Basic clinical exam including detailed foot exam with palpation of dorsalis pedis and posterior tibial pulses, monofilament and vibration perception testing (VPT)",
+     "purpose": "Annual Check-Up"
+    },
+    {
+     "name": "Retinal check-up (fundus examination for retinopathy)",
+     "purpose": "Annual Check-Up"
+    },
+    {
+     "name": "Blood urea / serum creatinine",
+     "purpose": "Annual Check-Up"
+    },
+    {
+     "name": "Urine - protein/albumin, micro-albuminuria if available or at least Urinary Albumin by dipstick",
+     "purpose": "Annual Check-Up"
+    },
+    {
+     "name": "ECG",
+     "purpose": "Annual Check-Up"
+    },
+    {
+     "name": "Lipids",
+     "purpose": "Annual Check-Up"
+    },
+    {
+     "name": "Hemogram",
+     "purpose": "Annual Check-Up"
+    },
+    {
+     "name": "Urine routine",
+     "purpose": "Annual Check-Up"
+    },
+    {
+     "name": "X Ray chest",
+     "purpose": "Carried out when indicated"
+    },
+    {
+     "name": "Uric acid",
+     "purpose": "Carried out when indicated"
+    },
+    {
+     "name": "TSH",
+     "purpose": "Carried out when indicated"
+    },
+    {
+     "name": "SGOT",
+     "purpose": "Carried out when indicated"
+    },
+    {
+     "name": "SGPT",
+     "purpose": "Carried out when indicated"
+    },
+    {
+     "name": "Vitamin B12",
+     "purpose": "Carried out when indicated"
+    },
+    {
+     "name": "Electrolytes",
+     "purpose": "Carried out when indicated"
+    },
+    {
+     "name": "Ultrasound abdomen",
+     "purpose": "Carried out when indicated"
+    },
+    {
+     "name": "Continuous Glucose Monitoring (CGM)",
+     "purpose": "Advanced monitoring for 5-7 days in case of recurrent hypoglycaemia, severe fluctuations in blood glucose, disparity in measured glucose values and HbA1c, severe anaemia, haemoglobinopathy, hypoglycaemia unawareness etc."
+    },
+    {
+     "name": "iSCGM (intermittently scanned CGM)",
+     "purpose": "Advanced monitoring for 14 days in case of recurrent hypoglycaemia, severe fluctuations in blood glucose, disparity in measured glucose values and HbA1c, severe anaemia, haemoglobinopathy, hypoglycaemia unawareness etc."
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [
+    "Diet and exercise to be reinforced",
+    "Psychological support whenever necessary"
+   ],
+   "management_steps": [
+    "Perform annual check-up including basic clinical exam, foot exam, retinal check-up, blood urea/serum creatinine, urine protein/albumin, ECG, lipids, hemogram, and urine routine.",
+    "Reinforce diet and exercise during the annual check-up.",
+    "Provide psychological support whenever necessary.",
+    "Carry out additional tests such as X-ray chest, uric acid, TSH, SGOT, SGPT, vitamin B12, electrolytes, and ultrasound abdomen when indicated.",
+    "Use Continuous Glucose Monitoring (CGM) for 5-7 days or iSCGM for 14 days for advanced monitoring when required.",
+    "Individualise the frequency of SMBG, ensuring greater frequency in pregnancy and whenever tight control is indicated."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

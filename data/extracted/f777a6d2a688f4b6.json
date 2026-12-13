@@ -1,0 +1,63 @@
+{
+ "page_id": "f777a6d2a688f4b6",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 131,
+ "conditions": [
+  {
+   "name": "Infections in Hematopoietic Stem Cell Transplantation",
+   "icd10": "",
+   "synonyms": [
+    "Infections in HSCT"
+   ],
+   "patient_groups": [
+    "Patients with haematological malignancies (leukaemia, lymphoma)",
+    "Patients with myelodysplastic syndrome (MDS)",
+    "Patients with thalassemia",
+    "Patients with certain congenital immuno-deficiency disorders"
+   ],
+   "definition": "Infections occurring at different stages of hematopoietic stem cell transplantation requiring a multidisciplinary approach for prevention and management.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Pre-transplant conditioning phase",
+    "Post-transplant pre-engraftment phase",
+    "Post-transplant post-engraftment phase",
+    "Early post-transplant phase (within 100 days)",
+    "Late post-transplant phase (after 100 days)",
+    "Host immunity",
+    "Prophylaxis provided",
+    "Clinical, microbiological, and immunological factors"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [
+    "Morbidity",
+    "Mortality",
+    "Prolonged hospital stay",
+    "Intensive care unit admissions",
+    "Increased healthcare cost and resource utilization"
+   ],
+   "follow_up": [],
+   "prevention": [
+    "Multidisciplinary approach including BMT physicians and skilled nursing",
+    "High-quality housekeeping",
+    "Adequate Heating Ventilation Air Conditioning (HVAC) system",
+    "Good water quality",
+    "Quality assured Central Sterile Supply Department (CSSD) products",
+    "Timely and appropriately investigation",
+    "Necessary antimicrobial treatment and prophylaxis"
+   ],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

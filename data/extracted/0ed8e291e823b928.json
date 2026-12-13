@@ -1,0 +1,37 @@
+{
+ "page_id": "0ed8e291e823b928",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 109,
+ "conditions": [
+  {
+   "name": "Central Line-associated Blood Stream Infection",
+   "icd10": "",
+   "synonyms": [
+    "CLABSI",
+    "Catheter-related bloodstream infection",
+    "CRBSI"
+   ],
+   "patient_groups": [],
+   "definition": "Central Line-Associated Bloodstream Infections (CLABSI) is defined as a laboratory-confirmed BSI where an eligible BSI organism is identified, and an eligible central line is present on the day/ day before the event.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

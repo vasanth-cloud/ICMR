@@ -1,0 +1,196 @@
+{
+ "page_id": "726c00f3a5fb7400",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 41,
+ "conditions": [
+  {
+   "name": "Influenza",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "oseltamivir",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "influenza when started within 48 hours of onset",
+     "patient_group": "",
+     "notes": "reduces duration of symptoms by 1 day, viral shedding/infectiousness and may reduce the risk of development of complications"
+    },
+    {
+     "drug": "oseltamivir",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "influenza like illness during an ongoing outbreak",
+     "patient_group": "high risk of complications such as pregnant women, those with co-morbidities and the immunocompromised",
+     "notes": "Empiric therapy may be considered"
+    }
+   ],
+   "non_drug_management": [
+    "oral and nasal decongestants and anti-tussives such as dextromethorphan/ codeine may be used in selected cases"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Viral URTI",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Upper respiratory tract infection of viral etiology",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "Antimicrobial therapy is not indicated for viral URTI.",
+    "The patients should be warned about symptoms which indicate complications like breathing difficulty, persistent fever beyond 4-5 days or ear pain."
+   ],
+   "red_flags": [
+    "breathing difficulty",
+    "persistent fever beyond 4-5 days",
+    "ear pain"
+   ],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Bacterial Pharyngitis",
+   "icd10": "",
+   "synonyms": [
+    "Group A beta haemolytic streptococcal pharyngitis (GABHS)"
+   ],
+   "patient_groups": [
+    "children between 5 and 15 years of age"
+   ],
+   "definition": "Group A beta haemolytic streptococcal pharyngitis usually affects children between 5 and 15 years of age and is characterized by sudden onset of fever, sore throat with pain during swallowing.",
+   "symptoms": [
+    "sudden onset of fever",
+    "sore throat with pain during swallowing"
+   ],
+   "clinical_signs": [
+    "tonsillo-pharyngeal erythema and exudates",
+    "palatal petechiae",
+    "tender anterior cervical adenopathy",
+    "scarlatiniform rash"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "centor score (3 of 4 criteria) can be used to predict a bacterial etiology: exudative pharyngitis, tender cervical lymphadenopathy, fever, absence of cough"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "rapid antigen test",
+     "purpose": "Confirmation of diagnosis is desirable but not always possible"
+    },
+    {
+     "name": "throat swab culture",
+     "purpose": "Confirmation of diagnosis is desirable but not always possible"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "penicillin V",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "10 days",
+     "line_of_therapy": "",
+     "indication": "Bacterial Pharyngitis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "amoxicillin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "10 days",
+     "line_of_therapy": "",
+     "indication": "Bacterial Pharyngitis",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Bacterial sinusitis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Persistence and non-improvement of symptoms and signs of acute rhinosinusitis beyond 10 days.",
+    "Worsening of symptoms or signs including new onset fever, headache or increase in nasal discharge following a typical viral URI that lasted 5-6 days and was initially improving (double sickening).",
+    "Acute onset of high fever with facial pain or purulent nasal discharge for at least 3-4 days."
+   ],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "amoxicillin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "mild disease",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

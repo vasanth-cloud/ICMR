@@ -1,0 +1,111 @@
+{
+ "page_id": "566a142042c0f1f9",
+ "doc_title": "Guidelines for Management of Type 2 Diabetes",
+ "specialty": "Type 2 Diabetes",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_GuidelinesType2diabetes2018_0.pdf",
+ "page_no": 35,
+ "conditions": [
+  {
+   "name": "Type 2 Diabetes",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "sitagliptin",
+     "dose": "25-100 mg",
+     "route": "",
+     "frequency": "1",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "Duration of action: 24 hrs. Predominant mode of excretion: Urine (87%), Faeces (13%)."
+    },
+    {
+     "drug": "vildagliptin",
+     "dose": "25-50 mg",
+     "route": "",
+     "frequency": "1 - 2",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "Duration of action: 3-12 hrs. Predominant mode of excretion: Urine (85%), Faeces (15%)."
+    },
+    {
+     "drug": "saxagliptin",
+     "dose": "2.5 - 5 mg",
+     "route": "",
+     "frequency": "1",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "Duration of action: 2.5* hrs (*Active metabolite acts for up to 24 hours). Predominant mode of excretion: Renal (24 - 75%) and remaining hepatic excretion."
+    },
+    {
+     "drug": "linagliptin",
+     "dose": "5 mg",
+     "route": "",
+     "frequency": "1",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "Duration of action: 24 hrs. Predominant mode of excretion: Entero-hepatic excretion."
+    },
+    {
+     "drug": "teneligliptin",
+     "dose": "20 - 40 mg",
+     "route": "",
+     "frequency": "1",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "Duration of action: 24 hrs. Predominant mode of excretion: Faeces (46.5%), Renal (45%)."
+    },
+    {
+     "drug": "gemigliptin",
+     "dose": "50 mg",
+     "route": "",
+     "frequency": "1",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "Duration of action: 18 - 24 hrs. Predominant mode of excretion: Urine (63.4%) Faeces (27.1%)."
+    },
+    {
+     "drug": "pioglitazone",
+     "dose": "7.5 - 30 mg",
+     "route": "",
+     "frequency": "1",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "Duration of action: 16 - 24 hrs. Predominant mode of excretion: Urine (15 - 30%), remaining in faeces."
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

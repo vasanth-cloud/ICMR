@@ -1,0 +1,74 @@
+{
+ "page_id": "5a72410af7e5f7a4",
+ "doc_title": "Index-TB Guidelines for Extra-pulmonary Tuberculosis",
+ "specialty": "Index TB Guidelines",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Index-TB Guidelines - green colour 2594164.pdf",
+ "page_no": 33,
+ "conditions": [
+  {
+   "name": "Extra-pulmonary tuberculosis",
+   "icd10": "",
+   "synonyms": [
+    "EPTB"
+   ],
+   "patient_groups": [
+    "Every EPTB patient in India",
+    "Patients suspected of having EPTB"
+   ],
+   "definition": "A form of tuberculosis requiring standard principles of care including patient-centred management, early diagnosis, tissue-based diagnosis, addressing drug resistance, avoiding unnecessary invasive and costly tests, and access to HIV testing.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [
+    "HIV"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Microbiological testing",
+     "purpose": "For all patients suspected of having EPTB where facilities exist, unless diagnostic sampling risks undue harm"
+    },
+    {
+     "name": "Histological testing",
+     "purpose": "For all patients suspected of having EPTB where facilities exist, unless diagnostic sampling risks undue harm"
+    },
+    {
+     "name": "Drug susceptibility testing",
+     "purpose": "Available for all patients at risk of drug-resistant tuberculosis"
+    },
+    {
+     "name": "HIV testing",
+     "purpose": "Integrated counselling and testing made available to all patients suspected of having EPTB"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "Adopt a patient-centred approach to promote well-being, adherence to treatment, and to relieve suffering.",
+    "Inform patients fully about their care at every stage and allow them to make decisions about their treatment while being treated with dignity and respect.",
+    "Carry out prompt clinical evaluation and appropriate early diagnostic investigation.",
+    "Take appropriate samples for microbiological and histological testing where facilities exist, unless diagnostic sampling is deemed to risk undue harm.",
+    "Risk-assess all patients with a diagnosis of EPTB for drug resistance prior to starting treatment.",
+    "Consider the impact of diagnostic tests on patient management before referring patients for costly or invasive tests, or repeating these tests.",
+    "Provide integrated counselling and HIV testing to all patients suspected of having EPTB."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Do adopt a patient-centred approach to managing EPTB.",
+    "Do ensure patients are fully informed about their care and treated with dignity and respect.",
+    "Do carry out prompt clinical evaluation and appropriate early diagnostic investigations.",
+    "Do take appropriate samples for microbiological and histological testing where facilities exist, unless there is a risk of undue harm.",
+    "Do risk-assess all patients with a diagnosis of EPTB for drug resistance prior to starting treatment.",
+    "Do make drug susceptibility testing available for all patients at risk of drug-resistant tuberculosis.",
+    "Do consider the impact of diagnostic tests before referring patients for costly or invasive tests, or repeating them.",
+    "Do make integrated counselling and testing available to all patients suspected of having EPTB."
+   ]
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

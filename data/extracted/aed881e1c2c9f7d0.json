@@ -1,0 +1,56 @@
+{
+ "page_id": "aed881e1c2c9f7d0",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 66,
+ "conditions": [
+  {
+   "name": "Osteomyelitis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Osteomyelitis is an infection of the bone characterized by sequestra formation.",
+   "symptoms": [],
+   "clinical_signs": [
+    "Sequestra formation",
+    "Sinus tract"
+   ],
+   "risk_factors": [
+    "Trauma",
+    "Soft tissue infection",
+    "Decubitus ulcer",
+    "Diabetes mellitus"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [
+    "Acute osteomyelitis: duration of days-weeks and absence of sequestra",
+    "Chronic osteomyelitis: duration of months-years and presence of sequestra and/or sinus tract",
+    "Contiguous mechanism of infection e.g. Trauma, soft tissue infection, decubitus ulcer",
+    "Hematogenous mechanism of infection, most often affects long bones and vertebral bones",
+    "Vascular insufficiency mechanism of infection e.g. Diabetes mellitus",
+    "Cierny-Mader staging system anatomic type 1: Medullary",
+    "Cierny-Mader staging system anatomic type 2: Superficial",
+    "Cierny-Mader staging system anatomic type 3: Localized",
+    "Cierny-Mader staging system anatomic type 4: Diffused",
+    "Cierny-Mader staging system physiologic type A: Normal host",
+    "Cierny-Mader staging system physiologic type Bs: Systemic compromise",
+    "Cierny-Mader staging system physiologic type Bl: Local compromise",
+    "Cierny-Mader staging system physiologic type Bis: Systemic compromise and local compromise",
+    "Cierny-Mader staging system physiologic type C: Treatment worse than the disease"
+   ],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

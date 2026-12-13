@@ -1,0 +1,213 @@
+{
+ "page_id": "569de4afc0adfb8c",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 43,
+ "conditions": [
+  {
+   "name": "Acute otitis media",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "amoxicillin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Acute otitis media",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "co-amoxiclav",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Acute otitis media",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cefpodoxime",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Acute otitis media",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cefuroxime",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Acute otitis media",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cefdinir",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Acute otitis media",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ceftriaxone",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Acute otitis media",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "azithromycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Acute otitis media",
+     "patient_group": "",
+     "notes": "Anaphylactic"
+    },
+    {
+     "drug": "clarithromycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Acute otitis media",
+     "patient_group": "",
+     "notes": "Anaphylactic"
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Acute bronchitis",
+   "icd10": "",
+   "synonyms": [
+    "Acute tracheobronchitis"
+   ],
+   "patient_groups": [],
+   "definition": "Acute tracheobronchitis is characterized by cough and phlegm production.",
+   "symptoms": [
+    "Cough",
+    "Phlegm production"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "Antibiotics are not indicated even if sputum is purulent.",
+    "Treatment is symptomatic.",
+    "If cough lasts more than 14 days, suspect pertussis and TB.",
+    "Use macrolides for pertussis and work up for AFB."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [
+    "Pertussis",
+    "TB"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Antibiotics are not indicated even if sputum is purulent"
+   ]
+  },
+  {
+   "name": "Community acquired pneumonia",
+   "icd10": "",
+   "synonyms": [
+    "CAP"
+   ],
+   "patient_groups": [
+    "Adults",
+    "Children",
+    "Newborns",
+    "Elderly"
+   ],
+   "definition": "Community acquired pneumonia (CAP) is one of the most common causes of morbidity and mortality in both adults and children.",
+   "symptoms": [
+    "Cough with or without expectoration",
+    "Shortness of breath",
+    "Pleuritic chest pain",
+    "Temperature >37.7°C",
+    "Chills and rigors",
+    "Severe malaise"
+   ],
+   "clinical_signs": [
+    "New focal chest signs on examination (bronchial breath sounds and/or crackles)"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Symptoms of an acute lower respiratory tract illness for less than 1 week",
+    "At least one systemic feature (temperature >37.7°C, chills, and rigors, and/or severe malaise)",
+    "New focal chest signs on examination (bronchial breath sounds and/or crackles) with no other explanation for the illness",
+    "When a chest X-Ray is available, CAP is defined as the above with new shadows on the X-Ray with no other defined cause"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Chest X-Ray",
+     "purpose": "To identify new shadows for CAP definition"
+    },
+    {
+     "name": "AFB work up",
+     "purpose": "To consider Mycobacterium tuberculosis in individuals with a slightly protracted illness"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

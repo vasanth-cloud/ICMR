@@ -1,0 +1,80 @@
+{
+ "page_id": "0fdeb206d65ae870",
+ "doc_title": "Guidelines for Management of Type 2 Diabetes",
+ "specialty": "Type 2 Diabetes",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_GuidelinesType2diabetes2018_0.pdf",
+ "page_no": 55,
+ "conditions": [
+  {
+   "name": "Type 2 Diabetes",
+   "icd10": "E11",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "insulin",
+     "dose": "0.2 units/kg/day",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Starting dose for initiating insulin",
+     "patient_group": "",
+     "notes": "Start with small doses and modify as needed every three days; individualized depending upon the blood glucose profile and clinical setting"
+    },
+    {
+     "drug": "NPH insulin",
+     "dose": "",
+     "route": "injection",
+     "frequency": "taken before breakfast and dinner",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Multiple insulin injections when a single injection plus oral agents no longer maintains good glucose control",
+     "patient_group": "",
+     "notes": "Mixed with regular insulin in different ratios (e.g. 25:75, 30:70, 50:50)"
+    },
+    {
+     "drug": "regular insulin",
+     "dose": "",
+     "route": "injection",
+     "frequency": "taken before breakfast and dinner",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Multiple insulin injections when a single injection plus oral agents no longer maintains good glucose control",
+     "patient_group": "",
+     "notes": "Mixed with NPH insulin in different ratios (e.g. 25:75, 30:70, 50:50)"
+    }
+   ],
+   "non_drug_management": [
+    "Used needles must be disposed of in a bio-safe manner by collecting used sharps in a strong cardboard/ glass container, sealed and labelled and handed over to the nearest healthcare facility"
+   ],
+   "management_steps": [
+    "Initiating insulin can be done on an outpatient basis without hospitalizing the patient",
+    "Individualize the insulin dose depending upon the blood glucose profile and clinical setting",
+    "Start with small doses and modify as needed every three days",
+    "Add insulin when combinations of oral antihyperglycaemic agents no longer maintain the level of control desired",
+    "Use two or more insulin injections when a single injection plus one or more oral agents no longer maintains good glucose control"
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [
+    "Hypoglycaemia",
+    "Weight gain"
+   ],
+   "follow_up": [
+    "Older persons need careful monitoring to avoid hypoglycaemia"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,73 @@
+{
+ "page_id": "707368c07cdf71fc",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 62,
+ "conditions": [
+  {
+   "name": "Necrotizing fasciitis",
+   "icd10": "",
+   "synonyms": [
+    "NF"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "High grade fever",
+    "Delirium",
+    "Lethargy",
+    "Severe pain disproportionate to clinical signs"
+   ],
+   "clinical_signs": [
+    "Toxic look",
+    "Hypotension",
+    "Tachycardia",
+    "Pallor",
+    "Skip areas (Areas of normal skin surrounded by infection)",
+    "Edema/tenderness extending beyond the cutaneous erythema",
+    "Dishwater-like pus discharge",
+    "Probe sign positive",
+    "Hypoesthesia over the skin",
+    "Bullous lesions",
+    "Crepitus",
+    "Skin necrosis/ecchymoses",
+    "Wooden hard induration of subcutaneous tissue extending beyond the area of apparent skin involvement"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [
+    "Cellulitis"
+   ],
+   "diagnostic_criteria": [
+    "LRINEC score >6 favours necrotizing fasciitis",
+    "CRP <15 mg/dL scores 0",
+    "CRP >=15 mg/dL scores 4",
+    "WBC <15000 cells/mm3 scores 0",
+    "WBC 15000-25000 cells/mm3 scores 1",
+    "WBC >25000 cells/mm3 scores 2",
+    "Hemoglobin >13.5 g/dL scores 0",
+    "Hemoglobin 11-13.5 g/dL scores 1",
+    "Hemoglobin <11 g/dL scores 2",
+    "Sodium >=135 mmol/dL scores 0",
+    "Sodium <135 mmol/dL scores 2",
+    "Creatinine <=1.6 mg/dL scores 0",
+    "Creatinine >1.6 mg/dL scores 2",
+    "Glucose <=180 mg/dL scores 0",
+    "Glucose >180 mg/dL scores 1",
+    "Probe sign: After infiltrating the involved area, a 2 cm incision is made down to the deep fascia, gentle probing is performed with a blunt instrument or index finger and if the tissue dissects with minimal resistance, then probe test is considered to be positive"
+   ],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,72 @@
+{
+ "page_id": "f4fd6655bf651f28",
+ "doc_title": "Index-TB Guidelines for Extra-pulmonary Tuberculosis",
+ "specialty": "Index TB Guidelines",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Index-TB Guidelines - green colour 2594164.pdf",
+ "page_no": 20,
+ "conditions": [
+  {
+   "name": "Extra-pulmonary tuberculosis",
+   "icd10": "",
+   "synonyms": [
+    "EPTB"
+   ],
+   "patient_groups": [
+    "All patients suspected of having EPTB",
+    "All patients with a diagnosis of EPTB"
+   ],
+   "definition": "Guidelines on extra-pulmonary tuberculosis principles covering early diagnosis, tissue-based diagnosis, addressing drug resistance, avoiding unnecessary tests, HIV testing, concurrent pulmonary TB assessment, treatment, adherence, and record keeping.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Microbiological testing",
+     "purpose": "Appropriate samples taken where facilities exist for all patients suspected of having EPTB, unless sampling risks undue harm."
+    },
+    {
+     "name": "Histological testing",
+     "purpose": "Appropriate samples taken where facilities exist for all patients suspected of having EPTB, unless sampling risks undue harm."
+    },
+    {
+     "name": "Drug susceptibility testing",
+     "purpose": "Available for all patients at risk of drug-resistant tuberculosis."
+    },
+    {
+     "name": "Integrated counselling and testing for HIV",
+     "purpose": "Made available to all patients suspected of having EPTB."
+    },
+    {
+     "name": "Clinical assessment for pulmonary TB",
+     "purpose": "In line with RNTCP guidance for investigating suspected pulmonary TB in all patients suspected of having EPTB."
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "Providers should be informed of the clinical features and risk factors for various forms of EPTB and carry out prompt clinical evaluation and appropriate early diagnostic investigation.",
+    "Where facilities exist, all patients suspected of having EPTB should have appropriate samples taken for microbiological and histological testing, unless diagnostic sampling is deemed to risk undue harm.",
+    "All patients with a diagnosis of EPTB should be risk-assessed for drug resistance prior to starting treatment, and drug susceptibility testing should be available for all patients at risk of drug-resistant tuberculosis.",
+    "Providers should consider the impact of diagnostic tests on patient management before referring patients for costly or invasive tests, or repeating these tests.",
+    "Integrated counselling and testing should be made available to all patients suspected of having EPTB as it is particularly associated with HIV.",
+    "All patients suspected of having EPTB should have clinical assessment for pulmonary TB in line with RNTCP guidance for investigating suspected pulmonary TB.",
+    "All patients should receive an appropriate treatment regimen.",
+    "Providers should monitor adherence to treatment and address factors leading to interruption or discontinuation of treatment, and services should promote retention of patients in care.",
+    "A reliable, well-maintained record of all diagnostic tests, treatments given, treatment monitoring, outcomes and adverse events should be kept for each patient, and data should be collected at the national programme level for the purposes of health-care system planning and development."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [
+    "Monitor adherence to treatment and address factors leading to interruption or discontinuation of treatment.",
+    "Keep a reliable, well-maintained record of treatment monitoring, outcomes and adverse events for each patient."
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

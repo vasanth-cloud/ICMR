@@ -1,0 +1,131 @@
+{
+ "page_id": "0dec0d632f9a7a83",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 17,
+ "conditions": [
+  {
+   "name": "Malaria",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Around 2 million laboratories confirmed cases of malaria are reported in the country annually of which 40-50% are P. falciparum.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "All malaria should be treated after confirmation only, with the exception of an initial dose of antimalarial till the smear report is ready"
+   ],
+   "severity_classification": [
+    "Complications in 0.5% to 2% of cases and mortality in about 30% of such cases if timely treatment is not given for P. falciparum"
+   ],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "artemether",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "3 days",
+     "line_of_therapy": "first-line",
+     "indication": "Uncomplicated Plasmodium falciparum malaria",
+     "patient_group": "",
+     "notes": "Artemisinin-based combination therapy"
+    },
+    {
+     "drug": "lumefantrine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "3 days",
+     "line_of_therapy": "first-line",
+     "indication": "Uncomplicated Plasmodium falciparum malaria",
+     "patient_group": "",
+     "notes": "Artemisinin-based combination therapy"
+    },
+    {
+     "drug": "artesunate",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "3 days",
+     "line_of_therapy": "first-line",
+     "indication": "Uncomplicated Plasmodium falciparum malaria",
+     "patient_group": "",
+     "notes": "Artemisinin-based combination therapy"
+    },
+    {
+     "drug": "amodiaquine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "3 days",
+     "line_of_therapy": "first-line",
+     "indication": "Uncomplicated Plasmodium falciparum malaria",
+     "patient_group": "",
+     "notes": "Artemisinin-based combination therapy"
+    },
+    {
+     "drug": "mefloquine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "3 days",
+     "line_of_therapy": "first-line",
+     "indication": "Uncomplicated Plasmodium falciparum malaria",
+     "patient_group": "",
+     "notes": "Artemisinin-based combination therapy"
+    },
+    {
+     "drug": "sulfadoxine-pyrimethamine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "3 days",
+     "line_of_therapy": "first-line",
+     "indication": "Uncomplicated Plasmodium falciparum malaria",
+     "patient_group": "",
+     "notes": "Artemisinin-based combination therapy"
+    },
+    {
+     "drug": "dihydroartemisinin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "3 days",
+     "line_of_therapy": "first-line",
+     "indication": "Uncomplicated Plasmodium falciparum malaria",
+     "patient_group": "",
+     "notes": "Artemisinin-based combination therapy"
+    },
+    {
+     "drug": "piperaquine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "3 days",
+     "line_of_therapy": "first-line",
+     "indication": "Uncomplicated Plasmodium falciparum malaria",
+     "patient_group": "",
+     "notes": "Artemisinin-based combination therapy"
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [
+    "All malaria should be treated after confirmation only, with the exception of an initial dose of antimalarial till the smear report is ready.",
+    "ACT regimens should provide 3 days treatment with an artemisinin-derivative."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [
+    "P. falciparum may lead to complications in 0.5% to 2% of cases and mortality in about 30% of such cases if timely treatment is not given"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

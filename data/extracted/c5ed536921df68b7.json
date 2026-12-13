@@ -1,0 +1,240 @@
+{
+ "page_id": "c5ed536921df68b7",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 103,
+ "conditions": [
+  {
+   "name": "Surgical Site Infection Prophylaxis / Wound Classification",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Emergency procedures",
+    "Diabetes",
+    "Long procedure duration",
+    "Intraoperative gallbladder rupture",
+    "Age of >70 years",
+    "Conversion from laparoscopic to open cholecystectomy",
+    "American Society of Anesthesiologists classification of 3 or greater",
+    "Episode of colic within 30 days before the procedure",
+    "Re-intervention in less than one month for noninfectious complication",
+    "Acute cholecystitis",
+    "Bile spillage",
+    "Jaundice",
+    "Pregnancy",
+    "Nonfunctioning gallbladder",
+    "Immunosuppression"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [
+    "Class III/Contaminated: Open, fresh, accidental wounds. In addition, operations with major breaks in sterile technique (e.g., open cardiac massage) or gross spillage from the gastrointestinal tract, and incisions in which acute, nonpurulent inflammation is encountered are included in this category.",
+    "Class IV/Dirty-Infected: Old traumatic wounds with retained devitalized tissue and those that involve existing clinical infection or perforated viscera. This definition suggests that the organisms causing postoperative infection were present in the operative field before the operation."
+   ],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "clindamycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Patient is beta-lactam allergic",
+     "patient_group": "",
+     "notes": "For procedures in which pathogens other than staphylococci and streptococci are likely, an additional agent with activity against those pathogens could be considered"
+    },
+    {
+     "drug": "vancomycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Patient is beta-lactam allergic",
+     "patient_group": "",
+     "notes": "For procedures in which pathogens other than staphylococci and streptococci are likely, an additional agent with activity against those pathogens could be considered"
+    },
+    {
+     "drug": "cefazolin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Beta-lactam allergic patient with procedures where gram-negative organisms are a cause of surgical-site infections, combined with clindamycin or vancomycin",
+     "patient_group": "",
+     "notes": "Alternative combination agent"
+    },
+    {
+     "drug": "aztreonam",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Beta-lactam allergic patient with procedures where gram-negative organisms are a cause of surgical-site infections, combined with clindamycin or vancomycin",
+     "patient_group": "",
+     "notes": "Alternative combination agent"
+    },
+    {
+     "drug": "gentamicin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Beta-lactam allergic patient with procedures where gram-negative organisms are a cause of surgical-site infections, combined with clindamycin or vancomycin",
+     "patient_group": "",
+     "notes": "Alternative combination agent"
+    },
+    {
+     "drug": "cefuroxime",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Class III/Contaminated wounds",
+     "patient_group": "",
+     "notes": "Used in combination with metronidazole"
+    },
+    {
+     "drug": "metronidazole",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Class III/Contaminated wounds",
+     "patient_group": "",
+     "notes": "Used in combination with cefuroxime or an aminoglycoside/fluoroquinolone"
+    },
+    {
+     "drug": "cefazolin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Class IV/Dirty-Infected wounds",
+     "patient_group": "",
+     "notes": "Used in combination with metronidazole"
+    },
+    {
+     "drug": "metronidazole",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Class IV/Dirty-Infected wounds",
+     "patient_group": "",
+     "notes": "Used in combination with cefazolin or ceftriaxone"
+    },
+    {
+     "drug": "cefoxitin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Class IV/Dirty-Infected wounds",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cefotetan",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Class IV/Dirty-Infected wounds",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ampicillin-sulbactam",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Class IV/Dirty-Infected wounds",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ceftriaxone",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Class IV/Dirty-Infected wounds",
+     "patient_group": "",
+     "notes": "Used in combination with metronidazole"
+    },
+    {
+     "drug": "ertapenem",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Class IV/Dirty-Infected wounds",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "clindamycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Class IV/Dirty-Infected wounds",
+     "patient_group": "",
+     "notes": "Used in combination with aminoglycoside or aztreonam or fluoroquinolone + metronidazole"
+    },
+    {
+     "drug": "aztreonam",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Class IV/Dirty-Infected wounds",
+     "patient_group": "",
+     "notes": "Used in combination regimens"
+    },
+    {
+     "drug": "metronidazole",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Class IV/Dirty-Infected wounds",
+     "patient_group": "",
+     "notes": "Used in combination with clindamycin + aminoglycoside or aztreonam or fluoroquinolone"
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

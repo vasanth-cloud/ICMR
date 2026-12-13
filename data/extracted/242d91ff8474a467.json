@@ -1,0 +1,159 @@
+{
+ "page_id": "242d91ff8474a467",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 178,
+ "conditions": [
+  {
+   "name": "Bacterial infections treated with daptomycin",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "daptomycin",
+     "dose": "6 mg/kg/day",
+     "route": "IV",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "SSTI",
+     "patient_group": "",
+     "notes": "Check CPK on day 7, Avoid statins"
+    },
+    {
+     "drug": "daptomycin",
+     "dose": "10-12 mg/kg/day",
+     "route": "IV",
+     "frequency": "daily",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Severe infections and endocarditis",
+     "patient_group": "",
+     "notes": "Check CPK on day 7, Avoid statins"
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Bacterial infections treated with tigecycline",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "tigecycline",
+     "dose": "100 mg IV stat followed by 50 mg 12 hourly",
+     "route": "IV",
+     "frequency": "12 hourly",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "Give IV Tigecycline with food to decrease nausea and vomiting. Carries a black-box warning for VAP/HAP, potential to cause pancreatitis, risk of increased mortality. Potential to interact with warfarin. It can cause fetal harm if given to pregnant woman."
+    },
+    {
+     "drug": "tigecycline",
+     "dose": "100 mg IV loading dose followed by 25 mg 12 hourly",
+     "route": "IV",
+     "frequency": "12 hourly",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "Child Pugh Class C",
+     "notes": "Give IV Tigecycline with food to decrease nausea and vomiting. Carries a black-box warning for VAP/HAP, potential to cause pancreatitis, risk of increased mortality. Potential to interact with warfarin. It can cause fetal harm if given to pregnant woman."
+    },
+    {
+     "drug": "tigecycline",
+     "dose": "200 mg IV stat followed by 100 mg IV q12h",
+     "route": "IV",
+     "frequency": "q12h",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Hospital acquired infections or Acinetobacter",
+     "patient_group": "",
+     "notes": "Give IV Tigecycline with food to decrease nausea and vomiting. Carries a black-box warning for VAP/HAP, potential to cause pancreatitis, risk of increased mortality. Potential to interact with warfarin. It can cause fetal harm if given to pregnant woman."
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Bacterial infections treated with clindamycin",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "clindamycin",
+     "dose": "600-900 mg",
+     "route": "IV",
+     "frequency": "every 8 hourly",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Usual dose",
+     "patient_group": "",
+     "notes": "Diarrhoea (20%), C. difficile colitis (0.01-10%), minor reversible transaminases alterations. The neuromuscular blockade action may be potentiated. Rifampicin a strong inducer of CYP3A4 may reduce its level."
+    },
+    {
+     "drug": "clindamycin",
+     "dose": "300 mg",
+     "route": "oral",
+     "frequency": "three-four times a day",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "",
+     "patient_group": "",
+     "notes": "Diarrhoea (20%), C. difficile colitis (0.01-10%), minor reversible transaminases alterations. The neuromuscular blockade action may be potentiated. Rifampicin a strong inducer of CYP3A4 may reduce its level."
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

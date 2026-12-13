@@ -1,0 +1,214 @@
+{
+ "page_id": "f51ff7f6699ffc49",
+ "doc_title": "Guidelines for Management of Type 2 Diabetes",
+ "specialty": "Type 2 Diabetes",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_GuidelinesType2diabetes2018_0.pdf",
+ "page_no": 49,
+ "conditions": [
+  {
+   "name": "Type 2 Diabetes",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [
+    "Person with diabetes on steroids"
+   ],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "human soluble insulin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Short acting human insulin preparation",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "neutral protamine Hagedorn",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Intermediate acting human insulin preparation",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "regular insulin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Premixed mixture with NPH in 25/75, 30/70, 50/50 proportion",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "neutral protamine Hagedorn",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Premixed mixture with regular insulin in 25/75, 30/70, 50/50 proportion",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "insulin lispro",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Rapid acting insulin analogue",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "insulin aspart",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Rapid acting insulin analogue",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "insulin glulisine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Rapid acting insulin analogue",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "insulin glargine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Long acting insulin analogue",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "insulin degludec",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Long acting insulin analogue",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "insulin detemir",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Long acting insulin analogue",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "insulin lispro",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Premixed insulin analogue component",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "lispro protamine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Premixed insulin analogue component",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "insulin aspart",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Premixed insulin analogue component",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "aspart protamine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Premixed insulin analogue component",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "insulin degludec",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Co-formulation component (70%)",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "insulin aspart",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Co-formulation component (30%)",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Oral agents can be used in renal transplantation"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

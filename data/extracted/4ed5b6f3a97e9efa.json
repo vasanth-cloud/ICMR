@@ -1,0 +1,57 @@
+{
+ "page_id": "4ed5b6f3a97e9efa",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 34,
+ "conditions": [
+  {
+   "name": "Sepsis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [
+    "Adult patients",
+    "Adult ICU population"
+   ],
+   "definition": "Sepsis is defined as life-threatening organ dysfunction caused by a dysregulated host response to infection.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Acute increase in the Sequential [Sepsis-related] Organ Failure Assessment (SOFA) score of 2 points or more"
+   ],
+   "severity_classification": [
+    "Septic shock is a subset of sepsis identified by a vasopressor requirement to maintain mean arterial pressure of >= 65 mmHg and serum lactate level greater than 2 mmol/L (>18mg/dL) in absence of hypovolemia"
+   ],
+   "investigations": [
+    {
+     "name": "Sequential [Sepsis-related] Organ Failure Assessment (SOFA) score",
+     "purpose": "To assess acute organ dysfunction"
+    },
+    {
+     "name": "Serum lactate level",
+     "purpose": "To identify septic shock"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "Adult patients with suspected infection can be quickly screened for likelihood of having poor outcomes typical of sepsis if they have at least 2 of the following 3 clinical criteria: respiratory rate of 22/minute or greater, altered mentation, systolic blood pressure of 100 mmHg or less.",
+    "All patients with infection should be carefully evaluated for infection-induced organ dysfunction.",
+    "Any unexplained acute onset of organ dysfunction should raise the possibility of an underlying infection."
+   ],
+   "red_flags": [
+    "Respiratory rate of 22/minute or greater",
+    "Altered mentation",
+    "Systolic blood pressure of 100 mmHg or less"
+   ],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

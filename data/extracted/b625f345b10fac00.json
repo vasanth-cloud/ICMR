@@ -1,0 +1,76 @@
+{
+ "page_id": "b625f345b10fac00",
+ "doc_title": "Guidelines for Management of Type 2 Diabetes",
+ "specialty": "Type 2 Diabetes",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_GuidelinesType2diabetes2018_0.pdf",
+ "page_no": 23,
+ "conditions": [
+  {
+   "name": "Type 2 Diabetes",
+   "icd10": "E11",
+   "synonyms": [],
+   "patient_groups": [
+    "People with diabetes"
+   ],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Blood glucose (FPG and 2 hr PPPG)",
+     "purpose": "Monitor blood glucose at least once a month and more often if values are not in the ideal target range"
+    },
+    {
+     "name": "HbA1c",
+     "purpose": "Monitor at least every 6-12 months and more often (every 3 months) if values are not in the ideal target range, or tight control is being attempted"
+    },
+    {
+     "name": "Clinical examination",
+     "purpose": "Done during every visit, minimum every 3 months"
+    },
+    {
+     "name": "Screening for long term complications (retinopathy, nephropathy, neuropathy, peripheral vascular disease (PVD) and coronary artery disease (CAD))",
+     "purpose": "At least once a year, more often if needed"
+    },
+    {
+     "name": "Routine examination of foot",
+     "purpose": "Done during every visit"
+    },
+    {
+     "name": "Urine examination for estimation of ketones",
+     "purpose": "Should be done if blood glucose is greater than 400 mg/dl"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [
+    "Optimizing weight, waist, blood pressure, lipids",
+    "Routine education regarding foot care to be given to patients in each visit",
+    "Discourage tobacco use and excess use of alcohol",
+    "Self Monitoring of Blood Glucose (SMBG) with Glucose Monitor for patients including those on insulin, brittle diabetes, those prone to ketosis or recurrent hypoglycaemia, and hypoglycaemia unawareness"
+   ],
+   "management_steps": [
+    "Monitor FPG and 2 hr PPPG at least once a month and more often if values are not in the ideal target range.",
+    "Monitor HbA1c at least every 6-12 months and more often (every 3 months) if values are not in the ideal target range, or tight control is being attempted.",
+    "Perform clinical examination during every visit, minimum every 3 months.",
+    "Screen for long term complications like retinopathy, nephropathy, neuropathy, peripheral vascular disease (PVD) and coronary artery disease (CAD) at least once a year, more often if needed.",
+    "Optimize weight, waist, blood pressure, and lipids.",
+    "Perform routine examination of foot during every visit and provide education regarding foot care to patients in each visit.",
+    "Discourage tobacco use and excess use of alcohol.",
+    "Perform urine examination for estimation of ketones if blood glucose is greater than 400 mg/dl."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Urine glucose monitoring is not recommended."
+   ]
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

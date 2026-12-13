@@ -1,0 +1,260 @@
+{
+ "page_id": "eaa75276b727fa8c",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 151,
+ "conditions": [
+  {
+   "name": "Puerperal sepsis",
+   "icd10": "",
+   "synonyms": [
+    "septic induced abortion",
+    "chorioamnionitis"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "piperacillin-tazobactam",
+     "dose": "4.5 gm",
+     "route": "IV",
+     "frequency": "6 hourly",
+     "duration": "7-14 days",
+     "line_of_therapy": "first-line",
+     "indication": "Puerperal sepsis / septic induced abortion / chorioamnionitis",
+     "patient_group": "",
+     "notes": "If patients have received antibiotics elsewhere, have septic shock, or are intubated, consider optimum and appropriate antibiotics like imipenem and vancomycin, or teicoplanin to cover MRSA. Consider and cover C. sordelli and C. perfringens. Amikacin may be included among the initial antibiotics."
+    },
+    {
+     "drug": "imipenem",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "If patients have received antibiotics elsewhere or have septic shock or are intubated",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "vancomycin",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "To cover MRSA if patients have received antibiotics elsewhere or have septic shock or are intubated",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "teicoplanin",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "To cover MRSA if patients have received antibiotics elsewhere or have septic shock or are intubated",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "amikacin",
+     "dose": "",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "adjunct",
+     "indication": "May be included among the initial antibiotics to treat puerperal sepsis in India",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [
+    "Administer Inj. Piperacillin-tazobactam 4.5 gm IV 6 hourly for 7-14 days.",
+    "Consider optimum and appropriate antibiotics like imipenem and vancomycin, or teicoplanin to cover MRSA if patients have received antibiotics elsewhere or have septic shock or are intubated.",
+    "Consider and cover C. sordelli and C. perfringens.",
+    "Amikacin may be included among the initial antibiotics to treat puerperal sepsis in India."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Group B Streptococcus prophylaxis in vaginal delivery",
+   "icd10": "",
+   "synonyms": [
+    "GBS prophylaxis in vaginal delivery"
+   ],
+   "patient_groups": [
+    "women who do not know their GBS status in preterm labour (< 37 wks)",
+    "prolonged rupture of membranes (>18 hrs)",
+    "fever during labour or chorioamnionitis",
+    "history of the previous baby with GBS infection",
+    "bladder or kidney infection due to GBS"
+   ],
+   "definition": "Prophylaxis for GBS in women who do not know their GBS status in specific situations during vaginal delivery.",
+   "symptoms": [],
+   "clinical_signs": [
+    "Preterm labour (< 37 wks)",
+    "Prolonged rupture of membranes (>18 hrs)",
+    "Fever during labour or chorioamnionitis"
+   ],
+   "risk_factors": [
+    "History of the previous baby with GBS infection",
+    "Bladder or kidney infection due to GBS"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "ampicillin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "GBS prophylaxis in vaginal delivery for women who do not know their GBS status in high risk situations",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cefazolin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "GBS prophylaxis in vaginal delivery",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "vancomycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "GBS prophylaxis in vaginal delivery if allergic to cefazolin",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Delivery is considered akin to drainage of an abscess as the fetus and placenta are removed which are the nidus of infection"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Not recommended routinely for normal vaginal delivery"
+   ]
+  },
+  {
+   "name": "3rd or 4th degree Perineal tear",
+   "icd10": "",
+   "synonyms": [
+    "Perineal tear"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [
+    "3rd or 4th degree Perineal tear"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "cefoxitin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Prophylaxis to prevent adverse outcomes arising from infection e.g. fistulas in 3rd or 4th degree perineal tear",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cefotetan",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Prophylaxis to prevent adverse outcomes arising from infection e.g. fistulas in 3rd or 4th degree perineal tear",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cefazolin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Prophylaxis for 3rd or 4th degree perineal tear",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "metronidazole",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Prophylaxis for 3rd or 4th degree perineal tear given with cefazolin",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cefuroxime",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Prophylaxis for 3rd or 4th degree perineal tear",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [
+    "Fistulas arising from infection"
+   ],
+   "follow_up": [],
+   "prevention": [
+    "Prophylaxis is considered to prevent adverse outcomes arising from infection e.g. fistulas"
+   ],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

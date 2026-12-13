@@ -1,0 +1,187 @@
+{
+ "page_id": "74cf89bfde667c60",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 37,
+ "conditions": [
+  {
+   "name": "Sepsis or septic shock with focus unclear",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Sepsis or septic shock where the source of infection is unclear, requiring rule out of common tropical infections and empirical therapy.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Risk factors for candida",
+    "Risk factors for MRSA",
+    "Risk factors for CR-GNB"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Procalcitonin levels",
+     "purpose": "Measurement can be used to support shortening the duration of antimicrobial therapy."
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "imipenem-cilastatin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Preferred empirical therapy for sepsis or septic shock with focus unclear",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "amikacin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Preferred empirical therapy for sepsis or septic shock with focus unclear",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "vancomycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Preferred empirical therapy for sepsis or septic shock with focus unclear",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "teicoplanin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Preferred empirical therapy for sepsis or septic shock with focus unclear",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "doxycycline",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Preferred empirical therapy for sepsis or septic shock with focus unclear",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "colistin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Preferred empirical therapy for sepsis or septic shock with focus unclear",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "polymyxin B",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Preferred empirical therapy for sepsis or septic shock with focus unclear",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "caspofungin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "adjunct",
+     "indication": "If risk factors for candida",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "micafungin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "adjunct",
+     "indication": "If risk factors for candida",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "anidulafungin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "adjunct",
+     "indication": "If risk factors for candida",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "meropenem",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Alternative empirical therapy for sepsis or septic shock with focus unclear",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cefoperazone-sulbactam",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "Alternative empirical therapy for sepsis or septic shock with focus unclear",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [
+    "Rule out common tropical infections.",
+    "Refer to appropriate sections for empirical antibiotic therapy for different sites of infection.",
+    "Septic shock patient must receive empiric combination therapy with at least two antibiotics of different antimicrobial classes.",
+    "Add MRSA or CR-GNB coverage or antifungals in patients with appropriate risk factors.",
+    "Avoid piperacillin-tazobactam in septic shock till bacteremia with cephalosporin resistant organisms is excluded, as mortality increases.",
+    "De-escalation of antimicrobials should be considered daily and at the earliest stage when the clinical situation permits or once culture susceptibility reports are available."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [
+    "Treatment duration of 7 to 10 days is adequate for most cases.",
+    "Longer courses appropriate in slow clinical response, undrainable foci of infection, bacteremia with S. aureus, some fungal and viral infections, or immunologic deficiencies."
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "Avoid piperacillin-tazobactam in septic shock till bacteremia with cephalosporin resistant organisms is excluded."
+   ]
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

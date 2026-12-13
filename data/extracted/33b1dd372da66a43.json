@@ -1,0 +1,63 @@
+{
+ "page_id": "33b1dd372da66a43",
+ "doc_title": "Index-TB Guidelines for Extra-pulmonary Tuberculosis",
+ "specialty": "Index TB Guidelines",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Index-TB Guidelines - green colour 2594164.pdf",
+ "page_no": 67,
+ "conditions": [
+  {
+   "name": "Central nervous system tuberculosis",
+   "icd10": "",
+   "synonyms": [
+    "CNS TB",
+    "TBM",
+    "tuberculous meningitis"
+   ],
+   "patient_groups": [],
+   "definition": "TB can cause meningitis, cerebral and spinal tuberculoma, myelitis and arachnoiditis, which are severe forms of TB associated with high incidence of death or disability.",
+   "symptoms": [
+    "Headache",
+    "Fever",
+    "Vomiting",
+    "Weight loss",
+    "Confusion",
+    "Photophobia"
+   ],
+   "clinical_signs": [
+    "Neck rigidity",
+    "Neck stiffness",
+    "Altered sensorium",
+    "Focal neurological deficits",
+    "Cranial nerve palsy",
+    "Hemiparesis",
+    "Coma",
+    "Paraparesis",
+    "Seizures"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Any patient with clinical features of meningitis in the form of fever, headache, neck rigidity and vomiting, with or without altered sensorium and associated focal neurological deficits for a period of 5 days or more"
+   ],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "Investigate patients presenting with clinical features of meningitis for a period of 5 days or more for presumptive TBM.",
+    "Recognize that TBM is a medical emergency requiring early diagnosis and prompt treatment with ATT."
+   ],
+   "red_flags": [
+    "TBM is a medical emergency",
+    "High incidence of death or disability",
+    "High case fatality rates"
+   ],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,78 @@
+{
+ "page_id": "76dc61cfe9541aa0",
+ "doc_title": "Guidelines for Management of Type 2 Diabetes",
+ "specialty": "Type 2 Diabetes",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_GuidelinesType2diabetes2018_0.pdf",
+ "page_no": 70,
+ "conditions": [
+  {
+   "name": "Diabetic foot disease",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [
+    "All patients with diabetes"
+   ],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Tobacco use"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Vascular assessment",
+     "purpose": "For patients with absent pedal pulses"
+    },
+    {
+     "name": "Specialist assessment",
+     "purpose": "For patients with foot deformity that interferes with function or the ability to obtain appropriate footwear"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "antibiotics",
+     "dose": "",
+     "route": "intravenous",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Severe or limb threatening infection",
+     "patient_group": "",
+     "notes": "Patient should be admitted urgently for intravenous antibiotic therapy and surgical debridement or referred to appropriate higher centres"
+    }
+   ],
+   "non_drug_management": [
+    "Foot care education for all patients with diabetes",
+    "Control risk factors like tobacco use in every case",
+    "Surgical debridement for severe or limb threatening infection"
+   ],
+   "management_steps": [
+    "All patients with diabetes should receive foot care education.",
+    "Risk factors like tobacco use should be controlled in every case.",
+    "Patients with foot deformity that interferes with foot function or obtaining appropriate footwear should be referred for specialist assessment.",
+    "Patients with absent pedal pulses should be referred for vascular assessment.",
+    "If ulceration is present, refer within 24 hours to a multidisciplinary foot care service.",
+    "If there are clinical signs of infection, antibiotics should be commenced immediately.",
+    "If there are clinical signs of severe or limb threatening infection, the patient should be admitted urgently for intravenous antibiotic therapy and surgical debridement or referred to appropriate higher centres."
+   ],
+   "red_flags": [],
+   "referral_criteria": [
+    "Patients with foot deformity that interferes with function or ability to obtain appropriate footwear should be referred for specialist assessment",
+    "Patients with absent pedal pulses should be referred for vascular assessment",
+    "If ulceration is present then refer within 24 hours to multidisciplinary foot care service",
+    "If there are clinical signs of severe/limb threatening infection, the patient should be referred to appropriate higher centres"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "All patients with diabetes should be educated on the do's and don'ts of foot care",
+    "There is no need for a patient with low risk of diabetic foot disease to routinely see a podiatrist or physiotherapist for diabetes related purposes"
+   ]
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

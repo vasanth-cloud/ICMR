@@ -1,0 +1,178 @@
+{
+ "page_id": "adec1d5ae3d36772",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 58,
+ "conditions": [
+  {
+   "name": "Diarrheal illness",
+   "icd10": "",
+   "synonyms": [
+    "Diarrhea",
+    "Acute diarrhea",
+    "Acute watery diarrhea"
+   ],
+   "patient_groups": [
+    "Adults"
+   ],
+   "definition": "Adequate fluid and electrolyte replacement and maintenance are essential to the management of diarrheal illness.",
+   "symptoms": [
+    "Acute watery diarrhea",
+    "Bloody stool",
+    "Dysentery"
+   ],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [
+    "None to moderate hypovolemia",
+    "Severe hypovolemia"
+   ],
+   "investigations": [
+    {
+     "name": "Stool microscopy",
+     "purpose": "Sent routinely in dysentery syndromes to select antibiotics based on microscopy and sensitivity testing"
+    },
+    {
+     "name": "Stool cultures",
+     "purpose": "Sent routinely in dysentery syndromes to select antibiotics based on microscopy and sensitivity testing"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "doxycycline",
+     "dose": "300mg",
+     "route": "oral",
+     "frequency": "once",
+     "duration": "single dose",
+     "line_of_therapy": "first-line",
+     "indication": "V. Cholerae",
+     "patient_group": "",
+     "notes": "Not recommended in children and pregnant women"
+    },
+    {
+     "drug": "azithromycin",
+     "dose": "1 g",
+     "route": "oral",
+     "frequency": "as a single dose",
+     "duration": "single dose",
+     "line_of_therapy": "first-line",
+     "indication": "V. Cholerae",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ciprofloxacin",
+     "dose": "500 mg",
+     "route": "oral",
+     "frequency": "b.d",
+     "duration": "3 days",
+     "line_of_therapy": "first-line",
+     "indication": "Shigella",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ceftriaxone",
+     "dose": "2g",
+     "route": "i.v",
+     "frequency": "as single dose",
+     "duration": "single dose",
+     "line_of_therapy": "alternative",
+     "indication": "Shigella",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "metronidazole",
+     "dose": "500 mg",
+     "route": "oral",
+     "frequency": "t.i.d",
+     "duration": "5 days",
+     "line_of_therapy": "first-line",
+     "indication": "Amoebiasis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "metronidazole",
+     "dose": "250 mg",
+     "route": "oral",
+     "frequency": "t.i.d",
+     "duration": "5 days",
+     "line_of_therapy": "first-line",
+     "indication": "Giardiasis",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "azithromycin",
+     "dose": "500 mg",
+     "route": "oral",
+     "frequency": "",
+     "duration": "3 days",
+     "line_of_therapy": "first-line",
+     "indication": "Campylobacter",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ciprofloxacin",
+     "dose": "500 mg",
+     "route": "oral",
+     "frequency": "b.i.d",
+     "duration": "3 days",
+     "line_of_therapy": "first-line",
+     "indication": "Aeromonas",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "norfloxacin",
+     "dose": "400 mg",
+     "route": "oral",
+     "frequency": "b.i.d",
+     "duration": "3 days",
+     "line_of_therapy": "alternative",
+     "indication": "Aeromonas",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "loperamide",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "adjunct",
+     "indication": "Traveler's diarrhea in patients receiving antibiotics",
+     "patient_group": "",
+     "notes": "Administered to decrease duration of diarrhea and increase chance for a cure; should be avoided in dysentery"
+    }
+   ],
+   "non_drug_management": [
+    "Oral rehydration solution (ORS) containing 75 mEq/L of sodium and 75 mmol/L of glucose for none to moderate hypovolemia",
+    "Intravenous fluids (Ringer's lactate preferred, normal saline can also be used) for severe hypovolemia"
+   ],
+   "management_steps": [
+    "Provide adequate fluid and electrolyte replacement and maintenance.",
+    "Treat none to moderate hypovolemia with oral rehydration solution (ORS).",
+    "Treat severe hypovolemia with intravenous fluids, preferring Ringer's lactate.",
+    "Routinely send stool microscopy and cultures in dysentery syndromes and select antibiotics based on sensitivity testing."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Do not typically indicate antimicrobial therapy for acute watery diarrhea in adults, except for severe cholera in outbreak settings.",
+    "Do not use probiotics or prebiotics for the treatment of acute diarrhea in adults, except in cases of postantibiotic-associated illness.",
+    "Avoid loperamide in dysentery."
+   ]
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

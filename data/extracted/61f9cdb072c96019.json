@@ -1,0 +1,46 @@
+{
+ "page_id": "61f9cdb072c96019",
+ "doc_title": "Guidelines for Management of Type 2 Diabetes",
+ "specialty": "Type 2 Diabetes",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_GuidelinesType2diabetes2018_0.pdf",
+ "page_no": 17,
+ "conditions": [
+  {
+   "name": "Type 2 Diabetes",
+   "icd10": "E11",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [
+    "hypertension",
+    "dyslipidemia",
+    "tobacco use",
+    "sedentary lifestyle"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "Screening should preferably be done in a health care setting, or alternatively via community screening.",
+    "Retesting should be done after 3 years in case of normal glucose tolerance.",
+    "Retesting should be done annually in case of prediabetes.",
+    "Identify and treat CVD risk factors such as hypertension, dyslipidemia, tobacco use, and sedentary lifestyle."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [
+    "Retest after 3 years for normal glucose tolerance",
+    "Retest annually for prediabetes"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

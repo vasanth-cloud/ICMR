@@ -1,0 +1,136 @@
+{
+ "page_id": "fcd42139a761c6cb",
+ "doc_title": "ICMR Guideline on Diagnosis and Management of Celiac Disease",
+ "specialty": "Celiac Disease",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR - Diagnosis and Managmemnt.pdf",
+ "page_no": 36,
+ "conditions": [
+  {
+   "name": "Refractory Celiac Disease",
+   "icd10": "",
+   "synonyms": [
+    "RCD"
+   ],
+   "patient_groups": [],
+   "definition": "Persistence or recurrence, after initial response, of clinical symptoms and histological abnormalities despite strict adherence to the gluten-free diet for more than 12 months.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Celiac disease"
+   ],
+   "differential_diagnoses": [
+    "Poor adherence to GFD",
+    "Small intestinal bacterial overgrowth",
+    "Microscopic enteritis",
+    "Collagenous enteritis",
+    "Microscopic colitis",
+    "Collagenous colitis"
+   ],
+   "diagnostic_criteria": [
+    "Persistence or recurrence of clinical symptoms and histological abnormalities despite strict adherence to gluten-free diet for more than 12 months",
+    "Cut-off value of 20% aberrant intraepithelial T lymphocytes determined by flow cytometry in small intestinal biopsies to discriminate between RCD I and RCD II"
+   ],
+   "severity_classification": [
+    "RCD I: characterized by phenotypically normal intraepithelial T lymphocytes in the small intestinal mucosa, better prognosis, and 5-year survival rate between 80% to 96%",
+    "RCD II: characterized by aberrant intraepithelial T lymphocytes in the small intestinal mucosa, more serious disease, 5-year survival varying from 44% to 58%, and higher risk of developing lymphoma"
+   ],
+   "investigations": [
+    {
+     "name": "Flow cytometry in small intestinal biopsies",
+     "purpose": "To determine the percentage of aberrant intraepithelial T lymphocytes and discriminate between RCD I and RCD II"
+    },
+    {
+     "name": "Immunohistochemistry for CD3 and CD8",
+     "purpose": "First-line screening test for RCD in the absence of flow cytometry"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "prednisone",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "RCD I",
+     "patient_group": "",
+     "notes": "Can be used with or without azathioprine"
+    },
+    {
+     "drug": "azathioprine",
+     "dose": "",
+     "route": "oral",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "adjunct",
+     "indication": "RCD I",
+     "patient_group": "",
+     "notes": "Used with or without prednisone"
+    },
+    {
+     "drug": "cladribine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Type II RCD",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Autologous stem cell transplantation for type II RCD",
+    "Interleukin-15 blocking antibody"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [
+    "Enteropathy associated T-cell lymphoma (EATL)",
+    "Lymphoma"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Enteropathy Associated T-Cell Lymphoma",
+   "icd10": "",
+   "synonyms": [
+    "EATL"
+   ],
+   "patient_groups": [],
+   "definition": "The principal malignancy associated with celiac disease, characterized by clonal expansion and transformation of aberrant intraepithelial T lymphocytes.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Celiac disease",
+    "RCD II"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [
+    "Can affect any part of the GI tract with the most frequent site being proximal jejunum, and may involve organs outside the gastrointestinal tract such as the lungs, ribs, and spleen"
+   ],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [
+    "Unexplained weight loss",
+    "Abdominal pain",
+    "Fever",
+    "Night sweating"
+   ],
+   "referral_criteria": [],
+   "complications": [
+    "Involvement of organs outside the gastrointestinal tract including lungs, ribs, and spleen"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

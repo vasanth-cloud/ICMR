@@ -1,0 +1,114 @@
+{
+ "page_id": "f3ae5214f17f476a",
+ "doc_title": "ICMR Guideline on Diagnosis and Management of Celiac Disease",
+ "specialty": "Celiac Disease",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR - Diagnosis and Managmemnt.pdf",
+ "page_no": 33,
+ "conditions": [
+  {
+   "name": "Celiac disease",
+   "icd10": "",
+   "synonyms": [
+    "CeD"
+   ],
+   "patient_groups": [
+    "Patients with CeD"
+   ],
+   "definition": "Exposure to even small amounts of gluten is sufficient to maintain the disease.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "iron",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Anemia",
+     "patient_group": "patients with CeD",
+     "notes": ""
+    },
+    {
+     "drug": "folate",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Anemia",
+     "patient_group": "patients with CeD",
+     "notes": ""
+    },
+    {
+     "drug": "vitamin B12",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Anemia",
+     "patient_group": "patients with CeD",
+     "notes": ""
+    },
+    {
+     "drug": "elemental calcium",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Bone disease resulting from malabsorption of calcium and/or vitamin D",
+     "patient_group": "All patients with CeD",
+     "notes": ""
+    },
+    {
+     "drug": "colecalciferol",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Bone disease resulting from malabsorption of calcium and/or vitamin D",
+     "patient_group": "All patients with CeD",
+     "notes": "vitamin D3 supplementation"
+    }
+   ],
+   "non_drug_management": [
+    "Appropriate nutritional supplementation including vitamin D, calcium, iron, zinc, vitamin B12 and other macro and micronutrients",
+    "Supplements of vitamins, minerals, and extra protein supplement during initial phase of the treatment to overcome deficiencies and replenish nutrient stores",
+    "Low lactose diet in patients with secondary lactose intolerance, useful in controlling symptoms at least during initial few months of treatment",
+    "Encourage participation in celiac patient support groups"
+   ],
+   "management_steps": [
+    "Patients with CeD should receive appropriate nutritional supplementation including vitamin D, calcium, iron, zinc, vitamin B12 and other macro and micronutrients.",
+    "During initial phase of the treatment, patients with CeD should be given supplements of vitamins, minerals, and extra protein supplement to overcome deficiencies and replenish nutrient stores.",
+    "Anemia should be treated with iron, folate, or vitamin B12 depending on the type of anemia.",
+    "All patients with CeD should receive elemental calcium and vitamin D3 supplementation.",
+    "A low lactose diet may be useful in controlling symptoms in patients with secondary lactose intolerance, at least during initial few months of treatment.",
+    "All patients should be encouraged to participate in celiac patient support groups."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [
+    "Anemia",
+    "Bone disease",
+    "Osteopenia",
+    "Osteoporosis",
+    "Osteomalacia",
+    "Secondary lactose intolerance"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Complete adherence of GFD is essential"
+   ]
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

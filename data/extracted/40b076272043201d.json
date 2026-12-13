@@ -1,0 +1,207 @@
+{
+ "page_id": "40b076272043201d",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 149,
+ "conditions": [
+  {
+   "name": "Puerperal endometritis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Puerperal endometritis is polymicrobial, (aerobic-anaerobic). These organisms are part of the vaginal flora and are introduced into the upper genital tract coincident with vaginal examinations during labour and/or instrumentation during surgery",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Blood cultures",
+     "purpose": "Obtained prior to starting antibiotics"
+    },
+    {
+     "name": "Mid-stream urine",
+     "purpose": "Obtained prior to starting antibiotics"
+    },
+    {
+     "name": "Vaginal swab",
+     "purpose": "Obtained prior to starting antibiotics"
+    },
+    {
+     "name": "Cervical swab",
+     "purpose": "Obtained prior to starting antibiotics"
+    },
+    {
+     "name": "Throat swab",
+     "purpose": "Obtained prior to starting antibiotics"
+    },
+    {
+     "name": "Placental swabs",
+     "purpose": "Obtained prior to starting antibiotics"
+    },
+    {
+     "name": "Sputum",
+     "purpose": "Obtained prior to starting antibiotics"
+    },
+    {
+     "name": "Cerebrospinal fluid",
+     "purpose": "Obtained prior to starting antibiotics"
+    },
+    {
+     "name": "Epidural site swab",
+     "purpose": "Obtained prior to starting antibiotics"
+    },
+    {
+     "name": "Caesarean section or episiotomy site wound swabs",
+     "purpose": "Obtained prior to starting antibiotics"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "ampicillin",
+     "dose": "2 gm initial dose followed by 1gm",
+     "route": "IV",
+     "frequency": "4-6 hourly till delivery",
+     "duration": "till delivery",
+     "line_of_therapy": "",
+     "indication": "GBS prophylaxis in vaginal delivery",
+     "patient_group": "Women who do not know their Group B streptococcus (GBS) status",
+     "notes": ""
+    },
+    {
+     "drug": "vancomycin",
+     "dose": "1 gm",
+     "route": "IV",
+     "frequency": "12 hourly till delivery",
+     "duration": "till delivery",
+     "line_of_therapy": "",
+     "indication": "GBS prophylaxis in vaginal delivery if penicillin allergic",
+     "patient_group": "Women who do not know their Group B streptococcus (GBS) status",
+     "notes": ""
+    },
+    {
+     "drug": "cefuroxime",
+     "dose": "1.5 gm",
+     "route": "IV",
+     "frequency": "Single dose",
+     "duration": "Single dose",
+     "line_of_therapy": "",
+     "indication": "Third/fourth-degree perineal tear",
+     "patient_group": "Obstetrics",
+     "notes": ""
+    },
+    {
+     "drug": "metronidazole",
+     "dose": "500 mg",
+     "route": "IV",
+     "frequency": "Single dose",
+     "duration": "Single dose",
+     "line_of_therapy": "",
+     "indication": "Third/fourth-degree perineal tear (given with cefuroxime)",
+     "patient_group": "Obstetrics",
+     "notes": ""
+    },
+    {
+     "drug": "amoxicillin-clavulanic acid",
+     "dose": "1.2 gm",
+     "route": "IV",
+     "frequency": "Single dose",
+     "duration": "Single dose",
+     "line_of_therapy": "",
+     "indication": "Third/fourth-degree perineal tear (alternative)",
+     "patient_group": "Obstetrics",
+     "notes": ""
+    },
+    {
+     "drug": "clindamycin",
+     "dose": "600 mg",
+     "route": "IV",
+     "frequency": "Single dose",
+     "duration": "Single dose",
+     "line_of_therapy": "",
+     "indication": "Third/fourth-degree perineal tear if penicillin allergic",
+     "patient_group": "Obstetrics",
+     "notes": ""
+    },
+    {
+     "drug": "ampicillin",
+     "dose": "2 gm followed by 1 gm",
+     "route": "IV",
+     "frequency": "4-6 hourly for 48 hours",
+     "duration": "48 hours",
+     "line_of_therapy": "",
+     "indication": "Preterm prelabour rupture of membranes",
+     "patient_group": "Obstetrics",
+     "notes": ""
+    },
+    {
+     "drug": "amoxicillin",
+     "dose": "Not specified",
+     "route": "oral",
+     "frequency": "Not specified",
+     "duration": "5 days",
+     "line_of_therapy": "",
+     "indication": "Preterm prelabour rupture of membranes (follow-up to ampicillin)",
+     "patient_group": "Obstetrics",
+     "notes": ""
+    },
+    {
+     "drug": "erythromycin stearate",
+     "dose": "250-500 mg",
+     "route": "oral",
+     "frequency": "6th hourly",
+     "duration": "7 days",
+     "line_of_therapy": "",
+     "indication": "Preterm prelabour rupture of membranes (plus amoxicillin regimen)",
+     "patient_group": "Obstetrics",
+     "notes": ""
+    },
+    {
+     "drug": "cefazolin",
+     "dose": "2gm",
+     "route": "IV",
+     "frequency": "Single dose within 60 minutes before incision",
+     "duration": "Single dose",
+     "line_of_therapy": "",
+     "indication": "Antibiotic prophylaxis for all caesarean sections",
+     "patient_group": "Obstetrics",
+     "notes": ""
+    },
+    {
+     "drug": "clindamycin",
+     "dose": "600-900mg",
+     "route": "IV",
+     "frequency": "Single dose",
+     "duration": "Single dose",
+     "line_of_therapy": "",
+     "indication": "Caesarean delivery prophylaxis if allergic to cefazolin",
+     "patient_group": "Obstetrics",
+     "notes": ""
+    },
+    {
+     "drug": "gentamicin",
+     "dose": "80 mg",
+     "route": "IV",
+     "frequency": "Single dose",
+     "duration": "Single dose",
+     "line_of_therapy": "",
+     "indication": "Caesarean delivery prophylaxis if allergic to cefazolin (given with clindamycin)",
+     "patient_group": "Obstetrics",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

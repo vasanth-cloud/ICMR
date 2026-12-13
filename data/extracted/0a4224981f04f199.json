@@ -1,0 +1,117 @@
+{
+ "page_id": "0a4224981f04f199",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 21,
+ "conditions": [
+  {
+   "name": "Severe and complicated malaria",
+   "icd10": "",
+   "synonyms": [
+    "Severe P. falciparum infection"
+   ],
+   "patient_groups": [
+    "adults",
+    "children",
+    "infants",
+    "pregnant women in all trimesters",
+    "lactating women",
+    "semiconscious or comatose patients"
+   ],
+   "definition": "Severe P. falciparum infection presenting with semiconsciousness or coma requiring parenteral artemisinin-based regimens.",
+   "symptoms": [],
+   "clinical_signs": [
+    "Semiconscious",
+    "Comatose"
+   ],
+   "risk_factors": [
+    "Children below 5 years in areas of high transmission",
+    "Visitors in areas of high transmission",
+    "Migratory labourers in areas of high transmission",
+    "Pregnancy"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "artesunate",
+     "dose": "2.4 mg/kg bw",
+     "route": "intravenous or intramuscular",
+     "frequency": "at 0, 12 and 24 hr, then once in every 24 hr",
+     "duration": "at least 24 h and until they can tolerate oral medication",
+     "line_of_therapy": "first-line",
+     "indication": "Treatment of choice for all severe malaria",
+     "patient_group": "adults and larger children",
+     "notes": "Treatment of choice for all severe malaria"
+    },
+    {
+     "drug": "artesunate",
+     "dose": "3 mg/kg bw per dose",
+     "route": "intravenous or intramuscular",
+     "frequency": "at 0, 12 and 24 hr, then once in every 24 hr",
+     "duration": "at least 24 h and until they can tolerate oral medication",
+     "line_of_therapy": "first-line",
+     "indication": "Treatment of severe malaria in children < 20 kg",
+     "patient_group": "children weighing < 20 kg",
+     "notes": "Children weighing < 20 kg should receive a higher dose to ensure equivalent exposure to the drug."
+    },
+    {
+     "drug": "artemether",
+     "dose": "3.2 mg/kg bw initial dose, 1.6 mg/kg bw maintenance dose",
+     "route": "intramuscular",
+     "frequency": "initial dose, then daily",
+     "duration": "until oral therapy can be started",
+     "line_of_therapy": "alternative",
+     "indication": "If parenteral artesunate is not available",
+     "patient_group": "children and adults",
+     "notes": "Administer intramuscularly to the anterior thigh. Artemether is two to three times less active than its main metabolite dihydroartemisinin."
+    },
+    {
+     "drug": "ACT",
+     "dose": "full dose",
+     "route": "oral",
+     "frequency": "",
+     "duration": "3 days",
+     "line_of_therapy": "first-line",
+     "indication": "Follow-up oral treatment once patient has received at least 24 h of parenteral therapy and can tolerate oral therapy",
+     "patient_group": "adults and children",
+     "notes": ""
+    },
+    {
+     "drug": "primaquine",
+     "dose": "single dose",
+     "route": "oral",
+     "frequency": "",
+     "duration": "single dose",
+     "line_of_therapy": "adjunct",
+     "indication": "Add in areas of low transmission",
+     "patient_group": "adults and children",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Parenteral (or rectal) antimalarial treatment given promptly in the initial treatment",
+    "Use of personal protection"
+   ],
+   "management_steps": [
+    "Treat semiconscious or comatose patients of severe P. falciparum infection with parenteral artemisinin based regimens.",
+    "Give full doses of effective parenteral antimalarial treatment promptly in the initial treatment.",
+    "Follow parenteral treatment with a full dose of effective ACT orally once a patient has received at least 24 h of parenteral therapy and can tolerate oral therapy.",
+    "Add single dose primaquine in areas of low transmission."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [
+    "Chemoprophylaxis is recommended for travelers, migrant labourers and military personnel exposed to malaria in highly endemic areas.",
+    "Use of personal protection"
+   ],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

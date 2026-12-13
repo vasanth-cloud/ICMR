@@ -1,0 +1,124 @@
+{
+ "page_id": "0235d615c05f360b",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 12,
+ "conditions": [
+  {
+   "name": "Malaria",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Blood smear and/or RDT",
+     "purpose": "At least one required for malarial parasite detection (repeat blood smear once more if initial smear is negative in an endemic region)"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "chloroquine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "P. vivax malaria",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "artemisinin-based combination therapies",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "P. falciparum malaria and where species is unclear",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Artemisinin (especially oral) monotherapy should be strongly discouraged as it leads to resistance to this class."
+   ]
+  },
+  {
+   "name": "Typhoid fever",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [
+    "Hepatitis A or E",
+    "Chikungunya",
+    "Rheumatic fever",
+    "Tuberculosis"
+   ],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Complete blood count",
+     "purpose": "To check for anemia, leucopenia/leukocytosis, elevated hematocrit, or thrombocytopenia"
+    },
+    {
+     "name": "Diagnostic blood cultures",
+     "purpose": "At least two sets to be drawn prior to the start of empiric antibiotics"
+    },
+    {
+     "name": "Liver enzymes and bilirubin",
+     "purpose": "Diagnostic investigations"
+    },
+    {
+     "name": "Urinalysis",
+     "purpose": "To check for white blood cells, proteinuria, and hematuria"
+    },
+    {
+     "name": "Chest roentgenogram",
+     "purpose": "If chest findings are present, to rule out early pneumonia or TB"
+    },
+    {
+     "name": "Ultrasonography of abdomen",
+     "purpose": "If fever persists to rule out hepatic, renal, or intraabdominal sources of infection"
+    },
+    {
+     "name": "Antigen based serological tests (Dengue rapid NS1 antigen)",
+     "purpose": "Likely to be positive within 96 hours of onset of fever"
+    },
+    {
+     "name": "Antibody tests (IgM ELISA for Dengue, Scrub typhus and Leptospira)",
+     "purpose": "Generally positive after at least 5-7 days of illness"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

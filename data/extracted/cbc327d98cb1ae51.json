@@ -1,0 +1,114 @@
+{
+ "page_id": "cbc327d98cb1ae51",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 83,
+ "conditions": [
+  {
+   "name": "Acute Bacterial Meningitis",
+   "icd10": "G00",
+   "synonyms": [
+    "ABM",
+    "Acute meningitis"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "fever",
+    "alteration of sensorium"
+   ],
+   "clinical_signs": [
+    "neck stiffness"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Herpes Simplex Virus Encephalitis",
+   "icd10": "",
+   "synonyms": [
+    "HSV encephalitis"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "acyclovir",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "14-21 days",
+     "line_of_therapy": "",
+     "indication": "If the diagnosis of HSV is made",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "methylprednisolone",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Children with suspected ADEM",
+     "patient_group": "children",
+     "notes": ""
+    },
+    {
+     "drug": "dexamethasone",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Children with suspected ADEM",
+     "patient_group": "children",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Two sets of blood cultures, Urine analysis and cultures, CXR",
+    "CSF examination with cell count, protein, sugar, aerobic cultures and if available, lactate",
+    "PCR/serology/ viral cultures in CSF/ blood/ respiratory secretions/ stool/ rectal swab",
+    "Maintain euglycemia, control fever, and maintain hydration",
+    "Treat raised intracranial pressure, mild head-end elevation-15-30 degrees",
+    "Treat seizures: Give anticonvulsant if history of seizures, if GCS <8, features of raised ICT",
+    "Physiotherapy, posture change, prevent bed sores and exposure keratitis",
+    "Nutrition: early feeding",
+    "Psychological support to patient and family"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [
+    "aspiration pneumonia",
+    "nosocomial infections",
+    "coagulation disturbances"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,340 @@
+{
+ "page_id": "eeb2a7aeedc8ff93",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 139,
+ "conditions": [
+  {
+   "name": "Acute bacterial meningitis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [
+    "TB",
+    "Cryptococcus"
+   ],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "ceftriaxone",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "10-14 days",
+     "line_of_therapy": "first-line",
+     "indication": "Empirical antimicrobial agent",
+     "patient_group": "",
+     "notes": "Duration is 21 days for Listeria or gram-negative infections"
+    },
+    {
+     "drug": "cefotaxime",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "10-14 days",
+     "line_of_therapy": "first-line",
+     "indication": "Empirical antimicrobial agent",
+     "patient_group": "",
+     "notes": "Duration is 21 days for Listeria or gram-negative infections"
+    },
+    {
+     "drug": "ampicillin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "10-14 days",
+     "line_of_therapy": "adjunct",
+     "indication": "For listeria",
+     "patient_group": "",
+     "notes": "Duration is 21 days for Listeria or gram-negative infections"
+    },
+    {
+     "drug": "vancomycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "10-14 days",
+     "line_of_therapy": "adjunct",
+     "indication": "Empirical antimicrobial agent",
+     "patient_group": "",
+     "notes": "Duration is 21 days for Listeria or gram-negative infections"
+    },
+    {
+     "drug": "moxifloxacin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "10-14 days",
+     "line_of_therapy": "alternative",
+     "indication": "Alternative antimicrobial agent",
+     "patient_group": "",
+     "notes": "Duration is 21 days for Listeria or gram-negative infections"
+    },
+    {
+     "drug": "meropenem",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "10-14 days",
+     "line_of_therapy": "alternative",
+     "indication": "Alternative antimicrobial agent; also used to cover for Listeria if penicillin allergic",
+     "patient_group": "",
+     "notes": "Duration is 21 days for Listeria or gram-negative infections"
+    },
+    {
+     "drug": "cotrimoxazole",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "10-14 days",
+     "line_of_therapy": "alternative",
+     "indication": "To cover for Listeria if penicillin allergic (TMP component)",
+     "patient_group": "",
+     "notes": "Duration is 21 days for Listeria or gram-negative infections"
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Brain abscess, subdural empyema",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [
+    "TB"
+   ],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "ceftriaxone",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "Minimum 8 weeks",
+     "line_of_therapy": "first-line",
+     "indication": "Empirical antimicrobial agent",
+     "patient_group": "",
+     "notes": "Duration based on clinical and radiological response"
+    },
+    {
+     "drug": "cefotaxime",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "Minimum 8 weeks",
+     "line_of_therapy": "first-line",
+     "indication": "Empirical antimicrobial agent",
+     "patient_group": "",
+     "notes": "Duration based on clinical and radiological response"
+    },
+    {
+     "drug": "metronidazole",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "Minimum 8 weeks",
+     "line_of_therapy": "first-line",
+     "indication": "Empirical antimicrobial agent",
+     "patient_group": "",
+     "notes": "Duration based on clinical and radiological response"
+    },
+    {
+     "drug": "meropenem",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "Minimum 8 weeks",
+     "line_of_therapy": "alternative",
+     "indication": "Alternative antimicrobial agent",
+     "patient_group": "",
+     "notes": "Duration based on clinical and radiological response"
+    }
+   ],
+   "non_drug_management": [
+    "Aspiration / surgical drainage required unless abscess <2.5cm and patient neurologically stable"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Nocardia spp brain abscess / subdural empyema",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "cotrimoxazole",
+     "dose": "",
+     "route": "IV/PO",
+     "frequency": "",
+     "duration": "3-6 weeks of IV therapy followed by 12 months PO",
+     "line_of_therapy": "first-line",
+     "indication": "Empirical antimicrobial agent (TMP component)",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "imipenem",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "3-6 weeks of IV therapy followed by 12 months PO",
+     "line_of_therapy": "first-line",
+     "indication": "Empirical antimicrobial agent",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ceftriaxone",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "3-6 weeks of IV therapy followed by 12 months PO",
+     "line_of_therapy": "first-line",
+     "indication": "Empirical antimicrobial agent",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "linezolid",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "3-6 weeks of IV therapy followed by 12 months PO",
+     "line_of_therapy": "alternative",
+     "indication": "Alternative antimicrobial agent",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Pneumonia",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [
+    "TB",
+    "influenza",
+    "Nocardia",
+    "fungi"
+   ],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "piperacillin-tazobactam",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "5-7 days",
+     "line_of_therapy": "first-line",
+     "indication": "Empirical antimicrobial agent",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "azithromycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "5-7 days",
+     "line_of_therapy": "first-line",
+     "indication": "Empirical antimicrobial agent",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "doxycycline",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "5-7 days",
+     "line_of_therapy": "first-line",
+     "indication": "Empirical antimicrobial agent",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "imipenem-cilastatin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "5-7 days",
+     "line_of_therapy": "alternative",
+     "indication": "Alternative antimicrobial agent",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "linezolid",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "adjunct",
+     "indication": "If MRSA is a concern",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Avoid fluoroquinolones unless TB excluded."
+   ]
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

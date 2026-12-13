@@ -1,0 +1,158 @@
+{
+ "page_id": "acaa3b08dac0a919",
+ "doc_title": "Guidelines for Management of Type 2 Diabetes",
+ "specialty": "Type 2 Diabetes",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_GuidelinesType2diabetes2018_0.pdf",
+ "page_no": 77,
+ "conditions": [
+  {
+   "name": "Severe hypertension",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [
+    "Patients with diabetes and severe hypertension"
+   ],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Blood pressure is > 180/110 mm Hg at initial visit",
+    "Evidence of end organ damage"
+   ],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "Treatment should be initiated with two drugs initially if blood pressure is > 180/110 mm Hg or there is evidence of end organ damage.",
+    "Patient should be referred to a specialist as early as possible."
+   ],
+   "red_flags": [],
+   "referral_criteria": [
+    "Referred to a specialist as early as possible if blood pressure is > 180/110 mm Hg or there is evidence of end organ damage"
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Dyslipidaemia",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [
+    "All patients with diabetes"
+   ],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Screening for dyslipidaemia",
+     "purpose": "Screen all patients with diabetes"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "All patients with diabetes should be screened for dyslipidaemia and treated aggressively if present."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Obesity",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [
+    "Obese individuals with diabetes"
+   ],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "Weight reduction should be attempted in obese individuals with obesity.",
+    "Lifestyle modification is the main stay of treatment.",
+    "Judiciously use drugs as an adjuvant.",
+    "Bariatric surgery may be an option in morbid obesity."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Tuberculosis",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [
+    "Patients with diabetes",
+    "People with TB"
+   ],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Diabetes is believed to elevate the risk of contracting TB by 2.5 to 3-fold"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Chest X-ray",
+     "purpose": "Initial evaluation of a patient with diabetes wherever clinically indicated"
+    },
+    {
+     "name": "Bidirectional screening",
+     "purpose": "Early detection in routine health care setting"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "insulin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "If diabetes is uncontrolled or the TB is extensive",
+     "patient_group": "Patients with diabetes and tuberculosis",
+     "notes": "Insulin is preferred if diabetes is uncontrolled or the TB is extensive"
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [
+    "Maintain a high index of suspicion for TB in all patients with diabetes.",
+    "Include a chest X-ray in the initial evaluation of a patient with diabetes wherever clinically indicated.",
+    "Implement an integrated approach of prevention, bidirectional screening, and management strategies through integration of services for TB and diabetes."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

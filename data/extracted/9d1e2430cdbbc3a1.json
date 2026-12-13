@@ -1,0 +1,109 @@
+{
+ "page_id": "9d1e2430cdbbc3a1",
+ "doc_title": "Guidelines for Management of Type 2 Diabetes",
+ "specialty": "Type 2 Diabetes",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_GuidelinesType2diabetes2018_0.pdf",
+ "page_no": 60,
+ "conditions": [
+  {
+   "name": "Coronary artery disease",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Blood pressure (sitting and standing)",
+     "purpose": "Examination"
+    },
+    {
+     "name": "CVS examination-heart sounds, murmurs",
+     "purpose": "Examination"
+    },
+    {
+     "name": "Other systemic examinations - respiratory, neurology, abdomen, musculoskeletal etc.",
+     "purpose": "Examination"
+    },
+    {
+     "name": "Peripheral pulses/carotid pulses",
+     "purpose": "Examination"
+    },
+    {
+     "name": "Pedal edema",
+     "purpose": "Examination"
+    },
+    {
+     "name": "Complete foot examination",
+     "purpose": "Examination"
+    },
+    {
+     "name": "Visual acuity",
+     "purpose": "Eye examination"
+    },
+    {
+     "name": "Intra Ocular Pressure (if possible)",
+     "purpose": "Eye examination"
+    },
+    {
+     "name": "Retinal examination including fundus examination after dilatation (ophthalmoscopy)",
+     "purpose": "Eye examination"
+    },
+    {
+     "name": "Cataract",
+     "purpose": "Eye examination"
+    },
+    {
+     "name": "X-ray chest",
+     "purpose": "In selected cases"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "aspirin",
+     "dose": "300 mg",
+     "route": "oral",
+     "frequency": "single dose",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "If the symptoms suggest suspicion of unstable angina / acute myocardial infarction (MI)",
+     "patient_group": "",
+     "notes": "to be chewed"
+    },
+    {
+     "drug": "atorvastatin",
+     "dose": "80 mg",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "If the symptoms suggest suspicion of unstable angina / acute myocardial infarction (MI)",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [
+    "When patient is asymptomatic with abnormal E.C.G, refer to specialist / physician / cardiologist.",
+    "If the symptoms suggest suspicion of unstable angina / acute myocardial infarction (MI), give aspirin (300 mg to be chewed) and statin (e.g. Atorvastatin 80 mg) and refer to nearest hospital urgently."
+   ],
+   "red_flags": [
+    "Symptoms suggesting suspicion of unstable angina / acute myocardial infarction (MI)"
+   ],
+   "referral_criteria": [
+    "When patient is asymptomatic with abnormal E.C.G, refer to specialist / physician / cardiologist.",
+    "If the symptoms suggest suspicion of unstable angina / acute myocardial infarction (MI), refer to nearest hospital urgently."
+   ],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

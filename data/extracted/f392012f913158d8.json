@@ -1,0 +1,43 @@
+{
+ "page_id": "f392012f913158d8",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 98,
+ "conditions": [
+  {
+   "name": "Hospital Acquired Infection",
+   "icd10": "",
+   "synonyms": [
+    "HAIs"
+   ],
+   "patient_groups": [],
+   "definition": "Hospital acquired infections refer to an infection that was neither present nor incubating at the time of admission to a healthcare facility.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [
+    "Inoculum of infection",
+    "Virulence of the organism",
+    "Antimicrobial resistance of prevailing organisms",
+    "Immune status of the individual",
+    "Co-morbidities",
+    "Disease processes",
+    "Diagnostic and therapeutic interventions"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

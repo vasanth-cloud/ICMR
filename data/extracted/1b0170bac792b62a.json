@@ -1,0 +1,59 @@
+{
+ "page_id": "1b0170bac792b62a",
+ "doc_title": "Index-TB Guidelines for Extra-pulmonary Tuberculosis",
+ "specialty": "Index TB Guidelines",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Index-TB Guidelines - green colour 2594164.pdf",
+ "page_no": 48,
+ "conditions": [
+  {
+   "name": "Tuberculous pericarditis",
+   "icd10": "",
+   "synonyms": [
+    "TB pericarditis"
+   ],
+   "patient_groups": [
+    "HIV-positive people",
+    "HIV-negative people"
+   ],
+   "definition": "Pericardial effusion or constrictive pericarditis caused by tuberculosis.",
+   "symptoms": [],
+   "clinical_signs": [
+    "Pericardial effusion",
+    "Constrictive pericarditis"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "corticosteroids",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Patients who present with pericardial effusion caused by TB pericarditis",
+     "patient_group": "HIV-positive patients (and HIV-negative patients)",
+     "notes": "Not recommended for patients presenting with constrictive TB pericarditis."
+    }
+   ],
+   "non_drug_management": [
+    "Steroid use in patients who present with pericardial effusion caused by TB pericarditis"
+   ],
+   "management_steps": [
+    "Steroids are recommended for HIV-positive patients with TB pericarditis with pericardial effusion."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Do not recommend steroids for patients presenting with constrictive TB pericarditis."
+   ]
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

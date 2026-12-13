@@ -1,0 +1,160 @@
+{
+ "page_id": "1302035d184bf1ac",
+ "doc_title": "Guidelines for Management of Type 2 Diabetes",
+ "specialty": "Type 2 Diabetes",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_GuidelinesType2diabetes2018_0.pdf",
+ "page_no": 46,
+ "conditions": [
+  {
+   "name": "Type 2 Diabetes",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Diagnosis of diabetes"
+   ],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "insulin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Symptomatic presentation or when HbA1c > 9%",
+     "patient_group": "",
+     "notes": "With or without oral agents"
+    },
+    {
+     "drug": "metformin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Monotherapy for HbA1c < 9%",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "sulfonylurea",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-choice",
+     "indication": "Dual therapy combined with metformin",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "dipeptidyl peptidase-4 inhibitor",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-choice",
+     "indication": "Dual therapy combined with metformin",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "sodium-glucose cotransporter-2 inhibitor",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-choice",
+     "indication": "Dual therapy combined with metformin",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "alpha-glucosidase inhibitor",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "second-choice",
+     "indication": "Dual therapy combined with metformin",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "glinide",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "second-choice",
+     "indication": "Dual therapy combined with metformin",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "thiazolidinedione",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "second-choice",
+     "indication": "Dual therapy combined with metformin",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "glucagon-like peptide-1 receptor agonist",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "second-choice",
+     "indication": "Dual therapy combined with metformin",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "insulin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "When HbA1c is not at target after dual therapy",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Lifestyle modification for all patients"
+   ],
+   "management_steps": [
+    "Initiate lifestyle modification for all patients upon diagnosis of diabetes.",
+    "For patients with HbA1c < 9%, initiate monotherapy with metformin.",
+    "For patients with HbA1c > 9% who are symptomatic, consider insulin with or without oral agents.",
+    "For patients with HbA1c > 9% who are asymptomatic, consider dual oral hypoglycaemic agent therapy.",
+    "If metformin is contraindicated, monotherapy can be initiated with any of the other classes of oral agents.",
+    "Monitor for continued efficacy of drug as well as for development of side effects.",
+    "If HbA1c is at target, continue and monitor.",
+    "If HbA1c is not at target on monotherapy, proceed to dual therapy with metformin plus first choice (sulfonylureas, DPP-4 inhibitors, SGLT2 inhibitors) or second choice (AGI, glinides, TZD, GLP-1 RA) agents.",
+    "If HbA1c is not at target after dual therapy, add insulin or consider triple oral therapy in selected cases."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [
+    "Monitor for continued efficacy of drug as well as for development of side-effects"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

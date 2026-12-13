@@ -1,0 +1,382 @@
+{
+ "page_id": "4adf79b403714d6b",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 164,
+ "conditions": [
+  {
+   "name": "Native valve MSSA infective endocarditis",
+   "icd10": "",
+   "synonyms": [
+    "Native valve MSSA IE"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "cloxacillin",
+     "dose": "12gm/day",
+     "route": "",
+     "frequency": "in three divided doses",
+     "duration": "6 weeks",
+     "line_of_therapy": "primary",
+     "indication": "Native valve MSSA IE",
+     "patient_group": "adults",
+     "notes": ""
+    },
+    {
+     "drug": "flucloxacillin",
+     "dose": "200 -300 mg/kg/day",
+     "route": "",
+     "frequency": "in 4-6 equally divided doses",
+     "duration": "6 weeks",
+     "line_of_therapy": "alternative",
+     "indication": "Native valve MSSA IE",
+     "patient_group": "pediatric",
+     "notes": ""
+    },
+    {
+     "drug": "cefazolin",
+     "dose": "30-100 (60 mg/kg/day)",
+     "route": "",
+     "frequency": "in three divided doses",
+     "duration": "6 weeks",
+     "line_of_therapy": "alternative",
+     "indication": "Native valve MSSA IE",
+     "patient_group": "pediatric",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Prosthetic valve MSSA infective endocarditis",
+   "icd10": "",
+   "synonyms": [
+    "Prosthetic valve MSSA IE"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "cloxacillin",
+     "dose": "12gm/day",
+     "route": "",
+     "frequency": "in three divided doses",
+     "duration": "6 weeks",
+     "line_of_therapy": "primary",
+     "indication": "Prosthetic valve MSSA IE",
+     "patient_group": "adults",
+     "notes": ""
+    },
+    {
+     "drug": "rifampicin",
+     "dose": "max dose 900 mg",
+     "route": "",
+     "frequency": "",
+     "duration": "6 weeks",
+     "line_of_therapy": "primary",
+     "indication": "Prosthetic valve MSSA IE",
+     "patient_group": "adults",
+     "notes": ""
+    },
+    {
+     "drug": "gentamicin",
+     "dose": "1mg/kg",
+     "route": "",
+     "frequency": "TDS",
+     "duration": "2 weeks",
+     "line_of_therapy": "primary",
+     "indication": "Prosthetic valve MSSA IE",
+     "patient_group": "adults",
+     "notes": ""
+    },
+    {
+     "drug": "flucloxacillin",
+     "dose": "200 -300 mg/kg/day",
+     "route": "",
+     "frequency": "in 4-6 equally divided doses",
+     "duration": "6 weeks",
+     "line_of_therapy": "alternative",
+     "indication": "Prosthetic valve MSSA IE",
+     "patient_group": "pediatric",
+     "notes": ""
+    },
+    {
+     "drug": "rifampicin",
+     "dose": "15 mg/kg/day, max dose 900 mg",
+     "route": "",
+     "frequency": "in three divided doses",
+     "duration": "6 weeks",
+     "line_of_therapy": "alternative",
+     "indication": "Prosthetic valve MSSA IE",
+     "patient_group": "pediatric",
+     "notes": ""
+    },
+    {
+     "drug": "gentamicin",
+     "dose": "1mg/kg",
+     "route": "",
+     "frequency": "TDS",
+     "duration": "2 weeks",
+     "line_of_therapy": "alternative",
+     "indication": "Prosthetic valve MSSA IE",
+     "patient_group": "pediatric",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Native valve MRSA infective endocarditis",
+   "icd10": "",
+   "synonyms": [
+    "Native valve MRSA IE"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "vancomycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "6 weeks",
+     "line_of_therapy": "primary",
+     "indication": "Native valve MRSA IE",
+     "patient_group": "",
+     "notes": "Vancomycin Doses mentioned in Table 13.3"
+    },
+    {
+     "drug": "daptomycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "6 weeks",
+     "line_of_therapy": "primary",
+     "indication": "Native valve MRSA IE",
+     "patient_group": "",
+     "notes": "Daptomycin dose for right sided IE is 6 mg/kg/dose and for left-sided IE or complicated IE is 8-10 mg/kg/dose"
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Prosthetic valve MRSA infective endocarditis",
+   "icd10": "",
+   "synonyms": [
+    "Prosthetic valve MRSA IE"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "vancomycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "6 weeks",
+     "line_of_therapy": "primary",
+     "indication": "Prosthetic valve MRSA IE",
+     "patient_group": "",
+     "notes": "Vancomycin Doses mentioned in Table 13.3"
+    },
+    {
+     "drug": "rifampicin",
+     "dose": "max dose 900 mg",
+     "route": "",
+     "frequency": "in three divided doses",
+     "duration": "6 weeks",
+     "line_of_therapy": "primary",
+     "indication": "Prosthetic valve MRSA IE",
+     "patient_group": "adults",
+     "notes": ""
+    },
+    {
+     "drug": "gentamicin",
+     "dose": "1mg/kg",
+     "route": "",
+     "frequency": "TDS",
+     "duration": "2 weeks",
+     "line_of_therapy": "primary",
+     "indication": "Prosthetic valve MRSA IE",
+     "patient_group": "adults",
+     "notes": ""
+    },
+    {
+     "drug": "daptomycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "6 weeks",
+     "line_of_therapy": "primary",
+     "indication": "Prosthetic valve MRSA IE",
+     "patient_group": "",
+     "notes": "Daptomycin dose for right sided IE is 6 mg/kg/dose and for left-sided IE or complicated IE is 8-10 mg/kg/dose"
+    },
+    {
+     "drug": "rifampicin",
+     "dose": "15 mg/kg/day, max dose 900 mg",
+     "route": "",
+     "frequency": "in three divided doses",
+     "duration": "6 weeks",
+     "line_of_therapy": "primary",
+     "indication": "Prosthetic valve MRSA IE",
+     "patient_group": "pediatric",
+     "notes": ""
+    },
+    {
+     "drug": "gentamicin",
+     "dose": "1mg/kg",
+     "route": "",
+     "frequency": "TDS",
+     "duration": "2 weeks",
+     "line_of_therapy": "primary",
+     "indication": "Prosthetic valve MRSA IE",
+     "patient_group": "pediatric",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Viridans group streptococci and nutritionally variant streptococci infective endocarditis",
+   "icd10": "",
+   "synonyms": [
+    "VGS isolates with a penicillin MIC ≥0.5 μg/mL & Abiotrophia and Granulicatella spp."
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "benzylpenicillin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "primary",
+     "indication": "VGS isolates with a penicillin MIC ≥0.5 μg/mL & Abiotrophia and Granulicatella spp.",
+     "patient_group": "",
+     "notes": "Aqueous crystalline penicillin G (CP) sodium plus Gentamicin; β-lactam and Gentamicin for 6 weeks"
+    },
+    {
+     "drug": "gentamicin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "primary",
+     "indication": "VGS isolates with a penicillin MIC ≥0.5 μg/mL & Abiotrophia and Granulicatella spp.",
+     "patient_group": "",
+     "notes": "β-lactam and Gentamicin for 6 weeks"
+    },
+    {
+     "drug": "ampicillin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "primary",
+     "indication": "VGS isolates with a penicillin MIC ≥0.5 μg/mL & Abiotrophia and Granulicatella spp.",
+     "patient_group": "",
+     "notes": "Plus Gentamicin, β-lactam and Gentamicin for 6 weeks"
+    },
+    {
+     "drug": "ceftriaxone",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "primary",
+     "indication": "VGS isolates with a penicillin MIC ≥0.5 μg/mL & Abiotrophia and Granulicatella spp.",
+     "patient_group": "",
+     "notes": "Plus Gentamicin, β-lactam and Gentamicin for 6 weeks"
+    },
+    {
+     "drug": "vancomycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "alternative",
+     "indication": "For penicillin allergy in VGS isolates with a penicillin MIC ≥0.5 μg/mL & Abiotrophia and Granulicatella spp.",
+     "patient_group": "",
+     "notes": "Vancomycin is an alternative for penicillin allergy"
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

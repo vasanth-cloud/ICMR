@@ -1,0 +1,156 @@
+{
+ "page_id": "2cbe3dd4bbd36d7a",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 29,
+ "conditions": [
+  {
+   "name": "Dengue fever",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [
+    "Group A Dengue fever without warning signs",
+    "Group B Dengue patients with warning signs",
+    "Group C Severe dengue",
+    "pregnancy",
+    "infancy",
+    "old age",
+    "obesity",
+    "diabetes mellitus",
+    "renal failure"
+   ],
+   "definition": "Dengue infections categorized by WHO recommendations into groups based on warning signs and severity, including dengue fever without warning signs, dengue with warning signs, and severe dengue.",
+   "symptoms": [
+    "abdominal pain or tenderness",
+    "persistent vomiting",
+    "lethargy or restlessness"
+   ],
+   "clinical_signs": [
+    "clinical fluid accumulation (ascites or pleural effusion)",
+    "mucosal bleeding",
+    "liver enlargement >2 cm",
+    "increase in hematocrit with concurrent rapid fall in platelet count",
+    "decreasing white blood cell count",
+    "defervescence"
+   ],
+   "risk_factors": [
+    "pregnancy",
+    "infancy",
+    "old age",
+    "obesity",
+    "diabetes mellitus",
+    "renal failure",
+    "other comorbid conditions"
+   ],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Increase in hematocrit with concurrent rapid fall in platelet count",
+    "Liver enlargement >2 cm"
+   ],
+   "severity_classification": [
+    "Group A Dengue fever without warning signs: need not be admitted and should be advised home care with close daily monitoring",
+    "Group B Dengue patients with warning signs: need to be admitted to a secondary health care centre for close observation",
+    "Group C: Severe dengue includes severe plasma leakage leading to dengue shock or fluid accumulation with respiratory distress, severe haemorrhages or severe organ impairment"
+   ],
+   "investigations": [
+    {
+     "name": "haematocrit",
+     "purpose": "Monitor daily or repeat to assess clinical status and fluid infusion rates"
+    },
+    {
+     "name": "white blood cell count",
+     "purpose": "Monitor daily for disease progression"
+    },
+    {
+     "name": "platelet count",
+     "purpose": "Monitor daily for disease progression and rapid fall"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "0.9% saline",
+     "dose": "5-7 ml/ kg/hour for 1-2 hours, then reduce to 3-5 ml/kg/hr for 2-4 hours, and then reduce to 2-3 ml/kg/hr or less",
+     "route": "IV",
+     "frequency": "continuous",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Group B Dengue patients with warning signs",
+     "patient_group": "Group B",
+     "notes": "If vital signs worsen and haematocrit is rising rapidly, increase the rate to 5-10 ml/kg/hour for 1-2 hours"
+    },
+    {
+     "drug": "Ringer’s lactate",
+     "dose": "5-7 ml/ kg/hour for 1-2 hours, then reduce to 3-5 ml/kg/hr for 2-4 hours, and then reduce to 2-3 ml/kg/hr or less",
+     "route": "IV",
+     "frequency": "continuous",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Group B Dengue patients with warning signs",
+     "patient_group": "Group B",
+     "notes": "If vital signs worsen and haematocrit is rising rapidly, increase the rate to 5-10 ml/kg/hour for 1-2 hours"
+    },
+    {
+     "drug": "Hartmann’s solution",
+     "dose": "5-7 ml/ kg/hour for 1-2 hours, then reduce to 3-5 ml/kg/hr for 2-4 hours, and then reduce to 2-3 ml/kg/hr or less",
+     "route": "IV",
+     "frequency": "continuous",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Group B Dengue patients with warning signs",
+     "patient_group": "Group B",
+     "notes": "If vital signs worsen and haematocrit is rising rapidly, increase the rate to 5-10 ml/kg/hour for 1-2 hours"
+    }
+   ],
+   "non_drug_management": [
+    "Home care with close daily monitoring for disease progression for patients without warning signs",
+    "Adequate oral fluid intake containing electrolytes and sugar to replace losses from fever and vomiting",
+    "Admission to a secondary health care centre for close observation for patients with warning signs",
+    "Admission to a hospital with access to intensive care facilities and blood transfusion for severe dengue",
+    "Judicious intravenous fluid administration"
+   ],
+   "management_steps": [
+    "Advise home care with close daily monitoring for patients without warning signs who can tolerate oral fluids and pass urine at least once every six hours.",
+    "Monitor temperature pattern, fluid intake and losses, urine output, warning signs, plasma leakage and bleeding signs, haematocrit, white blood cell and platelet counts daily for patients sent home.",
+    "Admit patients with warning signs or co-existing conditions to a secondary health care centre for close observation.",
+    "Start intravenous administration of 0.9% saline, Ringer's lactate, or Hartmann's solution at 5-7 ml/kg/hour for 1-2 hours in Group B patients.",
+    "Reduce intravenous fluid to 3-5 ml/kg/hr for 2-4 hours, and then to 2-3 ml/kg/hr or less according to clinical response.",
+    "Admit all patients with severe dengue to a hospital with access to intensive care facilities and blood transfusion."
+   ],
+   "red_flags": [
+    "abdominal pain or tenderness",
+    "persistent vomiting",
+    "clinical fluid accumulation (ascites or pleural effusion)",
+    "mucosal bleeding",
+    "lethargy or restlessness",
+    "liver enlargement >2 cm",
+    "increase in hematocrit with concurrent rapid fall in platelet count",
+    "decreasing white blood cell count",
+    "defervescence"
+   ],
+   "referral_criteria": [
+    "Refer for in-hospital management if a patient without warning signs does not show clinical improvement and deteriorates around the time of defervescence."
+   ],
+   "complications": [
+    "dengue shock",
+    "fluid accumulation with respiratory distress",
+    "severe haemorrhages",
+    "severe organ impairment (hepatic damage, renal impairment, cardiomyopathy, encephalopathy or encephalitis)",
+    "myocarditis",
+    "fluid overload",
+    "large intramuscular hematoma"
+   ],
+   "follow_up": [
+    "Close daily monitoring for disease progression until patients are out of the critical period",
+    "Daily monitoring by health care providers for temperature pattern, fluid intake and losses, urine output, warning signs, plasma leakage, bleeding, haematocrit, and white blood cell and platelet counts"
+   ],
+   "prevention": [],
+   "dos_and_donts": [
+    "Do provide adequate oral fluid intake containing electrolytes and sugar to replace losses from fever and vomiting.",
+    "Do not use fluids containing glucose in patients with diabetes mellitus or where it may exacerbate hyperglycaemia of physiological stress.",
+    "Do not use intramuscular injections in patients with dengue as they can result in large intramuscular hematoma."
+   ]
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

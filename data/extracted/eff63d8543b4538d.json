@@ -1,0 +1,48 @@
+{
+ "page_id": "eff63d8543b4538d",
+ "doc_title": "ICMR Guideline on Diagnosis and Management of Celiac Disease",
+ "specialty": "Celiac Disease",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR - Diagnosis and Managmemnt.pdf",
+ "page_no": 31,
+ "conditions": [
+  {
+   "name": "Celiac disease",
+   "icd10": "",
+   "synonyms": [
+    "CeD"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [],
+   "non_drug_management": [
+    "Eat allowed flours and flour products including rice, pulav, biryani, dosa, poha, idli, sago, besan pakora, jowar flour, bajra roti, arrowroot flour, maize flour, gram flour, water chestnut flour, kuttu ka atta, soya bean flour, and rice flour",
+    "Eat home prepared biscuits or cake replacing wheat flour with rice flour, arrowroot flour, corn flour, or millet flour",
+    "Eat allowed sweet and confectionary items including sugar candy, home prepared sweets and ice-creams, jams, jellies, halwa, besan ladoo, kheer, gajak, phirni, chikki, and petha mithai",
+    "Avoid wheat flour, refined wheat flour like in samosa, broken wheat, semolina, vermicelli noodles, chowmein, pastas, spaghetti, and macaroni",
+    "Avoid barley flour, roti, parantha, poori, and naan",
+    "Avoid oats, beer, malt, and maltova",
+    "Avoid bakery products containing gluten including bread, burger, pastry, biscuits, cookies, nan khatai, patties, pizza, cakes, and fanes",
+    "Avoid chocolates, toffees with milk and chocolate, chewing gums, most sweetmeats, ice-cream, ice-cream mixtures, custards, milk cakes, barfi, jalebi, and atte ka ladoo",
+    "Confirm the presence and absence of gluten from the nutritional counsellor as the diet list is indicative and there may be regional and state specific differences in recipes"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Oats are better avoided as they are often contaminated with wheat, and about 5% of CeD patients may also be intolerant to pure oats",
+    "Please confirm the presence and absence of gluten from the nutritional counsellor"
+   ]
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

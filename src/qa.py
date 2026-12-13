@@ -182,17 +182,17 @@ def build_context(R: Retrieval) -> tuple[str, list[dict]]:
     return f"Sources:\n{src}\n\nKnowledge graph facts:{chr(10).join(lines)}", sources
 
 
-def answer(question: str) -> dict:
+def answer(question: str, models: list[str] | None = None) -> dict:
     R = retrieve(question)
     context, sources = build_context(R)
-    resp = generate(f"Context:\n{context}\n\nQuestion: {question}",
+    resp = generate(f"Context:\n{context}\n\nQuestion: {question}", models=models,
                     system_instruction=SYSTEM, temperature=0.1,
                     thinking_config=types.ThinkingConfig(thinking_budget=1024))
     text = resp.text or ""
     cited = set(re.findall(r"\[(S\d+)\]", text))
     used = [s for s in sources if s["tag"] in cited] or sources[:3]
     return {"question": question, "answer": text, "sources": used, "all_sources": sources,
-            "conditions": R.conditions, "retrieval": R}
+            "conditions": R.conditions, "retrieval": R, "model": getattr(resp, "model_version", None)}
 
 
 if __name__ == "__main__":

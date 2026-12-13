@@ -1,0 +1,193 @@
+{
+ "page_id": "d25ec8ad48bd93d5",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 81,
+ "conditions": [
+  {
+   "name": "Acute Febrile Encephalopathy",
+   "icd10": "",
+   "synonyms": [
+    "AFE"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "CBC",
+     "purpose": "Establish etiology and general patient status"
+    },
+    {
+     "name": "Blood sugar",
+     "purpose": "Establish etiology and general patient status"
+    },
+    {
+     "name": "KFT",
+     "purpose": "Establish etiology and general patient status"
+    },
+    {
+     "name": "LFT",
+     "purpose": "Establish etiology and general patient status"
+    },
+    {
+     "name": "electrolytes",
+     "purpose": "Establish etiology and general patient status"
+    },
+    {
+     "name": "blood gas",
+     "purpose": "Establish etiology and general patient status"
+    },
+    {
+     "name": "lactate",
+     "purpose": "Establish etiology and general patient status"
+    },
+    {
+     "name": "Blood and CSF cultures",
+     "purpose": "Diagnose Meningococcus"
+    },
+    {
+     "name": "Latex/PCR in CSF for meningococcus",
+     "purpose": "Diagnose Meningococcus"
+    },
+    {
+     "name": "CSF HSV PCR for HSV-1 and II",
+     "purpose": "Diagnose Herpes simplex virus 1 and 2"
+    },
+    {
+     "name": "Specific PCR in CSF",
+     "purpose": "Diagnose HHV6, HHV 7, Enterovirus, and Chandipura"
+    },
+    {
+     "name": "EBV VCA IgM in blood",
+     "purpose": "Diagnose EBV"
+    },
+    {
+     "name": "EBV PCR in CSF",
+     "purpose": "Diagnose EBV"
+    },
+    {
+     "name": "Varicella IgM in blood",
+     "purpose": "Diagnose Varicella zoster"
+    },
+    {
+     "name": "CSF varicella PCR",
+     "purpose": "Diagnose Varicella zoster"
+    },
+    {
+     "name": "HIV ELISA in blood",
+     "purpose": "Diagnose HIV"
+    },
+    {
+     "name": "HIV PCR in blood",
+     "purpose": "Diagnose HIV"
+    },
+    {
+     "name": "IgM antibody in serum and CSF",
+     "purpose": "Diagnose Japanese encephalitis"
+    },
+    {
+     "name": "Measles IgM in blood and CSF",
+     "purpose": "Diagnose Measles"
+    },
+    {
+     "name": "Mumps IgM in blood",
+     "purpose": "Diagnose Mumps"
+    },
+    {
+     "name": "Mumps virus in CSF by PCR",
+     "purpose": "Diagnose Mumps"
+    },
+    {
+     "name": "Influenza PCR in throat swab",
+     "purpose": "Diagnose Influenza"
+    },
+    {
+     "name": "Dengue specific PCR in CSF",
+     "purpose": "Diagnose Dengue"
+    },
+    {
+     "name": "Dengue IgM, NS1 antigen in blood",
+     "purpose": "Diagnose Dengue"
+    },
+    {
+     "name": "Chinkungunya PCR in CSF",
+     "purpose": "Diagnose Chikungunya"
+    },
+    {
+     "name": "Chinkungunya PCR in blood, IgM in blood",
+     "purpose": "Diagnose Chikungunya"
+    },
+    {
+     "name": "Specific IgM antibody in CSF",
+     "purpose": "Diagnose Rabies"
+    },
+    {
+     "name": "Nuchal skin biopsy/conjunctival smears for direct fluorescent antibody",
+     "purpose": "Diagnose Rabies"
+    },
+    {
+     "name": "Brain biopsy",
+     "purpose": "Diagnose Rabies"
+    },
+    {
+     "name": "PCR in CSF, saliva/ IgM",
+     "purpose": "Diagnose Chandipura"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "sodium chloride",
+     "dose": "20 ml/kg",
+     "route": "IV",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Circulatory failure",
+     "patient_group": "",
+     "notes": "Given as fluid bolus"
+    },
+    {
+     "drug": "phenytoin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Ongoing seizures",
+     "patient_group": "",
+     "notes": "Administered as a loading dose following benzodiazepine"
+    }
+   ],
+   "non_drug_management": [
+    "Establish IV access",
+    "Fluid bolus if in circulatory failure (20 ml/kg NS)",
+    "Inotropes if required",
+    "Identify signs of cerebral herniation or raised ICP",
+    "Treat fever and hypothermia",
+    "Treat ongoing seizures with benzodiazepine"
+   ],
+   "management_steps": [
+    "Establish IV access and take samples including CBC, Blood sugar, KFT, LFT, electrolytes, blood gas, and lactate.",
+    "Administer a fluid bolus of 20 ml/kg NS if the patient is in circulatory failure, and use inotropes if required.",
+    "Identify signs of cerebral herniation or raised ICP.",
+    "Manage body temperature by treating both fever and hypothermia.",
+    "Treat ongoing seizures with a benzodiazepine, followed by phenytoin loading.",
+    "Proceed to Step II for clinical evaluation via history and examination to establish etiology."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,87 @@
+{
+ "page_id": "6349b16957d1addd",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 72,
+ "conditions": [
+  {
+   "name": "Septic arthritis",
+   "icd10": "",
+   "synonyms": [
+    "Bone and joint infections"
+   ],
+   "patient_groups": [],
+   "definition": "A condition requiring cure in the first attempt to prevent significant tissue damage and loss of functional integrity.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [
+    "Infective endocarditis"
+   ],
+   "diagnostic_criteria": [
+    "Blood culture (2-3 sets)",
+    "Rule out infective endocarditis",
+    "Check lines/devices/prosthesis",
+    "Needle aspiration of synovial fluid / arthroscopy of joint including fluid analysis, fluid culture, and molecular tests"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Blood culture",
+     "purpose": "2-3 sets to evaluate systemic infection"
+    },
+    {
+     "name": "Synovial fluid analysis",
+     "purpose": "Obtained via needle aspiration or arthroscopy"
+    },
+    {
+     "name": "Synovial fluid culture",
+     "purpose": "Obtained via needle aspiration or arthroscopy"
+    },
+    {
+     "name": "Molecular tests",
+     "purpose": "Obtained via needle aspiration or arthroscopy"
+    }
+   ],
+   "treatments": [
+    {
+     "drug": "appropriate empiric or culture-guided antibiotic",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "4 weeks (IV x 2 weeks followed by highly bioavailable oral options if available)",
+     "line_of_therapy": "first-line",
+     "indication": "Septic arthritis treatment",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Appropriate surgical procedure",
+    "Surgical debridement",
+    "Removal of implants if possible",
+    "Surgical drainage for indications including septic arthritis of hip, shoulder, prosthetic joint, inadequate aspiration of fluid, and no clinical improvement despite fluid aspiration"
+   ],
+   "management_steps": [
+    "Perform blood cultures (2-3 sets), rule out infective endocarditis, and check lines/devices/prosthesis.",
+    "Perform needle aspiration of synovial fluid or arthroscopy of joint for fluid analysis, fluid culture, and molecular tests.",
+    "Assess for indications of surgical drainage such as septic arthritis of hip, shoulder, prosthetic joint, inadequate aspiration of fluid, or lack of clinical improvement.",
+    "Administer appropriate empiric or culture-directed antibiotics for a duration of 4 weeks, with IV treatment for 2 weeks followed by oral treatment in selected cases."
+   ],
+   "red_flags": [],
+   "referral_criteria": [
+    "Septic arthritis of hip, shoulder, or prosthetic joint requiring surgical drainage",
+    "Inadequate aspiration of fluid",
+    "No clinical improvement despite fluid aspiration"
+   ],
+   "complications": [],
+   "follow_up": [
+    "Monitor for long-term, pain-free functional joint/limb with complete eradication of infection"
+   ],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

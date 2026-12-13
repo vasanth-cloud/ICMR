@@ -1,0 +1,59 @@
+{
+ "page_id": "4a11cd7bf82270ef",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 57,
+ "conditions": [
+  {
+   "name": "Diarrhea",
+   "icd10": "",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [
+    "Watery, bloody, mucus-filled, purulent, or bilious stool character",
+    "Decreased urine output, thirst, dizziness, and change in mental status",
+    "Vomiting",
+    "Fever, tenesmus, and grossly bloody stool in invasive bacterial diarrhea",
+    "Rice-water appearance of stool flecked with mucous in cholera",
+    "Abdominal cramping without frank pain or tenesmus in cholera",
+    "Frequent passage of small liquid stools containing visible blood with or without mucous in shigellosis",
+    "Abdominal cramps, tenesmus, fever, and anorexia in shigellosis",
+    "Frequent passage of small liquid stools containing visible blood and mucous associated with tenesmus in Entameba histolytica infection",
+    "Prolonged secretory diarrhea with abdominal pain and cramping without blood, mucus, fever, nausea, or vomiting in Candida-associated diarrhea"
+   ],
+   "clinical_signs": [
+    "Early hypovolemia signs and symptoms may be absent",
+    "Moderate hypovolemia includes thirst, restless or irritable behavior, decreased skin turgor, and sunken eyes",
+    "Severe hypovolemia includes diminished consciousness, lack of urine output, cool moist extremities, rapid and feeble pulse, low or undetectable blood pressure, and peripheral cyanosis",
+    "Numerous fecal leukocytes on routine microscopy suggesting invasive bacterial infection",
+    "Entamoeba trophozoites containing red blood cells on microscopy"
+   ],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Stool culture",
+     "purpose": "Indicated if the patient has grossly bloody stool, severe dehydration, signs of inflammatory disease, symptoms lasting more than three to seven days, or is immunosuppressed"
+    },
+    {
+     "name": "Routine microscopy of fresh stool",
+     "purpose": "To identify the presence of numerous fecal leukocytes or Entamoeba trophozoites"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

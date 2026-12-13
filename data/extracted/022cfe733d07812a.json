@@ -1,0 +1,71 @@
+{
+ "page_id": "022cfe733d07812a",
+ "doc_title": "ICMR Guideline on Diagnosis and Management of Celiac Disease",
+ "specialty": "Celiac Disease",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR - Diagnosis and Managmemnt.pdf",
+ "page_no": 28,
+ "conditions": [
+  {
+   "name": "Celiac disease",
+   "icd10": "K90.0",
+   "synonyms": [
+    "CeD"
+   ],
+   "patient_groups": [],
+   "definition": "A condition where diagnosis should not be made based only on a positive celiac serological test irrespective of its titre.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "celiac serological test",
+     "purpose": "Screening for celiac disease"
+    },
+    {
+     "name": "IgA anti-tTG",
+     "purpose": "Celiac serology testing"
+    },
+    {
+     "name": "anti-EMA",
+     "purpose": "Celiac serology testing"
+    },
+    {
+     "name": "anti-DGP",
+     "purpose": "Celiac serology testing"
+    },
+    {
+     "name": "intestinal biopsy",
+     "purpose": "Assess villous abnormality and Marsh grade"
+    },
+    {
+     "name": "HLA typing",
+     "purpose": "Follow up in potential Celiac disease"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [
+    "Gluten free diet trial only when showing response of both clinical symptoms and serological titre"
+   ],
+   "management_steps": [
+    "Avoid the label of CeD when Marsh grade is 0 or I unless the patient shows response of both clinical symptoms and serological titre to a gluten free diet.",
+    "Generally avoid an empirical trial of gluten free diet in individuals with normal or indeterminate serology.",
+    "Do not make a diagnosis of CeD based only on a positive celiac serological test irrespective of its titre.",
+    "Label asymptomatic patients who test positive for celiac serology on screening and have villous abnormality of Marsh grade 0 or 1 as having potential CeD.",
+    "Follow up individuals with potential CeD."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Do not make a diagnosis of CeD based solely on a positive celiac serology test.",
+    "Avoid an empirical trial of gluten free diet in individuals with normal or indeterminate serology."
+   ]
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

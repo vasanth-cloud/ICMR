@@ -1,0 +1,325 @@
+{
+ "page_id": "5bf1f1f20d346d1a",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 77,
+ "conditions": [
+  {
+   "name": "Bone and joint infections",
+   "icd10": "",
+   "synonyms": [
+    "B&J Infections",
+    "osteomyelitis, septic arthritis, prosthetic and implant-associated infections"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "cloxacillin",
+     "dose": "1000 mg",
+     "route": "",
+     "frequency": "TDS/QDS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "MSSA",
+     "patient_group": "",
+     "notes": "Listed as Cloxacillin/Flucloxacillin combination option."
+    },
+    {
+     "drug": "flucloxacillin",
+     "dose": "1000 mg",
+     "route": "",
+     "frequency": "TDS/QDS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "MSSA",
+     "patient_group": "",
+     "notes": "Listed as Cloxacillin/Flucloxacillin combination option."
+    },
+    {
+     "drug": "cephalexin",
+     "dose": "1000 mg",
+     "route": "",
+     "frequency": "QDS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "MSSA",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cephalexin",
+     "dose": "500 mg",
+     "route": "",
+     "frequency": "TDS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "MSSA for chronic suppression",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cloxacillin",
+     "dose": "500 mg",
+     "route": "",
+     "frequency": "TDS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "MSSA for chronic suppression",
+     "patient_group": "",
+     "notes": "Listed as Cloxacillin/Flucloxacillin combination option."
+    },
+    {
+     "drug": "flucloxacillin",
+     "dose": "500 mg",
+     "route": "",
+     "frequency": "TDS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "MSSA for chronic suppression",
+     "patient_group": "",
+     "notes": "Listed as Cloxacillin/Flucloxacillin combination option."
+    },
+    {
+     "drug": "linezolid",
+     "dose": "600 mg",
+     "route": "",
+     "frequency": "bd",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "MRSA",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "sulfamethoxazole + trimethoprim",
+     "dose": "800/160 mg",
+     "route": "",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "MRSA",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "doxycycline",
+     "dose": "100 mg",
+     "route": "",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "MRSA",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "linezolid",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "MRSA for chronic suppression",
+     "patient_group": "",
+     "notes": "Difficult for a prolonged period"
+    },
+    {
+     "drug": "sulfamethoxazole + trimethoprim",
+     "dose": "800/160 mg",
+     "route": "",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "MRSA for chronic suppression",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "doxycycline",
+     "dose": "100 mg",
+     "route": "",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "MRSA for chronic suppression",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cephalexin",
+     "dose": "1000 mg",
+     "route": "",
+     "frequency": "QDS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "B-haemolytic Streptococcus",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "amoxicillin",
+     "dose": "500 mg",
+     "route": "",
+     "frequency": "QDS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "B-haemolytic Streptococcus",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "cephalexin",
+     "dose": "500 mg",
+     "route": "",
+     "frequency": "TDS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "B-haemolytic Streptococcus for chronic suppression",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "amoxicillin",
+     "dose": "500 mg",
+     "route": "",
+     "frequency": "TDS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "B-haemolytic Streptococcus for chronic suppression",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "amoxicillin",
+     "dose": "500 mg",
+     "route": "",
+     "frequency": "QDS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Enterococcus spp.",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "amoxicillin",
+     "dose": "500 mg",
+     "route": "",
+     "frequency": "TDS",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Enterococcus spp. for chronic suppression",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ciprofloxacin",
+     "dose": "750 mg",
+     "route": "",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Pseudomonas spp.",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ciprofloxacin",
+     "dose": "500 mg",
+     "route": "",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Pseudomonas spp. for chronic suppression",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ciprofloxacin",
+     "dose": "750 mg",
+     "route": "",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Enterobacteriaceae",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "sulfamethoxazole + trimethoprim",
+     "dose": "800/160 mg",
+     "route": "",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Enterobacteriaceae",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "doxycycline",
+     "dose": "100 mg",
+     "route": "",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Enterobacteriaceae",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "ciprofloxacin",
+     "dose": "500 mg",
+     "route": "",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Enterobacteriaceae for chronic suppression",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "sulfamethoxazole + trimethoprim",
+     "dose": "800/160 mg",
+     "route": "",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Enterobacteriaceae for chronic suppression",
+     "patient_group": "",
+     "notes": ""
+    },
+    {
+     "drug": "doxycycline",
+     "dose": "100 mg",
+     "route": "",
+     "frequency": "BD",
+     "duration": "",
+     "line_of_therapy": "",
+     "indication": "Enterobacteriaceae for chronic suppression",
+     "patient_group": "",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Initial IV antibiotics for 2-3 weeks, followed by high dose oral antibiotics for susceptible isolates for the remaining duration of therapy"
+   ],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

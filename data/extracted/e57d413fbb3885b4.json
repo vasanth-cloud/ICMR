@@ -1,0 +1,80 @@
+{
+ "page_id": "e57d413fbb3885b4",
+ "doc_title": "Index-TB Guidelines for Extra-pulmonary Tuberculosis",
+ "specialty": "Index TB Guidelines",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Index-TB Guidelines - green colour 2594164.pdf",
+ "page_no": 42,
+ "conditions": [
+  {
+   "name": "Tuberculosis meningitis",
+   "icd10": "",
+   "synonyms": [
+    "TBM"
+   ],
+   "patient_groups": [],
+   "definition": "High mortality disease associated with delayed diagnosis where stakes are high.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Smear microscopy of CSF specimens",
+     "purpose": "Extremely low sensitivity for TB meningitis"
+    },
+    {
+     "name": "Xpert MTB/RIF",
+     "purpose": "Higher sensitivity than smear microscopy, but not sufficiently sensitive for TB meningitis; should not be used alone to give or withhold ATT"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "The decision to give or withhold ATT should not be based on a negative Xpert result alone.",
+    "A positive Xpert MTB/RIF result should only be used as an adjunct to other diagnostic methods.",
+    "A concentration step involving centrifugation and resuspension of CSF sample before using Xpert MTB/RIF appears to increase test sensitivity."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [
+    "Death due to delayed diagnosis"
+   ],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Pleural TB",
+   "icd10": "5.3",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Condition with presumptive pleural TB evaluated using Xpert MTB/RIF.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Xpert MTB/RIF against culture",
+     "purpose": "Pooled sensitivity 46.4% and specificity 99.1% against culture"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": [
+    "Do not use Xpert MTB/RIF to diagnose pleural TB"
+   ]
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

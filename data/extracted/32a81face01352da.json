@@ -1,0 +1,127 @@
+{
+ "page_id": "32a81face01352da",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 19,
+ "conditions": [
+  {
+   "name": "P. falciparum malaria",
+   "icd10": "B50",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Malaria infection caused by Plasmodium falciparum.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "primaquine",
+     "dose": "0.25 mg/kg body weight",
+     "route": "",
+     "frequency": "single dose",
+     "duration": "single dose",
+     "line_of_therapy": "first-line",
+     "indication": "Reducing transmissibility in low-transmission areas",
+     "patient_group": "Patients with P. falciparum malaria except pregnant women, infants aged < 6 months, and women breastfeeding infants aged < 6 months",
+     "notes": "G6PD testing is not required. For body weight 10a to < 25 kg: 3.75 mg base. For body weight 25 to < 50 kg: 7.5 mg base. For body weight 50 to 100 kg: 15 mg base."
+    },
+    {
+     "drug": "quinine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "7 days",
+     "line_of_therapy": "conventional",
+     "indication": "Uncomplicated P. falciparum malaria during the first trimester of pregnancy",
+     "patient_group": "Pregnant women in the first trimester",
+     "notes": "Used in combination with clindamycin."
+    },
+    {
+     "drug": "clindamycin",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "7 days",
+     "line_of_therapy": "conventional",
+     "indication": "Uncomplicated P. falciparum malaria during the first trimester of pregnancy",
+     "patient_group": "Pregnant women in the first trimester",
+     "notes": "Used in combination with quinine."
+    },
+    {
+     "drug": "artesunate",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Uncomplicated P. falciparum malaria in special risk groups including first trimester pregnancy, infants < 5 kg, and non-immune travelers",
+     "patient_group": "Pregnant women in the first trimester, infants weighing < 5 kg, non-immune travelers",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [
+    "Closely monitor people with P. falciparum hyperparasitaemia"
+   ],
+   "management_steps": [
+    "Give a single dose of 0.25 mg/kg body weight primaquine with ACT to patients with P. falciparum malaria in low-transmission areas to reduce transmission.",
+    "Treat pregnant women with uncomplicated P. falciparum malaria during the first trimester with either ACTs or 7 days of quinine plus clindamycin.",
+    "Treat infants weighing < 5 kg with uncomplicated P. falciparum malaria with ACT at the same mg/kg body weight target dose as for children weighing 5 kg.",
+    "Avoid artesunate plus SP in HIV/AIDS patients if they are also receiving co-trimoxazole.",
+    "Avoid artesunate plus amodiaquine in HIV/AIDS patients if they are also receiving efavirenz or zidovudine.",
+    "Treat travelers returning to non-endemic settings with uncomplicated P. falciparum malaria with an ACT."
+   ],
+   "red_flags": [
+    "Uncomplicated hyperparasitaemia increases risk of treatment failure, severe malaria, and death"
+   ],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  },
+  {
+   "name": "Uncomplicated P. vivax, P. ovale, P. malariae or P. knowlesi malaria",
+   "icd10": "B51-B54",
+   "synonyms": [],
+   "patient_groups": [],
+   "definition": "Non-falciparum uncomplicated malaria infections.",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [],
+   "severity_classification": [],
+   "investigations": [],
+   "treatments": [
+    {
+     "drug": "chloroquine",
+     "dose": "",
+     "route": "",
+     "frequency": "",
+     "duration": "",
+     "line_of_therapy": "first-line",
+     "indication": "Blood stage infection in areas with chloroquine-susceptible infections",
+     "patient_group": "Adults and children having uncomplicated P. vivax, P. ovale, P. malariae or P. knowlesi malaria",
+     "notes": ""
+    }
+   ],
+   "non_drug_management": [],
+   "management_steps": [
+    "Treat unknown malaria species like uncomplicated P. falciparum malaria.",
+    "Treat adults and children having uncomplicated P. vivax, P. ovale, P. malariae or P. knowlesi malaria in chloroquine-susceptible areas with either ACT (except pregnant women in their first trimester) or chloroquine."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}

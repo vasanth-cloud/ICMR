@@ -1,0 +1,59 @@
+{
+ "page_id": "24a81c982895b185",
+ "doc_title": "2019-Treatment Guidelines for Antimicrobial Use in Common Syndromes-2nd edition",
+ "specialty": "Antimicrobial Resistance",
+ "source_url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+ "page_no": 92,
+ "conditions": [
+  {
+   "name": "Urinary tract infection",
+   "icd10": "",
+   "synonyms": [
+    "UTI"
+   ],
+   "patient_groups": [],
+   "definition": "",
+   "symptoms": [],
+   "clinical_signs": [],
+   "risk_factors": [],
+   "differential_diagnoses": [],
+   "diagnostic_criteria": [
+    "Urine microscopy: presence of 10 leukocytes/mm3 of uncentrifuged urine or 10 leukocytes/hpf of the centrifuged sample in a clinically suspected UTI",
+    "Dipstick leukocyte esterase test: rapid screening test for UTI (negative test result does not rule out UTI)",
+    "Urine culture: bacteriuria of 105cfu/ml is usually associated with UTI, any colony count is significant in symptomatic young women and men with pyuria, and any colony count from a suprapubic aspirate is significant"
+   ],
+   "severity_classification": [],
+   "investigations": [
+    {
+     "name": "Urine microscopy",
+     "purpose": "Important for diagnosis in a clinically suspected UTI"
+    },
+    {
+     "name": "Dipstick leukocyte esterase test",
+     "purpose": "Rapid screening test for UTI"
+    },
+    {
+     "name": "Urine culture",
+     "purpose": "Most useful when collected from a patient with clinical features of UTI, should always be collected before the first dose of antibiotic"
+    }
+   ],
+   "treatments": [],
+   "non_drug_management": [],
+   "management_steps": [
+    "Collect urine sample in a sterile screw-capped container up to a minimum volume of 10-20 ml.",
+    "Obtain sample via midstream clean catch, supra-pubic aspiration especially in infants, or aseptic single catheterization.",
+    "For a catheterized patient with catheter in place <14 days, collect urine using a syringe and needle (No. 26) from the Foley’s catheter after disinfecting the rubber surface with 70% ethyl alcohol.",
+    "For a catheterized patient with catheter >14 days, replace the old catheter before collection of urine for culture.",
+    "Do not obtain urine samples from catheter bags.",
+    "Transport the specimen and plating within 1 hour; if delayed, refrigerate the urine sample at 4ºC for a maximum of 6-8 hours."
+   ],
+   "red_flags": [],
+   "referral_criteria": [],
+   "complications": [],
+   "follow_up": [],
+   "prevention": [],
+   "dos_and_donts": []
+  }
+ ],
+ "model": "gemini-3.5-flash-lite"
+}
